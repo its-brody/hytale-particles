@@ -1,0 +1,8 @@
+{
+  "Interactions": [
+    {
+      "Type": "CameraShake",
+      "CameraEffect": "Gobliterator_Arena_Horn"
+    }
+  ]
+}

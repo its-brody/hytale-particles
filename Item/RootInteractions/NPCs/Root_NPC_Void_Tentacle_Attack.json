@@ -1,0 +1,35 @@
+{
+  "Interactions": [
+    {
+      "Type": "EffectCondition",
+      "Entity": "User",
+      "EntityEffectIds": [
+        "Hit_Interrupt_Stunned"
+      ],
+      "Match": "None",
+      "Next": {
+        "Type": "Serial",
+        "Interactions": [
+          "Hit_Interrupt_Begin_Protected_Attack",
+          {
+            "Type": "Replace",
+            "Var": "Melee_Start",
+            "DefaultOk": true,
+            "DefaultValue": {
+              "Interactions": [
+                "Void_Tentacle_Bite",
+                "Void_Tentacle_Bite_Left",
+                "Void_Tentacle_Bite_Right"
+              ]
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "Tags": {
+    "Attack": [
+      "Melee"
+    ]
+  }
+}

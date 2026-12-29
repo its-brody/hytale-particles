@@ -1,0 +1,6 @@
+{
+  "Parent": "Wood",
+  "SoundEvents": {
+    "Build": "SFX_Brazier_Build"
+  }
+}

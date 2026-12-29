@@ -1,0 +1,33 @@
+{
+  "$Comment": "Guardian three-swing combo on the two-handed Mace animation set.",
+  "Interactions": [
+    {
+      "Type": "EffectCondition",
+      "Entity": "User",
+      "EntityEffectIds": [
+        "Hit_Interrupt_Stunned"
+      ],
+      "Match": "None",
+      "Next": {
+        "Type": "Serial",
+        "Interactions": [
+          "Hit_Interrupt_Begin_Protected_Attack",
+          {
+            "Type": "Chaining",
+            "ChainingAllowance": 3,
+            "Next": [
+              "Dungeon_Goblin_Mace_Swing_Left",
+              "Dungeon_Goblin_Mace_Swing_Right",
+              "Dungeon_Goblin_Mace_Swing_Down"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "Tags": {
+    "Attack": [
+      "Melee"
+    ]
+  }
+}

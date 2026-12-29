@@ -1,0 +1,30 @@
+{
+  "Type": "Selector",
+  "RunTime": 0.8,
+  "Selector": {
+    "Id": "Donut",
+    "MinRadius": 2,
+    "MaxRadius": 23,
+    "Width": 15,
+    "Height": 5,
+    "AngleDeg": 90,
+    "Offset": {
+      "Y": -2
+    },
+    "YawOffsetDeg": -45
+  },
+  "HitEntity": {
+    "Interactions": [
+      {
+        "Type": "Replace",
+        "Var": "Flame_Quadrant_Damage_Front_Right",
+        "DefaultValue": {
+          "Interactions": [
+            "Goblin_Gobliterator_Flame_Quadrant_Damage_Front_Right_HM"
+          ]
+        },
+        "DefaultOk": true
+      }
+    ]
+  }
+}

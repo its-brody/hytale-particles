@@ -1,0 +1,29 @@
+{
+  "Authority": "Server",
+  "Values": [
+    "Explore",
+    "Combat"
+  ],
+  "DefaultValue": "Explore",
+  "DefaultSyncTo": { "Point": "NextBar" },
+  "DefaultTransition": {
+    "Duration": { "Beats": 2 },
+    "Curve": "SCurve"
+  },
+  "Transitions": [
+    {
+      "From": "Explore",
+      "To": "Combat",
+      "Duration": { "Bars": 1 },
+      "Curve": "SCurve",
+      "PostEvent": "Combat_Enter"
+    },
+    {
+      "From": "Combat",
+      "To": "Explore",
+      "Duration": { "Bars": 1 },
+      "Curve": "SCurve",
+      "PostEvent": "Combat_Exit"
+    }
+  ]
+}

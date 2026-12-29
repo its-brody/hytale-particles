@@ -1,0 +1,64 @@
+{
+  "$Comment": "The actual blocking implementation. Angle is a rotation offset from Z-axis, and AngleDiustance is the actual cone in degrees",
+  "Type": "Wielding",
+  "Effects": {
+    "$Comment": "The blocking animation",
+    "ItemPlayerAnimationsId": "Skeleton_Elite_Shield",
+    "ItemAnimationId": "Guard",
+    "ClearAnimationOnFinish": false
+  },
+  "AngledWielding": {
+    "Angle": 0,
+    "AngleDistance": 95,
+    "DamageModifiers": {
+      "Physical": 0,
+      "Projectile": 0,
+      "Poison": 0,
+      "Fire": 0,
+      "Wind": 0,
+      "Earth": 0,
+      "Water": 0,
+      "Bludgeoning": 0
+    },
+    "KnockbackModifiers": {
+      "Physical": 0.25,
+      "Projectile": 0.25,
+      "Fire": 0.25,
+      "Wind": 0.25,
+      "Earth": 0.25,
+      "Water": 0.25,
+      "Bludgeoning": 0.25
+    }
+  },
+  "StaminaCost": {
+    "Value": 4,
+    "CostType": "Damage"
+  },
+  "CancelOnOtherClick": false,
+  "BlockedEffects": {
+    "$Comment": "Effects and particles to be played when an attack is successfully blocked",
+    "WorldSoundEventId": "SFX_Shield_T2_Impact",
+    "WorldParticles": [
+      {
+        "SystemId": "Shield_Block"
+      }
+    ]
+  },
+  "BlockedInteractions": {
+    "Interactions": [
+      "Skeleton_Elite_Shield_Guard_Hurt"
+    ]
+  },
+  "Next": {
+    "$Comment": "The guard lowers the shield by default. Set Shield_Guard_End to end the guard with a shield bash instead.",
+    "Type": "Replace",
+    "DefaultOk": true,
+    "DefaultValue": {
+      "Interactions": [
+        "Skeleton_Elite_Shield_Guard_End"
+      ]
+    },
+    "Var": "Shield_Guard_End"
+  },
+  "Failed": "Skeleton_Elite_Shield_Guard_Broken_Effects"
+}

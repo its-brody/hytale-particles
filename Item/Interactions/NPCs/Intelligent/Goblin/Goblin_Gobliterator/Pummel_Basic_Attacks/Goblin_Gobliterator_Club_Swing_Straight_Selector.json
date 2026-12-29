@@ -1,0 +1,41 @@
+{
+  "Type": "Selector",
+  "Next": {
+    "Type": "Simple",
+    "RunTime": 0.25
+  },
+  "Selector": {
+    "Id": "Stab",
+    "IgnorePitch": true,
+    "EndDistance": 6,
+    "ExtendRight": 4,
+    "ExtendLeft": -2,
+    "YawOffset": 32,
+    "ExtendTop": -2,
+    "ExtendBottom": 3
+  },
+  "HitEntity": {
+    "Interactions": [
+      {
+        "Type": "Replace",
+        "Var": "Club_Swing_Straight_Damage",
+        "DefaultValue": {
+          "Interactions": [
+            "Goblin_Gobliterator_Club_Swing_Straight_Damage"
+          ]
+        },
+        "DefaultOk": true
+      }
+    ]
+  },
+  "RunTime": 0.15,
+  "Effects": {
+    "Trails": [
+      {
+        "TrailId": "Out_Of_Control_Trail",
+        "TargetEntityPart": "Entity",
+        "TargetNodeName": "Boulder"
+      }
+    ]
+  }
+}

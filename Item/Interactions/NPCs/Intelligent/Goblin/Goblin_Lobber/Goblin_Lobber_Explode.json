@@ -1,0 +1,50 @@
+{
+  "Type": "Simple",
+  "Effects": {
+    "WorldSoundEventId": "SFX_Bomb_Fuse",
+    "LocalSoundEventId": "SFX_Bomb_Fuse",
+    "ClearSoundEventOnFinish": true
+  },
+  "RunTime": 3,
+  "Next": {
+    "Type": "Explode",
+    "Effects": {
+      "WorldSoundEventId": "SFX_Goblin_Lobber_Bomb_Death",
+      "LocalSoundEventId": "SFX_Goblin_Lobber_Bomb_Death",
+      "Particles": [
+        {
+          "SystemId": "Explosion_Medium",
+          "TargetEntityPart": "Entity"
+        }
+      ]
+    },
+    "Config": {
+      "DamageEntities": true,
+      "DamageBlocks": true,
+      "BlockDamageRadius": 3,
+      "BlockDropChance": 0.4,
+      "EntityDamage": 20.0,
+      "EntityDamageRadius": 4,
+      "ItemTool": {
+        "Specs": [
+          {
+            "Power": 2,
+            "GatherType": "SoftBlocks"
+          },
+          {
+            "Power": 2,
+            "GatherType": "Soils"
+          },
+          {
+            "Power": 1.5,
+            "GatherType": "Woods"
+          }
+        ]
+      }
+    },
+    "Next": {
+      "Type": "RemoveEntity",
+      "Entity": "User"
+    }
+  }
+}

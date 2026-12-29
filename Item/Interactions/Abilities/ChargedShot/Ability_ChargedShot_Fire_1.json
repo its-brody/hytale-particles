@@ -1,0 +1,43 @@
+{
+  "Type": "TriggerCooldown",
+  "UseAbilityCooldown": true,
+  "Next": {
+    "Type": "ApplyEffect",
+    "EffectId": "Ability_ChargedShot_Charge_1",
+    "Duration": 0.05,
+    "Next": {
+      "Type": "ApplyEffect",
+      "EffectId": "Ability_ChargedShot_Charge_2",
+      "Duration": 0.05,
+      "Next": {
+        "Type": "ApplyEffect",
+        "EffectId": "Ability_ChargedShot_Charge_3",
+        "Duration": 0.05,
+        "Next": {
+          "Type": "ApplyEffect",
+          "EffectId": "Ability_ChargedShot_Charge_4",
+          "Duration": 0.05,
+          "Next": {
+            "Type": "ApplyEffect",
+            "EffectId": "Ability_ChargedShot_Charge_Root",
+            "Duration": 0.05,
+            "Next": {
+              "Type": "LaunchAbilityProjectile",
+              "Projectile": "Projectile_Config_Ability_ChargedShot_1",
+              "Scale": 0.6,
+              "ScaleAttribute": "ProjectileSize",
+              "SpeedAttribute": "Speed",
+              "Lifetime": 0.6,
+              "Effects": {
+                "ItemPlayerAnimationsId": "Sword",
+                "ItemAnimationId": "StabDashCharged",
+                "CameraEffect": "Ability_Cast_Generic",
+                "LocalSoundEventId": "SFX_Ability_Charged_Shot_Launch_Local"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

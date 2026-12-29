@@ -1,0 +1,24 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/NPC/Beasts/Spider/Spider_Triggered_01.ogg",
+        "Sounds/NPC/Beasts/Spider/Spider_Triggered_02.ogg",
+        "Sounds/NPC/Beasts/Spider/Spider_Triggered_03.ogg",
+        "Sounds/NPC/Beasts/Spider/Spider_Triggered_04.ogg",
+        "Sounds/NPC/Beasts/Spider/Spider_Triggered_05.ogg",
+        "Sounds/NPC/Beasts/Spider/Spider_Triggered_06.ogg"
+      ],
+      "RandomSettings": {
+        "MinPitch": -2,
+        "MaxPitch": 2
+      },
+      "StartDelay": 0
+    }
+  ],
+  "MaxInstance": 3,
+  "Volume": -3,
+  "PreventSoundInterruption": true,
+  "AudioCategory": "AudioCat_NPC_Spider",
+  "Parent": "SFX_Attn_Loud"
+}

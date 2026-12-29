@@ -1,0 +1,21 @@
+{
+  "$Comment": "Charge-hit follow-up. NPC chaining advances this fixed sequence once per attack invocation, producing four accelerated alternating swipes after a player stops the charge.",
+  "Interactions": [
+    {
+      "Type": "Chaining",
+      "ChainId": "HuntBearChargeFrenzy",
+      "ChainingAllowance": 3,
+      "Next": [
+        "Bear_Voidtaken_Charge_Frenzy_Swipe_Left",
+        "Bear_Voidtaken_Charge_Frenzy_Swipe_Right",
+        "Bear_Voidtaken_Charge_Frenzy_Swipe_Left",
+        "Bear_Voidtaken_Charge_Frenzy_Swipe_Right"
+      ]
+    }
+  ],
+  "Tags": {
+    "Attack": [
+      "Melee"
+    ]
+  }
+}

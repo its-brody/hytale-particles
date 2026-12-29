@@ -1,0 +1,34 @@
+{
+  "Interactions": [
+    {
+      "Type": "EffectCondition",
+      "Entity": "User",
+      "EntityEffectIds": [
+        "Hit_Interrupt_Stunned"
+      ],
+      "Match": "None",
+      "Next": {
+        "Type": "Serial",
+        "Interactions": [
+          "Hit_Interrupt_Begin_Protected_Attack",
+          {
+            "Type": "Chaining",
+            "ChainId": "Slashes",
+            "ChainingAllowance": 15,
+            "Next": [
+              "Skeleton_Soldier_Axe_Swing_Left",
+              "Skeleton_Soldier_Axe_Swing_Right",
+              "Skeleton_Soldier_Axe_Swing_Down",
+              "Skeleton_Soldier_Axe_Swing_Up_Left"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "Tags": {
+    "Attack": [
+      "Melee"
+    ]
+  }
+}

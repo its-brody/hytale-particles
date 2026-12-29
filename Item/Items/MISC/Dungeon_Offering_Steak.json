@@ -1,0 +1,12 @@
+{
+  "$Comment": "Held offering for the Feastmaster carrier goblins. PlayerAnimationsId Goblin_Block gives the goblin-rig two-hand carry animation set (item animation ids are global, so the plain Block id would play the player rig animations on the goblin).",
+  "TranslationProperties": {
+    "Name": "server.items.Food_Beef_Raw.name"
+  },
+  "Quality": "Technical",
+  "Icon": "Icons/ItemsGenerated/Food_Beef_Raw.png",
+  "Model": "Items/NPC/Dungeon_Offering_Beef.blockymodel",
+  "Texture": "Items/Consumables/Food/Beef_Raw.png",
+  "PlayerAnimationsId": "Goblin_Block",
+  "MaxStack": 1
+}

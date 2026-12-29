@@ -1,0 +1,20 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/Tools/Scrap_Glider/Tool_Scrap_Glider_Deploy_Stereo_01.ogg",
+        "Sounds/Tools/Scrap_Glider/Tool_Scrap_Glider_Deploy_Stereo_02.ogg",
+        "Sounds/Tools/Scrap_Glider/Tool_Scrap_Glider_Deploy_Stereo_03.ogg",
+        "Sounds/Tools/Scrap_Glider/Tool_Scrap_Glider_Deploy_Stereo_04.ogg"
+      ],
+      "RandomSettings": {
+        "MinPitch": -1,
+        "MaxPitch": 1
+      },
+      "StartDelay": 0
+    }
+  ],
+  "Volume": -3.0,
+  "PreventSoundInterruption": true,
+  "Parent": "SFX_Attn_Moderate"
+}

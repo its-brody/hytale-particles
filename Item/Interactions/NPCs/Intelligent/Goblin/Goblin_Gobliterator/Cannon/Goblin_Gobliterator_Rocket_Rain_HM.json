@@ -1,0 +1,387 @@
+{
+  "Type": "Serial",
+  "Interactions": [
+    {
+      "Type": "SendBeacon",
+      "Message": "Gobliterator_Rocket_Rain_Started"
+    },
+    {
+      "Type": "ApplyEffect",
+      "EffectId": "Cannon_Charge_Rocket_Barrage",
+      "RunTime": 1.5,
+      "Effects": {
+        "Particles": [
+          {
+            "SystemId": "Mace_Charging",
+            "TargetEntityPart": "Entity",
+            "TargetNodeName": "Canon",
+            "PositionOffset": {
+              "Y": 0.25,
+              "Z": 1.5
+            },
+            "Scale": 1.5,
+            "RotationOffset": {
+              "Pitch": 90
+            }
+          }
+        ],
+        "ItemPlayerAnimationsId": "Goblin_Gobliterator",
+        "ItemAnimationId": "CannonCharge"
+      }
+    },
+    {
+      "Type": "Projectile",
+      "Config": "Projectile_Config_Goblin_Gobliterator_Rocket_Rain1",
+      "Effects": {
+        "Particles": [
+          {
+            "SystemId": "Explosion_Medium",
+            "TargetEntityPart": "Entity",
+            "PositionOffset": {
+              "Y": 0,
+              "Z": 1.5
+            },
+            "TargetNodeName": "Canon"
+          }
+        ],
+        "ItemPlayerAnimationsId": "Goblin_Gobliterator",
+        "ItemAnimationId": "CannonShoot"
+      },
+      "RunTime": 0.2,
+      "IgnorePitch": true,
+      "IgnoreYaw": true,
+      "Lifetime": 5
+    },
+    {
+      "Type": "Projectile",
+      "Config": "Projectile_Config_Goblin_Gobliterator_Rocket_Rain2",
+      "Effects": {
+        "Particles": [
+          {
+            "SystemId": "Explosion_Medium",
+            "TargetEntityPart": "Entity",
+            "PositionOffset": {
+              "Y": 0,
+              "Z": 1.5
+            },
+            "TargetNodeName": "Canon"
+          }
+        ],
+        "ItemPlayerAnimationsId": "Goblin_Gobliterator",
+        "ItemAnimationId": "CannonShoot"
+      },
+      "RunTime": 0.1,
+      "IgnorePitch": true,
+      "IgnoreYaw": true,
+      "Lifetime": 5
+    },
+    {
+      "Type": "Projectile",
+      "Config": "Projectile_Config_Goblin_Gobliterator_Rocket_Rain3",
+      "Effects": {
+        "Particles": [
+          {
+            "SystemId": "Explosion_Medium",
+            "TargetEntityPart": "Entity",
+            "PositionOffset": {
+              "Y": 0,
+              "Z": 1.5
+            },
+            "TargetNodeName": "Canon"
+          }
+        ],
+        "ItemPlayerAnimationsId": "Goblin_Gobliterator",
+        "ItemAnimationId": "CannonShoot"
+      },
+      "RunTime": 0.3,
+      "IgnorePitch": true,
+      "IgnoreYaw": true,
+      "Lifetime": 5
+    },
+    {
+      "Type": "Projectile",
+      "Config": "Projectile_Config_Goblin_Gobliterator_Rocket_Rain4",
+      "Effects": {
+        "Particles": [
+          {
+            "SystemId": "Explosion_Medium",
+            "TargetEntityPart": "Entity",
+            "PositionOffset": {
+              "Y": 0,
+              "Z": 1.5
+            },
+            "TargetNodeName": "Canon"
+          }
+        ],
+        "ItemPlayerAnimationsId": "Goblin_Gobliterator",
+        "ItemAnimationId": "CannonShoot"
+      },
+      "RunTime": 0.3,
+      "IgnorePitch": true,
+      "IgnoreYaw": true,
+      "Lifetime": 5
+    },
+    {
+      "Type": "Projectile",
+      "Config": "Projectile_Config_Goblin_Gobliterator_Rocket_Rain5",
+      "Effects": {
+        "Particles": [
+          {
+            "SystemId": "Explosion_Medium",
+            "TargetEntityPart": "Entity",
+            "PositionOffset": {
+              "Y": 0,
+              "Z": 1.5
+            },
+            "TargetNodeName": "Canon"
+          }
+        ],
+        "ItemPlayerAnimationsId": "Goblin_Gobliterator",
+        "ItemAnimationId": "CannonShoot"
+      },
+      "RunTime": 0.3,
+      "IgnorePitch": true,
+      "IgnoreYaw": true,
+      "Lifetime": 5
+    },
+    {
+      "Type": "Projectile",
+      "Config": "Projectile_Config_Goblin_Gobliterator_Rocket_Rain6",
+      "Effects": {
+        "Particles": [
+          {
+            "SystemId": "Explosion_Medium",
+            "TargetEntityPart": "Entity",
+            "PositionOffset": {
+              "Y": 0,
+              "Z": 1.5
+            },
+            "TargetNodeName": "Canon"
+          }
+        ],
+        "ItemPlayerAnimationsId": "Goblin_Gobliterator",
+        "ItemAnimationId": "CannonShoot"
+      },
+      "RunTime": 0.3,
+      "IgnorePitch": true,
+      "IgnoreYaw": true,
+      "Lifetime": 5
+    },
+    {
+      "Type": "SendBeacon",
+      "Message": "Gobliterator_Rocket_Rain_Far_Started"
+    },
+    {
+      "Type": "ApplyEffect",
+      "EffectId": "Cannon_Charge_Rocket_Barrage",
+      "RunTime": 1.2,
+      "Effects": {
+        "Particles": [
+          {
+            "SystemId": "Mace_Charging",
+            "TargetEntityPart": "Entity",
+            "TargetNodeName": "Canon",
+            "PositionOffset": {
+              "Y": 0.25,
+              "Z": 1.5
+            },
+            "Scale": 1.5,
+            "RotationOffset": {
+              "Pitch": 90
+            }
+          }
+        ],
+        "ItemPlayerAnimationsId": "Goblin_Gobliterator",
+        "ItemAnimationId": "CannonCharge"
+      }
+    },
+    {
+      "Type": "Projectile",
+      "Config": "Projectile_Config_Goblin_Gobliterator_Rocket_Rain_Far_HM1",
+      "Effects": {
+        "Particles": [
+          {
+            "SystemId": "Explosion_Medium",
+            "TargetEntityPart": "Entity",
+            "PositionOffset": {
+              "Y": 0,
+              "Z": 1.5
+            },
+            "TargetNodeName": "Canon"
+          }
+        ],
+        "ItemPlayerAnimationsId": "Goblin_Gobliterator",
+        "ItemAnimationId": "CannonShoot"
+      },
+      "RunTime": 0.08,
+      "IgnorePitch": true,
+      "IgnoreYaw": true,
+      "Lifetime": 6
+    },
+    {
+      "Type": "Projectile",
+      "Config": "Projectile_Config_Goblin_Gobliterator_Rocket_Rain_Far_HM2",
+      "Effects": {
+        "Particles": [
+          {
+            "SystemId": "Explosion_Medium",
+            "TargetEntityPart": "Entity",
+            "PositionOffset": {
+              "Y": 0,
+              "Z": 1.5
+            },
+            "TargetNodeName": "Canon"
+          }
+        ],
+        "ItemPlayerAnimationsId": "Goblin_Gobliterator",
+        "ItemAnimationId": "CannonShoot"
+      },
+      "RunTime": 0.08,
+      "IgnorePitch": true,
+      "IgnoreYaw": true,
+      "Lifetime": 6
+    },
+    {
+      "Type": "Projectile",
+      "Config": "Projectile_Config_Goblin_Gobliterator_Rocket_Rain_Far_HM3",
+      "Effects": {
+        "Particles": [
+          {
+            "SystemId": "Explosion_Medium",
+            "TargetEntityPart": "Entity",
+            "PositionOffset": {
+              "Y": 0,
+              "Z": 1.5
+            },
+            "TargetNodeName": "Canon"
+          }
+        ],
+        "ItemPlayerAnimationsId": "Goblin_Gobliterator",
+        "ItemAnimationId": "CannonShoot"
+      },
+      "RunTime": 0.08,
+      "IgnorePitch": true,
+      "IgnoreYaw": true,
+      "Lifetime": 6
+    },
+    {
+      "Type": "Projectile",
+      "Config": "Projectile_Config_Goblin_Gobliterator_Rocket_Rain_Far_HM4",
+      "Effects": {
+        "Particles": [
+          {
+            "SystemId": "Explosion_Medium",
+            "TargetEntityPart": "Entity",
+            "PositionOffset": {
+              "Y": 0,
+              "Z": 1.5
+            },
+            "TargetNodeName": "Canon"
+          }
+        ],
+        "ItemPlayerAnimationsId": "Goblin_Gobliterator",
+        "ItemAnimationId": "CannonShoot"
+      },
+      "RunTime": 0.08,
+      "IgnorePitch": true,
+      "IgnoreYaw": true,
+      "Lifetime": 6
+    },
+    {
+      "Type": "Projectile",
+      "Config": "Projectile_Config_Goblin_Gobliterator_Rocket_Rain_Far_HM5",
+      "Effects": {
+        "Particles": [
+          {
+            "SystemId": "Explosion_Medium",
+            "TargetEntityPart": "Entity",
+            "PositionOffset": {
+              "Y": 0,
+              "Z": 1.5
+            },
+            "TargetNodeName": "Canon"
+          }
+        ],
+        "ItemPlayerAnimationsId": "Goblin_Gobliterator",
+        "ItemAnimationId": "CannonShoot"
+      },
+      "RunTime": 0.08,
+      "IgnorePitch": true,
+      "IgnoreYaw": true,
+      "Lifetime": 6
+    },
+    {
+      "Type": "Projectile",
+      "Config": "Projectile_Config_Goblin_Gobliterator_Rocket_Rain_Far_HM6",
+      "Effects": {
+        "Particles": [
+          {
+            "SystemId": "Explosion_Medium",
+            "TargetEntityPart": "Entity",
+            "PositionOffset": {
+              "Y": 0,
+              "Z": 1.5
+            },
+            "TargetNodeName": "Canon"
+          }
+        ],
+        "ItemPlayerAnimationsId": "Goblin_Gobliterator",
+        "ItemAnimationId": "CannonShoot"
+      },
+      "RunTime": 0.08,
+      "IgnorePitch": true,
+      "IgnoreYaw": true,
+      "Lifetime": 6
+    },
+    {
+      "Type": "Projectile",
+      "Config": "Projectile_Config_Goblin_Gobliterator_Rocket_Rain_Far_HM7",
+      "Effects": {
+        "Particles": [
+          {
+            "SystemId": "Explosion_Medium",
+            "TargetEntityPart": "Entity",
+            "PositionOffset": {
+              "Y": 0,
+              "Z": 1.5
+            },
+            "TargetNodeName": "Canon"
+          }
+        ],
+        "ItemPlayerAnimationsId": "Goblin_Gobliterator",
+        "ItemAnimationId": "CannonShoot"
+      },
+      "RunTime": 0.08,
+      "IgnorePitch": true,
+      "IgnoreYaw": true,
+      "Lifetime": 6
+    },
+    {
+      "Type": "Projectile",
+      "Config": "Projectile_Config_Goblin_Gobliterator_Rocket_Rain_Far_HM8",
+      "Effects": {
+        "Particles": [
+          {
+            "SystemId": "Explosion_Medium",
+            "TargetEntityPart": "Entity",
+            "PositionOffset": {
+              "Y": 0,
+              "Z": 1.5
+            },
+            "TargetNodeName": "Canon"
+          }
+        ],
+        "ItemPlayerAnimationsId": "Goblin_Gobliterator",
+        "ItemAnimationId": "CannonShoot"
+      },
+      "RunTime": 0.08,
+      "IgnorePitch": true,
+      "IgnoreYaw": true,
+      "Lifetime": 6
+    },
+    {
+      "Type": "Simple",
+      "RunTime": 1
+    }
+  ]
+}

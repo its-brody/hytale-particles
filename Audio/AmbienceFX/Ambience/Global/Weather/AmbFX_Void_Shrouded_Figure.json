@@ -1,0 +1,23 @@
+{
+  "AudioCategory": "AudioCat_Ambient",
+  "Conditions": {
+    "WeatherIds": [
+      "Dungeon_Goblin_Void_Finale",
+      "Dungeon_Goblin_Void_Finale_Fog"
+    ]
+  },
+  "AmbientBed": {
+    "Track": "Sounds/Environments/Void/Ambience_Void_Rhythm_Loop_Stereo_01.ogg",
+    "Volume": -11.0,
+    "StateBindings": [
+      {
+        "AudioState": "AudioState_The_Void_Stirs",
+        "Deltas": [
+          { "Value": "Bed", "Mute": true },
+          { "Value": "Reveal", "VolumeDb": 0.0 },
+          { "Value": "Done", "Mute": true, "Fade": { "Duration": { "Ms": 6000 }, "Curve": "SCurve" } }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "Type": "Repeat",
+  "Repeat": 3,
+  "ForkInteractions": {
+    "Interactions": [
+      "Goblin_Gobliterator_Cannon_Rocket_Barrage_HM",
+      {
+        "Type": "Simple",
+        "RunTime": 0.3
+      }
+    ]
+  }
+}

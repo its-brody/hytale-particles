@@ -1,0 +1,11 @@
+{
+  "Interactions": [
+    "Ability_ChainHook_Cast"
+  ],
+  "RequireNewClick": true,
+  "Tags": {
+    "Attack": [
+      "Ranged"
+    ]
+  }
+}

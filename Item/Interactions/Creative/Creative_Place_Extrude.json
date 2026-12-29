@@ -1,0 +1,10 @@
+{
+  "Type": "ExtrudePlaceBlock",
+  "MaxBlocksPerTick": 8,
+  "MaxBlocksPerGesture": 512,
+  "ForkInteractions": {
+    "Interactions": [
+      "Creative_Place_Replace_Single"
+    ]
+  }
+}

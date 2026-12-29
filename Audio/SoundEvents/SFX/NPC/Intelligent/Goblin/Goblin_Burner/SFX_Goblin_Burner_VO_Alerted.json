@@ -1,0 +1,47 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/NPC/Intelligent/Goblins/Burner/NPC_Goblin_Burner_VO_Alerted_01.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Burner/NPC_Goblin_Burner_VO_Alerted_02.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Burner/NPC_Goblin_Burner_VO_Alerted_03.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Burner/NPC_Goblin_Burner_VO_Alerted_04.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Burner/NPC_Goblin_Burner_VO_Alerted_05.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Burner/NPC_Goblin_Burner_VO_Alerted_06.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Burner/NPC_Goblin_Burner_VO_Alerted_07.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Burner/NPC_Goblin_Burner_VO_Alerted_08.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Burner/NPC_Goblin_Burner_VO_Alerted_09.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Burner/NPC_Goblin_Burner_VO_Alerted_10.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Burner/NPC_Goblin_Burner_VO_Alerted_11.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Burner/NPC_Goblin_Burner_VO_Alerted_12.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Burner/NPC_Goblin_Burner_VO_Alerted_13.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Burner/NPC_Goblin_Burner_VO_Alerted_14.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Burner/NPC_Goblin_Burner_VO_Alerted_15.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Burner/NPC_Goblin_Burner_VO_Alerted_16.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Burner/NPC_Goblin_Burner_VO_Alerted_17.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Burner/NPC_Goblin_Burner_VO_Alerted_18.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Burner/NPC_Goblin_Burner_VO_Alerted_19.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Burner/NPC_Goblin_Burner_VO_Alerted_20.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Burner/NPC_Goblin_Burner_VO_Alerted_21.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Burner/NPC_Goblin_Burner_VO_Alerted_22.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Burner/NPC_Goblin_Burner_VO_Alerted_23.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Burner/NPC_Goblin_Burner_VO_Alerted_24.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Burner/NPC_Goblin_Burner_VO_Alerted_25.ogg"
+      ],
+      "RandomSettings": {
+        "MinPitch": -1.5,
+        "MaxPitch": 1.5,
+        "MinVolume": -1.5
+      },
+      "RoundRobinHistorySize": 5,
+      "Probability": 100,
+      "StartDelay": 0,
+      "Volume": 0
+    }
+  ],
+  "MaxInstance": 5,
+  "Volume": 0,
+  "PreventSoundInterruption": true,
+  "AudioCategory": "AudioCat_NPC_Goblin_Burner",
+  "Parent": "SFX_Attn_Moderate"
+}

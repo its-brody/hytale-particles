@@ -1,0 +1,35 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Plant_Moss_Blue.name"
+  },
+  "Parent": "Plant_Moss_Green",
+  "BlockType": {
+    "Gathering": {
+      "Tools": [
+        {
+          "Type": "Shears"
+        }
+      ],
+      "Soft": {
+        "IsWeaponBreakable": false,
+        "DropList": "Plant_Moss_Block_Blue"
+      }
+    },
+    "CustomModel": "Blocks/Foliage/Plants/Cross_Full.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Blocks/Foliage/Plants/Cross_Full_Textures/Moss_GS.png",
+        "Weight": 1
+      }
+    ],
+    "ParticleColor": "#159a6a",
+    "Light": {
+      "Color": "#044"
+    },
+    "Tint": [
+      "#159a6a"
+    ],
+    "TextureComputedColor": "#A9A9A9"
+  },
+  "Icon": "Icons/ItemsGenerated/Plant_Moss_Blue.png"
+}

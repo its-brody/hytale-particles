@@ -1,0 +1,25 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/NPC/Intelligent/Trork_Chieftain/Trork_Chieftain_Run_01.ogg",
+        "Sounds/NPC/Intelligent/Trork_Chieftain/Trork_Chieftain_Run_02.ogg",
+        "Sounds/NPC/Intelligent/Trork_Chieftain/Trork_Chieftain_Run_03.ogg",
+        "Sounds/NPC/Intelligent/Trork_Chieftain/Trork_Chieftain_Run_04.ogg"
+      ],
+      "RandomSettings": {
+        "MinPitch": -1.8240371213405997,
+        "MinVolume": -12.416,
+        "MaxPitch": 0
+      },
+      "StartDelay": 0.2,
+      "Probability": 10,
+      "Looping": false
+    }
+  ],
+  "MaxInstance": 5,
+  "Volume": 0,
+  "PreventSoundInterruption": true,
+  "AudioCategory": "AudioCat_NPC_Trork_Chieftain",
+  "Parent": "SFX_Attn_Quiet"
+}

@@ -1,0 +1,29 @@
+{
+  "Type": "Simple",
+  "Effects": {
+    "ItemPlayerAnimationsId": "Bear_Voidtaken_Default",
+    "ItemAnimationId": "ConeSlam",
+    "MovementEffects": {
+      "DisableAll": true
+    },
+    "WorldSoundEventId": "SFX_Bear_Voidtaken_Cone_Slam_Windup",
+    "Particles": [
+      {
+        "SystemId": "Bear_Voidtaken_Cone_Indicator",
+        "TargetEntityPart": "Entity",
+        "DetachedFromModel": true,
+        "Scale": 0.35,
+        "PositionOffset": {
+          "Z": 0.5
+        },
+        "RotationOffset": {
+          "Pitch": 0,
+          "Roll": 0,
+          "Yaw": 180
+        }
+      }
+    ]
+  },
+  "RunTime": 1.15,
+  "Next": "Bear_Voidtaken_Cone_Slam_Impact"
+}

@@ -1,0 +1,123 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Tool_Hookshot.name",
+    "Description": "server.items.Tool_Hookshot.description"
+  },
+  "Model": "Items/Tools/Hookshot/Scrap.blockymodel",
+  "Texture": "Items/Tools/Hookshot/Scrap_Texture.png",
+  "Icon": "Icons/ItemsGenerated/Tool_Hookshot.png",
+  "DroppedItemAnimation": "Items/Animations/Dropped/Dropped_Diagonal_Left.blockyanim",
+  "PlayerAnimationsId": "Hookshot",
+  "Reticle": "DefaultMelee",
+  "Quality": "Rare",
+  "MaxStack": 1,
+  "ItemLevel": 15,
+  "Categories": [
+    "Items.Weapons"
+  ],
+  "IconProperties": {
+    "Scale": 0.4,
+    "Rotation": [
+      333,
+      64,
+      0
+    ],
+    "Translation": [
+      -18,
+      -24
+    ]
+  },
+  "Interactions": {
+    "Primary": {
+      "RequireNewClick": true,
+      "Cooldown": {
+        "Cooldown": 1.1
+      },
+      "Interactions": [
+        {
+          "Type": "DurabilityCondition",
+          "Threshold": 0.0,
+          "ValueType": "Absolute",
+          "Operator": "GreaterThan",
+          "Next": {
+            "Type": "Parallel",
+            "Interactions": [
+              {
+                "Interactions": [
+                  {
+                    "Type": "Simple",
+                    "Effects": {
+                      "ItemAnimationId": "Shoot",
+                      "ClearAnimationOnFinish": false
+                    }
+                  }
+                ]
+              },
+              {
+                "Interactions": [
+                  {
+                    "Type": "Projectile",
+                    "Config": "Projectile_Config_Hookshot",
+                    "Lifetime": 1.0
+                  }
+                ]
+              }
+            ]
+          },
+          "Failed": {
+            "Type": "Simple",
+            "Effects": {
+              "LocalSoundEventId": "SFX_Tool_Hookshot_Break_Local",
+              "WorldSoundEventId": "SFX_Tool_Hookshot_Break"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "InteractionVars": {},
+  "Tags": {
+    "Type": [
+      "Tool"
+    ],
+    "Family": [
+      "Hookshot"
+    ]
+  },
+  "ItemSoundSetId": "ISS_Weapons_Wood",
+  "MaxDurability": 60,
+  "Recipe": {
+    "BenchRequirement": [
+      {
+        "Id": "GoblinLab_Workbench",
+        "RequiredAugmentTags": [
+          "goblin_lab_power",
+          "goblin_lab_recipe_a"
+        ],
+        "Categories": [
+          "GoblinLab_Gadgets"
+        ]
+      }
+    ],
+    "Input": [
+      {
+        "ItemId": "Ingredient_Scraps",
+        "Quantity": 30
+      },
+      {
+        "ItemId": "Ingredient_Spider_Silk",
+        "Quantity": 4
+      },
+      {
+        "ItemId": "Ingredient_Gadget_Assembly",
+        "Quantity": 1
+      },
+      {
+        "ItemId": "Scrap_Hook",
+        "Quantity": 1
+      }
+    ],
+    "KnowledgeRequired": false,
+    "TimeSeconds": 1
+  }
+}

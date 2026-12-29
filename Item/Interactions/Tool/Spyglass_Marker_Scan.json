@@ -1,0 +1,24 @@
+{
+  "$Comment": "Scans the player's view cone for hidden discoverable map markers while the spyglass is held up. Runs beside Spyglass_Zoom_Wield in a fork, so the Wielding condition ends it when the player lowers the spyglass. 30 degree cone, 512 block range. Hunt sites carry a Discoverable marker baked into their prefabs.",
+  "Type": "RevealMapMarkersInView",
+  "FieldOfView": 30,
+  "MaxDistance": 512,
+  "ScanInterval": 0.25,
+  "RunWhile": [
+    {
+      "Id": "Wielding",
+      "UseIgnoreFlag": false
+    }
+  ],
+  "RevealParticles": [
+    {
+      "SystemId": "World_Event_Hunt_Marker_Void",
+      "Scale": 1,
+      "PositionOffset": {
+        "X": 0,
+        "Y": 2,
+        "Z": 0
+      }
+    }
+  ]
+}

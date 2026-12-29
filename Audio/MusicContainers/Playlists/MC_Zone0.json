@@ -1,0 +1,14 @@
+{
+  "Type": "Random",
+  "AudioCategory": "AudioCat_Music_In_Game",
+  "Mode": "Random",
+  "LoopCount": 0,
+  "AvoidRepeatCount": 4,
+  "Children": [
+    { "Parent": "Track_ZO_Coral_Reefs", "SilenceAfter": { "Min": 10, "Max": 20 } },
+    { "Parent": "Track_ZO_Solemn_Tides", "SilenceAfter": { "Min": 10, "Max": 20 } },
+    { "Parent": "Track_ZO_Sungleam_Lagoon", "SilenceAfter": { "Min": 10, "Max": 20 } },
+    { "Parent": "Track_ZO_Through_The_Abyss", "SilenceAfter": { "Min": 10, "Max": 20 } },
+    { "Parent": "Track_Silence", "Weight": 0.55 }
+  ]
+}

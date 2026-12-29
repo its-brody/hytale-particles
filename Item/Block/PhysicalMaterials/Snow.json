@@ -1,0 +1,6 @@
+{
+  "ReflectionCoeff": 0.15,
+  "AttenuationPerBlock": 0.08,
+  "HFAttenuationPerBlock": 0.45,
+  "ShelterOpacity": 0.55
+}

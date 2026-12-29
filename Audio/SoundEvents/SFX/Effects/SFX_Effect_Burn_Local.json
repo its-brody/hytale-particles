@@ -1,0 +1,22 @@
+{
+  "AudioCategory": "AudioCat_SFX",
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/Effects/Entity_Effect_Burn_Stereo_01.ogg",
+        "Sounds/Effects/Entity_Effect_Burn_Stereo_02.ogg",
+        "Sounds/Effects/Entity_Effect_Burn_Stereo_03.ogg",
+        "Sounds/Effects/Entity_Effect_Burn_Stereo_04.ogg",
+        "Sounds/Effects/Entity_Effect_Burn_Stereo_05.ogg"
+      ],
+      "RandomSettings": {
+        "MinPitch": -2,
+        "MaxPitch": 2
+      },
+      "StartDelay": 0
+    }
+  ],
+  "MaxInstance": 2,
+  "Volume": 0,
+  "PreventSoundInterruption": true
+}

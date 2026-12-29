@@ -1,0 +1,16 @@
+{
+  "MaxInstance": 3,
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/NPC/Livestock/Mouflon/NPC_Mouflon_Sleep_Loop_01.ogg"
+      ],
+      "Looping": true,
+      "Probability": 50,
+      "Volume": -4
+    }
+  ],
+  "Volume": 4,
+  "AudioCategory": "AudioCat_NPC_Mouflon",
+  "Parent": "SFX_Attn_VeryQuiet"
+}

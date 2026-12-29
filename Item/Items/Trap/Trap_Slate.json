@@ -1,0 +1,129 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Trap_Slate.name"
+  },
+  "ItemLevel": 10,
+  "Categories": [
+    "Blocks.Rocks"
+  ],
+  "PlayerAnimationsId": "Block",
+  "BlockType": {
+    "Material": "Solid",
+    "DrawType": "Model",
+    "Group": "Stone",
+    "Flags": {},
+    "Gathering": {
+      "Breaking": {
+        "GatherType": "SoftBlocks",
+        "ItemId": "Rock_Slate"
+      }
+    },
+    "BlockParticleSetId": "Stone",
+    "Textures": [
+      {
+        "Sides": "BlockTextures/Rock_Slate_Cracked.png",
+        "UpDown": "BlockTextures/Rock_Slate_Cracked.png",
+        "Weight": 1
+      }
+    ],
+    "BlockSoundSetId": "Stone",
+    "PhysicalMaterialId": "Stone",
+    "CustomModel": "Blocks/Structures/Base_Shapes/QuarterBlock_High.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "BlockTextures/Rock_Slate_Cracked.png"
+      }
+    ],
+    "FallingBlockSettings": {
+      "Impact": {
+        "Type": "Break"
+      },
+      "HitboxCollisionConfig": "HardCollision"
+    },
+    "Interactions": {
+      "Primary": {
+        "Interactions": [
+          {
+            "Type": "Condition",
+            "RequiredGameMode": "Adventure",
+            "Next": {
+              "Type": "ChangeState",
+              "UpdateBlockState": true,
+              "Changes": {
+                "default": "Exploding"
+              }
+            },
+            "Failed": {
+              "Type": "BreakBlock"
+            }
+          }
+        ]
+      },
+      "Collision": {
+        "Interactions": [
+          {
+            "Type": "Condition",
+            "RequiredGameMode": "Adventure",
+            "Next": {
+              "Type": "Condition",
+              "Crouching": false,
+              "Next": {
+                "Type": "ChangeState",
+                "UpdateBlockState": true,
+                "Changes": {
+                  "default": "Exploding"
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    "ExplosionConfig": {
+      "DetonateExplosiveBlocks": true,
+      "DamageEntities": true,
+      "DamageBlocks": false,
+      "BlockDamageRadius": 1,
+      "BlockDropChance": 0.1,
+      "EntityDamage": 0,
+      "EntityDamageRadius": 1
+    },
+    "ExplosionReactionState": "Exploding",
+    "State": {
+      "Definitions": {
+        "Exploding": {
+          "BlockEntity": {
+            "Components": {
+              "BlockExplosive": {
+                "PrimedOnPlace": true,
+                "FuseDuration": 0.05
+              }
+            }
+          }
+        }
+      }
+    },
+    "ParticleColor": "#262728",
+    "TextureComputedColor": "#272829"
+  },
+  "Set": "Rock_Slate",
+  "IconProperties": {
+    "Scale": 0.58823,
+    "Translation": [
+      0,
+      -25.5
+    ],
+    "Rotation": [
+      22.5,
+      45,
+      22.5
+    ]
+  },
+  "Icon": "Icons/ItemsGenerated/Trap_Slate.png",
+  "Tags": {
+    "Type": [
+      "Trap"
+    ]
+  },
+  "ItemSoundSetId": "ISS_Blocks_Stone"
+}

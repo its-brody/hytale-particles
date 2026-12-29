@@ -1,0 +1,27 @@
+{
+  "Type": "DamageEntity",
+  "Parent": "DamageEntityParent",
+  "DamageCalculator": {
+    "BaseDamage": {
+      "Elemental": 17
+    }
+  },
+  "DamageEffects": {
+    "Knockback": {
+      "Type": "Angled",
+      "Force": 40.2,
+      "Angle": 115,
+      "VelocityY": 1,
+      "VelocityType": "Set",
+      "VelocityConfig": {
+        "Threshold": 0.9
+      }
+    },
+    "WorldSoundEventId": "SFX_Staff_Flame_Flamethrower_Impact",
+    "WorldParticles": [
+      {
+        "SystemId": "Impact_Explosion"
+      }
+    ]
+  }
+}

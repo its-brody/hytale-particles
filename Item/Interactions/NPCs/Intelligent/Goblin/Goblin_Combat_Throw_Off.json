@@ -1,0 +1,18 @@
+{
+  "Type": "Simple",
+  "Effects": {
+    "ItemPlayerAnimationsId": "Item",
+    "ItemAnimationId": "Throw",
+    "WorldSoundEventId": "SFX_Unarmed_Swing"
+  },
+  "$Comment": "Prepare Delay",
+  "RunTime": 0.2,
+  "Next": {
+    "Type": "Projectile",
+    "RunTime": 0.217,
+    "Config": "Projectile_Config_Goblin_Throw_Off",
+    "Tags": {
+      "AimingReference": []
+    }
+  }
+}

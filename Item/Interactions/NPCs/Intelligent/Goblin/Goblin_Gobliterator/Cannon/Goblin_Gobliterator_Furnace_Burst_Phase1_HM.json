@@ -1,0 +1,18 @@
+{
+  "Type": "Parallel",
+  "Interactions": [
+    {
+      "Interactions": [
+        {
+          "Parent": "Goblin_Gobliterator_Furnace_Burst_Rocket",
+          "Config": "Projectile_Config_Goblin_Gobliterator_Cannon_Shot1_Phase1_HM"
+        }
+      ]
+    },
+    {
+      "Interactions": [
+        "Goblin_Gobliterator_Furnace_Blast_Close_Selector"
+      ]
+    }
+  ]
+}

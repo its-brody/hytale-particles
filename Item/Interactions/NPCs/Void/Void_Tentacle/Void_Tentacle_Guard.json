@@ -1,0 +1,23 @@
+{
+  "Type": "StatsCondition",
+  "Costs": {
+    "Stamina": 2
+  },
+  "Next": {
+    "Type": "EffectCondition",
+    "EntityEffectIds": [
+      "Stamina_Broken"
+    ],
+    "Match": "None",
+    "Next": {
+      "Type": "Simple",
+      "RunTime": 1.0,
+      "Effects": {
+        "ItemPlayerAnimationsId": "Void_Tentacle_Default",
+        "ItemAnimationId": "GuardIn",
+        "WorldSoundEventId": "SFX_Shield_T2_Raise"
+      },
+      "Next": "Void_Tentacle_Guard_Damage"
+    }
+  }
+}

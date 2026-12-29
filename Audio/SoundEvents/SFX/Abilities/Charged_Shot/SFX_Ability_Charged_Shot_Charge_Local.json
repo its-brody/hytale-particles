@@ -1,0 +1,13 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/Abilities/Charged_Shot/Ability_Charged_Shot_Charge_Stereo_01.ogg"
+      ],
+      "Volume": 0
+    }
+  ],
+  "Volume": -2,
+  "PreventSoundInterruption": false,
+  "AudioCategory": "AudioCat_Abilities"
+}

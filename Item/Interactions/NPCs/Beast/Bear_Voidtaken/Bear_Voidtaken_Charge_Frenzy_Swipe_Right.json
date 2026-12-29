@@ -1,0 +1,80 @@
+{
+  "Type": "Simple",
+  "$Comment": "Accelerated right swipe used only by the post-charge frenzy.",
+  "Effects": {
+    "ItemPlayerAnimationsId": "Bear_Grizzly_Default",
+    "ItemAnimationId": "SwipeRight"
+  },
+  "RunTime": 0.18,
+  "Next": {
+    "Type": "Parallel",
+    "Interactions": [
+      {
+        "Interactions": [
+          {
+            "Type": "Selector",
+            "RunTime": 0.08,
+            "Selector": {
+              "Id": "Horizontal",
+              "Direction": "ToRight",
+              "TestLineOfSight": true,
+              "ExtendTop": 0.5,
+              "ExtendBottom": 0.5,
+              "StartDistance": 1,
+              "EndDistance": 4,
+              "Length": 120,
+              "RollOffset": -15,
+              "YawStartOffset": -90
+            },
+            "HitEntity": {
+              "Interactions": [
+                {
+                  "Type": "Replace",
+                  "DefaultValue": {
+                    "Interactions": [
+                      "Bear_Grizzly_Swipe_Right_Damage"
+                    ]
+                  },
+                  "DefaultOk": true,
+                  "Var": "Swipe_Right_Damage"
+                }
+              ]
+            },
+            "Next": {
+              "Type": "Simple",
+              "RunTime": 0.2
+            }
+          }
+        ]
+      },
+      {
+        "Interactions": [
+          {
+            "Type": "Simple",
+            "RunTime": 0.2,
+            "Effects": {
+              "Trails": [
+                {
+                  "TrailId": "Bear_Claw",
+                  "TargetNodeName": "L-Hand",
+                  "TargetEntityPart": "Entity",
+                  "RotationOffset": {
+                    "Yaw": 0,
+                    "Pitch": 0,
+                    "Roll": 90
+                  },
+                  "PositionOffset": {
+                    "X": 0,
+                    "Y": -0.1,
+                    "Z": 0.25
+                  }
+                }
+              ],
+              "WorldSoundEventId": "SFX_Bear_Voidtaken_Roar"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

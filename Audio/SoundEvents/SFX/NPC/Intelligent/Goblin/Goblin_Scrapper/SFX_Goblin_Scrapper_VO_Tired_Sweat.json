@@ -1,0 +1,23 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/NPC/Intelligent/Goblins/Scrapper/NPC_Goblin_Scrapper_VO_Tired_Sweat_01.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Scrapper/NPC_Goblin_Scrapper_VO_Tired_Sweat_02.ogg"
+      ],
+      "RandomSettings": {
+        "MinPitch": -1.5,
+        "MaxPitch": 1.5
+      },
+      "RoundRobinHistorySize": 1,
+      "Probability": 100,
+      "StartDelay": 0.1,
+      "Volume": -4
+    }
+  ],
+  "MaxInstance": 3,
+  "Volume": 4,
+  "PreventSoundInterruption": true,
+  "AudioCategory": "AudioCat_NPC_Goblin_Scrapper",
+  "Parent": "SFX_Attn_Moderate"
+}

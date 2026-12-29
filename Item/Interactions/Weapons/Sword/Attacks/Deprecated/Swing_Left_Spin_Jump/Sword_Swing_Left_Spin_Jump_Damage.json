@@ -1,0 +1,22 @@
+{
+  "Type": "DamageEntity",
+  "DamageCalculator": {
+    "BaseDamage": {
+      "Physical": 8
+    }
+  },
+  "DamageEffects": {
+    "Knockback": {
+      "Type": "Angled",
+      "Force": 0,
+      "VelocityY": 14
+    },
+    "WorldSoundEventId": "SFX_Sword_T2_Impact",
+    "LocalSoundEventId": "SFX_Sword_T2_Impact",
+    "WorldParticles": [
+      {
+        "SystemId": "Impact_Sword_Signature"
+      }
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "AudioCategory": "AudioCat_BlockSounds",
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/Blocks/Sticks/Sticks_Break_01.ogg",
+        "Sounds/Blocks/Sticks/Sticks_Break_02.ogg",
+        "Sounds/Blocks/Sticks/Sticks_Break_03.ogg"
+      ],
+      "RandomSettings": {
+        "MinPitch": -2,
+        "MaxPitch": 2
+      },
+      "StartDelay": 0
+    }
+  ],
+  "PreventSoundInterruption": true,
+  "Volume": 0,
+  "MaxInstance": 7,
+  "Parent": "SFX_Attn_Quiet"
+}

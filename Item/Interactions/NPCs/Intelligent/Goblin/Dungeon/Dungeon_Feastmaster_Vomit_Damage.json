@@ -1,0 +1,40 @@
+{
+  "$Comment": "Applied to each entity caught in the Feastmaster vomit cone: poison damage with knockback, then a short poison effect.",
+  "Type": "Serial",
+  "Interactions": [
+    {
+      "Type": "DamageEntity",
+      "DamageCalculator": {
+        "Type": "Absolute",
+        "BaseDamage": {
+          "Poison": 15
+        },
+        "RandomPercentageModifier": 0.05
+      },
+      "DamageEffects": {
+        "Knockback": {
+          "Type": "Angled",
+          "Force": 25,
+          "VelocityY": 4,
+          "VelocityType": "Set",
+          "VelocityConfig": {
+            "Threshold": 0.9
+          }
+        },
+        "WorldSoundEventId": "SFX_Effect_Poison_World"
+      }
+    },
+    {
+      "Type": "ApplyEffect",
+      "EffectId": "Dungeon_Feastmaster_Vomit_Poison",
+      "Entity": "Target",
+      "Duration": 5
+    },
+    {
+      "Type": "ApplyEffect",
+      "EffectId": "Dungeon_Feastmaster_Vomit_Slow",
+      "Entity": "Target",
+      "Duration": 5
+    }
+  ]
+}

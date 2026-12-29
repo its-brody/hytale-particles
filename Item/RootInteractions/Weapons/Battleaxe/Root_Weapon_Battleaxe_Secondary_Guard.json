@@ -1,0 +1,20 @@
+{
+  "RequireNewClick": true,
+  "Interactions": [
+    {
+      "Type": "Replace",
+      "Var": "Guard_Start",
+      "DefaultOk": true,
+      "DefaultValue": {
+        "Interactions": [
+          "Weapon_Battleaxe_Secondary_Guard"
+        ]
+      }
+    }
+  ],
+  "Tags": {
+    "Attack": [
+      "Melee"
+    ]
+  }
+}

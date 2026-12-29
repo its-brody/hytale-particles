@@ -1,0 +1,47 @@
+{
+  "Parent": "Weapon_Crossbow_Damage_Standard_Projectile",
+  "DamageCalculator": {
+    "Class": "Charged",
+    "BaseDamage": {
+      "Physical": 20
+    }
+  },
+  "Effects": {
+    "CameraEffect": "Impact_Strong"
+  },
+  "EntityStatsOnHit": [
+    {
+      "EntityStatId": "SignatureEnergy",
+      "Amount": 1
+    }
+  ],
+  "DamageEffects": {
+    "Knockback": {
+      "Type": "Radial",
+      "Force": 12,
+      "Angle": 180,
+      "VelocityType": "Set"
+    },
+    "WorldParticles": [
+      {
+        "SystemId": "Impact_Dagger_Stab_Charged"
+      }
+    ]
+  },
+  "Next": {
+    "Type": "Serial",
+    "Interactions": [
+      "DamageEntityParent_Hit_Interrupt_On_Hit",
+      {
+        "Type": "ClearEntityEffect",
+        "Entity": "Target",
+        "EntityEffectId": "Crossbow_Combo_1",
+        "Next": {
+          "Type": "ClearEntityEffect",
+          "Entity": "Target",
+          "EntityEffectId": "Crossbow_Combo_2"
+        }
+      }
+    ]
+  }
+}

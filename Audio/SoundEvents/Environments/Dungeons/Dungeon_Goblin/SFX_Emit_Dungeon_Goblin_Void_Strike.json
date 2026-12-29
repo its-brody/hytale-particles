@@ -1,0 +1,17 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/Environments/Global/Weather/Emitters/Thunder_Close_01.ogg"
+      ],
+      "RandomSettings": {
+        "MaxVolume": 2,
+        "MinPitch": -6
+      }
+    }
+  ],
+  "PreventSoundInterruption": true,
+  "Volume": 0,
+  "Parent": "SFX_Attn_VeryLoud",
+  "Pitch": 12
+}

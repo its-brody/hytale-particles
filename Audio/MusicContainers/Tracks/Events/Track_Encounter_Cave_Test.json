@@ -1,0 +1,52 @@
+{
+  "Type": "Segment",
+  "AudioCategory": "AudioCat_Music_In_Game",
+  "LoopCount": 0,
+  "FadeInDuration": 1.0,
+  "TransitionType": "FadeOutFadeIn",
+  "TransitionDuration": 1.0,
+  "Layers": [
+    {
+      "Name": "calm",
+      "Container": { "Type": "SingleTrack", "Track": "Music/Caves/Z3_Cave_Shallow_05.ogg" },
+      "StateBindings": [
+        {
+          "AudioState": "AudioState_Test_EncounterIntensity",
+          "Deltas": [
+            { "Value": "Calm",     "VolumeDb": 0.0 },
+            { "Value": "Building", "Mute": true },
+            { "Value": "Climax",   "Mute": true }
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "building",
+      "Container": { "Type": "SingleTrack", "Track": "Music/Caves/Z3_Cave_Volcanic_05.ogg" },
+      "StateBindings": [
+        {
+          "AudioState": "AudioState_Test_EncounterIntensity",
+          "Deltas": [
+            { "Value": "Calm",     "Mute": true },
+            { "Value": "Building", "VolumeDb": 0.0 },
+            { "Value": "Climax",   "Mute": true }
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "climax",
+      "Container": { "Type": "SingleTrack", "Track": "Music/Caves/Z3_Cave_Deep_05.ogg" },
+      "StateBindings": [
+        {
+          "AudioState": "AudioState_Test_EncounterIntensity",
+          "Deltas": [
+            { "Value": "Calm",     "Mute": true },
+            { "Value": "Building", "Mute": true },
+            { "Value": "Climax",   "VolumeDb": 0.0 }
+          ]
+        }
+      ]
+    }
+  ]
+}

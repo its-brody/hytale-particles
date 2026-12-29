@@ -1,0 +1,16 @@
+{
+  "Conditions": {
+    "RoofState": "Roofed",
+    "SurfacePhysicalMaterials": [
+      { "PhysicalMaterialId": "Snow", "Percent": { "Min": 0.3, "Max": 1.0 } }
+    ],
+    "ExteriorRoofPhysicalMaterials": [
+      { "PhysicalMaterialId": "Foliage", "Percent": { "Min": 0.2, "Max": 1.0 } }
+    ]
+  },
+  "Priority": 2,
+  "SoundEffect": {
+    "ReverbEffectId": "Rev_Forest_Snow",
+    "IsInstant": false
+  }
+}

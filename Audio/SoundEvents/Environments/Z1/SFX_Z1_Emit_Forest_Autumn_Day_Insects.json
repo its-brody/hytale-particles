@@ -1,0 +1,18 @@
+{
+  "AudioCategory": "AudioCat_Ambient",
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/Environments/Zone1/Environments/Shared/Emitters/Insects/Emit_Insect_Flybuzz_01.ogg",
+        "Sounds/Environments/Zone1/Environments/Shared/Emitters/Insects/Emit_Insect_Flybuzz_02.ogg"
+      ],
+      "RandomSettings": {
+        "MinPitch": -1,
+        "MaxPitch": 1
+      }
+    }
+  ],
+  "PreventSoundInterruption": true,
+  "Volume": 0,
+  "Parent": "SFX_Attn_Quiet"
+}

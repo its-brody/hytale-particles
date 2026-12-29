@@ -1,0 +1,102 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Electric_Sparks_A_01.ogg",
+        "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Electric_Sparks_A_02.ogg",
+        "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Electric_Sparks_A_03.ogg",
+        "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Electric_Sparks_A_04.ogg",
+        "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Electric_Sparks_A_05.ogg",
+        "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Electric_Sparks_A_06.ogg",
+        "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Electric_Sparks_A_07.ogg",
+        "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Electric_Sparks_A_08.ogg",
+        "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Electric_Sparks_A_09.ogg",
+        "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Electric_Sparks_A_10.ogg",
+        "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Electric_Sparks_A_11.ogg"
+      ],
+      "Looping": true,
+      "Volume": -1,
+      "Probability": 35,
+      "ProbabilityRerollDelay": 0.2,
+      "RandomSettings": {
+        "MinPitch": -3,
+        "MaxPitch": 3,
+        "MinVolume": -4
+      },
+      "RoundRobinHistorySize": 4
+    },
+    {
+      "Files": [
+        "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Electric_Sparks_B_01.ogg",
+        "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Electric_Sparks_B_02.ogg",
+        "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Electric_Sparks_B_03.ogg",
+        "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Electric_Sparks_B_04.ogg",
+        "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Electric_Sparks_B_05.ogg",
+        "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Electric_Sparks_B_06.ogg"
+      ],
+      "Looping": true,
+      "Volume": -1,
+      "Probability": 35,
+      "ProbabilityRerollDelay": 0.3,
+      "RandomSettings": {
+        "MinPitch": -3,
+        "MaxPitch": 3,
+        "MinVolume": -4
+      },
+      "RoundRobinHistorySize": 3
+    },
+    {
+      "Files": [
+        "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Steam_A_01.ogg",
+        "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Steam_A_02.ogg",
+        "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Steam_A_03.ogg",
+        "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Steam_A_04.ogg",
+        "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Steam_A_05.ogg"
+      ],
+      "Looping": true,
+      "Volume": -1,
+      "Probability": 40,
+      "ProbabilityRerollDelay": 0.4,
+      "RandomSettings": {
+        "MinPitch": -2,
+        "MaxPitch": 2,
+        "MinVolume": -3
+      },
+      "RoundRobinHistorySize": 3
+    },
+    {
+      "Files": [
+        "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Steam_B_01.ogg",
+        "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Steam_B_02.ogg",
+        "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Steam_B_03.ogg",
+        "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Steam_B_04.ogg",
+        "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Steam_B_05.ogg",
+        "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Steam_B_06.ogg"
+      ],
+      "Looping": true,
+      "Volume": -1,
+      "Probability": 40,
+      "ProbabilityRerollDelay": 0.55,
+      "RandomSettings": {
+        "MinPitch": -2,
+        "MaxPitch": 2,
+        "MinVolume": -3
+      },
+      "RoundRobinHistorySize": 3
+    }
+  ],
+  "Volume": 3,
+  "AudioCategory": "AudioCat_NPC_Goblin_Gobliterator_Attack",
+  "Parent": "SFX_Attn_Loud",
+  "DuckingRules": [
+    {
+      "TargetCategory": "AudioCat_NPC_Goblin_Gobliterator_Locomotion",
+      "DuckingVolumeDb": -4,
+      "AttackMs": 200,
+      "HoldMs": 200,
+      "ReleaseMs": 600,
+      "Curve": "SCurve",
+      "ReleaseCurve": "SCurve"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "Type": "Projectile",
+  "Config": "Projectile_Config_Goblin_Gobliterator_Cannon_Shot1",
+  "Effects": {
+    "Particles": [
+      {
+        "SystemId": "Explosion_Medium",
+        "TargetEntityPart": "Entity",
+        "PositionOffset": {
+          "Y": 0,
+          "Z": 1.5
+        },
+        "TargetNodeName": "Canon"
+      },
+      {
+        "SystemId": "Gobliterator_Rocket_Warning",
+        "TargetEntityPart": "Entity",
+        "TargetNodeName": "Origin",
+        "PositionOffset": {
+          "Z": 10
+        },
+        "DetachedFromModel": true
+      }
+    ],
+    "ItemPlayerAnimationsId": "Goblin_Gobliterator",
+    "ItemAnimationId": "CannonShoot"
+  },
+  "RunTime": 0.6,
+  "Lifetime": 3
+}

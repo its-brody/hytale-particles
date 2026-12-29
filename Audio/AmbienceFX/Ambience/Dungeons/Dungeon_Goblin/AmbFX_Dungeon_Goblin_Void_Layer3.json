@@ -1,0 +1,25 @@
+{
+  "$Comment": "Void static bed, at the level the cave void storm reaches at Tier3.",
+  "AudioCategory": "AudioCat_Ambient",
+  "Conditions": {
+    "WeatherTagPattern": {
+      "Op": "Equals",
+      "Tag": "Dungeon_Goblin_Void"
+    }
+  },
+  "AmbientBed": {
+    "Track": "Sounds/Environments/Void/Void_Static_Loop_Stereo_01.ogg",
+    "Volume": -4,
+    "StateBindings": [
+      {
+        "AudioState": "AudioState_Dungeon_Intensity",
+        "Deltas": [
+          {
+            "Value": "Combat",
+            "VolumeDb": -6.0
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "Parent": "Template_Lore_Note_Goblin_Pages",
+  "Quality": "Common",
+  "BlockType": {},
+  "TranslationProperties": {
+    "Name": "server.items.Lore_Note_Goblin_Why_Purple.name",
+    "Description": "server.items.Lore_Note_Goblin_Why_Purple.description"
+  }
+}

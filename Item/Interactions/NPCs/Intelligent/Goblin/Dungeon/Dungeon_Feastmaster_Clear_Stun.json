@@ -1,0 +1,18 @@
+{
+  "$Comment": "Removes the charge stun, the charge effect and the Charging marker. Run by the feeding role on takeover.",
+  "Type": "Serial",
+  "Interactions": [
+    {
+      "Type": "ClearEntityEffect",
+      "EntityEffectId": "Goblin_Feastmaster_Stunned"
+    },
+    {
+      "Type": "ClearEntityEffect",
+      "EntityEffectId": "Unblockable"
+    },
+    {
+      "Type": "ClearEntityEffect",
+      "EntityEffectId": "Dungeon_Feastmaster_Charging"
+    }
+  ]
+}

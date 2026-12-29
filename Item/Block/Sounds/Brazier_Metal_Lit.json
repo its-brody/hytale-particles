@@ -1,0 +1,7 @@
+{
+  "Parent": "Metal",
+  "SoundEvents": {
+    "Break": "SFX_Brazier_Metal_Break_Lit",
+    "Build": "SFX_Brazier_Build"
+  }
+}

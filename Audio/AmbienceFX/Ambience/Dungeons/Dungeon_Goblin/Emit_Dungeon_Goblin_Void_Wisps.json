@@ -1,0 +1,19 @@
+{
+  "$Comment": "Adds occasional void wisp sounds.",
+  "Conditions": {
+    "WeatherTagPattern": {
+      "Op": "Equals",
+      "Tag": "Dungeon_Goblin_Void"
+    }
+  },
+  "Sounds": [
+    {
+      "SoundEventId": "SFX_Emit_Void_Wisps",
+      "Frequency": {
+        "Min": 4,
+        "Max": 12
+      },
+      "Play3D": "No"
+    }
+  ]
+}

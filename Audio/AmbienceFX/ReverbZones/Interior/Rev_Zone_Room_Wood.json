@@ -1,0 +1,14 @@
+{
+  "Conditions": {
+    "Space": ["Tiny", "Small"],
+    "Shelter": ["Sheltered", "Enclosed"],
+    "SurfacePhysicalMaterials": [
+      { "PhysicalMaterialId": "Wood", "Percent": { "Min": 0.4, "Max": 1.0 } }
+    ]
+  },
+  "Priority": 3,
+  "SoundEffect": {
+    "ReverbEffectId": "Rev_Room_Wood",
+    "IsInstant": false
+  }
+}

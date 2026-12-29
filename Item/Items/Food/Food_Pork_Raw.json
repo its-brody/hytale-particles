@@ -1,0 +1,70 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Food_Pork_Raw.name"
+  },
+  "Parent": "Template_Food",
+  "Quality": "Common",
+  "Icon": "Icons/ItemsGenerated/Food_Pork_Raw.png",
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Model",
+    "CustomModel": "Items/Consumables/Food/Pork.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Consumables/Food/Pork_Raw.png",
+        "Weight": 1
+      }
+    ],
+    "ParticleColor": "#e79592",
+    "TextureComputedColor": "#C46F6C"
+  },
+  "InteractionVars": {
+    "Consume_Charge": {
+      "Interactions": [
+        {
+          "Parent": "Consume_Charge_Food_T1_Inner",
+          "Effects": {
+          "ItemPlayerAnimationsId": "Item",
+          "ItemAnimationId": "ConsumeDisgust",
+            "Particles": [
+              {
+                "SystemId": "Food_Eat",
+                "Color": "#BB605D",
+                "TargetNodeName": "Mouth",
+                "TargetEntityPart": "Entity"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "Effect": {
+      "Interactions": [
+        {
+          "Type": "ApplyEffect",
+          "EffectId": "Food_Instant_Heal_T1",
+          "TooltipKey": "server.items.tooltips.instantHeal"
+        }
+      ]
+    }
+  },
+  "ResourceTypes": [
+    {
+      "Id": "Meats"
+    }
+  ],
+  "MaxStack": 25,
+  "DropOnDeath": true,
+  "IconProperties": {
+    "Scale": 0.8,
+    "Rotation": [
+      33,
+      34,
+      22.5
+    ],
+    "Translation": [
+      0,
+      -5
+    ]
+  }
+}

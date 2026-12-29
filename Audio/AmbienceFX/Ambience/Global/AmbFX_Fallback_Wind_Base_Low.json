@@ -1,0 +1,15 @@
+{
+  "AudioCategory": "AudioCat_Ambient",
+  "Conditions": {
+    "WeatherTagPattern": "Not_Void_Tier3",
+    "Shelter": ["Open", "Partial"],
+    "SunLightLevel": {
+      "Min": 10,
+      "Max": 15
+    }
+  },
+  "AmbientBed": {
+    "Track": "Sounds/Environments/Zone1/Global/Wind/Z1_Wind_Base_Low_Stereo_LOOP.ogg",
+    "Volume": -19.0
+  }
+}

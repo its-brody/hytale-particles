@@ -1,0 +1,21 @@
+{
+  "Conditions": {
+    "EnvironmentTagPattern": {
+      "Op": "And",
+      "Patterns": [
+        {
+        "Op": "Equals",
+        "Tag":"Caves"
+        },
+        {
+        "Op": "Equals",
+        "Tag": "Zone4"
+        }
+      ]
+    }
+  },
+  "SetStates": [
+    { "AudioState": "AudioState_CaveRegion", "Value": "Volcanic" }
+  ],
+  "Priority": 40
+}

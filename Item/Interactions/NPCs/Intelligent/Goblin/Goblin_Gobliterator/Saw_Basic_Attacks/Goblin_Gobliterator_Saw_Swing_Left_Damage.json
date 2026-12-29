@@ -1,0 +1,37 @@
+{
+  "Type": "DamageEntity",
+  "Parent": "DamageEntityParent",
+  "DamageEffects": {
+    "Knockback": {
+      "Type": "Force",
+      "VelocityConfig": {
+        "AirResistance": 0.99,
+        "AirResistanceMax": 0.98,
+        "GroundResistance": 0.94,
+        "GroundResistanceMax": 0.3,
+        "Threshold": 3.0,
+        "Style": "Linear"
+      },
+      "Direction": {
+        "X": -2,
+        "Y": 1
+      },
+      "Force": 8,
+      "VelocityType": "Add"
+    },
+    "WorldParticles": [
+      {
+        "SystemId": "Impact_Daggers_Signature",
+        "Scale": 0.5
+      }
+    ],
+    "CameraEffect": "Impact_Light",
+    "StaminaDrainMultiplier": 1
+  },
+  "DamageCalculator": {
+    "BaseDamage": {
+      "Physical": 47,
+      "Slashing": 13
+    }
+  }
+}

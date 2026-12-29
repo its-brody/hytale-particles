@@ -1,0 +1,125 @@
+{
+  "Type": "Serial",
+  "Interactions": [
+    {
+      "Type": "Simple",
+      "RunTime": 0.75,
+      "Effects": {
+        "ItemPlayerAnimationsId": "Goblin_Gobliterator",
+        "ItemAnimationId": "IntroJump"
+      }
+    },
+    {
+      "Type": "ApplyForce",
+      "Direction": {
+        "Z": -1,
+        "Y": 0.5
+      },
+      "Force": 21,
+      "WaitForGround": true,
+      "Effects": {
+        "Particles": [
+          {
+            "SystemId": "Block_Land_Hard_Dust",
+            "TargetEntityPart": "Entity",
+            "TargetNodeName": "R-Foot",
+            "Scale": 3,
+            "DetachedFromModel": true
+          }
+        ],
+        "ItemAnimationId": "IntroFall",
+        "ItemPlayerAnimationsId": "Goblin_Gobliterator",
+        "WorldSoundEventId": "SFX_Goblin_Burner_VO_Scared"
+      },
+      "HorizontalSpeedMultiplier": 0,
+      "GroundNext": {
+        "Type": "Parallel",
+        "Interactions": [
+          {
+            "Interactions": [
+              {
+                "Type": "Simple",
+                "RunTime": 2.5,
+                "Effects": {
+                  "ItemPlayerAnimationsId": "Goblin_Gobliterator",
+                  "ItemAnimationId": "IntroLand",
+                  "Particles": [
+                    {
+                      "SystemId": "Gobliterator_State_Faceplant",
+                      "Scale": 1,
+                      "TargetEntityPart": "Entity",
+                      "TargetNodeName": "Origin",
+                      "PositionOffset": {
+                        "Y": 0,
+                        "Z": 2.5
+                      }
+                    }
+                  ],
+                  "WorldSoundEventId": "SFX_Gobliterator_Intro_Impact"
+                }
+              }
+            ]
+          },
+          {
+            "Interactions": [
+              {
+                "Type": "Selector",
+                "RunTime": 0.083,
+                "Selector": {
+                  "Id": "AOECircle",
+                  "Range": 30
+                },
+                "HitEntity": {
+                  "Interactions": [
+                    {
+                      "Type": "ApplyEffect",
+                      "Entity": "Target",
+                      "EffectId": "Gobliterator_Intro_Impact_Effect"
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "Interactions": [
+              {
+                "Type": "Simple",
+                "RunTime": 1
+              },
+              {
+                "Type": "SendBeacon",
+                "Message": "Goblin_Gobliterator_Intro_Landed",
+                "Range": 100,
+                "ExpirationTime": -1,
+                "TargetGroups": [
+                  "Goblin_Gobliterator_Group"
+                ]
+              }
+            ]
+          },
+          {
+            "Interactions": [
+              {
+                "Type": "Selector",
+                "Selector": {
+                  "Id": "AOECircle",
+                  "Range": 5
+                },
+                "HitEntity": {
+                  "Interactions": [
+                    "Goblibn_Gobliterator_Intro_Slam_Damage"
+                  ]
+                },
+                "Next": {
+                  "Type": "SendBeacon",
+                  "Message": "Stalactite_Trigger"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "Type": "Simple",
+  "RunTime": 1.5,
+  "Next": {
+    "Type": "Simple",
+    "RunTime": 0.4,
+    "Effects": {
+      "ItemPlayerAnimationsId": "Goblin_Bomb",
+      "ItemAnimationId": "Throw",
+      "WorldSoundEventId": "SFX_Goblin_Lobber_VO_Attack"
+    },
+    "Next": {
+      "Type": "Projectile",
+      "Config": "Projectile_Config_Goblin_Lobber_Bomb",
+      "Tags": {
+        "AimingReference": []
+      }
+    }
+  }
+}

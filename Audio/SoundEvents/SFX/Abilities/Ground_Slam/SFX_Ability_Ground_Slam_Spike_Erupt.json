@@ -1,0 +1,22 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/Abilities/Ground_Slam/Ability_Ground_Slam_Spike_Erupt_01.ogg",
+        "Sounds/Abilities/Ground_Slam/Ability_Ground_Slam_Spike_Erupt_02.ogg",
+        "Sounds/Abilities/Ground_Slam/Ability_Ground_Slam_Spike_Erupt_03.ogg",
+        "Sounds/Abilities/Ground_Slam/Ability_Ground_Slam_Spike_Erupt_04.ogg"
+      ],
+      "RandomSettings": {
+        "MinPitch": -2,
+        "MaxPitch": 1.5
+      },
+      "RoundRobinHistorySize": 2,
+      "Volume": -4
+    }
+  ],
+  "Volume": 4,
+  "PreventSoundInterruption": true,
+  "AudioCategory": "AudioCat_Abilities",
+  "Parent": "SFX_Attn_Moderate"
+}

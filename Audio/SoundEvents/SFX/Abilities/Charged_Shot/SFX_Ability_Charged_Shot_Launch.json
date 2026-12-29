@@ -1,0 +1,24 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/Abilities/Charged_Shot/Ability_Charged_Shot_Launch_01.ogg",
+        "Sounds/Abilities/Charged_Shot/Ability_Charged_Shot_Launch_02.ogg",
+        "Sounds/Abilities/Charged_Shot/Ability_Charged_Shot_Launch_03.ogg",
+        "Sounds/Abilities/Charged_Shot/Ability_Charged_Shot_Launch_04.ogg",
+        "Sounds/Abilities/Charged_Shot/Ability_Charged_Shot_Launch_05.ogg"
+      ],
+      "RandomSettings": {
+        "MinPitch": -1,
+        "MaxPitch": 1,
+        "MinVolume": -1.5
+      },
+      "RoundRobinHistorySize": 3,
+      "Volume": 0
+    }
+  ],
+  "Volume": 0,
+  "PreventSoundInterruption": true,
+  "AudioCategory": "AudioCat_Abilities",
+  "Parent": "SFX_Attn_Moderate"
+}

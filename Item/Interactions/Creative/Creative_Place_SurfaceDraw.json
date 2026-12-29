@@ -1,0 +1,10 @@
+{
+  "Type": "SurfaceDrawPlaceBlock",
+  "MaxBlocksPerTick": 8,
+  "MaxBlocksPerGesture": 1024,
+  "ForkInteractions": {
+    "Interactions": [
+      "Creative_Place_Replace_Single"
+    ]
+  }
+}

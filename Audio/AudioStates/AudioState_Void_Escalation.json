@@ -1,0 +1,15 @@
+{
+  "Authority": "Client",
+  "Values": [
+    "None",
+    "Tier1",
+    "Tier2",
+    "Tier3"
+  ],
+  "DefaultValue": "None",
+  "RevertWhenInactive": true,
+  "DefaultTransition": {
+    "Duration": { "Ms": 5000 },
+    "Curve": "SCurve"
+  }
+}

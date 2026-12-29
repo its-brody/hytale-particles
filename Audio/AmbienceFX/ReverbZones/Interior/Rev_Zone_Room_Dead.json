@@ -1,0 +1,11 @@
+{
+  "Conditions": {
+    "Shelter": ["Sheltered", "Enclosed"],
+    "Surfaces": ["Absorbent"]
+  },
+  "Priority": 2,
+  "SoundEffect": {
+    "ReverbEffectId": "Rev_Room_Dead",
+    "IsInstant": false
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/NPC/Intelligent/Goblins/Gobliterator/NPC_Goblin_Gobliterator_Phase_Transition_1_A_01.ogg"
+      ],
+      "Volume": 1
+    },
+    {
+      "Files": [
+        "Sounds/NPC/Intelligent/Goblins/Scrapper/NPC_Goblin_Scrapper_VO_Angry_01.ogg"
+      ],
+      "Volume": -3.0
+    }
+  ],
+  "Volume": 1,
+  "PreventSoundInterruption": true,
+  "AudioCategory": "AudioCat_NPC_Goblin_Gobliterator",
+  "Parent": "SFX_Attn_VeryLoud",
+  "DuckingRules": [
+    {
+      "TargetCategory": "AudioCat_Ambient",
+      "DuckingVolumeDb": -9,
+      "AttackMs": 80,
+      "HoldMs": 200,
+      "ReleaseMs": 400,
+      "Curve": "SCurve",
+      "ReleaseCurve": "SCurve"
+    },
+    {
+      "TargetCategory": "AudioCat_NPC_Goblin_Gobliterator_Idle",
+      "DuckingVolumeDb": -5,
+      "AttackMs": 80,
+      "HoldMs": 200,
+      "ReleaseMs": 400,
+      "Curve": "SCurve",
+      "ReleaseCurve": "SCurve"
+    }
+  ]
+}

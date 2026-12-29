@@ -1,0 +1,48 @@
+{
+  "AudioCategory": "AudioCat_BlockSounds",
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/Blocks/Ice/Ice_Hit_01.ogg",
+        "Sounds/Blocks/Ice/Ice_Hit_02.ogg",
+        "Sounds/Blocks/Ice/Ice_Hit_03.ogg",
+        "Sounds/Blocks/Ice/Ice_Hit_04.ogg",
+        "Sounds/Blocks/Ice/Ice_Hit_05.ogg"
+      ],
+      "Volume": -4
+    },
+    {
+      "Files": [
+        "Sounds/Blocks/Glass/Glass_Hit_01.ogg",
+        "Sounds/Blocks/Glass/Glass_Hit_02.ogg",
+        "Sounds/Blocks/Glass/Glass_Hit_03.ogg",
+        "Sounds/Blocks/Glass/Glass_Hit_04.ogg",
+        "Sounds/Blocks/Glass/Glass_Hit_05.ogg"
+      ],
+      "Volume": 6.0,
+      "RoundRobinHistorySize": 2,
+      "RandomSettings": {
+        "MinPitch": -1,
+        "MaxPitch": 1,
+        "MinVolume": -1
+      }
+    },
+    {
+      "Files": [
+        "Sounds/Blocks/Crystal/Crystal_Magic_Sweetener_01.ogg",
+        "Sounds/Blocks/Crystal/Crystal_Magic_Sweetener_02.ogg",
+        "Sounds/Blocks/Crystal/Crystal_Magic_Sweetener_03.ogg",
+        "Sounds/Blocks/Crystal/Crystal_Magic_Sweetener_04.ogg",
+        "Sounds/Blocks/Crystal/Crystal_Magic_Sweetener_05.ogg"
+      ],
+      "RandomSettings": {
+        "MaxPitch": 2,
+        "MinPitch": -2
+      },
+      "Volume": -10
+    }
+  ],
+  "Volume": -8,
+  "PreventSoundInterruption": true,
+  "Parent": "SFX_Attn_Quiet"
+}

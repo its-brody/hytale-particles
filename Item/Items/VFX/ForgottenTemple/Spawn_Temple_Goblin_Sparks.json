@@ -1,0 +1,70 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Block_Spawner_TempleGoblinSparks.name"
+  },
+  "Icon": "Icons/ItemsGenerated/Ingredient_Crystal_Fragments_Yellow.png",
+  "Categories": [
+    "Blocks.Deco"
+  ],
+  "BlockType": {
+    "IgnoreSupportWhenPlaced": true,
+    "Material": "Empty",
+    "DrawType": "Model",
+    "Opacity": "Transparent",
+    "Group": "Wood",
+    "BlockParticleSetId": "Stone",
+    "CustomModelTexture": [
+      {
+        "Texture": "Blocks/_Debug/TextureEmpty.png",
+        "Weight": 1
+      }
+    ],
+    "CustomModel": "Blocks/_Debug/Model.blockymodel",
+    "Particles": [
+      {
+        "SystemId": "Goblin_Decorative_Sparks",
+        "DetachedFromModel": false,
+        "RotationOffset": {
+          "Yaw": 180
+        }
+      }
+    ],
+    "PlacementSettings": {
+      "AllowRotationKey": true
+    },
+    "FlipType": "Orthogonal",
+    "VariantRotation": "NESW"
+  },
+  "PlayerAnimationsId": "Item",
+  "IconProperties": {
+    "Scale": 0.695,
+    "Translation": [
+      -0.895,
+      -3.895
+    ],
+    "Rotation": [
+      30.945,
+      51.195,
+      22.5
+    ]
+  },
+  "Tags": {
+    "Type": [
+      "Deco"
+    ]
+  },
+  "Quality": "Developer",
+  "ItemSoundSetId": "ISS_Blocks_Wood",
+  "Interactions": {
+    "Secondary": {
+      "Interactions": [
+        {
+          "Type": "Condition",
+          "RequiredGameMode": "Adventure",
+          "Crouching": false,
+          "Failed": "Block_Secondary"
+        }
+      ]
+    }
+  }
+}

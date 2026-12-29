@@ -1,0 +1,10 @@
+{
+  "$Comment": "Removes the feeding-phase shield visual. Run by the combat role on takeover.",
+  "Type": "Serial",
+  "Interactions": [
+    {
+      "Type": "ClearEntityEffect",
+      "EntityEffectId": "Dungeon_Feastmaster_Invulnerable"
+    }
+  ]
+}

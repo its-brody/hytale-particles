@@ -1,0 +1,10 @@
+{
+  "Conditions": {
+    "EnvironmentTagPattern": {
+      "Op": "Equals",
+      "Tag": "Zone0"
+    }
+  },
+  "MusicContainer": "MC_Zone0",
+  "Priority": 40
+}

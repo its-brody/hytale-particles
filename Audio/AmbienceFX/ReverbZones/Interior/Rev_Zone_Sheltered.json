@@ -1,0 +1,9 @@
+{
+  "Conditions": {
+    "Shelter": ["Sheltered"]
+  },
+  "SoundEffect": {
+    "ReverbEffectId": "Rev_Sheltered",
+    "IsInstant": false
+  }
+}

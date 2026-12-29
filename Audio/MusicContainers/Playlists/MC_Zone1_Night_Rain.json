@@ -1,0 +1,15 @@
+{
+  "Type": "Random",
+  "AudioCategory": "AudioCat_Music_In_Game",
+  "Mode": "Random",
+  "LoopCount": 0,
+  "AvoidRepeatCount": 4,
+  "Children": [
+    { "Parent": "Track_Z1AN_Aurora_Cascade", "SilenceAfter": { "Min": 10, "Max": 20 } },
+    { "Parent": "Track_Z1AN_A_Wizards_Discipline", "SilenceAfter": { "Min": 10, "Max": 20 } },
+    { "Parent": "Track_Z1AN_Knights_Of_The_Broken_Order", "SilenceAfter": { "Min": 10, "Max": 20 } },
+    { "Parent": "Track_Z1AN_Reflection", "SilenceAfter": { "Min": 10, "Max": 20 } },
+    { "Parent": "Track_Z1AN_Shadows_Of_The_Past", "SilenceAfter": { "Min": 10, "Max": 20 } },
+    { "Parent": "Track_Silence", "Weight": 0.68 }
+  ]
+}

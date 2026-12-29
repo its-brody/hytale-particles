@@ -1,0 +1,24 @@
+{
+  "Parent": "Ingredient_Fabric_Scrap_Silk",
+  "TranslationProperties": {
+    "Name": "server.items.Ingredient_Spider_Silk.name"
+  },
+  "Quality": "Uncommon",
+  "ItemLevel": 15,
+  "Model": "Resources/Materials/Silk_Ball.blockymodel",
+  "Texture": "Resources/Materials/Ingredient_Spider_Silk.png",
+  "Icon": "Icons/ItemsGenerated/Ingredient_Spider_Silk.png",
+  "IconProperties": {
+    "Scale": 0.58823,
+    "Rotation": [
+      22.5,
+      45,
+      22.5
+    ],
+    "Translation": [
+      0,
+      -13.5
+    ]
+  },
+  "ItemSoundSetId": "ISS_Items_Cloth"
+}

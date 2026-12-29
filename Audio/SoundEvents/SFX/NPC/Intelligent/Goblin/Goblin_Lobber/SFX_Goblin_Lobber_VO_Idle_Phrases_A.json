@@ -1,0 +1,30 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/NPC/Intelligent/Goblins/Lobber/NPC_Goblin_Lobber_VO_Idle_Phrases_A_01.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Lobber/NPC_Goblin_Lobber_VO_Idle_Phrases_A_02.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Lobber/NPC_Goblin_Lobber_VO_Idle_Phrases_A_03.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Lobber/NPC_Goblin_Lobber_VO_Idle_Phrases_A_04.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Lobber/NPC_Goblin_Lobber_VO_Idle_Phrases_A_05.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Lobber/NPC_Goblin_Lobber_VO_Idle_Phrases_A_06.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Lobber/NPC_Goblin_Lobber_VO_Idle_Phrases_A_07.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Lobber/NPC_Goblin_Lobber_VO_Idle_Phrases_A_08.ogg"
+      ],
+      "RandomSettings": {
+        "MinPitch": -1.5,
+        "MaxPitch": 1.5,
+        "MinVolume": -1.5
+      },
+      "RoundRobinHistorySize": 5,
+      "Probability": 100,
+      "StartDelay": 0,
+      "Volume": 0
+    }
+  ],
+  "MaxInstance": 5,
+  "Volume": 0,
+  "PreventSoundInterruption": true,
+  "AudioCategory": "AudioCat_NPC_Goblin_Lobber",
+  "Parent": "SFX_Attn_Quiet"
+}

@@ -1,0 +1,11 @@
+{
+  "Interactions": [
+    "Debug_Ability_Tornado_Cast"
+  ],
+  "RequireNewClick": true,
+  "Tags": {
+    "Attack": [
+      "Ranged"
+    ]
+  }
+}

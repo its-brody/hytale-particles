@@ -1,0 +1,14 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/NPC/Intelligent/Goblins/Gobliterator/NPC_Goblin_Gobliterator_Trash_Throw_Spin_01.ogg"
+      ],
+      "Volume": -4
+    }
+  ],
+  "Volume": 6,
+  "PreventSoundInterruption": true,
+  "AudioCategory": "AudioCat_NPC_Goblin_Gobliterator",
+  "Parent": "SFX_Attn_Loud"
+}

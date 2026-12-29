@@ -1,0 +1,15 @@
+{
+  "AudioCategory": "AudioCat_Music_In_Game",
+  "Type": "Segment",
+  "NameTranslationKey": "server_no_translation.music.Track_Z4D_Sewers.name",
+  "LoopCount": 0,
+  "Tempo": { "Bpm": 65, "BeatsPerBar": 4, "BeatValue": 4 },
+  "EntryMarker": { "Bars": 1 },
+  "ExitMarker": { "Bars": 49 },
+  "Layers": [
+    {
+      "Name": "body",
+      "Container": { "Type": "SingleTrack", "Track": "Music/Zone4/Z4D-Sewers_65BPM_S1_E49.ogg" }
+    }
+  ]
+}

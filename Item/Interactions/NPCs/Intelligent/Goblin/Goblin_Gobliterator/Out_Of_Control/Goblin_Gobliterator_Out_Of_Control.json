@@ -1,0 +1,87 @@
+{
+  "Type": "Serial",
+  "Interactions": [
+    {
+      "Type": "ApplyEffect",
+      "EffectId": "Gobliterator_Phase2_DR"
+    },
+    {
+      "Type": "ApplyEffect",
+      "EffectId": "Out_Of_Control_Effect"
+    },
+    {
+      "Type": "Simple",
+      "Effects": {
+        "ItemPlayerAnimationsId": "Goblin_Gobliterator",
+        "ItemAnimationId": "OutOfControlEntry"
+      },
+      "RunTime": 0.5,
+      "Next": {
+        "Type": "Simple",
+        "RunTime": 0.4,
+        "Effects": {
+          "ItemPlayerAnimationsId": "Goblin_Gobliterator",
+          "ItemAnimationId": "OutOfControlChargeSpin",
+          "WorldSoundEventId": "SFX_Gobliterator_Control_Loss_A"
+        }
+      }
+    },
+    "Goblin_Gobliterator_Intro_Spin_Selector_Parallel",
+    {
+      "Type": "Simple",
+      "RunTime": 0.5,
+      "Effects": {
+        "ItemPlayerAnimationsId": "Goblin_Gobliterator",
+        "ItemAnimationId": "OutOfControlEntry"
+      },
+      "Next": {
+        "Type": "Simple",
+        "RunTime": 0.4,
+        "Effects": {
+          "ItemPlayerAnimationsId": "Goblin_Gobliterator",
+          "ItemAnimationId": "OutOfControlChargeSpin",
+          "WorldSoundEventId": "SFX_Gobliterator_Control_Loss_B"
+        }
+      }
+    },
+    "Goblin_Gobliterator_Intro_Spin_Selector_Parallel",
+    {
+      "Type": "Simple",
+      "RunTime": 0.25,
+      "Effects": {
+        "ItemPlayerAnimationsId": "Goblin_Gobliterator",
+        "ItemAnimationId": "OutOfControlEntry"
+      },
+      "Next": {
+        "Type": "Simple",
+        "RunTime": 0.4,
+        "Effects": {
+          "ItemPlayerAnimationsId": "Goblin_Gobliterator",
+          "ItemAnimationId": "OutOfControlChargeSpin",
+          "WorldSoundEventId": "SFX_Gobliterator_Control_Loss_C"
+        }
+      }
+    },
+    "Goblin_Gobliterator_Intro_Spin_Selector_Parallel",
+    {
+      "Type": "Replace",
+      "Var": "Out_Of_Control_Repeat",
+      "DefaultValue": {
+        "Interactions": [
+          "Goblin_Gobliterator_Out_Of_Control_Repeat"
+        ]
+      },
+      "DefaultOk": true
+    },
+    {
+      "Type": "ClearEntityEffect",
+      "EntityEffectId": "Out_Of_Control_Effect",
+      "Effects": {
+        "ClearAnimationOnFinish": true,
+        "ItemAnimationId": "OutOfControlRecovery",
+        "ItemPlayerAnimationsId": "Goblin_Gobliterator"
+      },
+      "RunTime": 1
+    }
+  ]
+}

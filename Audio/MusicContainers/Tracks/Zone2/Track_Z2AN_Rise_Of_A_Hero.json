@@ -1,0 +1,7 @@
+{
+  "AudioCategory": "AudioCat_Music_In_Game",
+  "Type": "SingleTrack",
+  "NameTranslationKey": "server_no_translation.music.Track_Z2AN_Rise_Of_A_Hero.name",
+  "Track": "Music/Zone2/Z2AN_Rise_Of_A_Hero.ogg",
+  "LoopCount": 1
+}

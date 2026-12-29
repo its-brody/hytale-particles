@@ -1,0 +1,22 @@
+{
+  "Volume": 0.0,
+  "PreventSoundInterruption": true,
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/NPC/Void/Tentacles_Void/Tentacle_Void_Death_01.ogg",
+        "Sounds/NPC/Void/Tentacles_Void/Tentacle_Void_Death_02.ogg",
+        "Sounds/NPC/Void/Tentacles_Void/Tentacle_Void_Death_03.ogg",
+        "Sounds/NPC/Void/Tentacles_Void/Tentacle_Void_Death_04.ogg"
+      ],
+      "RandomSettings": {
+        "MinPitch": -1.8240371213405997
+      },
+      "Probability": 100,
+      "StartDelay": 0,
+      "ProbabilityRerollDelay": 0
+    }
+  ],
+  "AudioCategory": "AudioCat_NPC_Tentacle_Void",
+  "Parent": "SFX_Attn_Moderate"
+}

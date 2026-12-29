@@ -1,0 +1,47 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Glass_Test_Red.name"
+  },
+  "Quality": "Developer",
+  "Categories": [
+    "Blocks.Deco"
+  ],
+  "BlockType": {
+    "Material": "Solid",
+    "DrawType": "Cube",
+    "Opacity": "Transparent",
+    "VariantRotation": "None",
+    "Flags": {},
+    "Gathering": {},
+    "BlockParticleSetId": "Glass",
+    "BlockSoundSetId": "Glass",
+    "PhysicalMaterialId": "Glass",
+    "Textures": [
+      {
+        "All": "BlockTextures/Glass_Test_Red.png"
+      }
+    ],
+    "RequiresAlphaBlending": true,
+    "ParticleColor": "#FF4646",
+    "TextureComputedColor": "#FF4646"
+  },
+  "PlayerAnimationsId": "Block",
+  "Tags": {
+    "Type": [
+      "Editor"
+    ]
+  },
+  "Icon": "Icons/ItemsGenerated/Glass_Test_Red.png",
+  "IconProperties": {
+    "Scale": 0.58823,
+    "Rotation": [
+      22.5,
+      45,
+      22.5
+    ],
+    "Translation": [
+      0,
+      -13.5
+    ]
+  }
+}

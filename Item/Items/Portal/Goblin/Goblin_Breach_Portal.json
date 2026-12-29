@@ -1,0 +1,103 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Portal_Device.name",
+    "Description": "server.items.Portal_Device.description"
+  },
+  "Icon": "Icons/ItemsGenerated/Portal_Device.png",
+  "Categories": [
+    "Blocks.Portals"
+  ],
+  "BlockType": {
+    "DrawType": "Model",
+    "Material": "Empty",
+    "Opacity": "Transparent",
+    "CustomModel": "Blocks/Miscellaneous/Map.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Projectiles/Tornado_Texture.png",
+        "Weight": 1
+      }
+    ],
+    "BlockEntity": {
+      "Components": {
+        "Portal": {
+          "Config": {
+            "OnState": "Active",
+            "SpawningState": "Spawning",
+            "ReturnBlockType": "Portal_Return"
+          }
+        },
+        "BlockMapMarker": {
+          "Name": "server.items.Goblin_Breach_Portal.name",
+          "Icon": "GoblinBreach.png",
+          "CompassIcon": "GoblinBreachCompass.png"
+        }
+      }
+    },
+    "HitboxType": "Goblin_Breach_Portal",
+    "Support": {},
+    "BlockParticleSetId": "Stone",
+    "BlockSoundSetId": "Stone",
+    "PhysicalMaterialId": "Stone",
+    "VariantRotation": "NESW",
+    "AmbientSoundEventId": "SFX_Goblin_World_Breach_Portal",
+    "TextureComputedColor": "#736940",
+    "Interactions": {
+      "CollisionEnter": {
+        "Interactions": [
+          {
+            "Type": "TeleportInstance",
+            "InstanceName": "Portals/Portals_Goblins",
+            "PersonalReturnPoint": true,
+            "CloseOnBlockRemove": false,
+            "PositionOffset": {
+              "Z": 6
+            },
+            "OriginSource": "Block",
+            "Next": {
+              "Type": "Simple",
+              "Effects": {
+                "LocalSoundEventId": "SFX_Portal_Neutral_Teleport_Local"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "Particles": [
+      {
+        "SystemId": "GoblinBreach_Portal_Active",
+        "Scale": 1.1,
+        "PositionOffset": {
+          "Y": 2,
+          "X": 1
+        }
+      }
+    ],
+    "Light": {
+      "Color": "#cb2"
+    }
+  },
+  "PlayerAnimationsId": "Block",
+  "Tags": {
+    "Type": [
+      "Portal"
+    ]
+  },
+  "Quality": "Developer",
+  "MaxStack": 1,
+  "ItemLevel": 50,
+  "IconProperties": {
+    "Scale": 0.35,
+    "Rotation": [
+      22.5,
+      45.0,
+      22.5
+    ],
+    "Translation": [
+      0.0,
+      -13.5
+    ]
+  },
+  "ItemSoundSetId": "ISS_Blocks_Stone"
+}

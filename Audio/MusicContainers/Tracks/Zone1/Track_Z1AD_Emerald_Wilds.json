@@ -1,0 +1,7 @@
+{
+  "AudioCategory": "AudioCat_Music_In_Game",
+  "Type": "SingleTrack",
+  "NameTranslationKey": "server_no_translation.music.Track_Z1AD_Emerald_Wilds.name",
+  "Track": "Music/Zone1/Z1AD_Emerald_Wilds.ogg",
+  "LoopCount": 1
+}

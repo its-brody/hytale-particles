@@ -1,0 +1,90 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Rock_Quartzite_Cobble_Wall.name"
+  },
+  "Icon": "Icons/ItemsGenerated/Rock_Quartzite_Cobble_Wall.png",
+  "Set": "Rock_Quartzite",
+  "Recipe": {
+    "Input": [
+      {
+        "Quantity": 1,
+        "ResourceTypeId": "Rock_Quartzite"
+      }
+    ],
+    "BenchRequirement": [
+      {
+        "Id": "Builders",
+        "Type": "StructuralCrafting",
+        "Categories": [
+          "Wall"
+        ]
+      }
+    ],
+    "OutputQuantity": 2,
+    "TimeSeconds": 0
+  },
+  "BlockType": {
+    "CustomModelTexture": [
+      {
+        "Texture": "Blocks/Structures/Walls/Wall_Rock_Cobble_Textures/Quartzite.png",
+        "Weight": 1
+      }
+    ],
+    "Gathering": {
+      "Breaking": {
+        "ItemId": "Rock_Quartzite_Cobble_Wall",
+        "GatherType": "Rocks"
+      }
+    },
+    "ParticleColor": "#9b884f",
+    "State": {
+      "Definitions": {
+        "Corner": {
+          "CustomModel": "Blocks/Structures/Walls/Wall_Rock_Cobble_Corner.blockymodel",
+          "HitboxType": "Fence_Corner",
+          "FlipType": "OrthogonalInverse"
+        },
+        "T": {
+          "CustomModel": "Blocks/Structures/Walls/Wall_Rock_Cobble_T.blockymodel",
+          "HitboxType": "Fence",
+          "FlipType": "Symmetric"
+        },
+        "Cross": {
+          "CustomModel": "Blocks/Structures/Walls/Wall_Rock_Cobble_Cross.blockymodel",
+          "HitboxType": "Fence"
+        }
+      }
+    },
+    "ConnectedBlockRuleSet": {
+      "Type": "Patterned",
+      "RuleSetId": "Wall",
+      "TemplatedShapes": {
+        "Straight": {
+          "Block": "Rock_Quartzite_Cobble_Wall"
+        },
+        "Corner": {
+          "Block": "Rock_Quartzite_Cobble_Wall",
+          "State": "Corner"
+        },
+        "T_Junction": {
+          "Block": "Rock_Quartzite_Cobble_Wall",
+          "State": "T"
+        },
+        "Cross_Junction": {
+          "Block": "Rock_Quartzite_Cobble_Wall",
+          "State": "Cross"
+        }
+      }
+    },
+    "TextureComputedColor": "#85733E"
+  },
+  "Tags": {
+    "Type": [
+      "Rock"
+    ],
+    "Family": [
+      "Quartzite"
+    ]
+  },
+  "Parent": "Rock_Stone_Cobble_Wall"
+}

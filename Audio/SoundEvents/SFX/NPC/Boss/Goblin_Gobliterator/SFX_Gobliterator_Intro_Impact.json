@@ -1,0 +1,25 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/NPC/Intelligent/Goblins/Gobliterator/NPC_Goblin_Gobliterator_Intro_Impact_01.ogg"
+      ],
+      "Volume": -7
+    }
+  ],
+  "Volume": 9,
+  "PreventSoundInterruption": true,
+  "AudioCategory": "AudioCat_NPC_Goblin_Gobliterator_Attack",
+  "Parent": "SFX_Attn_Loud",
+  "DuckingRules": [
+    {
+      "TargetCategory": "AudioCat_NPC_Goblin_Gobliterator_Idle",
+      "DuckingVolumeDb": -9,
+      "AttackMs": 80,
+      "HoldMs": 200,
+      "ReleaseMs": 800,
+      "Curve": "SCurve",
+      "ReleaseCurve": "SCurve"
+    }
+  ]
+}

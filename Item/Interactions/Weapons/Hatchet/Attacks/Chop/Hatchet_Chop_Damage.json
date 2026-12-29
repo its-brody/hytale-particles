@@ -1,0 +1,29 @@
+{
+  "Parent": "DamageEntityParent_Hit_Interrupt",
+  "DamageCalculator": {
+    "BaseDamage": {
+      "Physical": 5
+    }
+  },
+  "Effects": {
+    "CameraEffect": "Impact"
+  },
+  "DamageEffects": {
+    "WorldSoundEventId": "SFX_Light_Melee_T1_Impact",
+    "WorldParticles": [
+      {
+        "SystemId": "Impact_Blade_01"
+      }
+    ]
+  },
+  "Next": {
+    "Type": "Serial",
+    "Interactions": [
+      "DamageEntityParent_Hit_Interrupt_On_Hit",
+      {
+        "Type": "ModifyInventory",
+        "AdjustHeldItemDurability": -1
+      }
+    ]
+  }
+}

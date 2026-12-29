@@ -1,0 +1,65 @@
+{
+  "Conditions": {
+    "Altitude": {
+      "Min": 0,
+      "Max": 200
+    },
+    "DayTime": {
+      "Min": 19,
+      "Max": 5
+    },
+    "EnvironmentTagPattern": {
+      "Op": "And",
+      "Patterns": [
+        {
+          "Op": "Equals",
+          "Tag": "Zone1"
+        },
+        {
+          "Op": "Or",
+          "Patterns": [
+            {
+              "Op": "Equals",
+              "Tag": "Forests"
+            },
+            {
+              "Op": "Equals",
+              "Tag": "Azure"
+            },
+            {
+              "Op": "Equals",
+              "Tag": "Swamps"
+            },
+            {
+              "Op": "Equals",
+              "Tag": "Autumn"
+            }
+          ]
+        }
+      ]
+    },
+    "WeatherTagPattern": "Not_Rain_Or_Void",
+    "Shelter": [
+      "Open",
+      "Partial",
+      "Sheltered"
+    ]
+  },
+  "Sounds": [
+    {
+      "SoundEventId": "SFX_Z1_Emit_Forest_Night_Birds",
+      "Frequency": {
+        "Min": 4,
+        "Max": 8
+      },
+      "Radius": {
+        "Min": 3,
+        "Max": 24
+      },
+      "SunlightRange": {
+        "Min": 12,
+        "Max": 15
+      }
+    }
+  ]
+}

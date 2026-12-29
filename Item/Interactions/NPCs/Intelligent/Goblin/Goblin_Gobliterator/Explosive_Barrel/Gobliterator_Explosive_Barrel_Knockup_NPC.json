@@ -1,0 +1,18 @@
+{
+  "Type": "DamageEntity",
+  "DamageCalculator": {
+    "BaseDamage": {
+      "Physical": 1
+    }
+  },
+  "DamageEffects": {
+    "Knockback": {
+      "Type": "Force",
+      "Force": 15,
+      "Direction": {
+        "Y": 5
+      },
+      "VelocityType": "Set"
+    }
+  }
+}

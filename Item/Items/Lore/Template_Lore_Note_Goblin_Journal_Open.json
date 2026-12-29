@@ -1,0 +1,32 @@
+{
+  "Parent": "Template_Lore_Note",
+  "Quality": "Template",
+  "TranslationProperties": {
+    "Name": "server.items.Template_Lore_Note_Goblin_Journal_Open.name"
+  },
+  "BlockType": {
+    "CustomModel": "Blocks/Miscellaneous/Note_Goblin_JournalOpen.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Blocks/Miscellaneous/Note_Golbin_Journal_Texture.png",
+        "Weight": 1
+      }
+    ],
+    "HitboxType": "Food_Small",
+    "ParticleColor": "#A98F83",
+    "TextureComputedColor": "#79665D"
+  },
+  "Icon": "Icons/ItemsGenerated/Template_Lore_Note_Goblin_Journal_Open.png",
+  "IconProperties": {
+    "Scale": 0.8,
+    "Rotation": [
+      22.5,
+      45,
+      22.5
+    ],
+    "Translation": [
+      -1,
+      -4
+    ]
+  }
+}

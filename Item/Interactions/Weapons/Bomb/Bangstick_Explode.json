@@ -1,0 +1,42 @@
+{
+  "Type": "Explode",
+  "Config": {
+    "SoundEventId": "SFX_Explosion_Boomshroom_Barrel",
+    "Particles": [
+      {
+        "SystemId": "Explosion_Barrel"
+      }
+    ],
+    "DamageEntities": true,
+    "DamageBlocks": true,
+    "DetonateExplosiveBlocks": true,
+    "BlockDamageRadius": 4,
+    "BlockDropChance": 0,
+    "EntityDamage": 50.0,
+    "EntityDamageRadius": 5,
+    "Knockback": {
+      "Type": "Radial",
+      "Force": 15,
+      "VelocityConfig": {
+        "AirResistance": 0.97,
+        "AirResistanceMax": 0.96,
+        "GroundResistance": 0.94,
+        "GroundResistanceMax": 0.3,
+        "Threshold": 3.0
+      },
+      "VelocityType": "Set"
+    },
+    "ItemTool": {
+      "Specs": [
+        {
+          "Power": 2,
+          "GatherType": "Metals"
+        },
+        {
+          "Power": 2,
+          "GatherType": "GoblinMetal"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "Type": "Serial",
+  "Interactions": [
+    {
+      "Type": "ClearEntityEffect",
+      "Entity": "User",
+      "EntityEffectId": "Hit_Interrupt_Eligible"
+    },
+    {
+      "Type": "ApplyEffect",
+      "EffectId": "Dungeon_Goblin_Mace_Slam_Rooted"
+    },
+    {
+      "Type": "ApplyEffect",
+      "EffectId": "Dungeon_Goblin_Mace_Slam_Charge"
+    },
+    {
+      "Type": "Simple",
+      "RunTime": 1.0,
+      "Effects": {
+        "ItemPlayerAnimationsId": "Goblin_Club_Slam",
+        "ItemAnimationId": "MaceSlam",
+        "Particles": [
+          {
+            "SystemId": "Gobliterator_Slam_Warning",
+            "TargetEntityPart": "Entity",
+            "TargetNodeName": "Origin",
+            "Scale": 0.2083,
+            "PositionOffset": {
+              "Z": 1.1458,
+              "X": -0.2083,
+              "Y": 0.1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "Type": "Simple",
+      "RunTime": 0.7
+    },
+    {
+      "Type": "Simple",
+      "RunTime": 0.2,
+      "Effects": {
+        "WorldSoundEventId": "SFX_Goblin_Miner_VO_Downstrike_Leap",
+        "Trails": [
+          {
+            "PositionOffset": {
+              "X": 0.8,
+              "Y": 0,
+              "Z": 0
+            },
+            "RotationOffset": {
+              "Pitch": 0,
+              "Roll": 90,
+              "Yaw": 0
+            },
+            "TargetNodeName": "Handle",
+            "TrailId": "Large_Charged_Red"
+          }
+        ]
+      }
+    },
+    "Dungeon_Goblin_Mace_Slam_Swing_Selector",
+    "Dungeon_Goblin_Mace_Slam_Shockwave_Parallel"
+  ]
+}

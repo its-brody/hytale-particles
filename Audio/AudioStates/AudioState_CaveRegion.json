@@ -1,0 +1,9 @@
+{
+  "Authority": "Client",
+  "Values": ["Shallow", "Volcanic", "Deep"],
+  "DefaultValue": "Shallow",
+  "DefaultTransition": {
+    "Duration": { "Ms": 2000 },
+    "Curve": "SCurve"
+  }
+}

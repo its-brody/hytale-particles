@@ -1,0 +1,13 @@
+{
+  "Conditions": {
+    "EnvironmentTagPattern": {
+      "Op": "And",
+      "Patterns": [
+        { "Op": "Equals", "Tag": "Caves" },
+        { "Op": "Equals", "Tag": "Zone3" }
+      ]
+    }
+  },
+  "MusicContainer": "MC_Z3_Caves",
+  "Priority": 40
+}

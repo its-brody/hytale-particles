@@ -1,0 +1,15 @@
+{
+  "Type": "Serial",
+  "Interactions": [
+    {
+      "Type": "Replace",
+      "Var": "Consume_Charge",
+      "DefaultOk": true,
+      "DefaultValue": {
+        "Interactions": [
+          "Consume_Charge_Food_T3_Inner"
+        ]
+      }
+    }
+  ]
+}

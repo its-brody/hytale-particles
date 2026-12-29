@@ -1,0 +1,16 @@
+{
+  "Type": "Simple",
+  "Effects": {
+    "ItemPlayerAnimationsId": "Bear_Voidtaken_Default",
+    "ItemAnimationId": "Roar",
+    "WorldSoundEventId": "SFX_Bear_Voidtaken_Roar",
+    "MovementEffects": {
+      "DisableAll": true
+    }
+  },
+  "RunTime": 0.8,
+  "Next": {
+    "Type": "ApplyEffect",
+    "EffectId": "Bear_Voidtaken_Roar_Haste"
+  }
+}

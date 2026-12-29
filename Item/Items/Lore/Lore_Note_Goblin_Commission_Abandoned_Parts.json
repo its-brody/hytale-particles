@@ -1,0 +1,17 @@
+{
+  "Parent": "Template_Lore_Note_Goblin_Pages",
+  "Quality": "Common",
+  "BlockType": {
+    "Particles": [
+      {
+        "SystemId": "Lore_Note_Glow",
+        "TargetEntityPart": "Entity",
+        "Scale": 0.5
+      }
+    ]
+  },
+  "TranslationProperties": {
+    "Name": "server.items.Lore_Note_Goblin_Commission_Abandoned_Parts.name",
+    "Description": "server.items.Lore_Note_Goblin_Commission_Abandoned_Parts.description"
+  }
+}

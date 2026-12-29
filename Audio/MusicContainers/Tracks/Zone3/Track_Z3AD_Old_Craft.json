@@ -1,0 +1,7 @@
+{
+  "AudioCategory": "AudioCat_Music_In_Game",
+  "Type": "SingleTrack",
+  "NameTranslationKey": "server_no_translation.music.Track_Z3AD_Old_Craft.name",
+  "Track": "Music/Zone3/Z3AD_Old_Craft.ogg",
+  "LoopCount": 1
+}

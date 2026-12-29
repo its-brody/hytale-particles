@@ -1,0 +1,34 @@
+{
+  "Type": "Explode",
+  "Config": {
+    "DamageEntities": true,
+    "DamageBlocks": true,
+    "BlockDamageRadius": 5,
+    "BlockDropChance": 0.4,
+    "EntityDamage": 20.0,
+    "EntityDamageRadius": 4,
+    "Knockback": {
+      "Type": "Radial",
+      "Force": 5,
+      "VelocityConfig": {
+        "AirResistance": 0.97,
+        "AirResistanceMax": 0.96,
+        "GroundResistance": 0.94,
+        "GroundResistanceMax": 0.3,
+        "Threshold": 3.0
+      },
+      "VelocityType": "Set"
+    },
+    "ItemTool": {
+      "Specs": [
+        {
+          "Power": 10,
+          "GatherType": "Rocks"
+        }
+      ]
+    }
+  },
+  "Effects": {
+    "WorldSoundEventId": "SFX_Crystal_Break"
+  }
+}

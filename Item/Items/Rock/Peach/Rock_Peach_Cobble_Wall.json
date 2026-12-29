@@ -1,0 +1,107 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Rock_Peachstone_Cobble_Wall.name"
+  },
+  "Icon": "Icons/ItemsGenerated/Rock_Peachstone_Cobble_Wall.png",
+  "Set": "Rock_Peach",
+  "Parent": "Rock_Stone_Cobble_Wall",
+  "Recipe": {
+    "Input": [
+      {
+        "ResourceTypeId": "Rock_Peach",
+        "Quantity": 1
+      }
+    ],
+    "BenchRequirement": [
+      {
+        "Id": "Builders",
+        "Type": "StructuralCrafting",
+        "Categories": [
+          "Wall"
+        ]
+      }
+    ],
+    "OutputQuantity": 2,
+    "TimeSeconds": 0
+  },
+  "BlockType": {
+    "CustomModel": "Blocks/Structures/Fences/Dev_Fence.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Blocks/Structures/Fences/Dev_Fence_Texture/Peachstone_Cobble.png",
+        "Weight": 1
+      }
+    ],
+    "ParticleColor": "#ecb489",
+    "State": {
+      "Definitions": {
+        "Corner": {
+          "CustomModel": "Blocks/Structures/Fences/Dev_Fence_Corner.blockymodel",
+          "HitboxType": "Fence_Corner",
+          "Gathering": {
+            "Breaking": {
+              "ItemId": "Rock_Peach_Cobble_Wall",
+              "GatherType": "Rocks"
+            }
+          },
+          "FlipType": "OrthogonalInverse"
+        },
+        "T": {
+          "CustomModel": "Blocks/Structures/Fences/Dev_Fence_T.blockymodel",
+          "HitboxType": "Fence",
+          "Gathering": {
+            "Breaking": {
+              "ItemId": "Rock_Peach_Cobble_Wall",
+              "GatherType": "Rocks"
+            }
+          },
+          "FlipType": "Symmetric"
+        },
+        "Cross": {
+          "CustomModel": "Blocks/Structures/Fences/Dev_Fence_Cross.blockymodel",
+          "HitboxType": "Fence",
+          "Gathering": {
+            "Breaking": {
+              "ItemId": "Rock_Peach_Cobble_Wall",
+              "GatherType": "Rocks"
+            }
+          }
+        }
+      }
+    },
+    "ConnectedBlockRuleSet": {
+      "Type": "Patterned",
+      "RuleSetId": "Wall",
+      "TemplatedShapes": {
+        "Straight": {
+          "Block": "Rock_Peach_Cobble_Wall"
+        },
+        "Corner": {
+          "Block": "Rock_Peach_Cobble_Wall",
+          "State": "Corner"
+        },
+        "T_Junction": {
+          "Block": "Rock_Peach_Cobble_Wall",
+          "State": "T"
+        },
+        "Cross_Junction": {
+          "Block": "Rock_Peach_Cobble_Wall",
+          "State": "Cross"
+        }
+      }
+    },
+    "TextureComputedColor": "#E7B38C"
+  },
+  "IconProperties": {
+    "Scale": 0.58823,
+    "Rotation": [
+      22.5,
+      45,
+      22.5
+    ],
+    "Translation": [
+      0,
+      -13.5
+    ]
+  }
+}

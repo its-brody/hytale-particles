@@ -1,0 +1,16 @@
+{
+  "Layers": [
+    {
+      "Files": [ "Sounds/Weapons/Explosives/Explosion_Boomshroom_01.ogg", "Sounds/Weapons/Explosives/Explosion_Boomshroom_02.ogg", "Sounds/Weapons/Explosives/Explosion_Boomshroom_03.ogg", "Sounds/Weapons/Explosives/Explosion_Boomshroom_04.ogg", "Sounds/Weapons/Explosives/Explosion_Boomshroom_05.ogg", "Sounds/Weapons/Explosives/Explosion_Boomshroom_06.ogg", "Sounds/Weapons/Explosives/Explosion_Boomshroom_07.ogg" ],
+      "RandomSettings": {
+        "MinPitch": -6,
+        "MaxPitch": 6,
+        "MinVolume": -4
+      },
+      "RoundRobinHistorySize": 4
+    }
+  ],
+  "PreventSoundInterruption": true,
+  "Parent": "SFX_Attn_VeryLoud",
+  "Pitch": -4
+}

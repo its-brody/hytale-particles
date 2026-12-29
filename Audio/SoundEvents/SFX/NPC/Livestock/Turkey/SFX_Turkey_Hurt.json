@@ -1,0 +1,26 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/NPC/Livestock/Turkey/NPC_Turkey_Hurt_01.ogg",
+        "Sounds/NPC/Livestock/Turkey/NPC_Turkey_Hurt_02.ogg",
+        "Sounds/NPC/Livestock/Turkey/NPC_Turkey_Hurt_03.ogg",
+        "Sounds/NPC/Livestock/Turkey/NPC_Turkey_Hurt_04.ogg",
+        "Sounds/NPC/Livestock/Turkey/NPC_Turkey_Hurt_05.ogg"
+      ],
+      "RandomSettings": {
+        "MinPitch": -2,
+        "MaxPitch": 2,
+        "MinVolume": -3
+      },
+      "Probability": 50,
+      "StartDelay": 0.05,
+      "Volume": -3
+    }
+  ],
+  "MaxInstance": 3,
+  "Volume": -16,
+  "PreventSoundInterruption": true,
+  "AudioCategory": "AudioCat_NPC_Turkey",
+  "Parent": "SFX_Attn_Moderate"
+}

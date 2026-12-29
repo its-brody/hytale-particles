@@ -1,0 +1,24 @@
+{
+  "AudioCategory": "AudioCat_Ambient",
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/Environments/Zone1/Environments/Shared/Emitters/Insects/Emit_Insect_Crickets_01.ogg",
+        "Sounds/Environments/Zone1/Environments/Shared/Emitters/Insects/Emit_Insect_Crickets_02.ogg",
+        "Sounds/Environments/Zone1/Environments/Shared/Emitters/Insects/Emit_Insect_Crickets_03.ogg",
+        "Sounds/Environments/Zone1/Environments/Shared/Emitters/Insects/Emit_Insect_Crickets_04.ogg",
+        "Sounds/Environments/Zone1/Environments/Shared/Emitters/Insects/Emit_Insect_Flybuzz_01.ogg",
+        "Sounds/Environments/Zone1/Environments/Shared/Emitters/Insects/Emit_Insect_Flybuzz_02.ogg"
+      ],
+      "RandomSettings": {
+        "MinVolume": -8,
+        "MinPitch": -1,
+        "MaxPitch": 1
+      },
+      "Volume": -2
+    }
+  ],
+  "PreventSoundInterruption": true,
+  "Volume": 2.0,
+  "Parent": "SFX_Attn_Quiet"
+}

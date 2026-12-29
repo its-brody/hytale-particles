@@ -1,0 +1,17 @@
+{
+  "Type": "Projectile",
+  "RunTime": 0.2,
+  "HorizontalSpeedMultiplier": 0.5,
+  "Effects": {
+    "ItemAnimationId": "ShootCharged",
+    "ClearAnimationOnFinish": true
+  },
+  "Config": "Projectile_Config_Arrow_Crossbow",
+  "Next": {
+    "Type": "ChangeStat",
+    "Behaviour": "Set",
+    "StatModifiers": {
+      "StaminaRegenDelay": 0
+    }
+  }
+}

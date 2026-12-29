@@ -1,0 +1,25 @@
+{
+  "Parent": "Ingredient_Fire_Essence",
+  "TranslationProperties": {
+    "Name": "server.items.Ingredient_Enkindled_Resource.name",
+    "Description": "server.items.Ingredient_Enkindled_Resource.description"
+  },
+  "Icon": "Icons/ItemsGenerated/Ingredient_Enkindled_Resource.png",
+  "Model": "Resources/Materials/Enkindled_Fire_Sigil.blockymodel",
+  "Texture": "Resources/Materials/Enkindled_Fire_Sigil.png",
+  "IconProperties": {
+    "Scale": 0.6,
+    "Rotation": [
+      45,
+      91,
+      22.5
+    ],
+    "Translation": [
+      -13,
+      -12
+    ]
+  },
+  "Quality": "Rare",
+  "ItemLevel": 20,
+  "ItemSoundSetId": "ISS_Items_Gems"
+}

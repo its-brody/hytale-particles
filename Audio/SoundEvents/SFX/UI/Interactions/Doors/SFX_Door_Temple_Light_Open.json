@@ -1,0 +1,21 @@
+{
+  "AudioCategory": "AudioCat_SFX",
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/Items/Door/Temple_Light/Door_Temple_Light_Open_01.ogg",
+        "Sounds/Items/Door/Temple_Light/Door_Temple_Light_Open_02.ogg",
+        "Sounds/Items/Door/Temple_Light/Door_Temple_Light_Open_03.ogg"
+      ],
+      "RandomSettings": {
+        "MinPitch": -1.8240371213405997,
+        "MaxPitch": 1.6500422849992202
+      },
+      "Volume": -2.902
+    }
+  ],
+  "Volume": 2.9019608002851363,
+  "PreventSoundInterruption": true,
+  "MaxInstance": 10,
+  "Parent": "SFX_Attn_Quiet"
+}

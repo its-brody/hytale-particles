@@ -1,0 +1,20 @@
+{
+  "$Comment": "Cauldron mortar volley B: launches two goo bombs from the cauldron in fixed arcs across the arena.",
+  "Type": "Serial",
+  "Interactions": [
+    {
+      "Type": "Projectile",
+      "Config": "Dungeon_Cauldron_Goo_Bomb_5",
+      "IgnorePitch": true,
+      "IgnoreYaw": false,
+      "RunTime": 0.25
+    },
+    {
+      "Type": "Projectile",
+      "Config": "Dungeon_Cauldron_Goo_Bomb_2",
+      "IgnorePitch": true,
+      "IgnoreYaw": false,
+      "RunTime": 0.25
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "Conditions": {
+    "DayTime": {
+      "Min": 19,
+      "Max": 5
+    },
+    "EnvironmentTagPattern": {
+      "Op": "Equals",
+      "Tag": "Zone2"
+    },
+    "WeatherIds": [
+      "Zone2_Sand_Storm"
+    ]
+  },
+  "MusicContainer": "MC_Zone2_Sand_Storm_Night",
+  "Priority": 70
+}

@@ -1,0 +1,26 @@
+{
+  "AudioCategory": "AudioCat_Ambient",
+  "Conditions": {
+    "EnvironmentTagPattern": {
+      "Op": "And",
+      "Patterns": [
+        {
+          "Op": "Equals",
+          "Tag": "ForgottenTemple"
+        },
+        {
+          "Op": "Equals",
+          "Tag": "Interior"
+        },
+        {
+          "Op": "Equals",
+          "Tag": "Tent"
+        }
+      ]
+    }
+  },
+  "AmbientBed": {
+    "Track": "Sounds/Environments/Interior/Tent_Billow_Stereo_01.ogg",
+    "Volume": -12.0
+  }
+}

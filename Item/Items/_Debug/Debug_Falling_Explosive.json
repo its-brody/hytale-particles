@@ -1,0 +1,165 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Debug_Falling_Explosive.name"
+  },
+  "PlayerAnimationsId": "Block",
+  "Categories": [
+    "Furniture.Containers"
+  ],
+  "Quality": "Developer",
+  "Icon": "Icons/ItemsGenerated/Debug_Falling_Explosive.png",
+  "BlockType": {
+    "BlockParticleSetId": "Wood",
+    "CustomModel": "Blocks/Decorative_Sets/Goblin/Barrel_Explosive_Goblin.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Blocks/Decorative_Sets/Goblin/Barrel_Explosive_Goblin.png",
+        "Weight": 1
+      }
+    ],
+    "DrawType": "Model",
+    "Flags": {},
+    "Gathering": {
+      "Soft": {
+        "DropList": "Barrels"
+      }
+    },
+    "HitboxType": "Chest_Small",
+    "Material": "Solid",
+    "Opacity": "Transparent",
+    "ParticleColor": "#543022",
+    "RandomRotation": "YawStep1",
+    "SupportDropType": "Fall",
+    "Interactions": {
+      "Primary": {
+        "Interactions": [
+          {
+            "Type": "Condition",
+            "RequiredGameMode": "Adventure",
+            "Next": {
+              "Type": "ChangeState",
+              "UpdateBlockState": true,
+              "Changes": {
+                "default": "Exploding"
+              }
+            },
+            "Failed": {
+              "Type": "BreakBlock"
+            }
+          }
+        ]
+      }
+    },
+    "FallingBlockSettings": {
+      "HitboxCollisionConfig": "HardCollision",
+      "Impact": {
+        "Type": "Explode"
+      }
+    },
+    "Supporting": {
+      "Up": [
+        {
+          "FaceType": "Barrel"
+        }
+      ]
+    },
+    "Support": {
+      "Up": [
+        {
+          "FaceType": "Branch"
+        }
+      ],
+      "Down": [
+        {
+          "FaceType": "Full"
+        },
+        {
+          "FaceType": "Barrel"
+        }
+      ]
+    },
+    "BlockSoundSetId": "Wood",
+    "PhysicalMaterialId": "Wood",
+    "ExplosionConfig": {
+      "SoundEventId": "SFX_Goblin_Lobber_Bomb_Death",
+      "Particles": [
+        {
+          "SystemId": "Explosion_Medium"
+        }
+      ],
+      "DamageEntities": true,
+      "DamageBlocks": true,
+      "BlockDamageRadius": 3,
+      "BlockDropChance": 0.4,
+      "EntityDamage": 50.0,
+      "EntityDamageRadius": 4,
+      "Knockback": {
+        "Type": "Radial",
+        "Force": 5,
+        "VelocityConfig": {
+          "AirResistance": 0.97,
+          "AirResistanceMax": 0.96,
+          "GroundResistance": 0.94,
+          "GroundResistanceMax": 0.3,
+          "Threshold": 3.0
+        },
+        "Force": 5,
+        "VelocityY": 5,
+        "VelocityType": "Set"
+      },
+      "ItemTool": {
+        "Specs": [
+          {
+            "Power": 2,
+            "GatherType": "SoftBlocks"
+          },
+          {
+            "Power": 2,
+            "GatherType": "Soils"
+          },
+          {
+            "Power": 1.5,
+            "GatherType": "Woods"
+          }
+        ]
+      }
+    },
+    "ExplosionReactionState": "Exploding",
+    "State": {
+      "Definitions": {
+        "Exploding": {
+          "BlockEntity": {
+            "Components": {
+              "BlockExplosive": {
+                "PrimedOnPlace": true,
+                "FuseDuration": 0
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "Tags": {
+    "Type": [
+      "Debug"
+    ],
+    "Family": [
+      "Explosive"
+    ]
+  },
+  "ItemSoundSetId": "ISS_Blocks_Wood",
+  "IconProperties": {
+    "Scale": 0.58823,
+    "Rotation": [
+      22.5,
+      45,
+      22.5
+    ],
+    "Translation": [
+      0,
+      -13.5
+    ]
+  },
+  "Scale": 1.5
+}

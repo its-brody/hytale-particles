@@ -1,0 +1,92 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Spawn_Temple_Goblin_Fence.name"
+  },
+  "Icon": "Icons/ItemsGenerated/Emitter_Firework_Mix.png",
+  "Categories": [
+    "Blocks.Deco"
+  ],
+  "PlayerAnimationsId": "Item",
+  "BlockType": {
+    "DrawType": "Model",
+    "Group": "Wood",
+    "Flags": {},
+    "BlockParticleSetId": "Stone",
+    "BlockSoundSetId": "Stone",
+    "PhysicalMaterialId": "Stone",
+    "Particles": [
+      {
+        "SystemId": "Dungeon_Goblin_Electric_Fence",
+        "TargetEntityPart": "Self",
+        "PositionOffset": {
+          "Y": -0.5
+        },
+        "Scale": 0.4
+      },
+      {
+        "SystemId": "Dungeon_Goblin_Electric_Fence",
+        "Scale": 0.4
+      },
+      {
+        "SystemId": "Dungeon_Goblin_Electric_Fence",
+        "Scale": 0.4,
+        "PositionOffset": {
+          "Y": 0.5
+        }
+      },
+      {
+        "SystemId": "Dungeon_Goblin_Electric_Fence",
+        "Scale": 0.4,
+        "PositionOffset": {
+          "Y": 1
+        }
+      },
+      {
+        "SystemId": "Dungeon_Goblin_Electric_Fence",
+        "Scale": 0.4,
+        "PositionOffset": {
+          "Y": 1.5
+        }
+      },
+      {
+        "SystemId": "Dungeon_Goblin_Electric_Fence",
+        "Scale": 0.4,
+        "PositionOffset": {
+          "Y": 2
+        }
+      }
+    ],
+    "Opacity": "Transparent",
+    "CubeShadingMode": "Standard",
+    "VariantRotation": "NESW",
+    "Material": "Solid",
+    "CustomModel": "Blocks/_Debug/Model.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Blocks/_Debug/TextureEmpty.png",
+        "Weight": 1
+      }
+    ],
+    "HitboxType": "GoblinLab_Fence",
+    "AmbientSoundEventId": "SFX_GoblinLab_Fence"
+  },
+  "Tags": {
+    "Type": [
+      "Rock"
+    ]
+  },
+  "ItemSoundSetId": "ISS_Blocks_Wood",
+  "SubCategory": "VFX Spawners",
+  "Quality": "Developer",
+  "Interactions": {
+    "Secondary": {
+      "Interactions": [
+        {
+          "Type": "Condition",
+          "RequiredGameMode": "Adventure",
+          "Failed": "Block_Secondary"
+        }
+      ]
+    }
+  }
+}

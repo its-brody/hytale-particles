@@ -1,0 +1,23 @@
+{
+  "AudioCategory": "AudioCat_Ambient",
+  "Conditions": {
+    "Shelter": ["Open", "Partial"],
+    "SunLightLevel": {
+      "Min": 10,
+      "Max": 15
+    },
+    "DayTime": {
+      "Min": 5.5,
+      "Max": 7
+    },
+    "EnvironmentTagPattern": {
+      "Op": "Equals",
+      "Tag": "Zone1"
+    },
+    "WeatherTagPattern": "Not_Rain_Or_Void_Tier2_Or_Higher"
+  },
+  "AmbientBed": {
+    "Track": "Sounds/Environments/Global/Sunrise/Sunrise_Stereo_LOOP.ogg",
+    "Volume": -9.0
+  }
+}

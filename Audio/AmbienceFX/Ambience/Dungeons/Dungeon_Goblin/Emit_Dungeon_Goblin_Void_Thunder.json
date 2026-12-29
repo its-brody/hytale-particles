@@ -1,0 +1,35 @@
+{
+  "$Comment": "Adds void thunder with occasional extremely deep rumbles.",
+  "Sounds": [
+    {
+      "SoundEventId": "SFX_Emit_Dungeon_Goblin_Void_Thunder",
+      "Frequency": {
+        "Min": 4,
+        "Max": 9
+      },
+      "Radius": {
+        "Min": 5,
+        "Max": 10
+      },
+      "Play3D": "Random"
+    },
+    {
+      "SoundEventId": "SFX_Emit_Dungeon_Goblin_Void_Thunder_Deep",
+      "Frequency": {
+        "Min": 11,
+        "Max": 21
+      },
+      "Radius": {
+        "Min": 5,
+        "Max": 10
+      },
+      "Play3D": "Random"
+    }
+  ],
+  "Conditions": {
+    "WeatherTagPattern": {
+      "Op": "Equals",
+      "Tag": "Dungeon_Goblin_Void"
+    }
+  }
+}

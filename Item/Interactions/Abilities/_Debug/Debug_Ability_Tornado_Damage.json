@@ -1,0 +1,14 @@
+{
+  "Type": "Selector",
+  "RunTime": 0.05,
+  "Selector": {
+    "Id": "AOECircle",
+    "Range": 4,
+    "SizeAttribute": "AoeScale"
+  },
+  "HitEntity": {
+    "Interactions": [
+      "Debug_Ability_Tornado_Hit"
+    ]
+  }
+}

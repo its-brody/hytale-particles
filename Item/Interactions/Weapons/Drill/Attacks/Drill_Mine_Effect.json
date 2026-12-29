@@ -1,0 +1,10 @@
+{
+  "Type": "Simple",
+  "$Comment": "Length of Effect",
+  "RunTime": 0.1,
+  "Effects": {
+    "WorldSoundEventId": "SFX_Tool_T1_Swing",
+    "LocalSoundEventId": "SFX_Blunderbuss_No_Ammo",
+    "CameraEffect": "Drill_Mine"
+  }
+}

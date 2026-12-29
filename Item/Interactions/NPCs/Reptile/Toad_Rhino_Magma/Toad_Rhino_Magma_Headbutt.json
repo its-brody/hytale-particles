@@ -1,0 +1,83 @@
+{
+  "Type": "Parallel",
+  "$Comment": "Make sure this parallel interaction is needed and can't be optimized away",
+  "Tags": {
+    "Attack": [
+      "Melee"
+    ]
+  },
+  "Interactions": [
+    {
+      "Interactions": [
+        {
+          "Type": "Simple",
+          "Effects": {
+            "ItemPlayerAnimationsId": "Toad_Rhino_Magma_Default",
+            "ItemAnimationId": "Headbutt",
+            "WorldSoundEventId": "SFX_Toad_Rhino_Magma_Run"
+          },
+          "RunTime": 0.417
+        },
+        {
+          "Type": "ApplyForce",
+          "VelocityConfig": {
+            "AirResistance": 0.99,
+            "AirResistanceMax": 0.98,
+            "GroundResistance": 0.85,
+            "GroundResistanceMax": 0.5,
+            "Threshold": 3.0,
+            "Style": "Linear"
+          },
+          "ChangeVelocityType": "Set",
+          "Force": 40,
+          "Direction": {
+            "X": 0,
+            "Y": 1,
+            "Z": -3
+          }
+        }
+      ]
+    },
+    {
+      "Interactions": [
+        {
+          "Type": "Simple",
+          "RunTime": 0.417
+        },
+        {
+          "Type": "Selector",
+          "$Comment": "Length of Combat",
+          "RunTime": 0.417,
+          "Selector": {
+            "Id": "Stab",
+            "TestLineOfSight": true,
+            "ExtendTop": 1.0,
+            "ExtendBottom": 1.0,
+            "ExtendLeft": 1.0,
+            "ExtendRight": 1.0,
+            "StartDistance": 0.1,
+            "EndDistance": 3
+          },
+          "HitEntity": {
+            "Interactions": [
+              {
+                "Type": "Replace",
+                "DefaultValue": {
+                  "Interactions": [
+                    "Toad_Rhino_Magma_Headbutt_Damage"
+                  ]
+                },
+                "Var": "Headbutt_Damage"
+              }
+            ]
+          },
+          "Next": {
+            "Type": "Simple",
+            "$Comment": "Pad the interaction length",
+            "RunTime": 0.417
+          }
+        }
+      ]
+    }
+  ]
+}

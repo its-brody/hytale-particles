@@ -1,0 +1,11 @@
+{
+  "Interactions": [
+    "Debug_Ability_Frostbolt_Cast"
+  ],
+  "RequireNewClick": true,
+  "Tags": {
+    "Attack": [
+      "Ranged"
+    ]
+  }
+}

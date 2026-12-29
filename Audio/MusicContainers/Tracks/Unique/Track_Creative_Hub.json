@@ -1,0 +1,7 @@
+{
+  "AudioCategory": "AudioCat_Music_In_Game",
+  "Type": "SingleTrack",
+  "NameTranslationKey": "server_no_translation.music.Track_Creative_Hub.name",
+  "Track": "Music/Unique/Creative_Hub.ogg",
+  "LoopCount": 1
+}

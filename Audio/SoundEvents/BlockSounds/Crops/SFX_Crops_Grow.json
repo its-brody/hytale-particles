@@ -1,0 +1,33 @@
+{
+  "AudioCategory": "AudioCat_BlockSounds",
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/Items/Crops/Crops_Grow_01.ogg",
+        "Sounds/Items/Crops/Crops_Grow_02.ogg",
+        "Sounds/Items/Crops/Crops_Grow_03.ogg",
+        "Sounds/Items/Crops/Crops_Grow_04.ogg",
+        "Sounds/Items/Crops/Crops_Grow_05.ogg",
+        "Sounds/Items/Crops/Crops_Grow_06.ogg",
+        "Sounds/Items/Crops/Crops_Grow_07.ogg",
+        "Sounds/Items/Crops/Crops_Grow_08.ogg",
+        "Sounds/Items/Crops/Crops_Grow_09.ogg",
+        "Sounds/Items/Crops/Crops_Grow_10.ogg",
+        "Sounds/Items/Crops/Crops_Grow_11.ogg",
+        "Sounds/Items/Crops/Crops_Grow_12.ogg",
+        "Sounds/Items/Crops/Crops_Grow_13.ogg",
+        "Sounds/Items/Crops/Crops_Grow_14.ogg"
+      ],
+      "RandomSettings": {
+        "MinPitch": -6.1748780739571,
+        "MaxPitch": 7.019550008653875,
+        "MinVolume": -3.119
+      },
+      "Volume": -2.902,
+      "StartDelay": 0.1
+    }
+  ],
+  "PreventSoundInterruption": true,
+  "Volume": 2.9019608002851363,
+  "Parent": "SFX_Attn_Quiet"
+}

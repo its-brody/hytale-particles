@@ -1,0 +1,48 @@
+{
+  "Conditions": {
+    "Walls": {
+      "Min": 0,
+      "Max": 3
+    },
+    "Altitude": {
+      "Min": 0,
+      "Max": 200
+    },
+    "EnvironmentIds": [
+      "Env_Zone1_Swamps"
+    ],
+    "WeatherTagPattern": {
+      "Op": "Not",
+      "Pattern": {
+        "Op": "Equals",
+        "Tag": "Rain"
+      }
+    },
+    "DayTime": {
+      "Min": 5,
+      "Max": 19
+    },
+    "Shelter": [
+      "Open",
+      "Partial",
+      "Sheltered"
+    ]
+  },
+  "Sounds": [
+    {
+      "SoundEventId": "SFX_Z1_Emit_Swamp_Day_Birds",
+      "Frequency": {
+        "Min": 1,
+        "Max": 3
+      },
+      "Radius": {
+        "Min": 2,
+        "Max": 24
+      },
+      "SunlightRange": {
+        "Min": 12,
+        "Max": 15
+      }
+    }
+  ]
+}

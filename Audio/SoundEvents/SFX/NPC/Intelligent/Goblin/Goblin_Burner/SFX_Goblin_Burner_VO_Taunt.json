@@ -1,0 +1,34 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/NPC/Intelligent/Goblins/Burner/NPC_Goblin_Burner_VO_Taunt_01.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Burner/NPC_Goblin_Burner_VO_Taunt_02.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Burner/NPC_Goblin_Burner_VO_Taunt_03.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Burner/NPC_Goblin_Burner_VO_Taunt_04.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Burner/NPC_Goblin_Burner_VO_Taunt_05.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Burner/NPC_Goblin_Burner_VO_Taunt_06.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Burner/NPC_Goblin_Burner_VO_Taunt_07.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Burner/NPC_Goblin_Burner_VO_Taunt_08.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Burner/NPC_Goblin_Burner_VO_Taunt_09.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Burner/NPC_Goblin_Burner_VO_Taunt_10.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Burner/NPC_Goblin_Burner_VO_Taunt_11.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Burner/NPC_Goblin_Burner_VO_Taunt_12.ogg"
+      ],
+      "RandomSettings": {
+        "MinPitch": -1.5,
+        "MaxPitch": 1.5,
+        "MinVolume": -1.5
+      },
+      "RoundRobinHistorySize": 5,
+      "Probability": 100,
+      "StartDelay": 0,
+      "Volume": 0
+    }
+  ],
+  "MaxInstance": 5,
+  "Volume": 0,
+  "PreventSoundInterruption": true,
+  "AudioCategory": "AudioCat_NPC_Goblin_Burner",
+  "Parent": "SFX_Attn_Moderate"
+}

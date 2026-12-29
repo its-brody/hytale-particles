@@ -1,0 +1,9 @@
+{
+  "Conditions": {
+    "Shelter": ["Enclosed"]
+  },
+  "SoundEffect": {
+    "ReverbEffectId": "Rev_Cave",
+    "IsInstant": false
+  }
+}

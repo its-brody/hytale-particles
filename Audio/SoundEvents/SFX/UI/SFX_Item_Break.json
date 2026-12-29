@@ -1,0 +1,15 @@
+{
+  "AudioCategory": "AudioCat_UI",
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/UI/Durability/Item_Durability_Break_Stereo.ogg"
+      ],
+      "StartDelay": 0.1,
+      "Volume": -4.062
+    }
+  ],
+  "PreventSoundInterruption": true,
+  "Volume": 4.0617997398388725,
+  "Parent": "SFX_Attn_Quiet"
+}

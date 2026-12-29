@@ -1,0 +1,26 @@
+{
+  "Type": "Serial",
+  "Interactions": [
+    {
+      "Type": "Simple",
+      "Effects": {
+        "ItemPlayerAnimationsId": "Goblin_Gobliterator",
+        "ItemAnimationId": "SawSwingLeft",
+        "WorldSoundEventId": "SFX_Gobliterator_Saw_Combo_A"
+      },
+      "RunTime": 0.67
+    },
+    "Goblin_Gobliterator_Saw_Swing_Left_Selector",
+    {
+      "Type": "Simple",
+      "Effects": {
+        "ItemPlayerAnimationsId": "Goblin_Gobliterator",
+        "ItemAnimationId": "SawSwingUp",
+        "WorldSoundEventId": "SFX_Gobliterator_Saw_Combo_B"
+      },
+      "RunTime": 0.88
+    },
+    "Goblin_Gobliterator_Saw_Swing_Up_Stab_Selector",
+    "Goblin_Gobliterator_Saw_Swing_Up_Selector"
+  ]
+}

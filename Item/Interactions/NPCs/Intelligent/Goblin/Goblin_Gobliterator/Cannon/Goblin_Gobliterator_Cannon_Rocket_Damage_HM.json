@@ -1,0 +1,28 @@
+{
+  "Type": "DamageEntity",
+  "Parent": "DamageEntityParent",
+  "DamageCalculator": {
+    "BaseDamage": {
+      "Command": 37
+    }
+  },
+  "DamageEffects": {
+    "Knockback": {
+      "Type": "Force",
+      "Force": 8,
+      "Direction": {
+        "Z": -1,
+        "Y": 0.4
+      }
+    },
+    "WorldParticles": [
+      {
+        "SystemId": "Gobliterator_Cannon_Hit",
+        "PositionOffset": {
+          "Y": 1.5
+        }
+      }
+    ],
+    "CameraEffect": "Impact_Strong"
+  }
+}

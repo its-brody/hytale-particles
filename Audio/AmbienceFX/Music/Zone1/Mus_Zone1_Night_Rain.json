@@ -1,0 +1,27 @@
+{
+  "Conditions": {
+    "DayTime": {
+      "Min": 19,
+      "Max": 5
+    },
+    "EnvironmentTagPattern": {
+      "Op": "Equals",
+      "Tag": "Zone1"
+    },
+    "WeatherTagPattern": {
+      "Op": "Or",
+      "Patterns": [
+        {
+          "Op": "Equals",
+          "Tag": "Rain"
+        },
+        {
+          "Op": "Equals",
+          "Tag": "Swamp_Rain"
+        }
+      ]
+    }
+  },
+  "MusicContainer": "MC_Zone1_Night_Rain",
+  "Priority": 70
+}

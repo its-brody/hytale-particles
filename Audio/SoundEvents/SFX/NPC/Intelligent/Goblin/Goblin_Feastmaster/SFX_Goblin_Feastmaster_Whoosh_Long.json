@@ -1,0 +1,24 @@
+{
+  "MaxInstance": 3,
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/NPC/Intelligent/Goblins/Feastmaster/NPC_Feastmaster_Whoosh_Long_01.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Feastmaster/NPC_Feastmaster_Whoosh_Long_02.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Feastmaster/NPC_Feastmaster_Whoosh_Long_03.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Feastmaster/NPC_Feastmaster_Whoosh_Long_04.ogg"
+      ],
+      "RandomSettings": {
+        "MinPitch": -1.8240371213405997,
+        "MaxPitch": 1.6500422849992202
+      },
+      "Volume": -10,
+      "RoundRobinHistorySize": 2
+    }
+  ],
+  "PreventSoundInterruption": true,
+  "Volume": 10.0,
+  "AudioCategory": "AudioCat_NPC_Goblin_Feastmaster",
+  "Parent": "SFX_Attn_Moderate",
+  "SpatialBlend": 0.5
+}

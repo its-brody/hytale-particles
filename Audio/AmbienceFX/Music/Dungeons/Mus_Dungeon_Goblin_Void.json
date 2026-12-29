@@ -1,0 +1,11 @@
+{
+  "Conditions": {
+    "EnvironmentTagPattern": {
+      "Op": "Equals",
+      "Tag": "Dungeon_Goblin_Void"
+    }
+  },
+  "Priority": 150,
+  "AudioCategory": "AudioCat_Music",
+  "MusicContainer": "Track_The_Void_Stirs"
+}

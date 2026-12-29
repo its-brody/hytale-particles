@@ -1,0 +1,27 @@
+{
+  "$Comment": "Block condition that only allows spawning on water blocks",
+  "Type": "BlockCondition",
+  "Matchers": [
+    {
+      "Block": {
+        "Id": "Water_Source"
+      }
+    },
+    {
+      "Block": {
+        "Id": "Water"
+      }
+    },
+    {
+      "Block": {
+        "Id": "Water_Source_NoRegen"
+      }
+    },
+    {
+      "Block": {
+        "Id": "Water_NoRegen"
+      }
+    }
+  ],
+  "Next": "SpawnNPC_SpawnChain"
+}

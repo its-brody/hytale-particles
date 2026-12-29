@@ -1,0 +1,11 @@
+{
+  "$Comment": "Player-contact payload for the Hunt bear charge. The charge controller requires a root interaction ID, so this wrapper invokes the short stun-only contact interaction.",
+  "Interactions": [
+    "Bear_Voidtaken_Charge_Contact"
+  ],
+  "Tags": {
+    "Attack": [
+      "Melee"
+    ]
+  }
+}

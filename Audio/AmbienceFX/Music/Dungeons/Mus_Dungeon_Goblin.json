@@ -1,0 +1,23 @@
+{
+  "Conditions": {
+    "EnvironmentTagPattern": {
+      "Op": "And",
+      "Patterns": [
+        {
+          "Op": "Equals",
+          "Tag": "Dungeon_Goblin"
+        },
+        {
+          "Op": "Not",
+          "Pattern": {
+            "Op": "Equals",
+            "Tag": "No_Music"
+          }
+        }
+      ]
+    }
+  },
+  "Priority": 150,
+  "AudioCategory": "AudioCat_Music",
+  "MusicContainer": "Track_Z1D_The_Deepworks"
+}

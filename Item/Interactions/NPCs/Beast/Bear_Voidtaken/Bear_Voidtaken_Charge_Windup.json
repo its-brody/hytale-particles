@@ -1,0 +1,13 @@
+{
+  "Type": "Simple",
+  "Effects": {
+    "ItemPlayerAnimationsId": "Bear_Voidtaken_Default",
+    "ItemAnimationId": "ChargeRoar",
+    "WorldSoundEventId": "SFX_Bear_Voidtaken_Charge_Roar",
+    "ClearAnimationOnFinish": true,
+    "MovementEffects": {
+      "DisableAll": true
+    }
+  },
+  "RunTime": 5
+}

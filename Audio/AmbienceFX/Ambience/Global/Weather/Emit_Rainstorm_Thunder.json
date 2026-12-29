@@ -1,0 +1,22 @@
+{
+  "Conditions": {
+    "WeatherTagPattern": {
+      "Op": "Equals",
+      "Tag": "Rain=Storm"
+    },
+    "Shelter": ["Open", "Partial", "Sheltered"]
+  },
+  "Sounds": [
+    {
+      "SoundEventId": "SFX_Global_Weather_Thunder",
+      "Frequency": {
+        "Min": 3,
+        "Max": 10
+      },
+      "Radius": {
+        "Min": 5,
+        "Max": 20
+      }
+    }
+  ]
+}

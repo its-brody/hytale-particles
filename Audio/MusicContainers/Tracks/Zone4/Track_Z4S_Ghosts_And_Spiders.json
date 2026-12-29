@@ -1,0 +1,7 @@
+{
+  "AudioCategory": "AudioCat_Music_In_Game",
+  "Type": "SingleTrack",
+  "NameTranslationKey": "server_no_translation.music.Track_Z4S_Ghosts_And_Spiders.name",
+  "Track": "Music/Zone4/Z4S_Ghosts_And_Spiders.ogg",
+  "LoopCount": 1
+}

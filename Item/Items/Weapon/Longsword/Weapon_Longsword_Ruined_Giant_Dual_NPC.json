@@ -1,0 +1,25 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Weapon_Longsword_Ruined_Giant_Dual_NPC.name"
+  },
+  "Parent": "Weapon_Longsword_Ruined_Giant",
+  "PlayerAnimationsId": "Skeleton_Elite_Sword_Dual",
+  "Interactions": {
+    "Primary": "Root_NPC_Skeleton_Elite_Sword_Dual_Attack"
+  },
+  "Utility": {
+    "Compatible": true
+  },
+  "Weapon": {
+    "RenderDualWielded": true
+  },
+  "Quality": "Developer",
+  "Tags": {
+    "Type": [
+      "Weapon"
+    ],
+    "Family": [
+      "Longsword"
+    ]
+  }
+}

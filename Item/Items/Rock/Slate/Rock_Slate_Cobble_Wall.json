@@ -1,0 +1,91 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Rock_Slate_Cobble_Wall.name"
+  },
+  "Icon": "Icons/ItemsGenerated/Rock_Slate_Cobble_Wall.png",
+  "Set": "Rock_Slate",
+  "Recipe": {
+    "Input": [
+      {
+        "Quantity": 1,
+        "ResourceTypeId": "Rock_Slate"
+      }
+    ],
+    "BenchRequirement": [
+      {
+        "Id": "Builders",
+        "Type": "StructuralCrafting",
+        "Categories": [
+          "Wall"
+        ]
+      }
+    ],
+    "OutputQuantity": 2,
+    "TimeSeconds": 0
+  },
+  "BlockType": {
+    "CustomModel": "Blocks/Structures/Walls/Wall_Basalt_Cobble.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Blocks/Structures/Walls/Wall_Basalt_Cobble_Slate.png",
+        "Weight": 1
+      }
+    ],
+    "Gathering": {
+      "Breaking": {
+        "ItemId": "Rock_Slate_Cobble_Wall",
+        "GatherType": "Rocks"
+      }
+    },
+    "ParticleColor": "#373737",
+    "State": {
+      "Definitions": {
+        "Corner": {
+          "CustomModel": "Blocks/Structures/Walls/Wall_Basalt_Cobble_Corner.blockymodel",
+          "HitboxType": "Fence_Corner",
+          "FlipType": "OrthogonalInverse"
+        },
+        "T": {
+          "CustomModel": "Blocks/Structures/Walls/Wall_Basalt_Cobble_T.blockymodel",
+          "HitboxType": "Fence",
+          "FlipType": "Symmetric"
+        },
+        "Cross": {
+          "CustomModel": "Blocks/Structures/Walls/Wall_Basalt_Cobble_Cross.blockymodel",
+          "HitboxType": "Fence"
+        }
+      }
+    },
+    "ConnectedBlockRuleSet": {
+      "Type": "Patterned",
+      "RuleSetId": "Wall",
+      "TemplatedShapes": {
+        "Straight": {
+          "Block": "Rock_Slate_Cobble_Wall"
+        },
+        "Corner": {
+          "Block": "Rock_Slate_Cobble_Wall",
+          "State": "Corner"
+        },
+        "T_Junction": {
+          "Block": "Rock_Slate_Cobble_Wall",
+          "State": "T"
+        },
+        "Cross_Junction": {
+          "Block": "Rock_Slate_Cobble_Wall",
+          "State": "Cross"
+        }
+      }
+    },
+    "TextureComputedColor": "#262728"
+  },
+  "Tags": {
+    "Type": [
+      "Rock"
+    ],
+    "Family": [
+      "Slate"
+    ]
+  },
+  "Parent": "Rock_Stone_Cobble_Wall"
+}

@@ -1,0 +1,10 @@
+{
+  "$Comment": "Raise both swords once, then guard. The NPC repeats Skeleton_Elite_Sword_Dual_Guard_Hold afterwards.",
+  "Type": "Simple",
+  "Effects": {
+    "ItemPlayerAnimationsId": "Skeleton_Elite_Sword_Dual",
+    "ItemAnimationId": "GuardPrepare"
+  },
+  "RunTime": 1.25,
+  "Next": "Skeleton_Elite_Sword_Dual_Guard_Hold"
+}

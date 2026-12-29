@@ -1,0 +1,22 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/Weapons/Wand/Wand_Fire_01.ogg",
+        "Sounds/Weapons/Wand/Wand_Fire_02.ogg",
+        "Sounds/Weapons/Wand/Wand_Fire_03.ogg",
+        "Sounds/Weapons/Wand/Wand_Fire_04.ogg",
+        "Sounds/Weapons/Wand/Wand_Fire_05.ogg",
+        "Sounds/Weapons/Wand/Wand_Fire_06.ogg"
+      ],
+      "RandomSettings": {
+        "MinPitch": -1.8240371213405997,
+        "MaxPitch": 1.6500422849992202
+      },
+      "Volume": 2
+    }
+  ],
+  "MaxInstance": 5,
+  "AudioCategory": "AudioCat_NPC_Goblin_Gobliterator_Attack",
+  "Parent": "SFX_Attn_Loud"
+}

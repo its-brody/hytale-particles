@@ -1,0 +1,14 @@
+{
+  "AudioCategory": "AudioCat_SFX",
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/Crafting/Arcane_Workbench_Open_Stereo_01.ogg"
+      ],
+      "Volume": -4
+    }
+  ],
+  "PreventSoundInterruption": false,
+  "MaxInstance": 5,
+  "Volume": 4.0
+}

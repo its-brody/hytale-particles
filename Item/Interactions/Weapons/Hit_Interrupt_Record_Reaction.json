@@ -1,0 +1,47 @@
+{
+  "Type": "EffectCondition",
+  "Entity": "Target",
+  "EntityEffectIds": [
+    "Hit_Interrupt_Recent_Reaction_A",
+    "Hit_Interrupt_Recent_Reaction_B"
+  ],
+  "Match": "All",
+  "Next": {
+    "Type": "Serial",
+    "Interactions": [
+      {
+        "Type": "ClearEntityEffect",
+        "Entity": "Target",
+        "EntityEffectId": "Hit_Interrupt_Recent_Reaction_A"
+      },
+      {
+        "Type": "ClearEntityEffect",
+        "Entity": "Target",
+        "EntityEffectId": "Hit_Interrupt_Recent_Reaction_B"
+      },
+      {
+        "Type": "ApplyEffect",
+        "Entity": "Target",
+        "EffectId": "Hit_Interrupt_Recovery_Pending"
+      }
+    ]
+  },
+  "Failed": {
+    "Type": "EffectCondition",
+    "Entity": "Target",
+    "EntityEffectIds": [
+      "Hit_Interrupt_Recent_Reaction_A"
+    ],
+    "Match": "None",
+    "Next": {
+      "Type": "ApplyEffect",
+      "Entity": "Target",
+      "EffectId": "Hit_Interrupt_Recent_Reaction_A"
+    },
+    "Failed": {
+      "Type": "ApplyEffect",
+      "Entity": "Target",
+      "EffectId": "Hit_Interrupt_Recent_Reaction_B"
+    }
+  }
+}

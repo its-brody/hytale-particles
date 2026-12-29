@@ -1,0 +1,25 @@
+{
+  "AudioCategory": "AudioCat_Ambient",
+  "Layers": [
+    {
+      "Looping": true,
+      "Files": [
+        "Sounds/Items/Cauldron/Cauldron_Bubbling_Large.ogg"
+      ],
+      "Volume": -4
+    },
+    {
+      "Looping": true,
+      "Files": [
+        "Sounds/Items/Cauldron/Cauldron_Bubbling_Small.ogg"
+      ],
+      "Volume": -4
+    }
+  ],
+  "Volume": 4,
+  "Parent": "SFX_Attn_Moderate",
+  "SpatialBlend": 0.2,
+  "MaxDistance": 24,
+  "Pitch": -2,
+  "StartAttenuationDistance": 5
+}

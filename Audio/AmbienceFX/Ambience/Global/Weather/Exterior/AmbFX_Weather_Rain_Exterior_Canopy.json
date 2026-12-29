@@ -1,0 +1,17 @@
+{
+  "AudioCategory": "AudioCat_Ambient",
+  "Conditions": {
+    "WeatherTagPattern": {
+      "Op": "Equals",
+      "Tag": "Rain=Moderate"
+    },
+    "Shelter": ["Sheltered"],
+    "ExteriorRoofPhysicalMaterials": [
+      { "PhysicalMaterialId": "Foliage", "Percent": { "Min": 0.5, "Max": 1.0 } }
+    ]
+  },
+  "AmbientBed": {
+    "Track": "Sounds/Environments/Global/Weather/Rain_Exterior_Stereo_LOOP.ogg",
+    "Volume": -19.0
+  }
+}

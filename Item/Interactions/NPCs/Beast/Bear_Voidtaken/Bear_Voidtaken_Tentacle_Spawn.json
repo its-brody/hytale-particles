@@ -1,0 +1,13 @@
+{
+  "$Comment": "Spawn the Hunt tentacle variant at the delayed, player-marked ground position. The variant retains the vanilla Void_Tentacle behavior with a tight collision radius that matches its visible body.",
+  "Type": "SpawnNPC",
+  "Effects": {
+    "WorldSoundEventId": "SFX_Bear_Voidtaken_Tentacle"
+  },
+  "EntityId": "Bear_Voidtaken_Tentacle",
+  "SpawnOffset": {
+    "X": 0,
+    "Y": 0.5,
+    "Z": 0
+  }
+}

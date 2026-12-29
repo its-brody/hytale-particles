@@ -1,0 +1,26 @@
+{
+  "$Comment": "Stage 2 of the rifle's variable-zoom aim-down-sights. A Charging step with no 0.0 Next entry, so releasing Secondary ends the chain immediately and the zoom clears. Held past the 0.45 threshold it advances to the terminal Wielding hold. CancelOnOtherClick is false so firing (Primary) does not drop the aim. Raises the zoom to 4x and tightens mouse sensitivity via its own InteractionEffects.Zoom, keeping the crosshair overlay (no sniper scope).",
+  "Type": "Charging",
+  "AllowIndefiniteHold": false,
+  "DisplayProgress": false,
+  "CancelOnOtherClick": false,
+  "HorizontalSpeedMultiplier": 0.5,
+  "Effects": {
+    "MovementEffects": {
+      "DisableSprint": true
+    },
+    "Zoom": {
+      "MagnificationMultiplier": 4,
+      "MouseSensitivityMultiplier": 0.45,
+      "OverlayTexture": "ScreenEffects/reticle_2.png",
+      "DepthOfField": false,
+      "ForcePerspective": "None",
+      "InLerp": 0.06,
+      "OutLerp": 0.25,
+      "OverlayFade": false
+    }
+  },
+  "Next": {
+    "0.45": "Test_Zoom_Rifle_ADS_Wield"
+  }
+}

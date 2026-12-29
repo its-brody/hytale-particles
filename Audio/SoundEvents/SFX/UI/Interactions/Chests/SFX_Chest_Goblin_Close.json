@@ -1,0 +1,13 @@
+{
+  "AudioCategory": "AudioCat_SFX",
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/Items/Chest/Chest_Goblin_Close.ogg"
+      ],
+      "Volume": -1
+    }
+  ],
+  "Volume": 1,
+  "Parent": "SFX_Attn_Quiet"
+}

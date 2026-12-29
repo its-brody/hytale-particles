@@ -1,0 +1,33 @@
+{
+  "Interactions": [
+    {
+      "Type": "EffectCondition",
+      "Entity": "User",
+      "EntityEffectIds": [
+        "Hit_Interrupt_Stunned"
+      ],
+      "Match": "None",
+      "Next": {
+        "Type": "Serial",
+        "Interactions": [
+          "Hit_Interrupt_Begin_Protected_Attack",
+          {
+            "Type": "Chaining",
+            "ChainingAllowance": 10,
+            "Next": [
+              "Zombie_Swing_Left",
+              "Zombie_Swing_Right",
+              "Zombie_Bite",
+              "Zombie_Swing_Double"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "Tags": {
+    "Attack": [
+      "Melee"
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "Type": "DamageEntity",
+  "Parent": "DamageEntityParent",
+  "DamageCalculator": {
+    "BaseDamage": {
+      "Physical": 17
+    }
+  },
+  "DamageEffects": {
+    "Knockback": {
+      "Type": "Angled",
+      "Force": 33.5,
+      "Angle": 25,
+      "VelocityType": "Set",
+      "VelocityConfig": {
+        "Threshold": 1,
+        "AirResistance": 0.98
+      }
+    },
+    "WorldSoundEventId": "SFX_Mace_T2_Signature_Impact",
+    "LocalSoundEventId": "SFX_Mace_T2_Signature_Impact_Local",
+    "ModelParticles": [
+      {
+        "SystemId": "Impact_Daggers_Signature",
+        "DetachedFromModel": true
+      }
+    ]
+  }
+}

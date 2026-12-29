@@ -1,0 +1,15 @@
+{
+  "Conditions": {
+    "EnvironmentTagPattern": {
+      "Op": "Equals",
+      "Tag": "CreativeHub"
+    }
+  },
+  "MusicContainer": {
+    "Parent": "Track_Creative_Hub",
+    "AudioCategory": "AudioCat_Music_In_Game",
+    "LoopCount": 0,
+    "Volume": 0
+  },
+  "Priority": 70
+}

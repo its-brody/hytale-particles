@@ -1,0 +1,28 @@
+{
+  "AudioCategory": "AudioCat_Ambient",
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/Environments/Emitters/Void/Emit_Void_Whisper_01.ogg",
+        "Sounds/Environments/Emitters/Void/Emit_Void_Whisper_02.ogg",
+        "Sounds/Environments/Emitters/Void/Emit_Void_Whisper_03.ogg",
+        "Sounds/Environments/Emitters/Void/Emit_Void_Whisper_04.ogg",
+        "Sounds/Environments/Emitters/Void/Emit_Void_Whisper_05.ogg",
+        "Sounds/Environments/Emitters/Void/Emit_Void_Whisper_06.ogg",
+        "Sounds/Environments/Emitters/Void/Emit_Void_Whisper_07.ogg",
+        "Sounds/Environments/Emitters/Void/Emit_Void_Whisper_08.ogg",
+        "Sounds/Environments/Emitters/Void/Emit_Void_Whisper_09.ogg"
+      ],
+      "RandomSettings": {
+        "MinVolume": -3,
+        "MinPitch": 0,
+        "MaxPitch": 2
+      },
+      "StartDelay": 0,
+      "RoundRobinHistorySize": 5
+    }
+  ],
+  "PreventSoundInterruption": true,
+  "Volume": -15.5,
+  "Parent": "SFX_Attn_Quiet"
+}

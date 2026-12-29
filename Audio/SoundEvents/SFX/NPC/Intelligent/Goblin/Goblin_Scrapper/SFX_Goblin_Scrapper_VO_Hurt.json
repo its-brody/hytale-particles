@@ -1,0 +1,42 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/NPC/Intelligent/Goblins/Scrapper/NPC_Goblin_Scrapper_VO_Hurt_01.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Scrapper/NPC_Goblin_Scrapper_VO_Hurt_02.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Scrapper/NPC_Goblin_Scrapper_VO_Hurt_03.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Scrapper/NPC_Goblin_Scrapper_VO_Hurt_04.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Scrapper/NPC_Goblin_Scrapper_VO_Hurt_05.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Scrapper/NPC_Goblin_Scrapper_VO_Hurt_06.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Scrapper/NPC_Goblin_Scrapper_VO_Hurt_07.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Scrapper/NPC_Goblin_Scrapper_VO_Hurt_08.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Scrapper/NPC_Goblin_Scrapper_VO_Hurt_09.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Scrapper/NPC_Goblin_Scrapper_VO_Hurt_10.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Scrapper/NPC_Goblin_Scrapper_VO_Hurt_11.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Scrapper/NPC_Goblin_Scrapper_VO_Hurt_12.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Scrapper/NPC_Goblin_Scrapper_VO_Hurt_13.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Scrapper/NPC_Goblin_Scrapper_VO_Hurt_14.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Scrapper/NPC_Goblin_Scrapper_VO_Hurt_15.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Scrapper/NPC_Goblin_Scrapper_VO_Hurt_16.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Scrapper/NPC_Goblin_Scrapper_VO_Hurt_17.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Scrapper/NPC_Goblin_Scrapper_VO_Hurt_18.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Scrapper/NPC_Goblin_Scrapper_VO_Hurt_19.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Scrapper/NPC_Goblin_Scrapper_VO_Hurt_20.ogg"
+      ],
+      "RandomSettings": {
+        "MinPitch": -1.5,
+        "MaxPitch": 1.5,
+        "MinVolume": -1.5
+      },
+      "RoundRobinHistorySize": 5,
+      "Probability": 85,
+      "StartDelay": 0,
+      "Volume": 0
+    }
+  ],
+  "MaxInstance": 5,
+  "Volume": 0,
+  "PreventSoundInterruption": true,
+  "AudioCategory": "AudioCat_NPC_Goblin_Scrapper",
+  "Parent": "SFX_Attn_Moderate"
+}

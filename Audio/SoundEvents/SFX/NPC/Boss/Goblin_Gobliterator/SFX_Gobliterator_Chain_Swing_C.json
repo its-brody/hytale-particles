@@ -1,0 +1,13 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/NPC/Intelligent/Goblins/Gobliterator/NPC_Goblin_Gobliterator_Chain_Swing_C_01.ogg"
+      ]
+    }
+  ],
+  "Volume": 0,
+  "PreventSoundInterruption": true,
+  "AudioCategory": "AudioCat_NPC_Goblin_Gobliterator",
+  "Parent": "SFX_Attn_Loud"
+}

@@ -1,0 +1,12 @@
+{
+  "$Comment": "Cauldron heal lob D: fires the healing pack along mortar arc 3. The heal arcs rotate each time.",
+  "Type": "Simple",
+  "RunTime": 0.05,
+  "Next": {
+    "Type": "Projectile",
+    "Config": "Dungeon_Cauldron_Heal_Pack_3",
+    "IgnorePitch": true,
+    "IgnoreYaw": false,
+    "RunTime": 0.1
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "Parent": "Watering_Can",
+  "Animations": {
+    "Drill": {
+      "ThirdPerson": "Characters/Animations/Items/Dual_Handed/Drill/Attacks/Drill/Drill.blockyanim",
+      "FirstPerson": "Characters/Animations/Items/Dual_Handed/Drill/Attacks/Drill/Drill_FPS.blockyanim"
+    }
+  }
+}

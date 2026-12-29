@@ -1,0 +1,24 @@
+{
+  "Type": "Segment",
+  "AudioCategory": "AudioCat_Music_In_Game",
+  "Volume": 0,
+  "LoopCount": 0,
+  "ExitMarker": { "Ms": 28000 },
+  "Layers": [
+    {
+      "Name": "bed",
+      "Container": {
+        "Type": "SingleTrack",
+        "Track": "Music/Events/Event_The_Void_Stirs_Bed.ogg"
+      },
+      "StateBindings": [
+        {
+          "AudioState": "AudioState_The_Void_Stirs",
+          "Deltas": [
+            { "Value": "Done", "Mute": true }
+          ]
+        }
+      ]
+    }
+  ]
+}

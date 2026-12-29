@@ -1,0 +1,15 @@
+{
+  "Type": "Simple",
+  "RunTime": 0.4,
+  "Effects": {
+    "ItemPlayerAnimationsId": "Goblin_Bomb",
+    "ItemAnimationId": "Throw"
+  },
+  "Next": {
+    "Type": "Projectile",
+    "Config": "Projectile_Config_Goblin_Turret_Trash",
+    "Tags": {
+      "AimingReference": []
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "Type": "Horizontal",
+  "NameTranslationKey": "server_no_translation.music.Track_The_Void_Stirs.name",
+  "AudioCategory": "AudioCat_Music_In_Game",
+  "Volume": 0,
+  "LoopCount": 1,
+  "PlayToCompletion": true,
+  "TransitionType": "Immediate",
+  "DefaultPhaseTransitionType": "Immediate",
+  "DefaultPhaseTransitionDuration": 0.0,
+  "AudioState": "AudioState_The_Void_Stirs",
+  "Phases": [
+    {
+      "Value": "Bed",
+      "Phase": 0
+    },
+    {
+      "Value": "Reveal",
+      "Phase": 1
+    }
+  ],
+  "Children": [
+    "Track_The_Void_Stirs_Bed",
+    "Track_The_Void_Stirs_Reveal"
+  ]
+}

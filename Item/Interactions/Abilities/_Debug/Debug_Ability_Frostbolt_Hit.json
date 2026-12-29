@@ -1,0 +1,14 @@
+{
+  "Parent": "DamageEntityParent",
+  "DamageCalculator": {
+    "BaseDamage": {
+      "Water": 6
+    }
+  },
+  "DamageAttribute": "Damage",
+  "Next": {
+    "Type": "ApplyEffect",
+    "Entity": "Target",
+    "EffectId": "Ability_Frost_Slow"
+  }
+}

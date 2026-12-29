@@ -1,0 +1,51 @@
+{
+  "Type": "StatsCondition",
+  "UseAbilityCost": true,
+  "Failed": "Ability_Cast_Fail",
+  "Next": {
+    "Type": "Parallel",
+    "Interactions": [
+      {
+        "Interactions": [
+          {
+            "Type": "Simple",
+            "RunTime": 0.25,
+            "HorizontalSpeedMultiplier": 0.6,
+            "Effects": {
+              "ItemAnimationId": "Interact",
+              "ClearAnimationOnFinish": true,
+              "WorldSoundEventId": "SFX_Ability_Chainhook_Shot",
+              "LocalSoundEventId": "SFX_Ability_Chainhook_Shot_Local"
+            }
+          }
+        ]
+      },
+      {
+        "Interactions": [
+          {
+            "Type": "TriggerCooldown",
+            "UseAbilityCooldown": true
+          }
+        ]
+      },
+      {
+        "Interactions": [
+          {
+            "Type": "ChangeStat",
+            "UseAbilityCost": true
+          }
+        ]
+      },
+      {
+        "Interactions": [
+          {
+            "Type": "LaunchAbilityProjectile",
+            "Projectile": "Projectile_Config_ChainHook",
+            "SpeedAttribute": "Speed",
+            "Lifetime": 0.5
+          }
+        ]
+      }
+    ]
+  }
+}

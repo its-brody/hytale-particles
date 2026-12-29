@@ -1,0 +1,11 @@
+{
+  "Interactions": [
+    "Ability_GroundSlam_Cast"
+  ],
+  "RequireNewClick": true,
+  "Tags": {
+    "Attack": [
+      "Melee"
+    ]
+  }
+}

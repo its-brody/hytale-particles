@@ -1,0 +1,21 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/NPC/Intelligent/Goblins/Gobliterator/NPC_Goblin_Gobliterator_Flamethrower_Loop_01.ogg"
+      ],
+      "Looping": true,
+      "Volume": -1
+    },
+    {
+      "Files": [
+        "Sounds/NPC/Intelligent/Goblins/Gobliterator/NPC_Goblin_Gobliterator_VO_Internal_Sobbing_01.ogg"
+      ],
+      "Looping": true,
+      "Volume": -11
+    }
+  ],
+  "Volume": -5,
+  "AudioCategory": "AudioCat_NPC_Goblin_Gobliterator_Attack",
+  "Parent": "SFX_Attn_Loud"
+}

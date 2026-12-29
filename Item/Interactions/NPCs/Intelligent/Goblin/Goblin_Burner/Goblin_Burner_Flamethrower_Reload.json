@@ -1,0 +1,9 @@
+{
+  "Type": "Simple",
+  "Effects": {
+    "ItemPlayerAnimationsId": "Goblin_Flamethrower",
+    "WorldSoundEventId": "SFX_Goblin_Flamethrower_Reload",
+    "ItemAnimationId": "Reload"
+  },
+  "RunTime": 2.5
+}

@@ -1,0 +1,23 @@
+{
+  "AudioCategory": "AudioCat_SFX",
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/Tools/Hookshot/Tool_Hookshot_Broken_Stereo_01.ogg",
+        "Sounds/Tools/Hookshot/Tool_Hookshot_Broken_Stereo_02.ogg",
+        "Sounds/Tools/Hookshot/Tool_Hookshot_Broken_Stereo_03.ogg",
+        "Sounds/Tools/Hookshot/Tool_Hookshot_Broken_Stereo_04.ogg"
+      ],
+      "RandomSettings": {
+        "MinPitch": -1.8240371213405997,
+        "MaxPitch": 1.6500422849992202,
+        "MinVolume": -1.9382002601611275,
+        "MaxVolume": 0.8278537031645015
+      }
+    }
+  ],
+  "MaxInstance": 20,
+  "Volume": -3.0,
+  "PreventSoundInterruption": true,
+  "Parent": "SFX_Attn_Moderate"
+}

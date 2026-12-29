@@ -1,0 +1,24 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/Environments/Global/Weather/Emitters/Thunder_Stereo_01.ogg",
+        "Sounds/Environments/Global/Weather/Emitters/Thunder_Stereo_02.ogg",
+        "Sounds/Environments/Global/Weather/Emitters/Thunder_Stereo_03.ogg",
+        "Sounds/Environments/Global/Weather/Emitters/Thunder_Stereo_04.ogg",
+        "Sounds/Environments/Global/Weather/Emitters/Thunder_Stereo_05.ogg"
+      ],
+      "RandomSettings": {
+        "MinVolume": -4,
+        "MaxPitch": 0,
+        "MinPitch": -12
+      },
+      "StartDelay": 1.5
+    }
+  ],
+  "Volume": -6,
+  "PreventSoundInterruption": true,
+  "AudioCategory": "AudioCat_Ambient",
+  "Parent": "SFX_Attn_Quiet",
+  "Pitch": -12
+}

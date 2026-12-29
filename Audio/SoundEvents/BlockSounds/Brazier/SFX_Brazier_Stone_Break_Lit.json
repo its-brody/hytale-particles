@@ -1,0 +1,36 @@
+{
+  "AudioCategory": "AudioCat_BlockSounds",
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/Blocks/Stone/Stone_Break_01.ogg",
+        "Sounds/Blocks/Stone/Stone_Break_02.ogg",
+        "Sounds/Blocks/Stone/Stone_Break_03.ogg",
+        "Sounds/Blocks/Stone/Stone_Break_04.ogg",
+        "Sounds/Blocks/Stone/Stone_Break_05.ogg",
+        "Sounds/Blocks/Stone/Stone_Break_06.ogg",
+        "Sounds/Blocks/Stone/Stone_Break_07.ogg",
+        "Sounds/Blocks/Stone/Stone_Break_08.ogg"
+      ],
+      "RandomSettings": {
+        "MinPitch": -1,
+        "MaxPitch": 1
+      },
+      "StartDelay": 0,
+      "RoundRobinHistorySize": 3
+    },
+    {
+      "Files": [
+        "Sounds/Items/Torch/Torch_Off.ogg"
+      ],
+      "StartDelay": 0.1,
+      "RandomSettings": {
+        "MinPitch": -2,
+        "MaxPitch": 2
+      }
+    }
+  ],
+  "MaxInstance": 4,
+  "PreventSoundInterruption": true,
+  "Parent": "SFX_Attn_Quiet"
+}

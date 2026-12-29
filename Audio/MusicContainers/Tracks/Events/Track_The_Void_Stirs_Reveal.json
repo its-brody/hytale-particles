@@ -1,0 +1,26 @@
+{
+  "Type": "Segment",
+  "AudioCategory": "AudioCat_Music_In_Game",
+  "Volume": 0,
+  "LoopCount": 1,
+  "TransitionType": "Crossfade",
+  "TransitionDuration": 1.5,
+  "ExitAt": { "Point": "Immediate" },
+  "EntryMarker": { "Ms": 8000 },
+  "Layers": [
+    {
+      "Name": "bed",
+      "Container": {
+        "Type": "SingleTrack",
+        "Track": "Music/Events/Event_The_Void_Stirs_Bed.ogg"
+      }
+    },
+    {
+      "Name": "reveal",
+      "Container": {
+        "Type": "SingleTrack",
+        "Track": "Music/Events/Event_The_Void_Stirs_Reveal.ogg"
+      }
+    }
+  ]
+}

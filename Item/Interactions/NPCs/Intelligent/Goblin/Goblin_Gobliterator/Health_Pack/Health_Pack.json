@@ -1,0 +1,9 @@
+{
+  "Type": "Simple",
+  "RunTime": 0.1,
+  "Next": {
+    "Type": "Projectile",
+    "Config": "Projectile_Config_Health_Pack",
+    "RunTime": 2
+  }
+}

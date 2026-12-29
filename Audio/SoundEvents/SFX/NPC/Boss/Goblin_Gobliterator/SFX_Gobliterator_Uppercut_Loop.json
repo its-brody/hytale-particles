@@ -1,0 +1,31 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/NPC/Intelligent/Goblins/Gobliterator/NPC_Goblin_Gobliterator_Uppercut_Loop_01.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Gobliterator/NPC_Goblin_Gobliterator_Uppercut_Loop_02.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Gobliterator/NPC_Goblin_Gobliterator_Uppercut_Loop_03.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Gobliterator/NPC_Goblin_Gobliterator_Uppercut_Loop_04.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Gobliterator/NPC_Goblin_Gobliterator_Uppercut_Loop_05.ogg"
+      ],
+      "RandomSettings": {
+        "MinVolume": -2
+      },
+      "RoundRobinHistorySize": 3,
+      "Volume": 0
+    },
+    {
+      "RandomSettings": {
+        "MinVolume": -2
+      },
+      "RoundRobinHistorySize": 3,
+      "Volume": -1,
+      "Files": [ "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Electric_Sparks_A_01.ogg", "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Electric_Sparks_A_02.ogg", "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Electric_Sparks_A_03.ogg" ],
+      "StartDelay": 0.22
+    }
+  ],
+  "Volume": -1,
+  "PreventSoundInterruption": true,
+  "AudioCategory": "AudioCat_NPC_Goblin_Gobliterator",
+  "Parent": "SFX_Attn_Loud"
+}

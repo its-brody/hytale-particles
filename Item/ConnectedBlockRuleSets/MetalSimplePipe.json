@@ -1,0 +1,12 @@
+{
+    "Parent": "SimplePipe",
+    "Shapes": {
+        "Chimney": {
+            "Type": "Templated",
+            "FaceTags": {
+                "Down": ["PipeConnection"]
+            },
+            "TemplateId": "Chimney"
+        }
+    }
+}

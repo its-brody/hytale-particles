@@ -1,0 +1,49 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Rubble_Chalk.name"
+  },
+  "Icon": "Icons/ItemsGenerated/Rubble_Chalk.png",
+  "Set": "Rock_Chalk",
+  "Parent": "Rubble_Stone",
+  "InteractionVars": {
+    "Item_Throw_Projectile": {
+      "Interactions": [
+        {
+          "Parent": "Item_Throw_Projectile",
+          "ProjectileId": "Rubble_Chalk"
+        }
+      ]
+    }
+  },
+  "BlockType": {
+    "CustomModelTexture": [
+      {
+        "Texture": "BlockTextures/Chalk.png",
+        "Weight": 1
+      }
+    ],
+    "Gathering": {
+      "Soft": {
+        "IsWeaponBreakable": false,
+        "ItemId": "Rubble_Chalk"
+      },
+      "Harvest": {
+        "ItemId": "Rubble_Chalk"
+      }
+    },
+    "ParticleColor": "#d0ccc6",
+    "TextureComputedColor": "#D5D0C9"
+  },
+  "IconProperties": {
+    "Scale": 0.58823,
+    "Rotation": [
+      22.5,
+      45,
+      22.5
+    ],
+    "Translation": [
+      0,
+      -13.5
+    ]
+  }
+}

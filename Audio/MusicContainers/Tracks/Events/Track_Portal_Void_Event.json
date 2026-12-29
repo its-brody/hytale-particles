@@ -1,0 +1,7 @@
+{
+  "Type": "SingleTrack",
+  "NameTranslationKey": "server_no_translation.music.Track_Portal_Void_Event.name",
+  "AudioCategory": "AudioCat_Music_In_Game",
+  "Track": "Music/Events/Event_Extraction.ogg",
+  "LoopCount": 0
+}

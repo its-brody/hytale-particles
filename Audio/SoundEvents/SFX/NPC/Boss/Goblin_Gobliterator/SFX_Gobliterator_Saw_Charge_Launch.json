@@ -1,0 +1,47 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/NPC/Intelligent/Goblins/Gobliterator/NPC_Goblin_Gobliterator_Saw_Charge_Launch_01.ogg"
+      ]
+    },
+    {
+      "Files": [
+        "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Steam_B_01.ogg",
+        "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Steam_B_02.ogg",
+        "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Steam_B_03.ogg",
+        "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Steam_B_04.ogg",
+        "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Steam_B_05.ogg",
+        "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Steam_B_06.ogg"
+      ],
+      "Volume": 2,
+      "RoundRobinHistorySize": 3
+    },
+    {
+      "Files": [
+        "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Steam_A_01.ogg",
+        "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Steam_A_02.ogg",
+        "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Steam_A_03.ogg",
+        "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Steam_A_04.ogg",
+        "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Steam_A_05.ogg"
+      ],
+      "Volume": 2,
+      "RoundRobinHistorySize": 3
+    }
+  ],
+  "Volume": 0,
+  "PreventSoundInterruption": true,
+  "AudioCategory": "AudioCat_NPC_Goblin_Gobliterator",
+  "Parent": "SFX_Attn_Loud",
+  "DuckingRules": [
+    {
+      "TargetCategory": "AudioCat_NPC_Goblin_Gobliterator_Idle",
+      "DuckingVolumeDb": -5,
+      "AttackMs": 80,
+      "HoldMs": 200,
+      "ReleaseMs": 400,
+      "Curve": "SCurve",
+      "ReleaseCurve": "SCurve"
+    }
+  ]
+}

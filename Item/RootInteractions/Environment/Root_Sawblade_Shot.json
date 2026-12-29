@@ -1,0 +1,8 @@
+{
+  "Interactions": [
+    {
+      "Type": "Projectile",
+      "Config": "Projectile_Config_Sawblade"
+    }
+  ]
+}

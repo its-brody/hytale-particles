@@ -1,0 +1,43 @@
+{
+  "Type": "Selector",
+  "Selector": {
+    "Id": "Horizontal",
+    "Direction": "ToRight",
+    "TestLineOfSight": true,
+    "StartDistance": 4.5,
+    "Length": 75,
+    "RollOffset": 100,
+    "Anchor": "Feet",
+    "EndDistance": 6.6,
+    "ExtendTop": 0.5,
+    "ExtendBottom": 0.5
+  },
+  "RunTime": 0.22,
+  "Next": {
+    "Type": "Simple",
+    "RunTime": 0.61
+  },
+  "HitEntity": {
+    "Interactions": [
+      {
+        "Type": "Replace",
+        "Var": "Saw_Swing_Up_Damage",
+        "DefaultValue": {
+          "Interactions": [
+            "Goblin_Gobliterator_Saw_Swing_Up_Damage"
+          ]
+        },
+        "DefaultOk": true
+      }
+    ]
+  },
+  "Effects": {
+    "Trails": [
+      {
+        "TargetNodeName": "L-Saw",
+        "TargetEntityPart": "Entity",
+        "TrailId": "Out_Of_Control_Trail"
+      }
+    ]
+  }
+}

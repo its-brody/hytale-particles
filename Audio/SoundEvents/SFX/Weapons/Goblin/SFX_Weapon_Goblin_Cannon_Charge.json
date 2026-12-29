@@ -1,0 +1,58 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/Weapons/Goblin/Cannon/Weapon_Goblin_Cannon_Charge_01.ogg"
+      ]
+    },
+    {
+      "Files": [
+        "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Electric_Sparks_A_01.ogg",
+        "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Electric_Sparks_A_02.ogg",
+        "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Electric_Sparks_A_03.ogg",
+        "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Electric_Sparks_A_04.ogg",
+        "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Electric_Sparks_A_05.ogg",
+        "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Electric_Sparks_A_06.ogg",
+        "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Electric_Sparks_A_07.ogg",
+        "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Electric_Sparks_A_08.ogg",
+        "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Electric_Sparks_A_09.ogg",
+        "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Electric_Sparks_A_10.ogg",
+        "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Electric_Sparks_A_11.ogg"
+      ],
+      "Looping": true,
+      "Volume": 1,
+      "Probability": 35,
+      "ProbabilityRerollDelay": 0.2,
+      "RandomSettings": {
+        "MinPitch": -3,
+        "MaxPitch": 3,
+        "MinVolume": -4
+      },
+      "RoundRobinHistorySize": 4
+    }
+  ],
+  "Volume": -4,
+  "PreventSoundInterruption": true,
+  "AudioCategory": "AudioCat_Weapons",
+  "Parent": "SFX_Attn_Loud",
+  "DuckingRules": [
+    {
+      "TargetCategory": "AudioCat_Ambient",
+      "DuckingVolumeDb": -6,
+      "AttackMs": 80,
+      "HoldMs": 200,
+      "ReleaseMs": 400,
+      "Curve": "SCurve",
+      "ReleaseCurve": "SCurve"
+    },
+    {
+      "TargetCategory": "AudioCat_NPC_Goblin_Gobliterator_Idle",
+      "DuckingVolumeDb": -5,
+      "AttackMs": 80,
+      "HoldMs": 200,
+      "ReleaseMs": 400,
+      "Curve": "SCurve",
+      "ReleaseCurve": "SCurve"
+    }
+  ]
+}

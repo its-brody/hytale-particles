@@ -1,0 +1,20 @@
+{
+  "AudioCategory": "AudioCat_Ambient",
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/Environments/Zone1/Environments/Shared/Emitters/Insects/Emit_Insect_Crickets_Night_01.ogg",
+        "Sounds/Environments/Zone1/Environments/Shared/Emitters/Insects/Emit_Insect_Crickets_Night_02.ogg",
+        "Sounds/Environments/Zone1/Environments/Shared/Emitters/Insects/Emit_Insect_Crickets_Night_03.ogg"
+      ],
+      "RandomSettings": {
+        "MinVolume": -2,
+        "MinPitch": -1,
+        "MaxPitch": 1
+      }
+    }
+  ],
+  "PreventSoundInterruption": true,
+  "Volume": -4.0,
+  "Parent": "SFX_Attn_Quiet"
+}

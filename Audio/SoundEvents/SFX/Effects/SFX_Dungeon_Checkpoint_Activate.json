@@ -1,0 +1,40 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/Deployables/Totem_Slowing/Deployable_Totem_Slowing_Spawn_01.ogg",
+        "Sounds/Deployables/Totem_Slowing/Deployable_Totem_Slowing_Spawn_02.ogg",
+        "Sounds/Deployables/Totem_Slowing/Deployable_Totem_Slowing_Spawn_03.ogg",
+        "Sounds/Deployables/Totem_Slowing/Deployable_Totem_Slowing_Spawn_04.ogg"
+      ],
+      "RandomSettings": { "MinPitch": -2, "MaxPitch": 2 },
+      "RoundRobinHistorySize": 3,
+      "Volume": 0
+    },
+    {
+      "Files": [
+        "Sounds/Effects/Memory/Memory_Restored_01.ogg",
+        "Sounds/Effects/Memory/Memory_Restored_02.ogg",
+        "Sounds/Effects/Memory/Memory_Restored_03.ogg",
+        "Sounds/Effects/Memory/Memory_Restored_04.ogg",
+        "Sounds/Effects/Memory/Memory_Restored_05.ogg",
+        "Sounds/Effects/Memory/Memory_Restored_06.ogg",
+        "Sounds/Effects/Memory/Memory_Restored_07.ogg",
+        "Sounds/Effects/Memory/Memory_Restored_08.ogg",
+        "Sounds/Effects/Memory/Memory_Restored_09.ogg"
+      ],
+      "RoundRobinHistorySize": 5,
+      "Volume": 0
+    },
+    {
+      "Files": [
+        "Sounds/Effects/Memory/Memories_Statue_Rumble.ogg"
+      ],
+      "Volume": 0
+    }
+  ],
+  "Volume": 0,
+  "PreventSoundInterruption": true,
+  "AudioCategory": "AudioCat_SFX",
+  "Parent": "SFX_Attn_Moderate"
+}

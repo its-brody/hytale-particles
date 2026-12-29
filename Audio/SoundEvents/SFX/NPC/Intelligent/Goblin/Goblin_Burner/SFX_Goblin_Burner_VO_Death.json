@@ -1,0 +1,29 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/NPC/Intelligent/Goblins/Burner/NPC_Goblin_Burner_VO_Death_01.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Burner/NPC_Goblin_Burner_VO_Death_02.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Burner/NPC_Goblin_Burner_VO_Death_03.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Burner/NPC_Goblin_Burner_VO_Death_04.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Burner/NPC_Goblin_Burner_VO_Death_05.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Burner/NPC_Goblin_Burner_VO_Death_06.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Burner/NPC_Goblin_Burner_VO_Death_07.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Burner/NPC_Goblin_Burner_VO_Death_08.ogg"
+      ],
+      "RandomSettings": {
+        "MinPitch": -1.5,
+        "MaxPitch": 1.5
+      },
+      "RoundRobinHistorySize": 5,
+      "Probability": 100,
+      "StartDelay": 0,
+      "Volume": -2
+    }
+  ],
+  "MaxInstance": 5,
+  "Volume": 2,
+  "PreventSoundInterruption": true,
+  "AudioCategory": "AudioCat_NPC_Goblin_Burner",
+  "Parent": "SFX_Attn_Moderate"
+}

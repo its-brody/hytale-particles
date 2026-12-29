@@ -1,0 +1,39 @@
+{
+  "Conditions": {
+    "WeatherTagPattern": "Not_Void",
+    "DayTime": {
+      "Min": 4.8,
+      "Max": 5.0
+    },
+    "SunLightLevel": {
+      "Min": 10,
+      "Max": 15
+    },
+    "EnvironmentTagPattern": {
+      "Op": "Or",
+      "Patterns": [
+        {
+          "Op": "Equals",
+          "Tag": "Zone1"
+        },
+        {
+          "Op": "Equals",
+          "Tag": "Zone2"
+        },
+        {
+          "Op": "Equals",
+          "Tag": "Zone3"
+        }
+      ]
+    }
+  },
+  "MusicContainer": {
+    "Type": "SingleTrack",
+    "Parent": "Track_Z1_Dawn_Of_A_New_Day",
+    "AudioCategory": "AudioCat_Music_In_Game",
+    "Volume": 6,
+    "LoopCount": 1,
+    "PlayToCompletion": true
+  },
+  "Priority": 100
+}

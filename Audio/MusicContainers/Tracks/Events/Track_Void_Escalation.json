@@ -1,0 +1,29 @@
+{
+  "Type": "Segment",
+  "NameTranslationKey": "server.music.Track_Void_Escalation.name",
+  "AudioCategory": "AudioCat_Music_In_Game",
+  "Volume": 4,
+  "LoopCount": 0,
+  "TransitionType": "Immediate",
+  "TransitionDuration": 0.0,
+  "Tempo": {
+    "Bpm": 120,
+    "BeatsPerBar": 4,
+    "BeatValue": 4
+  },
+  "EntryMarker": {
+    "Bars": 1
+  },
+  "ExitMarker": {
+    "Bars": 17
+  },
+  "Layers": [
+    {
+      "Name": "attack",
+      "Container": {
+        "Type": "SingleTrack",
+        "Track": "Music/Events/Event_Void_Attack_120_4-4_S1_E17.ogg"
+      }
+    }
+  ]
+}

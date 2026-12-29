@@ -1,0 +1,52 @@
+{
+  "Type": "Parallel",
+  "Interactions": [
+    {
+      "Interactions": [
+        "Gobliterator_Explosive_Barrel_Fuse"
+      ]
+    },
+    {
+      "Interactions": [
+        {
+          "Type": "Repeat",
+          "ForkInteractions": {
+            "Interactions": [
+              {
+                "Type": "Selector",
+                "Selector": {
+                  "Id": "AOECylinder",
+                  "Range": 1,
+                  "Offset": {
+                    "Y": 1.7
+                  },
+                  "Height": 3
+                },
+                "HitEntityRules": [
+                  {
+                    "Next": {
+                      "Interactions": [
+                        {
+                          "Type": "ApplyEffect",
+                          "EffectId": "Lava_Burn",
+                          "Entity": "Target"
+                        }
+                      ]
+                    },
+                    "Matchers": [
+                      {
+                        "Type": "Player"
+                      }
+                    ]
+                  }
+                ],
+                "RunTime": 3
+              }
+            ]
+          },
+          "Repeat": 7
+        }
+      ]
+    }
+  ]
+}

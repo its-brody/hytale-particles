@@ -1,0 +1,36 @@
+{
+  "Parent": "Trork_Sword",
+  "Animations": {
+    "SwingLeft": {
+      "ThirdPerson": "NPC/Undead/Skeleton_Elite/Animations/Items/Sword/Attacks/Swing_Left/Swing_Left.blockyanim",
+      "ThirdPersonMoving": "NPC/Undead/Skeleton_Elite/Animations/Items/Sword/Attacks/Swing_Left/Swing_Left_Moving.blockyanim",
+      "Looping": false
+    },
+    "SwingRight": {
+      "ThirdPerson": "NPC/Undead/Skeleton_Elite/Animations/Items/Sword/Attacks/Swing_Right/Swing_Right.blockyanim",
+      "ThirdPersonMoving": "NPC/Undead/Skeleton_Elite/Animations/Items/Sword/Attacks/Swing_Right/Swing_Right_Moving.blockyanim",
+      "Looping": false
+    },
+    "DownstrikeCharging": {
+      "ThirdPerson": "NPC/Undead/Skeleton_Elite/Animations/Items/Sword/Attacks/Downstrike/Downstrike_Charging.blockyanim",
+      "Looping": false
+    },
+    "DownstrikeLeap": {
+      "ThirdPerson": "NPC/Undead/Skeleton_Elite/Animations/Items/Sword/Attacks/Downstrike/Downstrike_Leap.blockyanim",
+      "Looping": true
+    },
+    "DownstrikeCharged": {
+      "ThirdPerson": "NPC/Undead/Skeleton_Elite/Animations/Items/Sword/Attacks/Downstrike/Downstrike_Charged.blockyanim",
+      "BlendingDuration": 0.05,
+      "Looping": false
+    },
+    "DownstrikeStuck": {
+      "ThirdPerson": "NPC/Undead/Skeleton_Elite/Animations/Items/Sword/Attacks/Downstrike/Downstrike_Stuck.blockyanim",
+      "Looping": true
+    },
+    "DownstrikeStuckEnd": {
+      "ThirdPerson": "NPC/Undead/Skeleton_Elite/Animations/Items/Sword/Attacks/Downstrike/Downstrike_Stuck_End.blockyanim",
+      "Looping": false
+    }
+  }
+}

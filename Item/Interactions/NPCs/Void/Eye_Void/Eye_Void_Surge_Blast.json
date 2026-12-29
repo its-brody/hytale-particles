@@ -1,0 +1,9 @@
+{
+  "Type": "Simple",
+  "Effects": {
+    "ItemPlayerAnimationsId": "Eye_Void_Default",
+    "ItemAnimationId": "Blast"
+  },
+  "RunTime": 0,
+  "Next": "Eye_Void_Surge_Blast_Projectile"
+}

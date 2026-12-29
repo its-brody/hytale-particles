@@ -1,0 +1,20 @@
+{
+  "AudioCategory": "AudioCat_Ambient",
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Machine_Drone_B_Loop_01.ogg"
+      ],
+      "RandomSettings": {
+        "MinVolume": -2,
+        "MinPitch": -1,
+        "MaxPitch": 1,
+        "MaxStartOffset": 6
+      },
+      "Looping": true
+    }
+  ],
+  "Volume": 0,
+  "Parent": "SFX_Attn_VeryQuiet",
+  "SpatialBlend": 0.4
+}

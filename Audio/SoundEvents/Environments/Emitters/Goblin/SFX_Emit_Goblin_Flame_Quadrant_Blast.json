@@ -1,0 +1,19 @@
+{
+  "AudioCategory": "AudioCat_Ambient",
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/NPC/Intelligent/Goblins/Gobliterator/NPC_Goblin_Gobliterator_Flame_Quadrant_Fire_01.ogg"
+      ],
+      "RandomSettings": {
+        "MinVolume": -3,
+        "MinPitch": -2,
+        "MaxPitch": 2
+      }
+    }
+  ],
+  "PreventSoundInterruption": true,
+  "Volume": -4,
+  "MaxInstance": 3,
+  "Parent": "SFX_Attn_Loud"
+}

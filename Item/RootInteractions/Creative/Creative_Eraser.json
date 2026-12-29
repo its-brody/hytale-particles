@@ -1,0 +1,10 @@
+{
+  "Settings": {
+    "Creative": {
+      "AllowSkipChainOnClick": true
+    }
+  },
+  "Interactions": [
+    "Creative_Eraser_Drag"
+  ]
+}

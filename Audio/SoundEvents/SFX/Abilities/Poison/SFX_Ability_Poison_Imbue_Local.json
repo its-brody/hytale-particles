@@ -1,0 +1,22 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/Abilities/Poison/Ability_Poison_Imbue_Stereo_01.ogg",
+        "Sounds/Abilities/Poison/Ability_Poison_Imbue_Stereo_02.ogg",
+        "Sounds/Abilities/Poison/Ability_Poison_Imbue_Stereo_03.ogg",
+        "Sounds/Abilities/Poison/Ability_Poison_Imbue_Stereo_04.ogg"
+      ],
+      "RandomSettings": {
+        "MinPitch": -1,
+        "MaxPitch": 1,
+        "MinVolume": -1.5
+      },
+      "RoundRobinHistorySize": 1
+    }
+  ],
+  "Volume": -2,
+  "PreventSoundInterruption": true,
+  "AudioCategory": "AudioCat_Abilities",
+  "Parent": "SFX_Attn_Moderate"
+}

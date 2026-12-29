@@ -1,0 +1,19 @@
+{
+  "AudioCategory": "AudioCat_Ambient",
+  "Conditions": {
+    "WeatherTagPattern": {
+      "Op": "Equals",
+      "Tag": "Rain=Storm"
+    },
+    "Shelter": ["Sheltered"],
+    "ExteriorRoofPhysicalMaterials": [
+      { "PhysicalMaterialId": "Cloth", "Percent": { "Min": 0, "Max": 0.7 } },
+      { "PhysicalMaterialId": "Foliage", "Percent": { "Min": 0, "Max": 0.3 } }
+    ]
+  },
+  "AmbientBed": {
+    "Track": "Sounds/Environments/Global/Weather/Rain_Interior_Stereo_LOOP.ogg",
+    "Volume": -13.0,
+    "TransitionSpeed": "Fast"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "Layers": [
+    {
+      "Files": [ "Sounds/Projectiles/Egg/Egg_Miss_01.ogg", "Sounds/Projectiles/Egg/Egg_Miss_02.ogg", "Sounds/Projectiles/Egg/Egg_Miss_03.ogg", "Sounds/Projectiles/Egg/Egg_Miss_04.ogg" ],
+      "RandomSettings": {
+        "MinPitch": -2,
+        "MaxPitch": 2
+      },
+      "StartDelay": 0
+    },
+    {
+      "Files": [ "Sounds/Projectiles/Egg/Egg_Miss_01.ogg", "Sounds/Projectiles/Egg/Egg_Miss_02.ogg", "Sounds/Projectiles/Egg/Egg_Miss_03.ogg", "Sounds/Projectiles/Egg/Egg_Miss_04.ogg" ],
+      "RandomSettings": {
+        "MinPitch": -2,
+        "MaxPitch": 2
+      },
+      "StartDelay": 0.1
+    },
+    {
+      "Files": [ "Sounds/Projectiles/Egg/Egg_Miss_01.ogg", "Sounds/Projectiles/Egg/Egg_Miss_02.ogg", "Sounds/Projectiles/Egg/Egg_Miss_03.ogg", "Sounds/Projectiles/Egg/Egg_Miss_04.ogg" ],
+      "RandomSettings": {
+        "MinPitch": -2,
+        "MaxPitch": 2
+      },
+      "StartDelay": 0.2
+    },
+    {
+      "Files": [ "Sounds/Projectiles/Egg/Egg_Miss_01.ogg", "Sounds/Projectiles/Egg/Egg_Miss_02.ogg", "Sounds/Projectiles/Egg/Egg_Miss_03.ogg", "Sounds/Projectiles/Egg/Egg_Miss_04.ogg" ],
+      "RandomSettings": {
+        "MinPitch": -2,
+        "MaxPitch": 2
+      },
+      "StartDelay": 0.3
+    }
+  ],
+  "MaxInstance": 5,
+  "PreventSoundInterruption": true,
+  "AudioCategory": "AudioCat_NPC_Goblin_Feastmaster",
+  "Parent": "SFX_Attn_Loud",
+  "SpatialBlend": 0,
+  "DuckingRules": [
+    {
+      "TargetCategory": "AudioCat_NPC_Goblin_Crowd",
+      "DuckingVolumeDb": -10,
+      "AttackMs": 150,
+      "HoldMs": 300,
+      "ReleaseMs": 500,
+      "Curve": "SCurve",
+      "ReleaseCurve": "SCurve"
+    }
+  ],
+  "Pitch": -5,
+  "Volume": 3
+}

@@ -1,0 +1,13 @@
+{
+  "Conditions": {
+    "Shelter": ["Enclosed"],
+    "SurfacePhysicalMaterials": [
+      { "PhysicalMaterialId": "Ice", "Percent": { "Min": 0.5, "Max": 1.0 } }
+    ]
+  },
+  "Priority": 3,
+  "SoundEffect": {
+    "ReverbEffectId": "Rev_Ice_Cave",
+    "IsInstant": false
+  }
+}

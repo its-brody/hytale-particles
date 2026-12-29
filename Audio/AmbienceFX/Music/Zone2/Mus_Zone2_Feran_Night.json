@@ -1,0 +1,18 @@
+{
+  "Conditions": {
+    "DayTime": {
+      "Min": 19,
+      "Max": 5
+    },
+    "EnvironmentTagPattern": {
+      "Op": "Equals",
+      "Tag": "Feran"
+    }
+  },
+  "MusicContainer": {
+    "Parent": "Track_Z2V_Feran_Village_Night",
+    "AudioCategory": "AudioCat_Music_In_Game",
+    "LoopCount": 0
+  },
+  "Priority": 50
+}

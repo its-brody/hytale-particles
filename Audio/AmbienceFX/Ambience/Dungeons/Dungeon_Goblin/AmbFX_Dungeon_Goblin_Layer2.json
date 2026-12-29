@@ -1,0 +1,24 @@
+{
+  "Conditions": {
+    "EnvironmentTagPattern": {
+      "Op": "Equals",
+      "Tag": "Dungeon_Goblin"
+    }
+  },
+  "AmbientBed": {
+    "Track": "Sounds/Environments/Global/Cave/Cave_Spider/Cave_Spider_Stereo_LOOP.ogg",
+    "Volume": -3,
+    "StateBindings": [
+      {
+        "AudioState": "AudioState_Dungeon_Intensity",
+        "Deltas": [
+          {
+            "Value": "Combat",
+            "VolumeDb": -6.0
+          }
+        ]
+      }
+    ]
+  },
+  "AudioCategory": "AudioCat_Ambient"
+}

@@ -1,0 +1,108 @@
+{
+    "Shapes": {
+        "Straight": {
+            "Type": "Templated",
+            "FaceTags": {
+                "Up": ["PipeConnection"],
+                "Down": ["PipeConnection"]
+            },
+            "TemplateId": "Straight"
+        },
+        "Corner": {
+            "Type": "Templated",
+            "FaceTags": {
+                "Up": ["PipeConnection"],
+                "North": ["PipeConnection"]
+            },
+            "TemplateId": "Corner"
+        }
+    },
+    "Patterns": [
+        {
+            "Rule": {
+                "Type": "And",
+                "Rules": [
+                    {
+                        "Type": "Not",
+                        "Rule": {
+                            "Type": "Shape",
+                            "ShapeId": "Straight"
+                        }
+                    },
+                    {
+                        "Type": "FaceTag",
+                        "FaceTags": {
+                            "Up": [ "PipeConnection" ],
+                            "Down": [ "PipeConnection" ]
+                        },
+                        "MatchType": "All"
+                    }
+                ]
+            },
+            "RotationTransforms": [
+                { },
+                { "Pitch": "OneEighty" },
+                { "Yaw": "All", "Pitch": "Ninety" }
+            ],
+            "Output": {
+                "ShapeId": "Straight"
+            }
+        },
+        {
+            "Rule": {
+                "Type": "And",
+                "Rules": [
+                    {
+                        "Type": "FaceTag",
+                        "FaceTags": {
+                            "Up": [ "PipeConnection" ],
+                            "North": [ "PipeConnection" ]
+                        },
+                        "MatchType": "All"
+                    },
+                    {
+                        "Type": "Not",
+                        "Rule": {
+                            "Type": "Or",
+                            "Rules": [
+                                {
+                                    "Type": "FaceTag",
+                                    "FaceTags": {
+                                        "Up": [ "PipeConnection" ],
+                                        "Down": [ "PipeConnection" ]
+                                    },
+                                    "MatchType": "All"
+                                },
+                                {
+                                    "Type": "FaceTag",
+                                    "FaceTags": {
+                                        "North": [ "PipeConnection" ],
+                                        "South": [ "PipeConnection" ]
+                                    },
+                                    "MatchType": "All"
+                                },
+                                {
+                                    "Type": "FaceTag",
+                                    "FaceTags": {
+                                        "East": [ "PipeConnection" ],
+                                        "West": [ "PipeConnection" ]
+                                    },
+                                    "MatchType": "All"
+                                }
+                            ]
+                        }
+                    }
+                ]
+            },
+            "RotationTransforms": [
+                { "Yaw": "All" },
+                { "Yaw": "All", "Pitch": "OneEighty" },
+                { "Yaw": "All", "Roll": "Ninety" }
+            ],
+            "Output": {
+                "ShapeId": "Corner"
+            }
+        }
+    ],
+    "UpdateMode": "UpdatePlaceUpdate"
+}

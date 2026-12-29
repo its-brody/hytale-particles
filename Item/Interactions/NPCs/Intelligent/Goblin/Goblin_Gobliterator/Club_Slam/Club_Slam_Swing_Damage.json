@@ -1,0 +1,20 @@
+{
+  "Type": "DamageEntity",
+  "Parent": "DamageEntityParent",
+  "DamageCalculator": {
+    "BaseDamage": {
+      "Command": 43
+    }
+  },
+  "DamageEffects": {
+    "Knockback": {
+      "Type": "Radial",
+      "Force": 10,
+      "VelocityY": 5,
+      "VelocityType": "Add"
+    },
+    "WorldSoundEventId": "SFX_Mace_T2_Signature_Impact",
+    "LocalSoundEventId": "SFX_Mace_T2_Signature_Impact_Local",
+    "CameraEffect": "Impact_Strong"
+  }
+}

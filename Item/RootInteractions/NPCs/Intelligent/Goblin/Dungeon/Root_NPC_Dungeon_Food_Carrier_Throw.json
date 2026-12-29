@@ -1,0 +1,10 @@
+{
+  "Interactions": [
+    "Dungeon_Food_Carrier_Throw"
+  ],
+  "Tags": {
+    "Attack": [
+      "Ranged"
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "$Comment": "Applied directly by the native charge controller at player contact. Interrupt, apply the brief charge stun, then deal a light impact hit without knockback.",
+  "Type": "Serial",
+  "Interactions": [
+    {
+      "Type": "Interrupt",
+      "Entity": "Target",
+      "ExcludedTag": "Uninterruptable"
+    },
+    {
+      "Type": "ApplyEffect",
+      "EffectId": "Bear_Voidtaken_Charge_Stun",
+      "Entity": "Target"
+    },
+    {
+      "Parent": "DamageEntityParent",
+      "DamageCalculator": {
+        "Type": "Absolute",
+        "BaseDamage": {
+          "Physical": 10
+        },
+        "RandomPercentageModifier": 0
+      }
+    }
+  ]
+}

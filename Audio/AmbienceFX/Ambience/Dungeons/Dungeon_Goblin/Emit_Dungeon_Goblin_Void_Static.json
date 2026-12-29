@@ -1,0 +1,19 @@
+{
+  "$Comment": "Adds the void static bursts the cave void storm plays.",
+  "Conditions": {
+    "WeatherTagPattern": {
+      "Op": "Equals",
+      "Tag": "Dungeon_Goblin_Void"
+    }
+  },
+  "Sounds": [
+    {
+      "SoundEventId": "SFX_Emit_Void_Static",
+      "Frequency": {
+        "Min": 2,
+        "Max": 6
+      },
+      "Play3D": "No"
+    }
+  ]
+}

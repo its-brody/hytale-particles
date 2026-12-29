@@ -1,0 +1,16 @@
+{
+  "Type": "Explode",
+  "Config": {
+    "DamageEntities": true,
+    "SoundEventId": "SFX_Explosion_Boomshroom_Barrel",
+    "Particles": [
+      {
+        "SystemId": "Explosion_Barrel",
+        "TargetEntityPart": "Entity"
+      }
+    ],
+    "DetonateExplosiveBlocks": true,
+    "EntityDamage": 50.0,
+    "EntityDamageFalloff": 0
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "Type": "Segment",
+  "NameTranslationKey": "server_no_translation.music.Track_The_Veil_Draws_In.name",
+  "AudioCategory": "AudioCat_Music_In_Game",
+  "Volume": 10,
+  "LoopCount": 0,
+  "TransitionType": "Crossfade",
+  "TransitionDuration": 2.0,
+  "ExitAt": {
+    "Point": "Immediate"
+  },
+  "Tempo": {
+    "Bpm": 75,
+    "BeatsPerBar": 6,
+    "BeatValue": 4
+  },
+  "ExitMarker": {
+    "Bars": 40
+  },
+  "Layers": [
+    {
+      "Name": "explore",
+      "Container": {
+        "Type": "SingleTrack",
+        "Track": "Music/Events/Event_The_Veil_Draws_In_Explore_75_6-4_E40.ogg",
+        "LoopCount": 0
+      },
+      "StateBindings": [
+        {
+          "AudioState": "AudioState_Combat",
+          "Deltas": [
+            {
+              "Value": "Explore",
+              "VolumeDb": 3.0,
+              "Fade": {
+                "Duration": { "Beats": 4 },
+                "Curve": "Logarithmic"
+              }
+            },
+            {
+              "Value": "Combat",
+              "Mute": true,
+              "Fade": {
+                "Duration": { "Beats": 4 },
+                "Curve": "Logarithmic"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "combat",
+      "Container": {
+        "Type": "SingleTrack",
+        "Track": "Music/Events/Event_The_Veil_Draws_In_Combat_75_6-4_E40.ogg",
+        "LoopCount": 0
+      },
+      "StateBindings": [
+        {
+          "AudioState": "AudioState_Combat",
+          "Deltas": [
+            {
+              "Value": "Explore",
+              "Mute": true,
+              "Fade": {
+                "Duration": { "Beats": 4 },
+                "Curve": "Logarithmic"
+              }
+            },
+            {
+              "Value": "Combat",
+              "VolumeDb": 3.0,
+              "Fade": {
+                "Duration": { "Beats": 4 },
+                "Curve": "Logarithmic"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "Parent": "Ability_ChargedShot_Hit_4",
+  "Next": {
+    "Type": "Serial",
+    "Interactions": [
+      "DamageEntityParent_Hit_Interrupt_On_Hit",
+      {
+        "Type": "ApplyEffect",
+        "Entity": "Target",
+        "EffectId": "Ability_Frost_Chill",
+        "Duration": 2.0,
+        "DurationAttribute": "Duration"
+      }
+    ]
+  }
+}

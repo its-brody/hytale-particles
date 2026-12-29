@@ -1,0 +1,13 @@
+{
+  "Conditions": {
+    "Shelter": ["Enclosed"],
+    "Space": ["Tiny", "Small"],
+    "SpaceScaleMinRange": { "Min": 0, "Max": 5 },
+    "SpaceScaleMaxRange": { "Min": 30, "Max": 200 }
+  },
+  "Priority": 1,
+  "SoundEffect": {
+    "ReverbEffectId": "Rev_Tunnel",
+    "IsInstant": false
+  }
+}

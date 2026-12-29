@@ -1,0 +1,34 @@
+{
+  "Type": "Selector",
+  "Selector": {
+    "Id": "Horizontal",
+    "Direction": "ToRight",
+    "EndDistance": 6,
+    "StartDistance": 4.5,
+    "TestLineOfSight": true,
+    "Length": 160,
+    "IgnorePitch": true,
+    "ExtendTop": -2,
+    "ExtendBottom": 4,
+    "YawStartOffset": -70
+  },
+  "RunTime": 0.25,
+  "HitEntity": {
+    "Interactions": [
+      {
+        "Type": "Replace",
+        "Var": "Club_Swing_Right_Damage",
+        "DefaultValue": {
+          "Interactions": [
+            "Goblin_Gobliterator_Club_Swing_Right_Damage"
+          ]
+        },
+        "DefaultOk": true
+      }
+    ]
+  },
+  "Next": {
+    "Type": "Simple",
+    "RunTime": 0.25
+  }
+}

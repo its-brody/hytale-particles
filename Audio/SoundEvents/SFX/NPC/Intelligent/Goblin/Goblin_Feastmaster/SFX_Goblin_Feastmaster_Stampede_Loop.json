@@ -1,0 +1,42 @@
+{
+  "MaxInstance": 4,
+  "Layers": [
+    {
+      "$Comment": "Charge rumble",
+      "Files": [
+        "Sounds/NPC/Intelligent/Goblins/Feastmaster/NPC_Feastmaster_Stampede_Loop_01.ogg"
+      ],
+      "Looping": true,
+      "Volume": -8
+    },
+    {
+      "$Comment": "Vocal roar, offset -8 against the event gain to sit near 0",
+      "Files": [
+        "Sounds/NPC/Intelligent/Goblins/Feastmaster/NPC_Goblin_Feastmaster_VO_Stampede_Loop_01.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Feastmaster/NPC_Goblin_Feastmaster_VO_Stampede_Loop_02.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Feastmaster/NPC_Goblin_Feastmaster_VO_Stampede_Loop_03.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Feastmaster/NPC_Goblin_Feastmaster_VO_Stampede_Loop_04.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Feastmaster/NPC_Goblin_Feastmaster_VO_Stampede_Loop_05.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Feastmaster/NPC_Goblin_Feastmaster_VO_Stampede_Loop_06.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Feastmaster/NPC_Goblin_Feastmaster_VO_Stampede_Loop_07.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Feastmaster/NPC_Goblin_Feastmaster_VO_Stampede_Loop_08.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Feastmaster/NPC_Goblin_Feastmaster_VO_Stampede_Loop_09.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Feastmaster/NPC_Goblin_Feastmaster_VO_Stampede_Loop_10.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Feastmaster/NPC_Goblin_Feastmaster_VO_Stampede_Loop_11.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Feastmaster/NPC_Goblin_Feastmaster_VO_Stampede_Loop_12.ogg"
+      ],
+      "Looping": true,
+      "RandomSettings": {
+        "MinPitch": -1,
+        "MaxPitch": 1,
+        "MinVolume": -1
+      },
+      "RoundRobinHistorySize": 5,
+      "Volume": -8
+    }
+  ],
+  "Volume": 8.0,
+  "AudioCategory": "AudioCat_NPC_Goblin_Feastmaster",
+  "Parent": "SFX_Attn_Loud",
+  "SpatialBlend": 0.5
+}

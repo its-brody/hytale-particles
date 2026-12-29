@@ -1,0 +1,21 @@
+{
+  "AudioCategory": "AudioCat_Ambient",
+  "Conditions": {
+    "EnvironmentTagPattern": {
+      "Op": "Equals",
+      "Tag": "Mineshafts"
+    },
+    "Shelter": ["Enclosed", "Sheltered"]
+  },
+  "BlockedAmbienceFxIds": [
+    "AmbFX_Caves",
+    "AmbFX_Caves_Spiders",
+    "AmbFX_Caves_Volcanic",
+    "AmbFX_Zone3_Cave",
+    "AmbFX_Zone4_Caves"
+  ],
+  "AmbientBed": {
+    "Track": "Sounds/Environments/Global/Cave/Cave_Shallow/Cave_Shallow_Stereo_LOOP.ogg",
+    "Volume": -19.0
+  }
+}

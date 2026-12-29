@@ -1,0 +1,35 @@
+{
+  "Type": "Serial",
+  "Interactions": [
+    {
+      "Type": "Simple",
+      "RunTime": 1.5
+    },
+    {
+      "Type": "Simple",
+      "RunTime": 8,
+      "Effects": {
+        "ItemPlayerAnimationsId": "Goblin_Gobliterator",
+        "ItemAnimationId": "MechanicalBreakdownLoop",
+        "ClearAnimationOnFinish": true
+      }
+    },
+    {
+      "Type": "Simple",
+      "RunTime": 1.25,
+      "Effects": {
+        "ItemAnimationId": "MechanicalBreakdownRecovery",
+        "ItemPlayerAnimationsId": "Goblin_Gobliterator"
+      }
+    },
+    {
+      "$Comment": "End the stagger exactly when the recovery animation ends. The effect's 15s Duration stays as a failsafe for cancelled chains (e.g. a second canister's Interrupt_All).",
+      "Type": "ClearEntityEffect",
+      "EntityEffectId": "Mechanical_Breakdown_Effect"
+    },
+    {
+      "Type": "ApplyEffect",
+      "EffectId": "Gobliterator_Phase2_DR"
+    }
+  ]
+}

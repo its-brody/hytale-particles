@@ -1,0 +1,9 @@
+{
+  "MusicContainer": {
+    "Type": "SingleTrack",
+    "Track": "Music/Zone1/Z1D_The_Deepworks_Explore_Stinger_120_4-4.ogg"
+  },
+  "AudioCategory": "AudioCat_Music_In_Game",
+  "ExclusionGroup": "Deepworks_Intensity",
+  "Volume": 7.0
+}

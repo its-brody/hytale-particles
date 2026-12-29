@@ -1,0 +1,112 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Vehicle_Wood_Boat.name"
+  },
+  "Icon": "Icons/ItemsGenerated/Vehicle_Wood_Boat.png",
+  "Model": "Items/Vehicles/Boat/Boat_Held.blockymodel",
+  "Texture": "Items/Vehicles/Boat/Boat_Held_Texture.png",
+  "Categories": [
+    "Furniture.Benches"
+  ],
+  "Recipe": {
+    "TimeSeconds": 2,
+    "Input": [
+      {
+        "ResourceTypeId": "Wood_Trunk",
+        "Quantity": 20
+      },
+      {
+        "ItemId": "Ingredient_Bar_Iron",
+        "Quantity": 1
+      }
+    ],
+    "BenchRequirement": [
+      {
+        "Id": "Workbench",
+        "Type": "Crafting",
+        "Categories": [
+          "Workbench_Tinkering"
+        ]
+      }
+    ]
+  },
+  "BlockType": {
+    "Material": "Solid",
+    "DrawType": "Model",
+    "Opacity": "Transparent",
+    "CustomModel": "Items/Vehicles/Boat/Boat.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Vehicles/Boat/Boat_Texture.png",
+        "Weight": 1
+      }
+    ],
+    "Group": "Wood",
+    "HitboxType": "Boat",
+    "VariantRotation": "NESW",
+    "Flags": {},
+    "Gathering": {
+      "Breaking": {
+        "GatherType": "Woods"
+      }
+    },
+    "BlockParticleSetId": "Wood",
+    "ParticleColor": "#7b582e",
+    "BlockSoundSetId": "Wood",
+    "PhysicalMaterialId": "Wood",
+    "PlacementSettings": {
+      "BlockPreviewVisibility": "AlwaysHidden"
+    },
+    "TextureComputedColor": "#3C2113"
+  },
+  "PlayerAnimationsId": "Block",
+  "IconProperties": {
+    "Scale": 0.315,
+    "Translation": [
+      -1.21,
+      -9.61
+    ],
+    "Rotation": [
+      22.5,
+      45,
+      22.5
+    ]
+  },
+  "ItemSoundSetId": "ISS_Blocks_Wood",
+  "MaxStack": 1,
+  "Interactions": {
+    "Primary": "Block_Primary",
+    "Secondary": {
+      "Tags": {
+        "Type": [
+          "Boat"
+        ]
+      },
+      "Interactions": [
+        {
+          "Type": "SpawnBoat",
+          "Model": "Boat",
+          "Next": {
+            "Type": "ModifyInventory",
+            "RequiredGameMode": "Adventure",
+            "AdjustHeldItemQuantity": -1
+          },
+          "ModelInteractions": {
+            "Use": {
+              "Interactions": [
+                {
+                  "Type": "Mount",
+                  "AnchorNodeNames": [
+                    "Mount-Attachment",
+                    "Mount2-Attachment"
+                  ],
+                  "MovementControllerType": "Boat"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    }
+  }
+}

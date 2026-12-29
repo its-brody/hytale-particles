@@ -1,0 +1,9 @@
+{
+  "$Comment": "Renews the block without replaying GuardIn. The Guard pose carries over",
+  "Type": "EffectCondition",
+  "EntityEffectIds": [
+    "Stamina_Broken"
+  ],
+  "Match": "None",
+  "Next": "Void_Tentacle_Guard_Damage"
+}

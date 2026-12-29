@@ -1,0 +1,167 @@
+{
+    "Shapes": {
+        "Straight": {
+            "Type": "Templated",
+            "FaceTags": {
+                "East": ["FenceConnection"],
+                "West": ["FenceConnection"]
+            },
+            "TemplateId": "Straight"
+        },
+        "Corner": {
+            "Type": "Templated",
+            "FaceTags": {
+                "West": ["FenceConnection"],
+                "South": ["FenceConnection"]
+            },
+            "TemplateId": "Corner"
+        },
+        "T_Junction": {
+            "Type": "Templated",
+            "FaceTags": {
+                "East": ["FenceConnection"],
+                "West": ["FenceConnection"],
+                "South": ["FenceConnection"]
+            },
+            "TemplateId": "T_Junction"
+        },
+        "Cross_Junction": {
+            "Type": "Templated",
+            "FaceTags": {
+                "East": ["FenceConnection"],
+                "West": ["FenceConnection"],
+                "South": ["FenceConnection"],
+                "North": ["FenceConnection"]
+            },
+            "TemplateId": "Cross_Junction"
+        },
+        "Gate": {
+            "Type": "TagPattern",
+            "FaceTags": {
+                "East": ["FenceConnection"],
+                "West": ["FenceConnection"]
+            },
+            "TagPattern": "Fence_Gate"
+        }
+    },
+    "Patterns": [
+        {
+            "Rule": {
+                "Type": "FaceTag",
+                "FaceTags": {
+                    "North": [ "FenceConnection" ],
+                    "South": [ "FenceConnection" ],
+                    "East": [ "FenceConnection" ],
+                    "West": [ "FenceConnection" ]
+                },
+                "MatchType": "All"
+            },
+            "TransformRulesWithOrientation": true,
+            "RotationTransforms": [
+                { "Yaw": "All" }
+            ],
+            "Output": {
+                "ShapeId": "Cross_Junction"
+            }
+        },
+        {
+            "Rule": {
+                "Type": "And",
+                "Rules": [
+                    {
+                        "Type": "FaceTag",
+                        "FaceTags": {
+                            "East": [ "FenceConnection" ],
+                            "West": [ "FenceConnection" ],
+                            "South": [ "FenceConnection" ]
+                        },
+                        "MatchType": "All"
+                    },
+                    {
+                        "Type": "Not",
+                        "Rule": {
+                            "Type": "FaceTag",
+                            "FaceTags": {
+                                "North": [ "FenceConnection" ]
+                            },
+                            "MatchType": "Any"
+                        }
+                    }
+                ]
+            },
+            "TransformRulesWithOrientation": true,
+            "RotationTransforms": [
+                { "Yaw": "All" }
+            ],
+            "Output": {
+                "ShapeId": "T_Junction"
+            }
+        },
+        {
+            "Rule": {
+                "Type": "And",
+                "Rules": [
+                    {
+                        "Type": "FaceTag",
+                        "FaceTags": {
+                            "West": [ "FenceConnection" ],
+                            "South": [ "FenceConnection" ]
+                        },
+                        "MatchType": "All"
+                    },
+                    {
+                        "Type": "Not",
+                        "Rule": {
+                            "Type": "FaceTag",
+                            "FaceTags": {
+                                "North": [ "FenceConnection" ],
+                                "East": [ "FenceConnection" ]
+                            },
+                            "MatchType": "Any"
+                        }
+                    }
+                ]
+            },
+            "TransformRulesWithOrientation": true,
+            "RotationTransforms": [
+                { "Yaw": "All" }
+            ],
+            "Output": {
+                "ShapeId": "Corner"
+            }
+        },
+        {
+            "Rule": {
+                "Type": "And",
+                "Rules": [
+                    {
+                        "Type": "FaceTag",
+                        "FaceTags": {
+                            "East": [ "FenceConnection" ],
+                            "West": [ "FenceConnection" ]
+                        },
+                        "MatchType": "All"
+                    },
+                    {
+                        "Type": "Not",
+                        "Rule": {
+                            "Type": "FaceTag",
+                            "FaceTags": {
+                                "North": [ "FenceConnection" ],
+                                "South": [ "FenceConnection" ]
+                            },
+                            "MatchType": "Any"
+                        }
+                    }
+                ]
+            },
+            "TransformRulesWithOrientation": true,
+            "RotationTransforms": [
+                { "Yaw": "All" }
+            ],
+            "Output": {
+                "ShapeId": "Straight"
+            }
+        }
+    ]
+}

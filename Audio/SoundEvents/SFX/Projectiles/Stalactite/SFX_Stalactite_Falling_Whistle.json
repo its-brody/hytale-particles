@@ -1,0 +1,24 @@
+{
+  "Layers": [
+    {
+      "Looping": true,
+      "RandomSettings": {
+        "MinPitch": -2,
+        "MaxPitch": 2,
+        "MinVolume": -3
+      },
+      "Volume": -5,
+      "Files": [
+        "Sounds/Projectiles/Stalactite/Stalactite_Falling_Loop.ogg"
+      ]
+    }
+  ],
+  "Volume": -11,
+  "PreventSoundInterruption": false,
+  "AudioCategory": "AudioCat_SFX",
+  "Parent": "SFX_Attn_Quiet",
+  "SpatialBlend": 0.8,
+  "MaxInstance": 15,
+  "MaxDistance": 15,
+  "StartAttenuationDistance": 1
+}

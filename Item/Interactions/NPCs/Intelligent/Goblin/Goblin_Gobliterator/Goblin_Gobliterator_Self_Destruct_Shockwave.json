@@ -1,0 +1,26 @@
+{
+  "Type": "Serial",
+  "Interactions": [
+    {
+      "Type": "Simple",
+      "RunTime": 5.2
+    },
+    {
+      "Type": "Selector",
+      "Selector": {
+        "Id": "AOECircle",
+        "Range": 30
+      },
+      "RunTime": 0.083,
+      "HitEntity": {
+        "Interactions": [
+          {
+            "Type": "ApplyEffect",
+            "Entity": "Target",
+            "EffectId": "Gobliterator_Intro_Impact_Effect"
+          }
+        ]
+      }
+    }
+  ]
+}

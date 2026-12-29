@@ -1,0 +1,8 @@
+{
+  "SoundEvents": {
+    "Walk": "SFX_Glass_Walk",
+    "Land": "SFX_Glass_Land",
+    "Break": "SFX_Glass_Break",
+    "Build": "SFX_Default_Build"
+  }
+}

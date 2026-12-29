@@ -1,0 +1,10 @@
+{
+  "Interactions": [
+    {
+      "Type": "Simple",
+      "Effects": {
+        "WorldSoundEventId": "SFX_Glass_Break"
+      }
+    }
+  ]
+}

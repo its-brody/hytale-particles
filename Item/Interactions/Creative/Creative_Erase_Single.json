@@ -1,0 +1,8 @@
+{
+  "Type": "PlaceBlock",
+  "BlockTypeToPlace": "Empty",
+  "QuickReplace": true,
+  "NoPhysics": false,
+  "RemoveItemInHand": false,
+  "RunTime": 0.05
+}

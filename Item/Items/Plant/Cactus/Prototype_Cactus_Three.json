@@ -1,0 +1,15 @@
+{
+  "Parent": "Prototype_Cactus_One",
+  "TranslationProperties": {
+    "Name": "server.items.Prototype_Cactus_Three.name"
+  },
+  "Icon": "Icons/ItemsGenerated/Prototype_Cactus_Three.png",
+  "BlockType": {
+    "Textures": [
+      {
+        "All": "Blocks/Foliage/Cactus/Cacti_Texture_3.png"
+      }
+    ],
+    "TextureComputedColor": "#46652B"
+  }
+}

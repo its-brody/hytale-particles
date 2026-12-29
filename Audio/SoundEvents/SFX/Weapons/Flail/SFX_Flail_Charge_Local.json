@@ -1,0 +1,21 @@
+{
+  "AudioCategory": "AudioCat_Weapons",
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/Weapons/Club/Flail/Flail_Charge_Player_Stereo_01.ogg",
+        "Sounds/Weapons/Club/Flail/Flail_Charge_Player_Stereo_02.ogg",
+        "Sounds/Weapons/Club/Flail/Flail_Charge_Player_Stereo_03.ogg",
+        "Sounds/Weapons/Club/Flail/Flail_Charge_Player_Stereo_04.ogg"
+      ],
+      "RandomSettings": {
+        "MinPitch": -2,
+        "MaxPitch": 2,
+        "MaxVolume": 0
+      },
+      "StartDelay": 0.1
+    }
+  ],
+  "Volume": 0,
+  "Parent": "SFX_Attn_Moderate"
+}

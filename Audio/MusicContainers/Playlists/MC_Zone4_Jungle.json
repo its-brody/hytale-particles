@@ -1,0 +1,14 @@
+{
+  "Type": "Random",
+  "AudioCategory": "AudioCat_Music_In_Game",
+  "Mode": "Random",
+  "LoopCount": 0,
+  "AvoidRepeatCount": 4,
+  "Children": [
+    { "Parent": "Track_Z4J_Among_The_Bamboo", "SilenceAfter": { "Min": 10, "Max": 20 } },
+    { "Parent": "Track_Z4J_A_World_Below", "SilenceAfter": { "Min": 10, "Max": 20 } },
+    { "Parent": "Track_Z4J_Chasms_Of_Yore", "SilenceAfter": { "Min": 10, "Max": 20 } },
+    { "Parent": "Track_Z4J_Deep_Jungles", "SilenceAfter": { "Min": 10, "Max": 20 } },
+    { "Parent": "Track_Silence", "Weight": 0.55 }
+  ]
+}

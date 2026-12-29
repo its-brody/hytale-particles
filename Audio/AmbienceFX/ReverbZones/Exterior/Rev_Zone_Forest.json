@@ -1,0 +1,13 @@
+{
+  "Conditions": {
+    "RoofState": "Roofed",
+    "ExteriorRoofPhysicalMaterials": [
+      { "PhysicalMaterialId": "Foliage", "Percent": { "Min": 0.5, "Max": 1.0 } }
+    ]
+  },
+  "Priority": 1,
+  "SoundEffect": {
+    "ReverbEffectId": "Rev_Forest",
+    "IsInstant": false
+  }
+}

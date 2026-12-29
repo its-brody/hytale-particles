@@ -1,0 +1,26 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/NPC/Intelligent/Goblins/Scrapper/NPC_Goblin_Scrapper_VO_Dig_01.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Scrapper/NPC_Goblin_Scrapper_VO_Dig_02.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Scrapper/NPC_Goblin_Scrapper_VO_Dig_03.ogg"
+      ],
+      "RandomSettings": {
+        "MinPitch": -1,
+        "MaxPitch": 1,
+        "MinVolume": -1
+      },
+      "Looping": true,
+      "RoundRobinHistorySize": 1,
+      "Probability": 100,
+      "StartDelay": 0.2,
+      "Volume": 0
+    }
+  ],
+  "MaxInstance": 3,
+  "Volume": 0,
+  "PreventSoundInterruption": false,
+  "AudioCategory": "AudioCat_NPC_Goblin_Scrapper",
+  "Parent": "SFX_Attn_Quiet"
+}

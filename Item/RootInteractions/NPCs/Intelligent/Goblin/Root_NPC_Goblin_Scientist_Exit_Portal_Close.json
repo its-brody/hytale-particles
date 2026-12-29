@@ -1,0 +1,19 @@
+{
+  "$Comment": "Closes the Ancient Gateway portal that Root_NPC_Goblin_Scientist_Exit_Portal opened. The Goblin Scientist spawns this at the gateway centre as she vanishes, and when she loads, to close a portal that an interrupted exit left open. It runs on its own host, so it still closes the portal after she has despawned. The raycast starts inside the gateway block, so UseLatestTarget always targets the gateway",
+  "Interactions": [
+    {
+      "$Comment": "Keep the portal open for a moment after she vanishes",
+      "Type": "Simple",
+      "RunTime": 1,
+      "Next": {
+        "$Comment": "Close the portal. This only changes the gateway if it is still in ScientistPortal",
+        "Type": "ChangeState",
+        "UseLatestTarget": true,
+        "Changes": {
+          "ScientistPortal": "Fixed"
+        },
+        "UpdateBlockState": false
+      }
+    }
+  ]
+}

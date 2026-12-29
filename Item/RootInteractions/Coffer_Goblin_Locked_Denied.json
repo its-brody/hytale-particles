@@ -1,0 +1,10 @@
+{
+  "Interactions": [
+    {
+      "Type": "Simple",
+      "Effects": {
+        "LocalSoundEventId": "SFX_GENERIC_CRAFTING_FAILED"
+      }
+    }
+  ]
+}

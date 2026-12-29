@@ -1,0 +1,21 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/NPC/Livestock/Mouflon/NPC_Mouflon_Chew_01.ogg",
+        "Sounds/NPC/Livestock/Mouflon/NPC_Mouflon_Chew_02.ogg"
+      ],
+      "RandomSettings": {
+        "MinPitch": -2,
+        "MaxPitch": 2,
+        "MinVolume": -3
+      },
+      "Probability": 60,
+      "Volume": 0
+    }
+  ],
+  "MaxInstance": 1,
+  "Volume": -20,
+  "AudioCategory": "AudioCat_NPC_Mouflon",
+  "Parent": "SFX_Attn_VeryQuiet"
+}

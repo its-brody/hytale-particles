@@ -1,0 +1,67 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/NPC/Intelligent/Goblins/Gobliterator/NPC_Goblin_Gobliterator_Saw_Charge_Pre_01.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Gobliterator/NPC_Goblin_Gobliterator_Saw_Charge_Pre_02.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Gobliterator/NPC_Goblin_Gobliterator_Saw_Charge_Pre_03.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Gobliterator/NPC_Goblin_Gobliterator_Saw_Charge_Pre_04.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Gobliterator/NPC_Goblin_Gobliterator_Saw_Charge_Pre_05.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Gobliterator/NPC_Goblin_Gobliterator_Saw_Charge_Pre_06.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Gobliterator/NPC_Goblin_Gobliterator_Saw_Charge_Pre_07.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Gobliterator/NPC_Goblin_Gobliterator_Saw_Charge_Pre_08.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Gobliterator/NPC_Goblin_Gobliterator_Saw_Charge_Pre_09.ogg"
+      ],
+      "RoundRobinHistorySize": 5
+    },
+    {
+      "Files": [
+        "Sounds/NPC/Intelligent/Goblins/Gobliterator/NPC_Goblin_Gobliterator_VO_External_Charge_01.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Gobliterator/NPC_Goblin_Gobliterator_VO_External_Charge_02.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Gobliterator/NPC_Goblin_Gobliterator_VO_External_Charge_03.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Gobliterator/NPC_Goblin_Gobliterator_VO_External_Charge_04.ogg"
+      ],
+      "RoundRobinHistorySize": 2,
+      "Volume": -2.0,
+      "StartDelay": 0.8
+    }
+  ],
+  "Volume": -3,
+  "PreventSoundInterruption": true,
+  "AudioCategory": "AudioCat_NPC_Goblin_Gobliterator",
+  "Parent": "SFX_Attn_Loud",
+  "StateBindings": [
+    {
+      "AudioState": "AudioState_Gobliterator_Saw_Charge_Pitch",
+      "Deltas": [
+        {
+          "Value": "Lower",
+          "PitchSemitones": -1.5
+        },
+        {
+          "Value": "Low",
+          "PitchSemitones": -0.75
+        },
+        {
+          "Value": "High",
+          "PitchSemitones": 0.75
+        },
+        {
+          "Value": "Higher",
+          "PitchSemitones": 1.5
+        }
+      ]
+    }
+  ],
+  "DuckingRules": [
+    {
+      "TargetCategory": "AudioCat_NPC_Goblin_Gobliterator_Idle",
+      "DuckingVolumeDb": -5,
+      "AttackMs": 80,
+      "HoldMs": 200,
+      "ReleaseMs": 400,
+      "Curve": "SCurve",
+      "ReleaseCurve": "SCurve"
+    }
+  ]
+}

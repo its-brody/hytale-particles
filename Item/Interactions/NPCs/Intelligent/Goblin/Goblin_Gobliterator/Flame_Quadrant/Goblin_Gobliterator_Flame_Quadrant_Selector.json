@@ -1,0 +1,48 @@
+{
+  "Type": "Selector",
+  "RunTime": 0.8,
+  "Selector": {
+    "Id": "Donut",
+    "MinRadius": 2,
+    "MaxRadius": 23,
+    "Width": 15,
+    "Height": 5,
+    "AngleDeg": 80,
+    "Offset": {
+      "Y": -2
+    }
+  },
+  "HitEntity": {
+    "Interactions": [
+      {
+        "Type": "Replace",
+        "Var": "Flame_Quadrant_Damage",
+        "DefaultValue": {
+          "Interactions": [
+            "Goblin_Gobliterator_Flame_Quadrant_Damage"
+          ]
+        },
+        "DefaultOk": true
+      }
+    ]
+  },
+  "Effects": {
+    "WorldSoundEventId": "SFX_Gobliterator_Flame_Quadrant_Fire",
+    "Particles": [
+      {
+        "SystemId": "Gobliterator_Quadrant_Blast",
+        "TargetEntityPart": "Entity",
+        "DetachedFromModel": true,
+        "TargetNodeName": "Origin",
+        "RotationOffset": {
+          "Yaw": 180
+        },
+        "PositionOffset": {
+          "Y": 0.5
+        }
+      }
+    ],
+    "ItemPlayerAnimationsId": "Goblin_Gobliterator",
+    "ItemAnimationId": "FlameQuadrantShoot"
+  }
+}

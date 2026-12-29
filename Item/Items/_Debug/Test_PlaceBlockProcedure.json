@@ -1,0 +1,220 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Test_PlaceBlockProcedure.name"
+  },
+  "Parent": "Soil_Gravel",
+  "Quality": "Developer",
+  "BlockType": {
+    "RandomTickProcedure": {
+      "Type": "PlaceBlock",
+      "RequireEmptyTarget": true,
+      "Offset": { "X": 0, "Y": 1, "Z": 0 },
+      "Placements": [
+        {
+          "Blocks": [
+            { "Block": "Rubble_Aqua", "Weight": 1 },
+            { "Block": "Rubble_Aqua_Medium", "Weight": 1 },
+            { "Block": "Rubble_Basalt", "Weight": 4 },
+            { "Block": "Rubble_Basalt_Medium", "Weight": 2 },
+            { "Block": "Rubble_Calcite", "Weight": 4 },
+            { "Block": "Rubble_Calcite_Medium", "Weight": 2 },
+            { "Block": "Rubble_Chalk", "Weight": 4 },
+            { "Block": "Rubble_Chalk_Medium", "Weight": 2 },
+            { "Block": "Rubble_Dawnstone", "Weight": 1 },
+            { "Block": "Rubble_Dawnstone_Medium", "Weight": 1 },
+            { "Block": "Rubble_Ice", "Weight": 1 },
+            { "Block": "Rubble_Ice_Medium", "Weight": 1 },
+            { "Block": "Rubble_Lime", "Weight": 4 },
+            { "Block": "Rubble_Lime_Medium", "Weight": 2 },
+            { "Block": "Rubble_Magma_Cooled", "Weight": 2 },
+            { "Block": "Rubble_Magma_Cooled_Medium", "Weight": 1 },
+            { "Block": "Rubble_Marble", "Weight": 2 },
+            { "Block": "Rubble_Marble_Medium", "Weight": 1 },
+            { "Block": "Rubble_Quartzite", "Weight": 2 },
+            { "Block": "Rubble_Quartzite_Medium", "Weight": 1 },
+            { "Block": "Rubble_Sandstone", "Weight": 4 },
+            { "Block": "Rubble_Sandstone_Medium", "Weight": 2 },
+            { "Block": "Rubble_Sandstone_Red", "Weight": 2 },
+            { "Block": "Rubble_Sandstone_Red_Medium", "Weight": 1 },
+            { "Block": "Rubble_Sandstone_White", "Weight": 2 },
+            { "Block": "Rubble_Sandstone_White_Medium", "Weight": 1 },
+            { "Block": "Rubble_Shale", "Weight": 4 },
+            { "Block": "Rubble_Shale_Medium", "Weight": 2 },
+            { "Block": "Rubble_Slate", "Weight": 4 },
+            { "Block": "Rubble_Slate_Medium", "Weight": 2 },
+            { "Block": "Rubble_Stone", "Weight": 10 },
+            { "Block": "Rubble_Stone_Medium", "Weight": 5 },
+            { "Block": "Rubble_Stone_Mossy", "Weight": 4 },
+            { "Block": "Rubble_Stone_Mossy_Medium", "Weight": 2 },
+            { "Block": "Rubble_Volcanic", "Weight": 4 },
+            { "Block": "Rubble_Volcanic_Medium", "Weight": 2 }
+          ]
+        },
+        {
+          "State": "Ore_Stone",
+          "Blocks": [
+            { "Block": "Ore_Copper_Stone", "Weight": 70 },
+            { "Block": "Ore_Gold_Stone", "Weight": 6 },
+            { "Block": "Ore_Iron_Stone", "Weight": 20 },
+            { "Block": "Ore_Mithril_Stone", "Weight": 2 },
+            { "Block": "Ore_Silver_Stone", "Weight": 2 }
+          ]
+        },
+        {
+          "State": "Ore_Sandstone",
+          "Blocks": [
+            { "Block": "Ore_Copper_Sandstone", "Weight": 70 },
+            { "Block": "Ore_Gold_Sandstone", "Weight": 6 },
+            { "Block": "Ore_Iron_Sandstone", "Weight": 20 },
+            { "Block": "Ore_Silver_Sandstone", "Weight": 2 },
+            { "Block": "Ore_Thorium_Sandstone", "Weight": 10 }
+          ]
+        },
+        {
+          "State": "Ore_Basalt",
+          "Blocks": [
+            { "Block": "Ore_Gold_Basalt", "Weight": 6 },
+            { "Block": "Ore_Iron_Basalt", "Weight": 20 },
+            { "Block": "Ore_Iron_Basalt_Cracked", "Weight": 10 },
+            { "Block": "Ore_Silver_Basalt", "Weight": 2 }
+          ]
+        },
+        {
+          "State": "Ore_Slate",
+          "Blocks": [
+            { "Block": "Ore_Cobalt_Slate", "Weight": 10 },
+            { "Block": "Ore_Cobalt_Slate_Cracked", "Weight": 5 },
+            { "Block": "Ore_Iron_Slate", "Weight": 20 },
+            { "Block": "Ore_Silver_Slate", "Weight": 2 }
+          ]
+        },
+        {
+          "State": "Ore_Shale",
+          "Blocks": [
+            { "Block": "Ore_Cobalt_Shale", "Weight": 10 },
+            { "Block": "Ore_Copper_Shale", "Weight": 70 },
+            { "Block": "Ore_Gold_Shale", "Weight": 6 },
+            { "Block": "Ore_Iron_Shale", "Weight": 20 },
+            { "Block": "Ore_Silver_Shale", "Weight": 2 }
+          ]
+        },
+        {
+          "State": "Ore_Volcanic",
+          "Blocks": [
+            { "Block": "Ore_Gold_Volcanic", "Weight": 6 },
+            { "Block": "Ore_Iron_Volcanic", "Weight": 20 },
+            { "Block": "Ore_Silver_Volcanic", "Weight": 2 }
+          ]
+        },
+        {
+          "State": "Ore_Calcite",
+          "Blocks": [
+            { "Block": "Ore_Gold_Calcite", "Weight": 1 }
+          ]
+        },
+        {
+          "State": "Ore_Mud",
+          "Blocks": [
+            { "Block": "Ore_Thorium_Mud", "Weight": 10 },
+            { "Block": "Ore_Thorium_Mud_Cracked", "Weight": 5 }
+          ]
+        },
+        {
+          "State": "Ore_Magma",
+          "Blocks": [
+            { "Block": "Ore_Adamantite_Magma", "Weight": 1 },
+            { "Block": "Ore_Adamantite_Magma_Cracked", "Weight": 0.5 }
+          ]
+        }
+      ]
+    },
+    "State": {
+      "Definitions": {
+        "Ore_Stone": {
+          "Textures": [
+            {
+              "All": "BlockTextures/Rock_Stone.png"
+            }
+          ],
+          "ParticleColor": "#d0d1c1",
+          "TextureComputedColor": "#7D827C"
+        },
+        "Ore_Sandstone": {
+          "Textures": [
+            {
+              "Sides": "BlockTextures/Rock_Sandstone_Side.png",
+              "UpDown": "BlockTextures/Rock_Sandstone_Top.png"
+            }
+          ],
+          "ParticleColor": "#d0d1c1",
+          "TextureComputedColor": "#B78446"
+        },
+        "Ore_Basalt": {
+          "Textures": [
+            {
+              "All": "BlockTextures/Rock_Basalt.png"
+            }
+          ],
+          "ParticleColor": "#d0d1c1",
+          "TextureComputedColor": "#494634"
+        },
+        "Ore_Slate": {
+          "Textures": [
+            {
+              "All": "BlockTextures/Rock_Slate.png"
+            }
+          ],
+          "ParticleColor": "#d0d1c1",
+          "TextureComputedColor": "#28292A"
+        },
+        "Ore_Shale": {
+          "Textures": [
+            {
+              "All": "BlockTextures/Rock_Shale.png"
+            }
+          ],
+          "ParticleColor": "#d0d1c1",
+          "TextureComputedColor": "#3E4847"
+        },
+        "Ore_Volcanic": {
+          "Textures": [
+            {
+              "All": "BlockTextures/Rock_Volcanic.png"
+            }
+          ],
+          "ParticleColor": "#d0d1c1",
+          "TextureComputedColor": "#332929"
+        },
+        "Ore_Calcite": {
+          "Textures": [
+            {
+              "Sides": "BlockTextures/Calcite.png",
+              "UpDown": "BlockTextures/Calcite_Top.png"
+            }
+          ],
+          "ParticleColor": "#efcf22",
+          "TextureComputedColor": "#8D9499"
+        },
+        "Ore_Mud": {
+          "Textures": [
+            {
+              "All": "BlockTextures/Soil_Mud_Dry_Thorium_Cracks03.png"
+            }
+          ],
+          "ParticleColor": "#2f6f12",
+          "TextureComputedColor": "#664326"
+        },
+        "Ore_Magma": {
+          "Textures": [
+            {
+              "Sides": "BlockTextures/Rock_Magma_Cooled_Adamantite_Cracks_Side02.png",
+              "UpDown": "BlockTextures/Rock_Magma_Cooled_Adamantite_Cracks02.png"
+            }
+          ],
+          "ParticleColor": "#b32716",
+          "TextureComputedColor": "#5E0B19"
+        }
+      }
+    }
+  }
+}

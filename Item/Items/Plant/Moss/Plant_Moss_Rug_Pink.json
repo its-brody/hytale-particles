@@ -1,0 +1,31 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Plant_Moss_Rug_Pink.name"
+  },
+  "Parent": "Plant_Moss_Rug_Green",
+  "BlockType": {
+    "CustomModel": "Blocks/Foliage/Plants/Jungle_Plant_Moss.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Blocks/Foliage/Plants/Jungle_Plant_Moss_Texture.png",
+        "Weight": 1
+      }
+    ],
+    "BiomeTint": 0,
+    "Tint": [],
+    "ParticleColor": "#a33f9e",
+    "TextureComputedColor": "#603061",
+    "Gathering": {
+      "Soft": {
+        "DropList": "Plant_Moss_Block_Pink",
+        "IsWeaponBreakable": false
+      },
+      "Tools": [
+        {
+          "Type": "Shears"
+        }
+      ]
+    }
+  },
+  "Icon": "Icons/ItemsGenerated/Plant_Moss_Rug_Pink.png"
+}

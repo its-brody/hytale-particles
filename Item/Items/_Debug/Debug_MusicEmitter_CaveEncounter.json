@@ -1,0 +1,19 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Debug_MusicEmitter_CaveEncounter.name"
+  },
+  "Parent": "Wood_Wisteria_Wild_Trunk_Full",
+  "BlockType": {
+    "BlockEntity": {
+      "Components": {
+        "MusicEmitterBlock": {
+          "MusicContainer": "Track_Encounter_Cave_Test",
+          "AudioCategoryOverride": "AudioCat_AmbientMusic",
+          "ReferenceDistance": 8,
+          "MaxDistance": 25,
+          "SpatialBlend": 0.6
+        }
+      }
+    }
+  }
+}

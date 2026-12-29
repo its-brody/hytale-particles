@@ -1,0 +1,40 @@
+{
+  "Type": "Charging",
+  "FailOnDamage": false,
+  "Effects": {
+    "ItemAnimationId": "Consume",
+    "LocalSoundEventId": "SFX_Consume_Food_Bites_Local",
+    "WorldSoundEventId": "SFX_Consume_Food_Bites",
+    "ClearAnimationOnFinish": true,
+    "ClearSoundEventOnFinish": true
+  },
+  "HorizontalSpeedMultiplier": 0.75,
+  "Next": {
+    "2.5": {
+      "Type": "ModifyInventory",
+      "AdjustHeldItemQuantity": -1,
+      "Next": {
+        "Type": "Serial",
+        "Interactions": [
+          {
+            "Type": "Replace",
+            "DefaultValue": {
+              "Interactions": [
+                "Effect"
+              ]
+            },
+            "Var": "Effect"
+          },
+          {
+            "Type": "Simple",
+            "RunTime": 0.2,
+            "$Comment": "Delay before next consume cycle can start to prevent sound overlap"
+          }
+        ]
+      }
+    }
+  },
+  "Failed": {
+    "Type": "Simple"
+  }
+}

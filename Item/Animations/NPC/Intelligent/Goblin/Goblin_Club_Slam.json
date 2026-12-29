@@ -1,0 +1,12 @@
+{
+  "$Comment": "Goblin Club set plus the mace goblin's MaceSlam and WipeSweat clips.",
+  "Parent": "Goblin_Club",
+  "Animations": {
+    "MaceSlam": {
+      "ThirdPerson": "NPC/Intelligent/Goblin/Animations/Items/Club/Attacks/Mace_Slam/Mace_Slam.blockyanim"
+    },
+    "WipeSweat": {
+      "ThirdPerson": "NPC/Intelligent/Goblin/Animations/Flavor/Wipe_Sweat.blockyanim"
+    }
+  }
+}

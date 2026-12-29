@@ -1,0 +1,25 @@
+{
+  "Type": "Selector",
+  "Selector": {
+    "Id": "AOECircle",
+    "Range": 1.5
+  },
+  "Effects": {
+    "WorldSoundEventId": "SFX_Portal_Neutral",
+    "LocalSoundEventId": "SFX_Portal_Neutral"
+  },
+  "HitEntity": {
+    "Interactions": [
+      {
+        "Type": "Replace",
+        "Var": "Charge_Damage",
+        "DefaultOk": true,
+        "DefaultValue": {
+          "Interactions": [
+            "Void_Spectre_Charge_Damage"
+          ]
+        }
+      }
+    ]
+  }
+}

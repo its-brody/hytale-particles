@@ -1,0 +1,22 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/Effects/Entity_Effect_Burn_01.ogg",
+        "Sounds/Effects/Entity_Effect_Burn_02.ogg",
+        "Sounds/Effects/Entity_Effect_Burn_03.ogg",
+        "Sounds/Effects/Entity_Effect_Burn_04.ogg",
+        "Sounds/Effects/Entity_Effect_Burn_05.ogg"
+      ],
+      "RandomSettings": {
+        "MinPitch": -2,
+        "MaxPitch": 2
+      },
+      "StartDelay": 0
+    }
+  ],
+  "MaxInstance": 5,
+  "Volume": 0,
+  "PreventSoundInterruption": true,
+  "Parent": "SFX_Attn_Moderate"
+}

@@ -1,0 +1,50 @@
+{
+  "Type": "Segment",
+  "NameTranslationKey": "server_no_translation.music.Track_Z3_Cave_01.name",
+  "AudioCategory": "AudioCat_Music_In_Game",
+  "LoopCount": 1,
+  "Layers": [
+    {
+      "Name": "shallow",
+      "Container": { "Type": "SingleTrack", "Track": "Music/Caves/Z3_Cave_Shallow_01.ogg" },
+      "StateBindings": [
+        {
+          "AudioState": "AudioState_CaveRegion",
+          "Deltas": [
+            { "Value": "Shallow",  "VolumeDb": 0.0 },
+            { "Value": "Volcanic", "Mute": true },
+            { "Value": "Deep",     "Mute": true }
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "volcanic",
+      "Container": { "Type": "SingleTrack", "Track": "Music/Caves/Z3_Cave_Volcanic_01.ogg" },
+      "StateBindings": [
+        {
+          "AudioState": "AudioState_CaveRegion",
+          "Deltas": [
+            { "Value": "Shallow",  "Mute": true },
+            { "Value": "Volcanic", "VolumeDb": 0.0 },
+            { "Value": "Deep",     "Mute": true }
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "deep",
+      "Container": { "Type": "SingleTrack", "Track": "Music/Caves/Z3_Cave_Deep_01.ogg" },
+      "StateBindings": [
+        {
+          "AudioState": "AudioState_CaveRegion",
+          "Deltas": [
+            { "Value": "Shallow",  "Mute": true },
+            { "Value": "Volcanic", "Mute": true },
+            { "Value": "Deep",     "VolumeDb": 0.0 }
+          ]
+        }
+      ]
+    }
+  ]
+}

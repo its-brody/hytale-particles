@@ -1,0 +1,39 @@
+{
+  "Type": "Selector",
+  "Selector": {
+    "Id": "Donut",
+    "MaxRadius": 4.3,
+    "Height": 6,
+    "Width": 4.3,
+    "Offset": {
+      "Y": -1
+    }
+  },
+  "RunTime": 0.25,
+  "Effects": {
+    "Particles": [
+      {
+        "SystemId": "Gobliterator_Furnace_Blast",
+        "TargetEntityPart": "Entity",
+        "TargetNodeName": "Origin"
+      }
+    ],
+    "WorldSoundEventId": "SFX_Gobliterator_Furnace_Burst",
+    "ItemPlayerAnimationsId": "Goblin_Gobliterator",
+    "ItemAnimationId": "CannonShoot"
+  },
+  "HitEntity": {
+    "Interactions": [
+      {
+        "Type": "Replace",
+        "Var": "Furnace_Burst_Damage",
+        "DefaultValue": {
+          "Interactions": [
+            "Goblin_Gobliterator_Furnace_Burst_Damage"
+          ]
+        },
+        "DefaultOk": true
+      }
+    ]
+  }
+}

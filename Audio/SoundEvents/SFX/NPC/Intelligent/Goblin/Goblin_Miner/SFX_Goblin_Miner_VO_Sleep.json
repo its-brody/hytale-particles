@@ -1,0 +1,29 @@
+{
+  "MaxInstance": 4,
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/NPC/Intelligent/Goblins/Miner/NPC_Goblin_Miner_VO_Sleep_01.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Miner/NPC_Goblin_Miner_VO_Sleep_02.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Miner/NPC_Goblin_Miner_VO_Sleep_03.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Miner/NPC_Goblin_Miner_VO_Sleep_04.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Miner/NPC_Goblin_Miner_VO_Sleep_05.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Miner/NPC_Goblin_Miner_VO_Sleep_06.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Miner/NPC_Goblin_Miner_VO_Sleep_07.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Miner/NPC_Goblin_Miner_VO_Sleep_08.ogg"
+      ],
+      "Looping": true,
+      "RandomSettings": {
+        "MinPitch": -1.5,
+        "MaxPitch": 1.5,
+        "MinVolume": -1.5
+      },
+      "RoundRobinHistorySize": 5,
+      "Volume": 0
+    }
+  ],
+  "Volume": -4,
+  "PreventSoundInterruption": false,
+  "AudioCategory": "AudioCat_NPC_Goblin_Miner",
+  "Parent": "SFX_Attn_VeryQuiet"
+}

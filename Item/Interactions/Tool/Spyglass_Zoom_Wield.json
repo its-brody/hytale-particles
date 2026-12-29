@@ -1,0 +1,31 @@
+{
+  "$Comment": "Wielding interaction for the spyglass - keeps the chain alive while the player holds secondary so the client-side zoom system stays active. Slows the player and disables sprinting while peering. The marker reveal runs beside this in Spyglass_Marker_Scan.",
+  "Type": "Wielding",
+  "IgnoreForFlaggedConditions": true,
+  "HorizontalSpeedMultiplier": 0.5,
+  "Effects": {
+    "MovementEffects": {
+      "DisableSprint": true
+    },
+    "HideFirstPersonHeldItem": true,
+    "Zoom": {
+      "MagnificationMultiplier": 6,
+      "MouseSensitivityMultiplier": 0.25,
+      "OverlayTexture": "ScreenEffects/Spyglass.png",
+      "DepthOfField": true,
+      "ForcePerspective": "FirstPerson",
+      "LodMultiplier": 3,
+      "InLerp": 0.15,
+      "OutLerp": 0.15,
+      "OverlayFade": true,
+      "OverlayFadePerSecond": 16
+    },
+    "ItemAnimationId": "SpyglassLook",
+    "ClearAnimationOnFinish": true
+  },
+  "Tags": {
+    "Type": [
+      "Spyglass"
+    ]
+  }
+}

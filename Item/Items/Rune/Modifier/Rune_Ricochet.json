@@ -1,0 +1,91 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Rune_Ricochet.name",
+    "Description": "server.items.Rune_Ricochet.description"
+  },
+  "Icon": "Icons/ItemsGenerated/Rune_Ricochet.png",
+  "Quality": "Uncommon",
+  "ItemLevel": 20,
+  "Categories": [
+    "Items.Ingredients"
+  ],
+  "Model": "Items/Runes/Rune_Modifier.blockymodel",
+  "Texture": "Items/Runes/Rune_Textures/Rune_Modifier_ProjectileRicochet.png",
+  "PlayerAnimationsId": "Item",
+  "IconProperties": {
+    "Scale": 0.75,
+    "Rotation": [
+      0,
+      30,
+      15
+    ],
+    "Translation": [
+      5,
+      -21
+    ]
+  },
+  "MaxStack": 1,
+  "Scale": 0.8,
+  "ItemSoundSetId": "ISS_Items_Gems",
+  "Ability": {
+    "Slot": "Support",
+    "RequiresAnyAbilityKeyword": [
+      "Projectile"
+    ],
+    "AttributeModifiers": {
+      "Speed": [
+        {
+          "CalculationType": "Multiplicative",
+          "Amount": 1.4
+        }
+      ],
+      "SplitChildDamage": [
+        {
+          "CalculationType": "Multiplicative",
+          "Amount": 0.8
+        }
+      ],
+      "Cooldown": [
+        {
+          "CalculationType": "Multiplicative",
+          "Amount": 1.3
+        }
+      ],
+      "Ricochet": [
+        {
+          "CalculationType": "Additive",
+          "Amount": 2
+        }
+      ],
+      "Cost": [
+        {
+          "CalculationType": "Multiplicative",
+          "Amount": 1.25
+        }
+      ]
+    }
+  },
+  "Recipe": {
+    "TimeSeconds": 1,
+    "KnowledgeRequired": false,
+    "Input": [
+      {
+        "ItemId": "Ingredient_Rune_Shard",
+        "Quantity": 1
+      }
+    ],
+    "BenchRequirement": [
+      {
+        "Id": "GoblinLab_Workbench",
+        "Type": "Crafting",
+        "Categories": [
+          "GoblinLab_Runes"
+        ],
+        "RequiredAugmentTags": [
+          "goblin_lab_power",
+          "goblin_lab_recipe_c"
+        ]
+      }
+    ]
+  }
+}

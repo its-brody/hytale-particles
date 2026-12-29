@@ -1,0 +1,10 @@
+{
+  "SoundEvents": {
+    "Break": "SFX_Mushroom_Break",
+    "Hit": "SFX_Mushroom_Hit",
+    "Land": "SFX_Mushroom_Land",
+    "Walk": "SFX_Mushroom_Walk",
+    "Build": "SFX_Default_Build",
+    "Harvest": "SFX_Mushroom_Harvest"
+  }
+}

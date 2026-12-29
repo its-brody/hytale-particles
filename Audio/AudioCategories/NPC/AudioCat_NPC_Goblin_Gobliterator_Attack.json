@@ -1,0 +1,24 @@
+{
+  "Volume": 0,
+  "Parent": "AudioCat_NPC_Goblin_Gobliterator",
+  "DuckingRules": [
+    {
+      "TargetCategory": "AudioCat_Ambient",
+      "DuckingVolumeDb": -9,
+      "AttackMs": 80,
+      "HoldMs": 200,
+      "ReleaseMs": 400,
+      "Curve": "SCurve",
+      "ReleaseCurve": "SCurve"
+    },
+    {
+      "TargetCategory": "AudioCat_NPC_Goblin_Gobliterator_Idle",
+      "DuckingVolumeDb": -5,
+      "AttackMs": 80,
+      "HoldMs": 200,
+      "ReleaseMs": 400,
+      "Curve": "SCurve",
+      "ReleaseCurve": "SCurve"
+    }
+  ]
+}

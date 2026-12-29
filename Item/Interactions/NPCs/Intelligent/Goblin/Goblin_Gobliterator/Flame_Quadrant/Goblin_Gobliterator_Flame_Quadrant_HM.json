@@ -1,0 +1,121 @@
+{
+  "Type": "Serial",
+  "Interactions": [
+    {
+      "Type": "ApplyEffect",
+      "EffectId": "Flame_Quadrant_Charge"
+    },
+    {
+      "Type": "Simple",
+      "RunTime": 5.1,
+      "Effects": {
+        "Particles": [
+          {
+            "SystemId": "Gobliterator_Quadrant_Warning",
+            "TargetEntityPart": "Entity",
+            "RotationOffset": {
+              "Yaw": -135
+            },
+            "PositionOffset": {
+              "Y": 0.5
+            },
+            "TargetNodeName": "Origin"
+          },
+          {
+            "SystemId": "Gobliterator_Quadrant_Charge",
+            "TargetEntityPart": "Entity",
+            "PositionOffset": {
+              "Y": 0.5
+            },
+            "Scale": 1,
+            "TargetNodeName": "Origin",
+            "RotationOffset": {
+              "Yaw": -135
+            }
+          },
+          {
+            "SystemId": "Gobliterator_Quadrant_Warning",
+            "TargetEntityPart": "Entity",
+            "RotationOffset": {
+              "Yaw": 135
+            },
+            "PositionOffset": {
+              "Y": 0.5
+            },
+            "TargetNodeName": "Origin"
+          },
+          {
+            "SystemId": "Gobliterator_Quadrant_Charge",
+            "TargetEntityPart": "Entity",
+            "PositionOffset": {
+              "Y": 0.5
+            },
+            "Scale": 1,
+            "TargetNodeName": "Origin",
+            "RotationOffset": {
+              "Yaw": 135
+            }
+          },
+          {
+            "SystemId": "Gobliterator_Quadrant_Warning",
+            "TargetEntityPart": "Entity",
+            "RotationOffset": {
+              "Yaw": 0
+            },
+            "PositionOffset": {
+              "Y": 0.5
+            },
+            "TargetNodeName": "Origin"
+          },
+          {
+            "SystemId": "Gobliterator_Quadrant_Charge",
+            "TargetEntityPart": "Entity",
+            "PositionOffset": {
+              "Y": 0.5
+            },
+            "Scale": 1,
+            "TargetNodeName": "Origin",
+            "RotationOffset": {
+              "Yaw": 0
+            }
+          }
+        ],
+        "WorldSoundEventId": "SFX_Gobliterator_Flame_Quadrant_Charge",
+        "ItemPlayerAnimationsId": "Goblin_Gobliterator",
+        "ItemAnimationId": "FlameQuadrantCharge"
+      }
+    },
+    {
+      "Type": "Parallel",
+      "Interactions": [
+        {
+          "Interactions": [
+            "Goblin_Gobliterator_Flame_Quadrant_Selector_Front_Left_HM"
+          ]
+        },
+        {
+          "Interactions": [
+            "Goblin_Gobliterator_Flame_Quadrant_Selector_Front_Right_HM"
+          ]
+        },
+        {
+          "Interactions": [
+            "Goblin_Gobliterator_Flame_Quadrant_Selector_Back_HM"
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "SendBeacon",
+      "Message": "Stalactite_Trigger_P3"
+    },
+    {
+      "Type": "Simple",
+      "RunTime": 0.1,
+      "Effects": {
+        "ItemAnimationId": "Crouch",
+        "ClearAnimationOnFinish": true
+      }
+    }
+  ]
+}

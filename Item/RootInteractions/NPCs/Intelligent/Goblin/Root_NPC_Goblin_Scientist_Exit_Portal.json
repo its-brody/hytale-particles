@@ -1,0 +1,28 @@
+{
+  "$Comment": "Opens the repaired Ancient Gateway for the Goblin Scientist. She closes it with Root_NPC_Goblin_Scientist_Exit_Portal_Close when she vanishes. This interaction closes it after a safety delay in case she never gets that far. The Scientist spawns this at the gateway centre with SpawnInteraction. The host has no client, so each ChangeState takes its target from the simulated raycast (UseLatestTarget). The raycast starts inside the gateway block, so it always hits the gateway",
+  "Interactions": [
+    {
+      "$Comment": "Open the portal. This fails if the gateway is not Fixed, for example when a player has opened it, so nothing closes it later",
+      "Type": "ChangeState",
+      "UseLatestTarget": true,
+      "Changes": {
+        "Fixed": "ScientistPortal"
+      },
+      "UpdateBlockState": false,
+      "Next": {
+        "$Comment": "Safety delay. Keep it longer than the Celebrate, Enter and Farewell substates of Template_Goblin_Scientist.Completed together, about 10 seconds",
+        "Type": "Simple",
+        "RunTime": 20,
+        "Next": {
+          "$Comment": "Close the portal if she has not closed it already. This only changes the gateway if it is still in ScientistPortal",
+          "Type": "ChangeState",
+          "UseLatestTarget": true,
+          "Changes": {
+            "ScientistPortal": "Fixed"
+          },
+          "UpdateBlockState": false
+        }
+      }
+    }
+  ]
+}

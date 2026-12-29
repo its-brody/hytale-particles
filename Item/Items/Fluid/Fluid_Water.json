@@ -1,0 +1,73 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Fluid_Water.name"
+  },
+  "Icon": "Icons/ItemsGenerated/Fluid_Water.png",
+  "Categories": [
+    "Blocks.Fluids"
+  ],
+  "Model": "Items/Fluid/Water.blockymodel",
+  "Particles": [
+    {
+      "SystemId": "Water_Block"
+    }
+  ],
+  "FirstPersonParticles": [
+    {
+      "SystemId": "Water_Block_FP",
+      "PositionOffset": {
+        "Y": 0.1,
+        "Z": 0.1
+      }
+    }
+  ],
+  "Interactions": {
+    "Secondary": {
+      "Interactions": [
+        {
+          "Type": "PlaceFluid",
+          "FluidToPlace": "Water_Source"
+        }
+      ]
+    }
+  },
+  "BlockType": {
+    "Material": "Solid",
+    "DrawType": "Cube",
+    "Effect": [
+      "Water"
+    ],
+    "Opacity": "Transparent",
+    "Group": "Fluid_Water",
+    "Flags": {},
+    "BlockParticleSetId": "Water",
+    "Textures": [
+      {
+        "Weight": 1,
+        "All": "BlockTextures/Fluid_Water.png"
+      }
+    ],
+    "BlockSoundSetId": "Water",
+    "TextureComputedColor": "#ECECEC"
+  },
+  "PlayerAnimationsId": "Block",
+  "Tags": {
+    "Material": [
+      "Fluid"
+    ]
+  },
+  "MaxStack": 1,
+  "Texture": "Items/Fluid/Water_Texture.png",
+  "IconProperties": {
+    "Scale": 0.58823,
+    "Rotation": [
+      22.5,
+      45,
+      22.5
+    ],
+    "Translation": [
+      0,
+      -13.5
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/Abilities/Ground_Slam/Ability_Ground_Slam_Wave_01.ogg",
+        "Sounds/Abilities/Ground_Slam/Ability_Ground_Slam_Wave_02.ogg",
+        "Sounds/Abilities/Ground_Slam/Ability_Ground_Slam_Wave_03.ogg"
+      ],
+      "Looping": true,
+      "RandomSettings": {
+        "MinPitch": -2,
+        "MaxPitch": 2
+      },
+      "RoundRobinHistorySize": 1
+    }
+  ],
+  "Volume": -2,
+  "PreventSoundInterruption": false,
+  "AudioCategory": "AudioCat_Abilities",
+  "Parent": "SFX_Attn_Moderate"
+}

@@ -1,0 +1,40 @@
+{
+  "Parent": "Soil_Gravel",
+  "TranslationProperties": {
+    "Name": "server.items.Soil_Gravel_Mossy.name"
+  },
+  "Icon": "Icons/ItemsGenerated/Soil_Gravel_Mossy.png",
+  "Categories": [
+    "Blocks.Rocks"
+  ],
+  "Recipe": {
+    "TimeSeconds": 0,
+    "Input": [
+      {
+        "ItemId": "Rubble_Stone_Mossy",
+        "Quantity": 3
+      }
+    ],
+    "BenchRequirement": [
+      {
+        "Type": "Crafting",
+        "Id": "Farmingbench",
+        "Categories": [
+          "Decorative"
+        ]
+      }
+    ],
+    "OutputQuantity": 1
+  },
+  "Set": "Rock_Stone",
+  "BlockType": {
+    "Textures": [
+      {
+        "All": "BlockTextures/Soil_Gravel_Mossy.png",
+        "Weight": 1
+      }
+    ],
+    "ParticleColor": "#7b8253",
+    "TextureComputedColor": "#6F7147"
+  }
+}

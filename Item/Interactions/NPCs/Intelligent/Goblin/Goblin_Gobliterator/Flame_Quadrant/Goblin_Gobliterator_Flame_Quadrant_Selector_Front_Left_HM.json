@@ -1,0 +1,63 @@
+{
+  "Type": "Selector",
+  "Parent": "Goblin_Gobliterator_Flame_Quadrant_Selector",
+  "Selector": {
+    "Id": "Donut",
+    "AngleDeg": 90,
+    "YawOffsetDeg": 45
+  },
+  "HitEntity": {
+    "Interactions": [
+      {
+        "Type": "Replace",
+        "Var": "Flame_Quadrant_Damage_Front_Left",
+        "DefaultValue": {
+          "Interactions": [
+            "Goblin_Gobliterator_Flame_Quadrant_Damage_Front_Left_HM"
+          ]
+        },
+        "DefaultOk": true
+      }
+    ]
+  },
+  "Effects": {
+    "Particles": [
+      {
+        "SystemId": "Gobliterator_Quadrant_Blast",
+        "TargetEntityPart": "Entity",
+        "DetachedFromModel": true,
+        "TargetNodeName": "Origin",
+        "RotationOffset": {
+          "Yaw": -135
+        },
+        "PositionOffset": {
+          "Y": 0.5
+        }
+      },
+      {
+        "SystemId": "Gobliterator_Quadrant_Blast",
+        "TargetEntityPart": "Entity",
+        "DetachedFromModel": true,
+        "TargetNodeName": "Origin",
+        "RotationOffset": {
+          "Yaw": 135
+        },
+        "PositionOffset": {
+          "Y": 0.5
+        }
+      },
+      {
+        "SystemId": "Gobliterator_Quadrant_Blast",
+        "TargetEntityPart": "Entity",
+        "DetachedFromModel": true,
+        "TargetNodeName": "Origin",
+        "RotationOffset": {
+          "Yaw": 0
+        },
+        "PositionOffset": {
+          "Y": 0.5
+        }
+      }
+    ]
+  }
+}

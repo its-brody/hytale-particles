@@ -1,0 +1,7 @@
+{
+  "Parent": "SFX_Goblin_Scrapper_VO_Rally",
+  "Volume": -4,
+  "MaxDistance": 25,
+  "StartAttenuationDistance": 8,
+  "MaxInstance": 8
+}

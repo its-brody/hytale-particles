@@ -1,0 +1,141 @@
+{
+  "Type": "Serial",
+  "Interactions": [
+    {
+      "Type": "Simple",
+      "Effects": {
+        "WorldSoundEventId": "SFX_Skeleton_Elite_Downstrike_Charging",
+        "ItemPlayerAnimationsId": "Skeleton_Elite_Sword",
+        "ItemAnimationId": "DownstrikeCharging",
+        "MovementEffects": {
+          "DisableAll": true
+        }
+      },
+      "RunTime": 1.5
+    },
+    {
+      "Type": "ApplyForce",
+      "Effects": {
+        "WorldSoundEventId": "SFX_Skeleton_Elite_Leap",
+        "ItemPlayerAnimationsId": "Skeleton_Elite_Sword",
+        "ItemAnimationId": "DownstrikeLeap",
+        "MovementEffects": {
+          "DisableAll": false
+        },
+        "Trails": [
+          {
+            "PositionOffset": {
+              "X": 0.7,
+              "Y": 0,
+              "Z": 0
+            },
+            "RotationOffset": {
+              "Pitch": 0,
+              "Roll": 90,
+              "Yaw": 0
+            },
+            "TargetNodeName": "Handle",
+            "TrailId": "Small_Default"
+          }
+        ]
+      },
+      "$Comment": "Direction is normalised, then scaled by Force. The NPC role multiplies every applied velocity by its KnockbackScale. The Skeleton Elite has a KnockbackScale of 0.1, so the effective force is a tenth of this value. If KnockbackScale changes, scale Force by the inverse. The leap must reach a target that backs away during the roar. WaitForGround holds the impact until the landing, so the extra air time needs no retiming.",
+      "WaitForGround": true,
+      "Force": 100,
+      "Direction": {
+        "X": 0,
+        "Y": 0.5,
+        "Z": -1
+      },
+      "ChangeVelocityType": "Set",
+      "VelocityConfig": {
+        "AirResistance": 0.99,
+        "AirResistanceMax": 0.91,
+        "GroundResistance": 0.80,
+        "GroundResistanceMax": 0.65,
+        "Threshold": 0.1,
+        "Style": "Linear"
+      },
+      "Next": {
+        "Type": "Selector",
+        "RunTime": 0.2,
+        "Effects": {
+          "ItemPlayerAnimationsId": "Skeleton_Elite_Sword",
+          "ItemAnimationId": "DownstrikeCharged",
+          "Trails": [
+            {
+              "PositionOffset": {
+                "X": 0.7,
+                "Y": 0,
+                "Z": 0
+              },
+              "RotationOffset": {
+                "Pitch": 0,
+                "Roll": 90,
+                "Yaw": 0
+              },
+              "TargetNodeName": "Handle",
+              "TrailId": "Small_Default"
+            }
+          ],
+          "WorldSoundEventId": "SFX_Skeleton_Elite_Downstrike_Charged"
+        },
+        "Selector": {
+              "Id": "Horizontal",
+              "Direction": "ToLeft",
+              "TestLineOfSight": true,
+              "ExtendTop": 1.5,
+              "ExtendBottom": 1.0,
+              "StartDistance": 0.5,
+              "EndDistance": 5.5,
+              "Length": 120,
+              "RollOffset": 90,
+              "YawStartOffset": -60
+        },
+        "HitEntity": {
+          "Interactions": [
+            {
+              "Type": "Replace",
+              "Var": "Sword_Downstrike_Damage",
+              "DefaultOk": true,
+              "DefaultValue": {
+                "Interactions": [
+                  "Skeleton_Elite_Sword_Downstrike_Damage"
+                ]
+              }
+            }
+          ]
+        },
+        "Next": {
+          "Type": "Simple",
+          "$Comment": "Pad the interaction length",
+          "RunTime": 0.3
+        }
+      }
+    },
+    {
+      "Type": "Simple",
+      "Effects": {
+        "ItemPlayerAnimationsId": "Skeleton_Elite_Sword",
+        "ItemAnimationId": "DownstrikeStuck",
+        "MovementEffects": {
+          "DisableAll": true
+        },
+        "WorldSoundEventId": "SFX_Skeleton_Elite_Downstrike_Stuck"
+      },
+      "RunTime": 1.25
+    },
+    {
+      "Type": "Simple",
+      "Effects": {
+        "ItemPlayerAnimationsId": "Skeleton_Elite_Sword",
+        "ItemAnimationId": "DownstrikeStuckEnd",
+        "MovementEffects": {
+          "DisableAll": true
+        },
+        "WorldSoundEventId": "SFX_Skeleton_Elite_Downstrike_Sword_Pull"
+      },
+      "RunTime": 0.75
+    }
+  ]
+}

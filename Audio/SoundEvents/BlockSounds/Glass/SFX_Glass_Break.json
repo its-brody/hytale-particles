@@ -1,0 +1,22 @@
+{
+  "AudioCategory": "AudioCat_BlockSounds",
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/Blocks/Glass/Glass_Break_01.ogg",
+        "Sounds/Blocks/Glass/Glass_Break_02.ogg",
+        "Sounds/Blocks/Glass/Glass_Break_03.ogg",
+        "Sounds/Blocks/Glass/Glass_Break_04.ogg",
+        "Sounds/Blocks/Glass/Glass_Break_05.ogg"
+      ],
+      "RoundRobinHistorySize": 2,
+      "RandomSettings": {
+        "MinPitch": -1,
+        "MaxPitch": 1
+      }
+    }
+  ],
+  "PreventSoundInterruption": true,
+  "Volume": 0,
+  "Parent": "SFX_Attn_Quiet"
+}

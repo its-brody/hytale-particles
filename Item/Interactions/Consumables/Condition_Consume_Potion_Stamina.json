@@ -1,0 +1,11 @@
+{
+  "Type": "Condition",
+  "RequiredGameMode": "Adventure",
+  "Crouching": false,
+  "Next": {
+    "Type": "CooldownCondition",
+    "Id": "Potion_Consume_Stamina",
+    "Next": "Consume_Charge_Potion_Fastest"
+  },
+  "Failed": "Block_Secondary"
+}

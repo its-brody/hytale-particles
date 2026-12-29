@@ -1,0 +1,65 @@
+{
+  "AudioCategory": "AudioCat_Ambient",
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Electric_Sparks_A_01.ogg",
+        "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Electric_Sparks_A_02.ogg",
+        "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Electric_Sparks_A_03.ogg",
+        "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Electric_Sparks_A_04.ogg",
+        "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Electric_Sparks_A_05.ogg",
+        "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Electric_Sparks_A_06.ogg",
+        "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Electric_Sparks_A_07.ogg",
+        "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Electric_Sparks_A_08.ogg",
+        "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Electric_Sparks_A_09.ogg",
+        "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Electric_Sparks_A_10.ogg",
+        "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Electric_Sparks_A_11.ogg"
+      ],
+      "RandomSettings": {
+        "MinVolume": -2,
+        "MinPitch": -2,
+        "MaxPitch": 2,
+        "MaxVolume": 2
+      },
+      "RoundRobinHistorySize": 5,
+      "Volume": 0
+    },
+    {
+      "Files": [
+        "Sounds/Items/Portal/Textures/Portal_Zap_01.ogg",
+        "Sounds/Items/Portal/Textures/Portal_Zap_02.ogg",
+        "Sounds/Items/Portal/Textures/Portal_Zap_03.ogg",
+        "Sounds/Items/Portal/Textures/Portal_Zap_04.ogg"
+      ],
+      "RandomSettings": {
+        "MinVolume": -2,
+        "MinPitch": -2,
+        "MaxPitch": 2,
+        "MaxVolume": 2
+      },
+      "RoundRobinHistorySize": 3,
+      "Volume": 4
+    },
+    {
+      "Files": [
+        "Sounds/Items/Portal/Textures/Portal_Magic_01.ogg",
+        "Sounds/Items/Portal/Textures/Portal_Magic_02.ogg",
+        "Sounds/Items/Portal/Textures/Portal_Magic_03.ogg"
+      ],
+      "RandomSettings": {
+        "MinVolume": -2,
+        "MinPitch": -2,
+        "MaxPitch": 2,
+        "MaxVolume": 2
+      },
+      "RoundRobinHistorySize": 2,
+      "Volume": 4
+    }
+  ],
+  "PreventSoundInterruption": true,
+  "Volume": 4,
+  "Parent": "SFX_Attn_VeryQuiet",
+  "Pitch": 4,
+  "StartAttenuationDistance": 4,
+  "MaxDistance": 24
+}

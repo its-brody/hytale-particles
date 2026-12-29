@@ -1,0 +1,86 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Tool_Repair_Kit_Goblin.name",
+    "Description": "server.items.Tool_Repair_Kit_Goblin.description"
+  },
+  "Icon": "Icons/ItemsGenerated/Tool_Repair_Kit_Goblin.png",
+  "Model": "Items/Tools/Repair_Kit/Repair_Kit_Scrap.blockymodel",
+  "Texture": "Items/Tools/Repair_Kit/Repair_Kit_Scrap_Texture.png",
+  "Interactions": {
+    "Primary": {
+      "Interactions": [
+        {
+          "Type": "OpenCustomUI",
+          "Page": {
+            "Id": "ItemRepair",
+            "RepairPenalty": 0.0
+          }
+        }
+      ]
+    },
+    "Secondary": {
+      "Interactions": [
+        {
+          "Type": "OpenCustomUI",
+          "Page": {
+            "Id": "ItemRepair",
+            "RepairPenalty": 0.0
+          }
+        }
+      ]
+    }
+  },
+  "Recipe": {
+    "TimeSeconds": 1,
+    "KnowledgeRequired": false,
+    "BenchRequirement": [
+      {
+        "Id": "GoblinLab_Workbench",
+        "Type": "Crafting",
+        "Categories": [
+          "GoblinLab_Gadgets"
+        ],
+        "RequiredAugmentTags": [
+          "goblin_lab_power",
+          "goblin_lab_recipe_c"
+        ]
+      }
+    ],
+    "Input": [
+      {
+        "ItemId": "Ingredient_Scraps",
+        "Quantity": 30
+      },
+      {
+        "ItemId": "Ingredient_Gadget_Assembly",
+        "Quantity": 3
+      },
+      {
+        "ItemId": "Ingredient_Spider_Silk",
+        "Quantity": 2
+      },
+      {
+        "ItemId": "Ingredient_Deep_Resource",
+        "Quantity": 1
+      }
+    ],
+    "OutputQuantity": 2
+  },
+  "ItemSoundSetId": "ISS_Weapons_Wood",
+  "Quality": "Uncommon",
+  "ItemLevel": 16,
+  "MaxStack": 25,
+  "IconProperties": {
+    "Scale": 0.58823,
+    "Rotation": [
+      341,
+      141,
+      8
+    ],
+    "Translation": [
+      -2,
+      -12
+    ]
+  },
+  "PlayerAnimationsId": "Item"
+}

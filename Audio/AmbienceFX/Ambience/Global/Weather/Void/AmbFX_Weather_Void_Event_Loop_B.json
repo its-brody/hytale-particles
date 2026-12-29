@@ -1,0 +1,29 @@
+{
+  "AudioCategory": "AudioCat_Ambient",
+  "Conditions": {
+    "WeatherTagPattern": "Void_Any"
+  },
+  "AmbientBed": {
+    "Track": "Sounds/Environments/Void/Ambience_Void_Loop_B_Stereo_01.ogg",
+    "Volume": -16.0,
+    "StateBindings": [
+      {
+        "AudioState": "AudioState_Void_Escalation",
+        "Deltas": [
+          {
+            "Value": "Tier1",
+            "VolumeDb": -10.0
+          },
+          {
+            "Value": "Tier2",
+            "VolumeDb": -4.0
+          },
+          {
+            "Value": "Tier3",
+            "VolumeDb": 0.0
+          }
+        ]
+      }
+    ]
+  }
+}

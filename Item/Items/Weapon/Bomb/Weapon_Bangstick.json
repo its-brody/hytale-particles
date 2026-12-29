@@ -1,0 +1,75 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Weapon_Bangstick.name",
+    "Description": "server.items.Weapon_Bangstick.description"
+  },
+  "Categories": [
+    "Items.Weapons"
+  ],
+  "Quality": "Uncommon",
+  "ItemLevel": 11,
+  "PlayerAnimationsId": "Item",
+  "Interactions": {
+    "Primary": {
+      "Interactions": [
+        "Bangstick_Throw"
+      ]
+    }
+  },
+  "MaxStack": 5,
+  "IconProperties": {
+    "Scale": 0.75,
+    "Rotation": [
+      4.685,
+      331,
+      322
+    ],
+    "Translation": [
+      -8,
+      -14
+    ]
+  },
+  "Model": "Items/Weapons/Bomb/Bangstick.blockymodel",
+  "Texture": "Items/Weapons/Bomb/Bangstick_Texture.png",
+  "Icon": "Icons/ItemsGenerated/Weapon_Bangstick.png",
+  "Tags": {
+    "Type": [
+      "Weapon"
+    ],
+    "Family": [
+      "Bomb"
+    ]
+  },
+  "Weapon": {},
+  "Recipe": {
+    "Input": [
+      {
+        "ItemId": "Ingredient_Scraps",
+        "Quantity": 10
+      },
+      {
+        "ItemId": "Ingredient_Powder_Boom",
+        "Quantity": 8
+      },
+      {
+        "ItemId": "Ingredient_Spider_Silk",
+        "Quantity": 1
+      }
+    ],
+    "BenchRequirement": [
+      {
+        "Id": "GoblinLab_Workbench",
+        "Categories": [
+          "GoblinLab_Gadgets"
+        ],
+        "RequiredAugmentTags": [
+          "goblin_lab_power"
+        ]
+      }
+    ],
+    "TimeSeconds": 1,
+    "KnowledgeRequired": false
+  },
+  "Scale": 1.1,
+  "DroppedItemAnimation": "Items/Animations/Dropped/Dropped_Diagonal_Left.blockyanim"
+}

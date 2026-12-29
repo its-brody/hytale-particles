@@ -1,0 +1,10 @@
+{
+  "Conditions": {
+    "WeatherTagPattern": {
+      "Op": "Equals",
+      "Tag": "Void=Tier3"
+    }
+  },
+  "MusicContainer": "Track_Void_Escalation",
+  "Priority": 90
+}

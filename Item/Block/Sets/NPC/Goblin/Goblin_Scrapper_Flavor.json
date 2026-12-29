@@ -1,0 +1,7 @@
+{
+  "IncludeBlockTypes": [
+    "*_Trash*",
+    "Furniture_Goblin_Window",
+    "Furniture_Goblin_Brazier"
+  ]
+}

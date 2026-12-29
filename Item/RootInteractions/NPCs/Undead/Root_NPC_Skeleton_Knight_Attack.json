@@ -1,0 +1,34 @@
+{
+  "Interactions": [
+    {
+      "Type": "EffectCondition",
+      "Entity": "User",
+      "EntityEffectIds": [
+        "Hit_Interrupt_Stunned"
+      ],
+      "Match": "None",
+      "Next": {
+        "Type": "Serial",
+        "Interactions": [
+          "Hit_Interrupt_Begin_Protected_Attack",
+          {
+            "Type": "Chaining",
+            "ChainId": "Slashes",
+            "ChainingAllowance": 15,
+            "Next": [
+              "Skeleton_Knight_Sword_Swing_Left",
+              "Skeleton_Knight_Sword_Swing_Right",
+              "Skeleton_Knight_Sword_Swing_Down",
+              "Skeleton_Knight_Shield_Block"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "Tags": {
+    "Attack": [
+      "Melee"
+    ]
+  }
+}

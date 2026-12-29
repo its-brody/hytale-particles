@@ -1,0 +1,31 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/NPC/Intelligent/Goblins/Scrapper/NPC_Goblin_Scrapper_VO_Idle_Phrase_C_01.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Scrapper/NPC_Goblin_Scrapper_VO_Idle_Phrase_C_02.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Scrapper/NPC_Goblin_Scrapper_VO_Idle_Phrase_C_03.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Scrapper/NPC_Goblin_Scrapper_VO_Idle_Phrase_C_04.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Scrapper/NPC_Goblin_Scrapper_VO_Idle_Phrase_C_05.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Scrapper/NPC_Goblin_Scrapper_VO_Idle_Phrase_C_06.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Scrapper/NPC_Goblin_Scrapper_VO_Idle_Phrase_C_07.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Scrapper/NPC_Goblin_Scrapper_VO_Idle_Phrase_C_08.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Scrapper/NPC_Goblin_Scrapper_VO_Idle_Phrase_C_09.ogg"
+      ],
+      "RandomSettings": {
+        "MinPitch": -1.5,
+        "MaxPitch": 1.5,
+        "MinVolume": -1.5
+      },
+      "RoundRobinHistorySize": 4,
+      "Probability": 100,
+      "StartDelay": 0,
+      "Volume": 0
+    }
+  ],
+  "MaxInstance": 4,
+  "Volume": -4,
+  "PreventSoundInterruption": true,
+  "AudioCategory": "AudioCat_NPC_Goblin_Scrapper",
+  "Parent": "SFX_Attn_Quiet"
+}

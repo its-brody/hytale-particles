@@ -1,0 +1,125 @@
+{
+  "$Comment": "Test-only copy of Weapon_Shortbow_Primary_Shoot_Charge that adds a persistent zoom while drawing. Kept separate so only Weapon_Shortbow_Test_Zoom gets the zoom, not every shortbow that shares the base charge step. PersistZoom keeps the zoom applied through the release/strength steps until the chain ends. Used by Test_Zoom_Bow_Primary_Shoot.",
+  "Type": "Charging",
+  "AllowIndefiniteHold": true,
+  "DisplayProgress": false,
+  "Effects": {
+    "ItemAnimationId": "ShootCharging",
+    "ClearAnimationOnFinish": true,
+    "ClearSoundEventOnFinish": true,
+    "WorldSoundEventId": "SFX_Bow_T2_Draw",
+    "LocalSoundEventId": "SFX_Bow_T2_Draw_Local",
+    "Particles": [
+      {
+        "PositionOffset": {
+          "X": 0.075,
+          "Y": -0.4,
+          "Z": 0.075
+        },
+        "RotationOffset": {
+          "Pitch": 0,
+          "Roll": 0,
+          "Yaw": 90
+        },
+        "Scale": 0.5,
+        "TargetNodeName": "Handle",
+        "SystemId": "Bow_Charging"
+      }
+    ],
+    "Zoom": {
+      "MagnificationMultiplier": 2.5,
+      "MouseSensitivityMultiplier": 0.6,
+      "DepthOfField": true,
+      "ForcePerspective": "None",
+      "InLerp": 0.05,
+      "OutLerp": 0.05,
+      "OverlayTexture": "ScreenEffects/Snow.png",
+      "OverlayFade": true,
+      "OverlayFadePerSecond": 4
+    },
+    "PersistZoom": true
+  },
+  "HorizontalSpeedMultiplier": 0.67,
+  "Next": {
+    "0.1": {
+      "Type": "ChangeStat",
+      "Behaviour": "Set",
+      "StatModifiers": {
+        "Ammo": 0
+      },
+      "Next": {
+        "Type": "Replace",
+        "Var": "Primary_Shoot_Strength_0",
+        "DefaultValue": {
+          "Interactions": [
+            "Weapon_Shortbow_Primary_Shoot_Strength_0"
+          ]
+        }
+      }
+    },
+    "0.3": {
+      "Type": "ChangeStat",
+      "Behaviour": "Set",
+      "StatModifiers": {
+        "Ammo": 0
+      },
+      "Next": {
+        "Type": "Replace",
+        "Var": "Primary_Shoot_Strength_1",
+        "DefaultValue": {
+          "Interactions": [
+            "Weapon_Shortbow_Primary_Shoot_Strength_1"
+          ]
+        }
+      }
+    },
+    "0.6": {
+      "Type": "ChangeStat",
+      "Behaviour": "Set",
+      "StatModifiers": {
+        "Ammo": 0
+      },
+      "Next": {
+        "Type": "Replace",
+        "Var": "Primary_Shoot_Strength_2",
+        "DefaultValue": {
+          "Interactions": [
+            "Weapon_Shortbow_Primary_Shoot_Strength_2"
+          ]
+        }
+      }
+    },
+    "0.9": {
+      "Type": "ChangeStat",
+      "Behaviour": "Set",
+      "StatModifiers": {
+        "Ammo": 0
+      },
+      "Next": {
+        "Type": "Replace",
+        "Var": "Primary_Shoot_Strength_3",
+        "DefaultValue": {
+          "Interactions": [
+            "Weapon_Shortbow_Primary_Shoot_Strength_3"
+          ]
+        }
+      }
+    },
+    "1.2": {
+      "Type": "ChangeStat",
+      "Behaviour": "Set",
+      "StatModifiers": {
+        "Ammo": 0
+      },
+      "Next": {
+        "Type": "Replace",
+        "Var": "Primary_Shoot_Strength_4",
+        "DefaultValue": {
+          "Interactions": [
+            "Weapon_Shortbow_Primary_Shoot_Strength_4"
+          ]
+        }
+      }
+    }
+  }
+}

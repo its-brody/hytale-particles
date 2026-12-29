@@ -1,0 +1,139 @@
+{
+  "Type": "Serial",
+  "Interactions": [
+    {
+      "Type": "Simple",
+      "Effects": {
+        "ItemPlayerAnimationsId": "Goblin_Pickaxe",
+        "ItemAnimationId": "DownstrikeCharging",
+        "WorldSoundEventId": "SFX_Goblin_Miner_VO_Downstrike_Charge",
+        "MovementEffects": {
+          "DisableAll": true
+        }
+      },
+      "RunTime": 1.5
+    },
+    {
+      "Type": "ApplyForce",
+      "Effects": {
+        "WorldSoundEventId": "SFX_Goblin_Miner_VO_Downstrike_Leap",
+        "ItemPlayerAnimationsId": "Goblin_Pickaxe",
+        "ItemAnimationId": "DownstrikeLeap",
+        "MovementEffects": {
+          "DisableAll": false
+        },
+        "Trails": [
+          {
+            "PositionOffset": {
+              "X": 0.7,
+              "Y": 0,
+              "Z": 0
+            },
+            "RotationOffset": {
+              "Pitch": 0,
+              "Roll": 90,
+              "Yaw": 0
+            },
+            "TargetNodeName": "Handle",
+            "TrailId": "Small_Default"
+          }
+        ]
+      },
+      "WaitForGround": true,
+      "Force": 50,
+      "Direction": {
+        "X": 0,
+        "Y": 2,
+        "Z": -1
+      },
+      "ChangeVelocityType": "Set",
+      "VelocityConfig": {
+        "AirResistance": 0.99,
+        "AirResistanceMax": 0.91,
+        "GroundResistance": 0.80,
+        "GroundResistanceMax": 0.65,
+        "Threshold": 0.1,
+        "Style": "Linear"
+      },
+      "Next": {
+        "Type": "Selector",
+        "RunTime": 0.083,
+        "Effects": {
+          "ItemPlayerAnimationsId": "Goblin_Pickaxe",
+          "ItemAnimationId": "DownstrikeCharged",
+          "Trails": [
+            {
+              "PositionOffset": {
+                "X": 0.7,
+                "Y": 0,
+                "Z": 0
+              },
+              "RotationOffset": {
+                "Pitch": 0,
+                "Roll": 90,
+                "Yaw": 0
+              },
+              "TargetNodeName": "Handle",
+              "TrailId": "Small_Default"
+            }
+          ],
+          "WorldSoundEventId": "SFX_Goblin_Miner_VO_Downstrike_Land"
+        },
+        "Selector": {
+          "Id": "AOECircle",
+          "Range": 2,
+          "Offset": {
+            "X": 0,
+            "Y": 0,
+            "Z": -1.5
+          }
+        },
+        "HitEntity": {
+          "Interactions": [
+            {
+              "Type": "Replace",
+              "Var": "Pickaxe_Downstrike_Damage",
+              "DefaultOk": true,
+              "DefaultValue": {
+                "Interactions": [
+                  "Goblin_Miner_Pickaxe_Downstrike_Damage"
+                ]
+              }
+            }
+          ]
+        },
+        "Next": {
+          "Type": "Simple",
+          "$Comment": "Pad the interaction length",
+          "RunTime": 0.417,
+          "Next": "Hit_Interrupt_Finish_Protected_Attack"
+        }
+      }
+    },
+    {
+      "Type": "Simple",
+      "Effects": {
+        "ItemPlayerAnimationsId": "Goblin_Pickaxe",
+        "ItemAnimationId": "DownstrikeStuck",
+        "WorldSoundEventId": "SFX_Goblin_Miner_VO_Downstrike_Pull",
+        "ClearSoundEventOnFinish": true,
+        "MovementEffects": {
+          "DisableAll": true
+        }
+      },
+      "RunTime": 3
+    },
+    {
+      "Type": "Simple",
+      "Effects": {
+        "ItemPlayerAnimationsId": "Goblin_Pickaxe",
+        "ItemAnimationId": "DownstrikeStuckEnd",
+        "WorldSoundEventId": "SFX_Goblin_Miner_VO_Downstrike_Free",
+        "MovementEffects": {
+          "DisableAll": true
+        }
+      },
+      "RunTime": 0.75
+    }
+  ]
+}

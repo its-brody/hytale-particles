@@ -1,0 +1,19 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/NPC/Beasts/Bear_Voidtaken/Bear_Voidtaken_Charge_Roar_01.ogg",
+        "Sounds/NPC/Beasts/Bear_Voidtaken/Bear_Voidtaken_Charge_Roar_02.ogg",
+        "Sounds/NPC/Beasts/Bear_Voidtaken/Bear_Voidtaken_Charge_Roar_03.ogg",
+        "Sounds/NPC/Beasts/Bear_Voidtaken/Bear_Voidtaken_Charge_Roar_04.ogg"
+      ],
+      "Volume": -1
+    }
+  ],
+  "Volume": 1,
+  "PreventSoundInterruption": true,
+  "AudioCategory": "AudioCat_NPC_Bear_Grizzly",
+  "Parent": "SFX_Attn_Moderate",
+  "SpatialBlend": 0.5,
+  "MaxDistance": 35
+}

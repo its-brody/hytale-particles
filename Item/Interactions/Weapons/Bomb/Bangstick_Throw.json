@@ -1,0 +1,37 @@
+{
+  "Type": "Serial",
+  "Interactions": [
+    {
+      "Type": "Simple",
+      "RunTime": 0.25,
+      "Effects": {
+        "ItemAnimationId": "Throw",
+        "WorldSoundEventId": "SFX_Flame_Ignite",
+        "LocalSoundEventId": "SFX_Flame_Ignite"
+      }
+    },
+    {
+      "Type": "ResetCooldown",
+      "Cooldown": {
+        "Cooldown": 1.5
+      }
+    },
+    {
+      "Type": "ModifyInventory",
+      "ItemToRemove": {
+        "Id": "Weapon_Bangstick",
+        "Quantity": 1
+      }
+    },
+    {
+      "Type": "Projectile",
+      "OnItemChangeBehavior": "Ignore",
+      "Config": "Projectile_Config_Bangstick",
+      "Next": {
+        "Type": "Simple",
+        "RunTime": 0.2,
+        "OnItemChangeBehavior": "Ignore"
+      }
+    }
+  ]
+}

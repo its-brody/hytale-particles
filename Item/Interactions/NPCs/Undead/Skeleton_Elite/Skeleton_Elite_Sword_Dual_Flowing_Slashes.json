@@ -1,0 +1,231 @@
+{
+  "Type": "Simple",
+  "Effects": {
+    "ItemPlayerAnimationsId": "Skeleton_Elite_Sword_Dual",
+    "ItemAnimationId": "FlowingSlashes"
+  },
+  "$Comment": "Prepare Delay",
+  "RunTime": 0.600,
+  "Next": {
+    "Type": "Parallel",
+    "$Comment": "Make sure this parallel interaction is needed and can't be optimized away",
+    "Interactions": [
+      {
+        "Interactions": [
+          {
+            "Type": "Selector",
+            "$Comment": "Length of Combat",
+            "RunTime": 0.200,
+            "Selector": {
+              "Id": "Horizontal",
+              "Direction": "ToLeft",
+              "TestLineOfSight": true,
+              "ExtendTop": 0.5,
+              "ExtendBottom": 1.5,
+              "StartDistance": 0.5,
+              "EndDistance": 4.0,
+              "Length": 210,
+              "RollOffset": -30,
+              "YawStartOffset": -105
+            },
+            "HitEntity": {
+              "Interactions": [
+                {
+                  "Type": "Replace",
+                  "DefaultValue": {
+                    "Interactions": [
+                      "Skeleton_Elite_Sword_Dual_Flowing_Slashes_Damage"
+                    ]
+                  },
+                  "Var": "Sword_Dual_Flowing_Slashes_Damage"
+                }
+              ]
+            },
+            "Next": {
+              "Type": "Simple",
+              "$Comment": "Pad the interaction length",
+              "RunTime": 0.283,
+              "Next": {
+                "Type": "Parallel",
+                "$Comment": "Make sure this parallel interaction is needed and can't be optimized away",
+                "Interactions": [
+                  {
+                    "Interactions": [
+                      {
+                        "Type": "Selector",
+                        "$Comment": "Length of Combat",
+                        "RunTime": 0.267,
+                        "Selector": {
+                          "Id": "Horizontal",
+                          "Direction": "ToLeft",
+                          "TestLineOfSight": true,
+                          "ExtendTop": 0.5,
+                          "ExtendBottom": 1.5,
+                          "StartDistance": 0.5,
+                          "EndDistance": 4.0,
+                          "Length": 225,
+                          "RollOffset": 30,
+                          "YawStartOffset": -90
+                        },
+                        "HitEntity": {
+                          "Interactions": [
+                            {
+                              "Type": "Replace",
+                              "DefaultValue": {
+                                "Interactions": [
+                                  "Skeleton_Elite_Sword_Dual_Flowing_Slashes_Damage"
+                                ]
+                              },
+                              "Var": "Sword_Dual_Flowing_Slashes_Damage"
+                            }
+                          ]
+                        },
+                        "Next": {
+                          "Type": "Simple",
+                          "$Comment": "Pad the interaction length",
+                          "RunTime": 0.07,
+                          "Next": {
+                            "Type": "Parallel",
+                            "$Comment": "Make sure this parallel interaction is needed and can't be optimized away",
+                            "Interactions": [
+                              {
+                                "Interactions": [
+                                  {
+                                    "Type": "Selector",
+                                    "$Comment": "Length of Combat",
+                                    "RunTime": 0.117,
+                                    "Selector": {
+                                      "Id": "Horizontal",
+                                      "Direction": "ToLeft",
+                                      "TestLineOfSight": true,
+                                      "ExtendTop": 1.0,
+                                      "ExtendBottom": 1.0,
+                                      "StartDistance": 0.5,
+                                      "EndDistance": 6.0,
+                                      "Length": 105,
+                                      "RollOffset": 80,
+                                      "YawStartOffset": -60
+                                    },
+                                    "HitEntity": {
+                                      "Interactions": [
+                                        {
+                                          "Type": "Replace",
+                                          "DefaultValue": {
+                                            "Interactions": [
+                                              "Skeleton_Elite_Sword_Dual_Flowing_Slashes_Damage"
+                                            ]
+                                          },
+                                          "Var": "Sword_Dual_Flowing_Slashes_Damage"
+                                        }
+                                      ]
+                                    },
+                                    "Next": {
+                                      "Type": "Simple",
+                                      "$Comment": "Pad the interaction length",
+                                      "RunTime": 0.717
+                                    }
+                                  }
+                                ]
+                              },
+                              {
+                                "Interactions": [
+                                  {
+                                    "Type": "Simple",
+                                    "$Comment": "Length of Effect",
+                                    "RunTime": 0.217,
+                                    "Effects": {
+                                      "Trails": [
+                                        {
+                                          "PositionOffset": {
+                                            "X": 1.5,
+                                            "Y": 0,
+                                            "Z": 0
+                                          },
+                                          "RotationOffset": {
+                                            "Pitch": 0,
+                                            "Roll": 90,
+                                            "Yaw": 0
+                                          },
+                                          "TargetNodeName": "Handle",
+                                          "TargetEntityPart": "PrimaryItem",
+                                          "TrailId": "Large_Default"
+                                        }
+                                      ],
+                                      "WorldSoundEventId": "SFX_Skeleton_Elite_Flow_Slash_End_Whoosh"
+                                    }
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "Interactions": [
+                      {
+                        "Type": "Simple",
+                        "$Comment": "Length of Effect",
+                        "RunTime": 0.367,
+                        "Effects": {
+                          "Trails": [
+                            {
+                              "PositionOffset": {
+                                "X": 1.5,
+                                "Y": 0,
+                                "Z": 0
+                              },
+                              "RotationOffset": {
+                                "Pitch": 0,
+                                "Roll": 90,
+                                "Yaw": 0
+                              },
+                              "TargetNodeName": "Handle",
+                              "TargetEntityPart": "SecondaryItem",
+                              "TrailId": "Large_Default"
+                            }
+                          ],
+                          "WorldSoundEventId": "SFX_Goblin_Feastmaster_Whoosh_Long"
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      },
+      {
+        "Interactions": [
+          {
+            "Type": "Simple",
+            "$Comment": "Length of Effect",
+            "RunTime": 0.3,
+            "Effects": {
+              "Trails": [
+                {
+                  "PositionOffset": {
+                    "X": 1.5,
+                    "Y": 0,
+                    "Z": 0
+                  },
+                  "RotationOffset": {
+                    "Pitch": 0,
+                    "Roll": 90,
+                    "Yaw": 0
+                  },
+                  "TargetNodeName": "Handle",
+                  "TargetEntityPart": "PrimaryItem",
+                  "TrailId": "Large_Default"
+                }
+              ],
+              "WorldSoundEventId": "SFX_Goblin_Feastmaster_Whoosh_Long"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

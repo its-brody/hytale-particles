@@ -1,0 +1,43 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Coffer_Key.name",
+    "Description": "server.items.Coffer_Key.description"
+  },
+  "Categories": [
+    "Items.Ingredients"
+  ],
+  "ItemLevel": 51,
+  "Quality": "Epic",
+  "Model": "Items/Events/Coffer_Key.blockymodel",
+  "Texture": "Items/Events/Coffer_Key_Texture.png",
+  "Icon": "Icons/ItemsGenerated/Coffer_Key.png",
+  "ResourceTypes": [
+    {
+      "Id": "Metal_Bars"
+    }
+  ],
+  "PlayerAnimationsId": "Item",
+  "IconProperties": {
+    "Scale": 0.5,
+    "Rotation": [
+      22.5,
+      45,
+      22.5
+    ],
+    "Translation": [
+      0,
+      -15
+    ]
+  },
+  "Tags": {
+    "Type": [
+      "Ingredient"
+    ]
+  },
+  "ItemSoundSetId": "ISS_Items_Ingots",
+  "DropOnDeath": true,
+  "Light": {
+    "Color": "#74d"
+  },
+  "Animation": "Items/Events/Coffer_Key_Floating.blockyanim"
+}

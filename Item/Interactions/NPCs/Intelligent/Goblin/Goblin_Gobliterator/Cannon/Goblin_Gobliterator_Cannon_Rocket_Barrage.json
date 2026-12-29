@@ -1,0 +1,89 @@
+{
+  "Type": "Serial",
+  "Interactions": [
+    {
+      "Type": "ApplyEffect",
+      "EffectId": "Cannon_Charge_Rocket_Barrage",
+      "RunTime": 1.5,
+      "Effects": {
+        "Particles": [
+          {
+            "SystemId": "Mace_Charging",
+            "TargetEntityPart": "Entity",
+            "TargetNodeName": "Canon",
+            "PositionOffset": {
+              "Y": 0.25,
+              "Z": 1.5
+            },
+            "Scale": 1.5,
+            "RotationOffset": {
+              "Pitch": 90
+            }
+          }
+        ],
+        "ItemPlayerAnimationsId": "Goblin_Gobliterator",
+        "ItemAnimationId": "CannonCharge"
+      }
+    },
+    "Goblin_Gobliterator_Furnace_Burst",
+    {
+      "Type": "Projectile",
+      "Config": "Projectile_Config_Goblin_Gobliterator_Cannon_Shot2",
+      "Effects": {
+        "Particles": [
+          {
+            "SystemId": "Explosion_Medium",
+            "TargetEntityPart": "Entity",
+            "PositionOffset": {
+              "Y": 0,
+              "Z": 1.5
+            },
+            "TargetNodeName": "Canon"
+          },
+          {
+            "SystemId": "Gobliterator_Rocket_Warning",
+            "TargetEntityPart": "Entity",
+            "TargetNodeName": "Origin",
+            "PositionOffset": {
+              "Z": 14
+            },
+            "DetachedFromModel": true
+          }
+        ],
+        "ItemPlayerAnimationsId": "Goblin_Gobliterator",
+        "ItemAnimationId": "CannonShoot"
+      },
+      "RunTime": 0.5,
+      "Lifetime": 3
+    },
+    {
+      "Type": "Projectile",
+      "Config": "Projectile_Config_Goblin_Gobliterator_Cannon_Shot3",
+      "Effects": {
+        "Particles": [
+          {
+            "SystemId": "Explosion_Medium",
+            "TargetEntityPart": "Entity",
+            "PositionOffset": {
+              "Y": 0,
+              "Z": 1.5
+            },
+            "TargetNodeName": "Canon"
+          },
+          {
+            "SystemId": "Gobliterator_Rocket_Warning",
+            "TargetEntityPart": "Entity",
+            "TargetNodeName": "Origin",
+            "PositionOffset": {
+              "Z": 14
+            },
+            "DetachedFromModel": true
+          }
+        ],
+        "ItemPlayerAnimationsId": "Goblin_Gobliterator",
+        "ItemAnimationId": "CannonShoot"
+      },
+      "Lifetime": 3
+    }
+  ]
+}

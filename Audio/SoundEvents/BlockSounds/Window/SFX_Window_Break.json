@@ -1,0 +1,36 @@
+{
+  "AudioCategory": "AudioCat_BlockSounds",
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/Blocks/Wood/Wood_Break_01.ogg"
+      ],
+      "RandomSettings": {
+        "MinPitch": -2,
+        "MaxPitch": 1.5
+      },
+      "StartDelay": 0
+    },
+    {
+      "Files": [
+        "Sounds/Blocks/Generic/Block_Break_Success_01.ogg"
+      ]
+    },
+    {
+      "Files": [
+        "Sounds/Blocks/Glass/Glass_Break_01.ogg",
+        "Sounds/Blocks/Glass/Glass_Break_02.ogg",
+        "Sounds/Blocks/Glass/Glass_Break_03.ogg",
+        "Sounds/Blocks/Glass/Glass_Break_04.ogg"
+      ],
+      "RandomSettings": {
+        "MinPitch": -1,
+        "MaxPitch": 1
+      }
+    }
+  ],
+  "PreventSoundInterruption": true,
+  "Volume": 0,
+  "MaxInstance": 7,
+  "Parent": "SFX_Attn_Quiet"
+}

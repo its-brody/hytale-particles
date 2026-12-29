@@ -1,0 +1,14 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/NPC/Intelligent/Goblins/Gobliterator/NPC_Goblin_Gobliterator_Intro_Impact_Stereo_01.ogg"
+      ],
+      "Volume": -6
+    }
+  ],
+  "Volume": 8,
+  "PreventSoundInterruption": true,
+  "AudioCategory": "AudioCat_NPC_Goblin_Gobliterator_Attack",
+  "Parent": "SFX_Attn_Loud"
+}

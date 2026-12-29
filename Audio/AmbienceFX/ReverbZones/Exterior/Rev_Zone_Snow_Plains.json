@@ -1,0 +1,13 @@
+{
+  "Conditions": {
+    "Shelter": ["Open"],
+    "SurfacePhysicalMaterials": [
+      { "PhysicalMaterialId": "Snow", "Percent": { "Min": 0.3, "Max": 1.0 } }
+    ]
+  },
+  "Priority": 1,
+  "SoundEffect": {
+    "ReverbEffectId": "Rev_Plains_Snow",
+    "IsInstant": false
+  }
+}

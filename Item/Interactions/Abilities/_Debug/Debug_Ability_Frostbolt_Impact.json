@@ -1,0 +1,20 @@
+{
+  "Type": "TriggerAbilityFX",
+  "SystemId": "Impact_Ice",
+  "SoundEventId": "SFX_Ice_Break",
+  "ScaleAttribute": "AoeScale",
+  "Next": {
+    "Type": "Selector",
+    "RunTime": 0.05,
+    "Selector": {
+      "Id": "AOECircle",
+      "Range": 3,
+      "SizeAttribute": "AoeScale"
+    },
+    "HitEntity": {
+      "Interactions": [
+        "Debug_Ability_Frostbolt_Hit"
+      ]
+    }
+  }
+}

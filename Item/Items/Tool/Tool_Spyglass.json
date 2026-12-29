@@ -1,0 +1,69 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Tool_Spyglass.name",
+    "Description": "server.items.Tool_Spyglass.description"
+  },
+  "Categories": [
+    "Items.Tools"
+  ],
+  "Quality": "Uncommon",
+  "ItemLevel": 13,
+  "Icon": "Icons/ItemsGenerated/Tool_Spyglass_Scrap.png",
+  "Model": "Items/Tools/Spyglass/Scrap.blockymodel",
+  "Texture": "Items/Tools/Spyglass/Scrap.png",
+  "PlayerAnimationsId": "Item",
+  "MaxStack": 1,
+  "Tags": {
+    "Type": [
+      "Tool"
+    ]
+  },
+  "ItemSoundSetId": "ISS_Items_Gems",
+  "Recipe": {
+    "TimeSeconds": 1,
+    "KnowledgeRequired": false,
+    "Input": [
+      {
+        "ItemId": "Ingredient_Scraps",
+        "Quantity": 25
+      },
+      {
+        "ItemId": "Ingredient_Bar_Copper",
+        "Quantity": 10
+      },
+      {
+        "ItemId": "Ingredient_Crystal_Void",
+        "Quantity": 1
+      }
+    ],
+    "BenchRequirement": [
+      {
+        "Id": "GoblinLab_Workbench",
+        "Type": "Crafting",
+        "Categories": [
+          "GoblinLab_Gadgets"
+        ],
+        "RequiredAugmentTags": [
+          "goblin_lab_power",
+          "goblin_lab_recipe_a"
+        ]
+      }
+    ]
+  },
+  "Interactions": {
+    "Secondary": "Root_Spyglass_Zoom"
+  },
+  "IconProperties": {
+    "Scale": 0.5,
+    "Rotation": [
+      309,
+      121,
+      0
+    ],
+    "Translation": [
+      21,
+      -12
+    ]
+  },
+  "DroppedItemAnimation": "Items/Animations/Dropped/Dropped_Diagonal_Left.blockyanim"
+}

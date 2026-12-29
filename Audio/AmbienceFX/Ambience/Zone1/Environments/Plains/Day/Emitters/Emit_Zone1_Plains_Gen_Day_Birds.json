@@ -1,0 +1,59 @@
+{
+  "Conditions": {
+    "DayTime": {
+      "Min": 5,
+      "Max": 19
+    },
+    "EnvironmentTagPattern": {
+      "Op": "And",
+      "Patterns": [
+        {
+          "Op": "Equals",
+          "Tag": "Zone1"
+        },
+        {
+          "Op": "Or",
+          "Patterns": [
+            {
+              "Op": "Equals",
+              "Tag": "Plains"
+            },
+            {
+              "Op": "Equals",
+              "Tag": "Encounters"
+            }
+          ]
+        }
+      ]
+    },
+    "WeatherTagPattern": {
+      "Op": "Not",
+      "Pattern": {
+        "Op": "Equals",
+        "Tag": "Rain"
+      }
+    },
+    "Shelter": [
+      "Open",
+      "Partial",
+      "Sheltered"
+    ]
+  },
+  "Sounds": [
+    {
+      "SoundEventId": "SFX_Z1_Emit_Plains_Gen_Day_Birds",
+      "Frequency": {
+        "Min": 1,
+        "Max": 3
+      },
+      "Radius": {
+        "Min": 1,
+        "Max": 24
+      },
+      "SunlightRange": {
+        "Min": 12,
+        "Max": 15
+      }
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "$Comment": "The shield requires a certain amount of stamina to begin the blocking state",
+  "Type": "StatsCondition",
+  "Costs": {
+    "Stamina": 2
+  },
+  "Next": {
+    "Type": "EffectCondition",
+    "EntityEffectIds": [
+      "Stamina_Broken"
+    ],
+    "Match": "None",
+    "Next": {
+      "Type": "Simple",
+      "Effects": {
+      "ItemPlayerAnimationsId": "Goblin_Feastmaster_Default",
+      "ItemAnimationId": "GuardPrepare"
+      },
+      "RunTime": 1.0,
+      "Next": {
+        "Type": "Replace",
+        "DefaultOk": true,
+        "DefaultValue": {
+          "Interactions": [
+            "Goblin_Feastmaster_Guard_Damage"
+          ]
+        },
+        "Var": "Block_Damage"
+      }
+    }
+  },
+  "Failed": "Stamina_Bar_Flash"
+}

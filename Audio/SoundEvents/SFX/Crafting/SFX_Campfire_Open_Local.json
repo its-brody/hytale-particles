@@ -1,0 +1,14 @@
+{
+  "AudioCategory": "AudioCat_SFX",
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/Crafting/Campfire_Open_Stereo_01.ogg"
+      ],
+      "Volume": -2
+    }
+  ],
+  "PreventSoundInterruption": false,
+  "MaxInstance": 5,
+  "Volume": 2.0
+}

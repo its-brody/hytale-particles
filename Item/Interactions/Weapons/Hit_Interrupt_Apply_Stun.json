@@ -1,0 +1,5 @@
+{
+  "Type": "ApplyEffect",
+  "EffectId": "Hit_Interrupt_Stunned",
+  "Entity": "Target"
+}

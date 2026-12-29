@@ -1,0 +1,52 @@
+{
+  "AudioCategory": "AudioCat_BlockSounds",
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/Blocks/Mushroom/Mushroom_Break_01.ogg",
+        "Sounds/Blocks/Mushroom/Mushroom_Break_02.ogg",
+        "Sounds/Blocks/Mushroom/Mushroom_Break_03.ogg",
+        "Sounds/Blocks/Mushroom/Mushroom_Break_04.ogg",
+        "Sounds/Blocks/Mushroom/Mushroom_Break_05.ogg"
+      ],
+      "RandomSettings": {
+        "MaxPitch": 1,
+        "MinPitch": -1,
+        "MinVolume": -3
+      },
+      "StartDelay": 0,
+      "Volume": 0,
+      "RoundRobinHistorySize": 2
+    },
+    {
+      "Files": [
+        "Sounds/Blocks/Mushroom/Mushroom_Fart_01.ogg",
+        "Sounds/Blocks/Mushroom/Mushroom_Fart_02.ogg",
+        "Sounds/Blocks/Mushroom/Mushroom_Fart_03.ogg",
+        "Sounds/Blocks/Mushroom/Mushroom_Fart_04.ogg",
+        "Sounds/Blocks/Mushroom/Mushroom_Fart_05.ogg",
+        "Sounds/Blocks/Mushroom/Mushroom_Fart_06.ogg",
+        "Sounds/Blocks/Mushroom/Mushroom_Fart_07.ogg",
+        "Sounds/Blocks/Mushroom/Mushroom_Fart_08.ogg",
+        "Sounds/Blocks/Mushroom/Mushroom_Fart_09.ogg",
+        "Sounds/Blocks/Mushroom/Mushroom_Fart_10.ogg",
+        "Sounds/Blocks/Mushroom/Mushroom_Fart_11.ogg",
+        "Sounds/Blocks/Mushroom/Mushroom_Fart_12.ogg",
+        "Sounds/Blocks/Mushroom/Mushroom_Fart_13.ogg"
+      ],
+      "RandomSettings": {
+        "MaxPitch": 1,
+        "MinPitch": -1,
+        "MinVolume": -2
+      },
+      "RoundRobinHistorySize": 2,
+      "Probability": 10,
+      "StartDelay": 0,
+      "Volume": -15
+    }
+  ],
+  "Volume": -2.0,
+  "MaxInstance": 5,
+  "PreventSoundInterruption": true,
+  "Parent": "SFX_Attn_Quiet"
+}

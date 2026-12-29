@@ -1,0 +1,20 @@
+{
+  "Type": "DamageEntity",
+  "Parent": "DamageEntityParent",
+  "DamageCalculator": {
+    "BaseDamage": {
+      "Bludgeoning": 50
+    }
+  },
+  "DamageEffects": {
+    "Knockback": {
+      "Type": "Force",
+      "Force": 12,
+      "VelocityType": "Set",
+      "Direction": {
+        "Y": 1
+      }
+    },
+    "CameraEffect": "Impact"
+  }
+}

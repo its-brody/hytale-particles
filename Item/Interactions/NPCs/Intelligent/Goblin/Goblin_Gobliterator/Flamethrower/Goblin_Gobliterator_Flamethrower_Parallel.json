@@ -1,0 +1,91 @@
+{
+  "Type": "Parallel",
+  "Interactions": [
+    {
+      "Interactions": [
+        {
+          "Type": "ApplyEffect",
+          "EffectId": "Goblin_Gobliterator_Flamethrower"
+        },
+        {
+          "Type": "Simple",
+          "RunTime": 0.2,
+          "Effects": {
+            "Particles": [
+              {
+                "PositionOffset": {
+                  "X": 0,
+                  "Z": -2,
+                  "Y": 1.5
+                },
+                "RotationOffset": {},
+                "SystemId": "Gobliterator_Flamethrower",
+                "TargetEntityPart": "Entity",
+                "TargetNodeName": "Origin"
+              },
+              {
+                "PositionOffset": {
+                  "X": 0,
+                  "Z": 2,
+                  "Y": 1.5
+                },
+                "RotationOffset": {
+                  "Yaw": 180
+                },
+                "SystemId": "Gobliterator_Flamethrower",
+                "TargetEntityPart": "Entity",
+                "TargetNodeName": "Origin"
+              },
+              {
+                "PositionOffset": {
+                  "X": -2,
+                  "Z": 0,
+                  "Y": 1.5
+                },
+                "RotationOffset": {
+                  "Yaw": 90
+                },
+                "SystemId": "Gobliterator_Flamethrower",
+                "TargetEntityPart": "Entity",
+                "TargetNodeName": "Origin"
+              },
+              {
+                "PositionOffset": {
+                  "X": 2,
+                  "Z": 0,
+                  "Y": 1.5
+                },
+                "RotationOffset": {
+                  "Yaw": -90
+                },
+                "SystemId": "Gobliterator_Flamethrower",
+                "TargetEntityPart": "Entity",
+                "TargetNodeName": "Origin"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "Interactions": [
+        "Goblin_Gobliterator_Flamethrower_Selector_Front"
+      ]
+    },
+    {
+      "Interactions": [
+        "Goblin_Gobliterator_Flamethrower_Selector_Right"
+      ]
+    },
+    {
+      "Interactions": [
+        "Goblin_Gobliterator_Flamethrower_Selector_Left"
+      ]
+    },
+    {
+      "Interactions": [
+        "Goblin_Gobliterator_Flamethrower_Selector_Back"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "Type": "Serial",
+  "Interactions": [
+    {
+      "Type": "Simple",
+      "Effects": {
+        "ItemPlayerAnimationsId": "Block",
+        "ItemAnimationId": "HeavyThrow"
+      },
+      "RunTime": 0.633
+    },
+    {
+      "Type": "Replace",
+      "Var": "Carry_Projectile",
+      "DefaultOk": true,
+      "DefaultValue": {
+        "Interactions": [
+          {
+            "Type": "Projectile",
+            "Config": "Projectile_Config_Rubble",
+            "Effects": {
+              "LocalSoundEventId": "SFX_Hatchet_T1_Swing_RL_Local"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "Type": "ClearCarriedBlock"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "AudioCategory": "AudioCat_BlockSounds",
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/Blocks/Building/Build_1.ogg"
+      ],
+      "RandomSettings": {
+        "MinPitch": 0,
+        "MaxPitch": 0
+      },
+      "Volume": -2.902
+    }
+  ],
+  "Volume": 2.9019608002851363,
+  "Parent": "SFX_Attn_Quiet"
+}

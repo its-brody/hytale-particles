@@ -1,0 +1,32 @@
+{
+  "Type": "DamageEntity",
+  "Parent": "DamageEntityParent",
+  "DamageCalculator": {
+    "BaseDamage": {
+      "Command": 35,
+      "Crush": 21
+    }
+  },
+  "DamageEffects": {
+    "Knockback": {
+      "Type": "Force",
+      "Direction": {
+        "Y": 1,
+        "Z": -1
+      },
+      "Force": 20
+    },
+    "CameraEffect": "Impact_Strong",
+    "ModelParticles": [
+      {
+        "SystemId": "Impact_Daggers_Signature",
+        "TargetEntityPart": "Self",
+        "PositionOffset": {
+          "Y": 1.5
+        }
+      }
+    ],
+    "WorldSoundEventId": "SFX_Mace_T2_Signature_Impact",
+    "StaminaDrainMultiplier": 10
+  }
+}

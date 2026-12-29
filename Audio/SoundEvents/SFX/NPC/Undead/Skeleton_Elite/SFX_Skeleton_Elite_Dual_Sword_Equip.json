@@ -1,0 +1,41 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/NPC/Undead/Skeleton_Elite/NPC_Skeleton_Elite_Dual_Sword_Equip_Magic_01.ogg",
+        "Sounds/NPC/Undead/Skeleton_Elite/NPC_Skeleton_Elite_Dual_Sword_Equip_Magic_02.ogg",
+        "Sounds/NPC/Undead/Skeleton_Elite/NPC_Skeleton_Elite_Dual_Sword_Equip_Magic_03.ogg",
+        "Sounds/NPC/Undead/Skeleton_Elite/NPC_Skeleton_Elite_Dual_Sword_Equip_Magic_04.ogg"
+      ],
+      "RandomSettings": {
+        "MinVolume": -0.2,
+        "MaxVolume": 0,
+        "MinPitch": -1.8240371213405997,
+        "MaxPitch": 1.6500422849992202
+      }
+    },
+
+    {
+      "Files": [
+        "Sounds/NPC/Undead/Skeleton_Elite/NPC_Skeleton_Elite_Dual_Sword_Equip_01.ogg",
+        "Sounds/NPC/Undead/Skeleton_Elite/NPC_Skeleton_Elite_Dual_Sword_Equip_02.ogg",
+        "Sounds/NPC/Undead/Skeleton_Elite/NPC_Skeleton_Elite_Dual_Sword_Equip_03.ogg",
+        "Sounds/NPC/Undead/Skeleton_Elite/NPC_Skeleton_Elite_Dual_Sword_Equip_04.ogg"
+
+      ],
+      "RandomSettings": {
+        "MinVolume": -0.2,
+        "MaxVolume": 0,
+        "MinPitch": -2.8240371213405997,
+        "MaxPitch": 2.6500422849992202
+      },
+      "Volume": 10,
+      "StartDelay": 1.2
+
+    }
+  ],
+  "Volume": 3.0,
+  "PreventSoundInterruption": true,
+  "AudioCategory": "AudioCat_NPC_Skeleton_Elite",
+  "Parent": "SFX_Attn_Moderate"
+}

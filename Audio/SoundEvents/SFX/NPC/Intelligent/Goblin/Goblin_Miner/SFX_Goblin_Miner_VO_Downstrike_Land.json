@@ -1,0 +1,76 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/NPC/Intelligent/Goblins/Miner/NPC_Goblin_Miner_VO_Downstrike_Land_01.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Miner/NPC_Goblin_Miner_VO_Downstrike_Land_02.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Miner/NPC_Goblin_Miner_VO_Downstrike_Land_03.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Miner/NPC_Goblin_Miner_VO_Downstrike_Land_04.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Miner/NPC_Goblin_Miner_VO_Downstrike_Land_05.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Miner/NPC_Goblin_Miner_VO_Downstrike_Land_06.ogg"
+      ],
+      "RandomSettings": {
+        "MinPitch": -1.5,
+        "MaxPitch": 1.5,
+        "MinVolume": -1.5
+      },
+      "RoundRobinHistorySize": 5,
+      "Probability": 100,
+      "StartDelay": 0,
+      "Volume": 0
+    },
+    {
+      "Files": [
+        "Sounds/Weapons/Shared/Light_Melee_T1_Swing_01.ogg",
+        "Sounds/Weapons/Shared/Light_Melee_T1_Swing_02.ogg",
+        "Sounds/Weapons/Shared/Light_Melee_T1_Swing_03.ogg",
+        "Sounds/Weapons/Shared/Light_Melee_T1_Swing_04.ogg",
+        "Sounds/Weapons/Shared/Light_Melee_T1_Swing_05.ogg"
+      ],
+      "RandomSettings": {
+        "MinPitch": -0.45,
+        "MaxPitch": 0.45,
+        "MinVolume": -3
+      },
+      "StartDelay": 0,
+      "Volume": 1.0
+    },
+    {
+      "Files": [
+        "Sounds/NPC/Intelligent/Goblins/Miner/NPC_Goblin_Miner_Mine_Metal_Loop_01.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Miner/NPC_Goblin_Miner_Mine_Metal_Loop_02.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Miner/NPC_Goblin_Miner_Mine_Metal_Loop_03.ogg"
+      ],
+      "RandomSettings": {
+        "MinPitch": -1,
+        "MaxPitch": 1,
+        "MinVolume": -2
+      },
+      "RoundRobinHistorySize": 2,
+      "StartDelay": 0.12,
+      "Volume": 0
+    },
+    {
+      "Files": [
+        "Sounds/NPC/Intelligent/Goblins/Miner/NPC_Goblin_Miner_Mine_Stone_Loop_01.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Miner/NPC_Goblin_Miner_Mine_Stone_Loop_02.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Miner/NPC_Goblin_Miner_Mine_Stone_Loop_03.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Miner/NPC_Goblin_Miner_Mine_Stone_Loop_04.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Miner/NPC_Goblin_Miner_Mine_Stone_Loop_05.ogg"
+      ],
+      "RandomSettings": {
+        "MinPitch": -1,
+        "MaxPitch": 1,
+        "MinVolume": -2
+      },
+      "RoundRobinHistorySize": 4,
+      "StartDelay": 0.12,
+      "Volume": 3
+    }
+  ],
+  "MaxInstance": 5,
+  "Volume": -4,
+  "PreventSoundInterruption": true,
+  "AudioCategory": "AudioCat_NPC_Goblin_Miner",
+  "Parent": "SFX_Attn_Moderate"
+}

@@ -1,0 +1,20 @@
+{
+  "PreventSoundInterruption": true,
+  "MaxInstance": 3,
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/NPC/Beasts/Squirrel/Squirrel_Death_01.ogg",
+        "Sounds/NPC/Beasts/Squirrel/Squirrel_Death_02.ogg",
+        "Sounds/NPC/Beasts/Squirrel/Squirrel_Death_03.ogg"
+      ],
+      "RandomSettings": {
+        "MinPitch": -1.8240371213405997,
+        "MaxPitch": 1.6500422849992202
+      },
+      "StartDelay": 0.1
+    }
+  ],
+  "AudioCategory": "AudioCat_NPC_Squirrel",
+  "Parent": "SFX_Attn_Quiet"
+}

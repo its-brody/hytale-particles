@@ -1,0 +1,9 @@
+{
+  "$Comment": "Hard mode saw charge hit. Inherits the knockback, sound and particles from the standard charge hit and raises the damage.",
+  "Parent": "Goblin_Gobliterator_Saw_Charge_Damage",
+  "DamageCalculator": {
+    "BaseDamage": {
+      "Crush": 59
+    }
+  }
+}

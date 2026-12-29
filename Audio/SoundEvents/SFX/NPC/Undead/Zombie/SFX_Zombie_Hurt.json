@@ -1,0 +1,25 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/NPC/Undead/Zombie/Zombie_Hurt_01.ogg",
+        "Sounds/NPC/Undead/Zombie/Zombie_Hurt_02.ogg",
+        "Sounds/NPC/Undead/Zombie/Zombie_Hurt_03.ogg",
+        "Sounds/NPC/Undead/Zombie/Zombie_Hurt_04.ogg",
+        "Sounds/NPC/Undead/Zombie/Zombie_Hurt_05.ogg"
+      ],
+      "RandomSettings": {
+        "MaxVolume": 0,
+        "MinPitch": -2,
+        "MaxPitch": 2
+      },
+      "StartDelay": 0.1,
+      "Probability": 80
+    }
+  ],
+  "MaxInstance": 5,
+  "Volume": 0,
+  "PreventSoundInterruption": true,
+  "AudioCategory": "AudioCat_NPC_Zombie",
+  "Parent": "SFX_Attn_Moderate"
+}

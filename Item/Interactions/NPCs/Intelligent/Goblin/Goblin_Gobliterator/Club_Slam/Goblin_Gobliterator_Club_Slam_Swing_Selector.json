@@ -1,0 +1,31 @@
+{
+  "Type": "Selector",
+  "Selector": {
+    "Id": "Horizontal",
+    "Length": 90,
+    "Direction": "ToLeft",
+    "EndDistance": 7.7,
+    "TestLineOfSight": true,
+    "RollOffset": 90,
+    "IgnorePitch": true,
+    "ExtendTop": -0.5,
+    "ExtendBottom": 2.5,
+    "StartDistance": 6,
+    "YawStartOffset": 320
+  },
+  "HitEntity": {
+    "Interactions": [
+      {
+        "Type": "Replace",
+        "Var": "Club_Slam_Swing_Damage",
+        "DefaultValue": {
+          "Interactions": [
+            "Club_Slam_Swing_Damage"
+          ]
+        },
+        "DefaultOk": true
+      }
+    ]
+  },
+  "RunTime": 0.1
+}

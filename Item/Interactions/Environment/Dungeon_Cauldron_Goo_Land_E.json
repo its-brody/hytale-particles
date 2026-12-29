@@ -1,0 +1,13 @@
+{
+  "$Comment": "Cauldron mortar volley E: launches one goo bomb from the cauldron in a fixed arc across the arena.",
+  "Type": "Serial",
+  "Interactions": [
+    {
+      "Type": "Projectile",
+      "Config": "Dungeon_Cauldron_Goo_Bomb_6",
+      "IgnorePitch": true,
+      "IgnoreYaw": false,
+      "RunTime": 0.25
+    }
+  ]
+}

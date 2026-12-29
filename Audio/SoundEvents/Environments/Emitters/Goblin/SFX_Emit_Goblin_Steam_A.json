@@ -1,0 +1,23 @@
+{
+  "AudioCategory": "AudioCat_Ambient",
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Steam_A_01.ogg",
+        "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Steam_A_02.ogg",
+        "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Steam_A_03.ogg",
+        "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Steam_A_04.ogg",
+        "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Steam_A_05.ogg"
+      ],
+      "RandomSettings": {
+        "MinVolume": -4,
+        "MinPitch": -3,
+        "MaxPitch": 2
+      },
+      "RoundRobinHistorySize": 2
+    }
+  ],
+  "PreventSoundInterruption": true,
+  "Volume": 0,
+  "Parent": "SFX_Attn_VeryQuiet"
+}

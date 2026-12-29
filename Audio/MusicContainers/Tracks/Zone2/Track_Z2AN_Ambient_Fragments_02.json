@@ -1,0 +1,7 @@
+{
+  "AudioCategory": "AudioCat_Music_In_Game",
+  "Type": "SingleTrack",
+  "NameTranslationKey": "server_no_translation.music.Track_Z2AN_Ambient_Fragments_02.name",
+  "Track": "Music/Zone2/Z2AN_Ambient_Fragments_02.ogg",
+  "LoopCount": 1
+}

@@ -1,0 +1,33 @@
+{
+  "AudioCategory": "AudioCat_BlockSounds",
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/Blocks/Brazier/Brazier_Break_01.ogg",
+        "Sounds/Blocks/Brazier/Brazier_Break_02.ogg",
+        "Sounds/Blocks/Brazier/Brazier_Break_03.ogg",
+        "Sounds/Blocks/Brazier/Brazier_Break_04.ogg",
+        "Sounds/Blocks/Brazier/Brazier_Break_05.ogg"
+      ],
+      "RandomSettings": {
+        "MinPitch": -2,
+        "MaxPitch": 0
+      },
+      "StartDelay": 0,
+      "RoundRobinHistorySize": 2
+    },
+    {
+      "Files": [
+        "Sounds/Items/Torch/Torch_Off.ogg"
+      ],
+      "StartDelay": 0.1,
+      "RandomSettings": {
+        "MinPitch": -2,
+        "MaxPitch": 2
+      }
+    }
+  ],
+  "MaxInstance": 4,
+  "PreventSoundInterruption": true,
+  "Parent": "SFX_Attn_Quiet"
+}

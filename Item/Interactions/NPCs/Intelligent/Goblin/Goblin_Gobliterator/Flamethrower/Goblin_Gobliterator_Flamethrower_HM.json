@@ -1,0 +1,402 @@
+{
+  "Type": "Serial",
+  "Interactions": [
+    {
+      "Type": "ApplyEffect",
+      "EffectId": "Gobliterator_Phase2_DR"
+    },
+    {
+      "Type": "Simple",
+      "RunTime": 1.5,
+      "Effects": {
+        "WorldSoundEventId": "SFX_Gobliterator_Flamethrower_Charging",
+        "Particles": [
+          {
+            "SystemId": "Gobliterator_Flamethrower_Charge",
+            "TargetEntityPart": "Entity",
+            "TargetNodeName": "Origin",
+            "PositionOffset": {
+              "Y": 1.5
+            }
+          },
+          {
+            "SystemId": "Gobliterator_Flamethrower_Charge",
+            "TargetEntityPart": "Entity",
+            "TargetNodeName": "Origin",
+            "PositionOffset": {
+              "Y": 1.5
+            },
+            "RotationOffset": {
+              "Yaw": 180
+            }
+          },
+          {
+            "SystemId": "Gobliterator_Flamethrower_Charge",
+            "TargetEntityPart": "Entity",
+            "TargetNodeName": "Origin",
+            "PositionOffset": {
+              "Y": 1.5
+            },
+            "RotationOffset": {
+              "Yaw": 90
+            }
+          },
+          {
+            "SystemId": "Gobliterator_Flamethrower_Charge",
+            "TargetEntityPart": "Entity",
+            "TargetNodeName": "Origin",
+            "PositionOffset": {
+              "Y": 1.5
+            },
+            "RotationOffset": {
+              "Yaw": -90
+            }
+          },
+          {
+            "SystemId": "Gobliterator_Flamethrower_Charge",
+            "TargetEntityPart": "Entity",
+            "TargetNodeName": "Origin",
+            "PositionOffset": {
+              "Y": 1.5
+            },
+            "RotationOffset": {
+              "Yaw": 45
+            }
+          },
+          {
+            "SystemId": "Gobliterator_Flamethrower_Charge",
+            "TargetEntityPart": "Entity",
+            "TargetNodeName": "Origin",
+            "PositionOffset": {
+              "Y": 1.5
+            },
+            "RotationOffset": {
+              "Yaw": -45
+            }
+          },
+          {
+            "SystemId": "Gobliterator_Flamethrower_Charge",
+            "TargetEntityPart": "Entity",
+            "TargetNodeName": "Origin",
+            "PositionOffset": {
+              "Y": 1.5
+            },
+            "RotationOffset": {
+              "Yaw": 135
+            }
+          },
+          {
+            "SystemId": "Gobliterator_Flamethrower_Charge",
+            "TargetEntityPart": "Entity",
+            "TargetNodeName": "Origin",
+            "PositionOffset": {
+              "Y": 1.5
+            },
+            "RotationOffset": {
+              "Yaw": -135
+            }
+          },
+          {
+            "SystemId": "Gobliterator_Flamethrower_Warning",
+            "RotationOffset": {},
+            "TargetEntityPart": "Entity",
+            "TargetNodeName": "Origin",
+            "PositionOffset": {
+              "Y": 0.5
+            }
+          },
+          {
+            "SystemId": "Gobliterator_Flamethrower_Warning",
+            "RotationOffset": {
+              "Yaw": 180
+            },
+            "TargetEntityPart": "Entity",
+            "TargetNodeName": "Origin",
+            "PositionOffset": {
+              "Y": 0.5
+            }
+          },
+          {
+            "SystemId": "Gobliterator_Flamethrower_Warning",
+            "RotationOffset": {
+              "Yaw": 90
+            },
+            "TargetEntityPart": "Entity",
+            "TargetNodeName": "Origin",
+            "PositionOffset": {
+              "Y": 0.5
+            }
+          },
+          {
+            "SystemId": "Gobliterator_Flamethrower_Warning",
+            "RotationOffset": {
+              "Yaw": -90
+            },
+            "TargetEntityPart": "Entity",
+            "TargetNodeName": "Origin",
+            "PositionOffset": {
+              "Y": 0.5
+            }
+          },
+          {
+            "SystemId": "Gobliterator_Flamethrower_Warning",
+            "RotationOffset": {
+              "Yaw": 45
+            },
+            "TargetEntityPart": "Entity",
+            "TargetNodeName": "Origin",
+            "PositionOffset": {
+              "Y": 0.5
+            }
+          },
+          {
+            "SystemId": "Gobliterator_Flamethrower_Warning",
+            "RotationOffset": {
+              "Yaw": -45
+            },
+            "TargetEntityPart": "Entity",
+            "TargetNodeName": "Origin",
+            "PositionOffset": {
+              "Y": 0.5
+            }
+          },
+          {
+            "SystemId": "Gobliterator_Flamethrower_Warning",
+            "RotationOffset": {
+              "Yaw": 135
+            },
+            "TargetEntityPart": "Entity",
+            "TargetNodeName": "Origin",
+            "PositionOffset": {
+              "Y": 0.5
+            }
+          },
+          {
+            "SystemId": "Gobliterator_Flamethrower_Warning",
+            "RotationOffset": {
+              "Yaw": -135
+            },
+            "TargetEntityPart": "Entity",
+            "TargetNodeName": "Origin",
+            "PositionOffset": {
+              "Y": 0.5
+            }
+          }
+        ]
+      }
+    },
+    {
+      "Type": "Simple",
+      "RunTime": 1.9,
+      "Effects": {
+        "ItemPlayerAnimationsId": "Goblin_Gobliterator",
+        "ItemAnimationId": "FlamethrowerCharge"
+      }
+    },
+    {
+      "Type": "Simple",
+      "RunTime": 0.2,
+      "Effects": {
+        "Particles": [
+          {
+            "SystemId": "Gobliterator_Flamethrower_Prefire",
+            "RotationOffset": {},
+            "PositionOffset": {
+              "Z": -2,
+              "Y": 1.5
+            },
+            "TargetEntityPart": "Entity",
+            "TargetNodeName": "Origin"
+          },
+          {
+            "SystemId": "Gobliterator_Flamethrower_Prefire",
+            "RotationOffset": {
+              "Yaw": 180
+            },
+            "PositionOffset": {
+              "Z": 2,
+              "Y": 1.5
+            },
+            "TargetEntityPart": "Entity",
+            "TargetNodeName": "Origin"
+          },
+          {
+            "SystemId": "Gobliterator_Flamethrower_Prefire",
+            "RotationOffset": {
+              "Yaw": 90
+            },
+            "PositionOffset": {
+              "X": -2,
+              "Y": 1.5
+            },
+            "TargetEntityPart": "Entity",
+            "TargetNodeName": "Origin"
+          },
+          {
+            "SystemId": "Gobliterator_Flamethrower_Prefire",
+            "RotationOffset": {
+              "Yaw": -90
+            },
+            "PositionOffset": {
+              "X": 2,
+              "Y": 1.5
+            },
+            "TargetEntityPart": "Entity",
+            "TargetNodeName": "Origin"
+          },
+          {
+            "SystemId": "Gobliterator_Flamethrower_Prefire",
+            "RotationOffset": {
+              "Yaw": 45
+            },
+            "PositionOffset": {
+              "X": -1.414,
+              "Z": -1.414,
+              "Y": 1.5
+            },
+            "TargetEntityPart": "Entity",
+            "TargetNodeName": "Origin"
+          },
+          {
+            "SystemId": "Gobliterator_Flamethrower_Prefire",
+            "RotationOffset": {
+              "Yaw": -45
+            },
+            "PositionOffset": {
+              "X": 1.414,
+              "Z": -1.414,
+              "Y": 1.5
+            },
+            "TargetEntityPart": "Entity",
+            "TargetNodeName": "Origin"
+          },
+          {
+            "SystemId": "Gobliterator_Flamethrower_Prefire",
+            "RotationOffset": {
+              "Yaw": 135
+            },
+            "PositionOffset": {
+              "X": -1.414,
+              "Z": 1.414,
+              "Y": 1.5
+            },
+            "TargetEntityPart": "Entity",
+            "TargetNodeName": "Origin"
+          },
+          {
+            "SystemId": "Gobliterator_Flamethrower_Prefire",
+            "RotationOffset": {
+              "Yaw": -135
+            },
+            "PositionOffset": {
+              "X": 1.414,
+              "Z": 1.414,
+              "Y": 1.5
+            },
+            "TargetEntityPart": "Entity",
+            "TargetNodeName": "Origin"
+          },
+          {
+            "SystemId": "Gobliterator_Flamethrower_Damage",
+            "TargetEntityPart": "Entity",
+            "TargetNodeName": "Origin",
+            "PositionOffset": {
+              "Y": 0.5
+            }
+          },
+          {
+            "SystemId": "Gobliterator_Flamethrower_Damage",
+            "TargetEntityPart": "Entity",
+            "TargetNodeName": "Origin",
+            "PositionOffset": {
+              "Y": 0.5
+            },
+            "RotationOffset": {
+              "Yaw": 180
+            }
+          },
+          {
+            "SystemId": "Gobliterator_Flamethrower_Damage",
+            "TargetEntityPart": "Entity",
+            "TargetNodeName": "Origin",
+            "PositionOffset": {
+              "Y": 0.5
+            },
+            "RotationOffset": {
+              "Yaw": 90
+            }
+          },
+          {
+            "SystemId": "Gobliterator_Flamethrower_Damage",
+            "TargetEntityPart": "Entity",
+            "TargetNodeName": "Origin",
+            "PositionOffset": {
+              "Y": 0.5
+            },
+            "RotationOffset": {
+              "Yaw": -90
+            }
+          },
+          {
+            "SystemId": "Gobliterator_Flamethrower_Damage",
+            "TargetEntityPart": "Entity",
+            "TargetNodeName": "Origin",
+            "PositionOffset": {
+              "Y": 0.5
+            },
+            "RotationOffset": {
+              "Yaw": 45
+            }
+          },
+          {
+            "SystemId": "Gobliterator_Flamethrower_Damage",
+            "TargetEntityPart": "Entity",
+            "TargetNodeName": "Origin",
+            "PositionOffset": {
+              "Y": 0.5
+            },
+            "RotationOffset": {
+              "Yaw": -45
+            }
+          },
+          {
+            "SystemId": "Gobliterator_Flamethrower_Damage",
+            "TargetEntityPart": "Entity",
+            "TargetNodeName": "Origin",
+            "PositionOffset": {
+              "Y": 0.5
+            },
+            "RotationOffset": {
+              "Yaw": 135
+            }
+          },
+          {
+            "SystemId": "Gobliterator_Flamethrower_Damage",
+            "TargetEntityPart": "Entity",
+            "TargetNodeName": "Origin",
+            "PositionOffset": {
+              "Y": 0.5
+            },
+            "RotationOffset": {
+              "Yaw": -135
+            }
+          }
+        ],
+        "WorldSoundEventId": "SFX_Gobliterator_Flamethrower_Ignite",
+        "ItemPlayerAnimationsId": "Goblin_Gobliterator",
+        "ItemAnimationId": "FlamethrowerShoot"
+      }
+    },
+    "Goblin_Gobliterator_Flamethrower_Repeat_HM",
+    {
+      "Type": "Simple",
+      "RunTime": 0.1,
+      "Effects": {
+        "WorldSoundEventId": "SFX_Gobliterator_Flamethrower_Extinguish",
+        "ItemPlayerAnimationsId": "Goblin_Gobliterator",
+        "ItemAnimationId": "FlamethrowerShoot",
+        "ClearAnimationOnFinish": true
+      }
+    }
+  ]
+}

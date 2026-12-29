@@ -1,0 +1,123 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Tool_Pickaxe_Scrap.name",
+    "Description": "server.items.Tool_Pickaxe_Scrap.description"
+  },
+  "Parent": "Tool_Pickaxe_Crude",
+  "Model": "NPC/Intelligent/Goblin/Models/Weapons/Pickaxe/Scrap.blockymodel",
+  "Texture": "NPC/Intelligent/Goblin/Models/Weapons/Pickaxe/Scrap_Texture.png",
+  "Icon": "Icons/ItemsGenerated/Tool_Pickaxe_Scrap.png",
+  "Quality": "Uncommon",
+  "Tool": {
+    "Specs": [
+      {
+        "Power": 0.001,
+        "GatherType": "SoftBlocks",
+        "IsIncorrect": true,
+        "HitSoundLayer": "SFX_Pickaxe_Impact_Poor"
+      },
+      {
+        "Power": 0.001,
+        "GatherType": "Soils",
+        "IsIncorrect": true,
+        "HitSoundLayer": "SFX_Pickaxe_Impact_Poor"
+      },
+      {
+        "Power": 0.001,
+        "GatherType": "Woods",
+        "IsIncorrect": true,
+        "HitSoundLayer": "SFX_Pickaxe_Impact_Poor"
+      },
+      {
+        "Power": 0.001,
+        "GatherType": "Rocks",
+        "Quality": 1,
+        "IsIncorrect": true,
+        "HitSoundLayer": "SFX_Pickaxe_Impact_Poor"
+      },
+      {
+        "Power": 0.5,
+        "GatherType": "Benches"
+      },
+      {
+        "Power": 0.001,
+        "GatherType": "Metals",
+        "IsIncorrect": true,
+        "HitSoundLayer": "SFX_Pickaxe_Impact_Poor"
+      },
+      {
+        "Power": 0.001,
+        "GatherType": "VolcanicRocks",
+        "IsIncorrect": true,
+        "HitSoundLayer": "SFX_Pickaxe_Impact_Poor"
+      },
+      {
+        "Power": 0.001,
+        "GatherType": "OreCopper",
+        "IsIncorrect": true,
+        "HitSoundLayer": "SFX_Pickaxe_Impact_Poor"
+      },
+      {
+        "Power": 0.001,
+        "GatherType": "OreIron",
+        "IsIncorrect": true,
+        "HitSoundLayer": "SFX_Pickaxe_Impact_Poor"
+      },
+      {
+        "Power": 0.001,
+        "GatherType": "OreSilver",
+        "IsIncorrect": true,
+        "HitSoundLayer": "SFX_Pickaxe_Impact_Poor"
+      },
+      {
+        "Power": 0.001,
+        "GatherType": "OreGold",
+        "IsIncorrect": true,
+        "HitSoundLayer": "SFX_Pickaxe_Impact_Poor"
+      },
+      {
+        "Power": 0.001,
+        "GatherType": "OreThorium",
+        "IsIncorrect": true,
+        "HitSoundLayer": "SFX_Pickaxe_Impact_Poor"
+      },
+      {
+        "Power": 0.001,
+        "GatherType": "OreCobalt",
+        "IsIncorrect": true,
+        "HitSoundLayer": "SFX_Pickaxe_Impact_Poor"
+      },
+      {
+        "Power": 0.001,
+        "GatherType": "OreAdamantite",
+        "IsIncorrect": true,
+        "HitSoundLayer": "SFX_Pickaxe_Impact_Poor"
+      },
+      {
+        "Power": 0.001,
+        "GatherType": "OreMithril",
+        "IsIncorrect": true,
+        "HitSoundLayer": "SFX_Pickaxe_Impact_Poor"
+      },
+      {
+        "Power": 0.001,
+        "GatherType": "GoblinMetal",
+        "IsIncorrect": true,
+        "HitSoundLayer": "SFX_Pickaxe_Impact_Poor"
+      }
+    ],
+    "DurabilityLossBlockTypes": [
+      {
+        "BlockSets": [
+          "Stone",
+          "Rock",
+          "Ores",
+          "Soil",
+          "Wood"
+        ],
+        "DurabilityLossOnHit": 0.25
+      }
+    ]
+  },
+  "MaxDurability": 60
+}

@@ -1,0 +1,41 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/NPC/Intelligent/Goblins/Lobber/NPC_Goblin_Lobber_VO_Attack_01.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Lobber/NPC_Goblin_Lobber_VO_Attack_02.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Lobber/NPC_Goblin_Lobber_VO_Attack_03.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Lobber/NPC_Goblin_Lobber_VO_Attack_04.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Lobber/NPC_Goblin_Lobber_VO_Attack_05.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Lobber/NPC_Goblin_Lobber_VO_Attack_06.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Lobber/NPC_Goblin_Lobber_VO_Attack_07.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Lobber/NPC_Goblin_Lobber_VO_Attack_08.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Lobber/NPC_Goblin_Lobber_VO_Attack_09.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Lobber/NPC_Goblin_Lobber_VO_Attack_10.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Lobber/NPC_Goblin_Lobber_VO_Attack_11.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Lobber/NPC_Goblin_Lobber_VO_Attack_12.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Lobber/NPC_Goblin_Lobber_VO_Attack_13.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Lobber/NPC_Goblin_Lobber_VO_Attack_14.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Lobber/NPC_Goblin_Lobber_VO_Attack_15.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Lobber/NPC_Goblin_Lobber_VO_Attack_16.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Lobber/NPC_Goblin_Lobber_VO_Attack_17.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Lobber/NPC_Goblin_Lobber_VO_Attack_18.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Lobber/NPC_Goblin_Lobber_VO_Attack_19.ogg"
+      ],
+      "RandomSettings": {
+        "MinPitch": -1.5,
+        "MaxPitch": 1.5,
+        "MinVolume": -1.5
+      },
+      "RoundRobinHistorySize": 5,
+      "Probability": 100,
+      "StartDelay": 0,
+      "Volume": 0
+    }
+  ],
+  "MaxInstance": 5,
+  "Volume": 0,
+  "PreventSoundInterruption": true,
+  "AudioCategory": "AudioCat_NPC_Goblin_Lobber",
+  "Parent": "SFX_Attn_Moderate"
+}

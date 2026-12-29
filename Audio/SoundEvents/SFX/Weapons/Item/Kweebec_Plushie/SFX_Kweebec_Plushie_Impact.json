@@ -1,0 +1,24 @@
+{
+  "AudioCategory": "AudioCat_Weapons",
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/Items/Plushie/Plushie_Hit_01.ogg",
+        "Sounds/Items/Plushie/Plushie_Hit_02.ogg",
+        "Sounds/Items/Plushie/Plushie_Hit_03.ogg",
+        "Sounds/Items/Plushie/Plushie_Hit_04.ogg",
+        "Sounds/Items/Plushie/Plushie_Hit_05.ogg"
+      ],
+      "RandomSettings": {
+        "MinPitch": 0,
+        "MaxPitch": 1.6500422849992202,
+        "MinVolume": 0
+      },
+      "StartDelay": 0,
+      "Volume": -7.979400086720375
+    }
+  ],
+  "Volume": 0,
+  "PreventSoundInterruption": true,
+  "Parent": "SFX_Attn_Moderate"
+}

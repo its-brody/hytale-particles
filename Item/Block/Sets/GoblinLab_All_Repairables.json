@@ -1,0 +1,8 @@
+{
+  "$Comment": "Devices that workers hammer, both broken and repaired. Workers continue to fuss over repaired consoles after the lab is complete.",
+  "Parent": "GoblinLab_Broken_Repairables",
+  "IncludeBlockTypes": [
+    "*GoblinLab_Console_State_Definitions_FixedT*",
+    "*GoblinLab_Tinkering_Bench_Recipeset_*_State_Definitions_On"
+  ]
+}

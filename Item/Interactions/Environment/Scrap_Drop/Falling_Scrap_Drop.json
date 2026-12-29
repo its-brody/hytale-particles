@@ -1,0 +1,10 @@
+{
+  "Type": "Simple",
+  "RunTime": 0.1,
+  "Next": {
+    "Type": "Projectile",
+    "Config": "Scrap_Drop",
+    "IgnorePitch": true,
+    "RunTime": 2
+  }
+}

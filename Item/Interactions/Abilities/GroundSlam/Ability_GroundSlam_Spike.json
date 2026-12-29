@@ -1,0 +1,22 @@
+{
+  "Type": "TriggerAbilityFX",
+  "SystemId": "Ability_GroundSlam_Spike",
+  "SoundEventId": "SFX_Ability_Ground_Slam_Spike_Erupt",
+  "Scale": 3,
+  "ScaleAttribute": "AoeScale",
+  "Color": "#8a5a2c",
+  "Next": {
+    "Type": "Selector",
+    "RunTime": 0.05,
+    "Selector": {
+      "Id": "AOECircle",
+      "Range": 3,
+      "SizeAttribute": "AoeScale"
+    },
+    "HitEntity": {
+      "Interactions": [
+        "Ability_GroundSlam_Spike_Hit"
+      ]
+    }
+  }
+}

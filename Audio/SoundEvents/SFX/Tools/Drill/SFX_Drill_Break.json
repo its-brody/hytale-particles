@@ -1,0 +1,30 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/Tools/Goblin/Goblin_Drill_Grind_Loop_01.ogg"
+      ],
+      "RandomSettings": {
+        "MinVolume": -1,
+        "MaxStartOffset": 2.5
+      },
+      "Looping": true,
+      "StartDelay": 0
+    },
+    {
+      "Files": [
+        "Sounds/Tools/Goblin/Goblin_Drill_Impact_Loop_01.ogg"
+      ],
+      "RandomSettings": {
+        "MinVolume": -1
+      },
+      "Volume": -3,
+      "Looping": true,
+      "StartDelay": 0
+    }
+  ],
+  "Volume": -3,
+  "AudioCategory": "AudioCat_SFX",
+  "PreventSoundInterruption": false,
+  "Parent": "SFX_Attn_Moderate"
+}

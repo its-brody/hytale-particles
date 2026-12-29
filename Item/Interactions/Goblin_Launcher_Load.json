@@ -1,0 +1,26 @@
+{
+  "Type": "Serial",
+  "Interactions": [
+    {
+      "Type": "ApplyEffect",
+      "EffectId": "Goblin_Launcher_Loaded"
+    },
+    {
+      "Type": "Simple",
+      "RunTime": 0.7,
+      "Effects": {
+        "ItemAnimationId": "MountCannonCharge",
+        "ItemPlayerAnimationsId": "Goblin_Gobliterator",
+        "ClearSoundEventOnFinish": true
+      }
+    },
+    {
+      "Type": "Simple",
+      "RunTime": 0.1,
+      "Effects": {
+        "ItemAnimationId": "MountCannonLoaded",
+        "ItemPlayerAnimationsId": "Goblin_Gobliterator"
+      }
+    }
+  ]
+}

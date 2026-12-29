@@ -1,0 +1,24 @@
+{
+  "AudioCategory": "AudioCat_Magic_Staff",
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/Weapons/Staff/Staff_Charging_01.ogg"
+      ],
+      "Looping": false,
+      "StartDelay": 0,
+      "RandomSettings": {
+        "MinPitch": 0,
+        "MaxPitch": 0
+      }
+    },
+    {
+      "Files": [
+        "Sounds/Weapons/Staff/Staff_Charged_LP_01.ogg"
+      ],
+      "StartDelay": 0.9,
+      "Looping": true
+    }
+  ],
+  "Parent": "SFX_Attn_Moderate"
+}

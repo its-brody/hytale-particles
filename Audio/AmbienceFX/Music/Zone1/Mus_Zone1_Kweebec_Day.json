@@ -1,0 +1,27 @@
+{
+  "Conditions": {
+    "DayTime": {
+      "Min": 5,
+      "Max": 19
+    },
+    "EnvironmentTagPattern": {
+      "Op": "And",
+      "Patterns": [
+        {
+          "Op": "Equals",
+          "Tag": "Zone1"
+        },
+        {
+          "Op": "Equals",
+          "Tag": "Kweebec"
+        }
+      ]
+    }
+  },
+  "MusicContainer": {
+    "Parent": "Track_Z1V_Kweebec_Village_Day",
+    "AudioCategory": "AudioCat_Music_In_Game",
+    "LoopCount": 0
+  },
+  "Priority": 50
+}

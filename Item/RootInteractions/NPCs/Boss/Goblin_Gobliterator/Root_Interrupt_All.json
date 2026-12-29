@@ -1,0 +1,36 @@
+{
+  "Interactions": [
+    {
+      "Type": "EffectCondition",
+      "EntityEffectIds": [
+        "Saw_Charge_Effect"
+      ],
+      "Next": {
+        "Type": "Interrupt",
+        "InterruptTypes": [
+          "Primary",
+          "Secondary",
+          "Ability1",
+          "Ability2",
+          "Ability3"
+        ]
+      }
+    },
+    {
+      "Type": "EffectCondition",
+      "EntityEffectIds": [
+        "Out_Of_Control_Effect"
+      ],
+      "Next": {
+        "Type": "Interrupt",
+        "InterruptTypes": [
+          "Primary",
+          "Secondary",
+          "Ability1",
+          "Ability2",
+          "Ability3"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "Type": "Selector",
+  "RunTime": 0.2,
+  "Selector": {
+    "Id": "Donut",
+    "AngleDeg": 10,
+    "Height": 4,
+    "MaxRadius": 25,
+    "Width": 15
+  },
+  "HitEntity": {
+    "Interactions": [
+      {
+        "Type": "Replace",
+        "Var": "Flamethrower_Damage_Front",
+        "DefaultValue": {
+          "Interactions": [
+            "Goblin_Gobliterator_Flamethrower_Damage"
+          ]
+        },
+        "DefaultOk": true
+      },
+      {
+        "Type": "ApplyEffect",
+        "EffectId": "Lava_Burn",
+        "Entity": "Target"
+      }
+    ]
+  }
+}

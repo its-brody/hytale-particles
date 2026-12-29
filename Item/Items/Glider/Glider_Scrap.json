@@ -1,0 +1,72 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Glider_Scrap.name",
+    "Description": "server.items.Glider_Scrap.description"
+  },
+  "Parent": "Template_Glider",
+  "Quality": "Rare",
+  "ItemLevel": 19,
+  "MaxDurability": 100,
+  "Recipe": {
+    "Input": [
+      {
+        "ItemId": "Ingredient_Scraps",
+        "Quantity": 150
+      },
+      {
+        "ItemId": "Ingredient_Gadget_Assembly",
+        "Quantity": 6
+      },
+      {
+        "ItemId": "Ingredient_Spider_Silk",
+        "Quantity": 6
+      },
+      {
+        "ItemId": "Ingredient_Voidtaken_Grizzly_Hide",
+        "Quantity": 2
+      }
+    ],
+    "BenchRequirement": [
+      {
+        "Id": "GoblinLab_Workbench",
+        "Categories": [
+          "GoblinLab_Gadgets"
+        ],
+        "RequiredAugmentTags": [
+          "goblin_lab_power",
+          "goblin_lab_recipe_b"
+        ]
+      }
+    ],
+    "TimeSeconds": 1,
+    "KnowledgeRequired": false
+  },
+  "ItemAppearanceConditions": {
+    "GlidingActive": [
+      {
+        "Condition": [
+          1,
+          1
+        ],
+        "Model": "Items/Glider/Scrap.blockymodel",
+        "Texture": "Items/Glider/Scrap_Texture.png"
+      }
+    ]
+  },
+  "ItemSoundSetId": "ISS_Weapons_Wood",
+  "Model": "Items/Glider/Scrap_Closed.blockymodel",
+  "Texture": "Items/Glider/Scrap_Texture.png",
+  "Icon": "Icons/ItemsGenerated/Glider_Scrap.png",
+  "IconProperties": {
+    "Scale": 0.25,
+    "Rotation": [
+      20,
+      69,
+      32
+    ],
+    "Translation": [
+      11,
+      -28
+    ]
+  }
+}

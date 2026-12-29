@@ -1,0 +1,14 @@
+{
+  "Conditions": {
+    "DayTime": {
+      "Min": 19,
+      "Max": 5
+    },
+    "EnvironmentTagPattern": {
+      "Op": "Equals",
+      "Tag": "Zone1"
+    }
+  },
+  "MusicContainer": "MC_Zone1_Night",
+  "Priority": 20
+}

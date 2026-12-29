@@ -1,0 +1,57 @@
+{
+  "Type": "Serial",
+  "Interactions": [
+    {
+      "Type": "ApplyEffect",
+      "EffectId": "Flame_Quadrant_Charge"
+    },
+    {
+      "$Comment": "5-second charge window. Placeholder: Club_Slam_Charging anim + ground cone indicator particle (Flame_Quadrant_Cone_Indicator.particlesystem needs to be created).",
+      "Type": "Simple",
+      "RunTime": 5.1,
+      "Effects": {
+        "Particles": [
+          {
+            "SystemId": "Gobliterator_Quadrant_Warning",
+            "TargetEntityPart": "Entity",
+            "RotationOffset": {
+              "Yaw": 180
+            },
+            "PositionOffset": {
+              "Y": 0.5
+            },
+            "TargetNodeName": "Origin"
+          },
+          {
+            "SystemId": "Gobliterator_Quadrant_Charge",
+            "TargetEntityPart": "Entity",
+            "PositionOffset": {
+              "Y": 0.5
+            },
+            "Scale": 1,
+            "TargetNodeName": "Origin",
+            "RotationOffset": {
+              "Yaw": 180
+            }
+          }
+        ],
+        "WorldSoundEventId": "SFX_Gobliterator_Flame_Quadrant_Charge",
+        "ItemPlayerAnimationsId": "Goblin_Gobliterator",
+        "ItemAnimationId": "FlameQuadrantCharge"
+      }
+    },
+    "Goblin_Gobliterator_Flame_Quadrant_Selector",
+    {
+      "Type": "SendBeacon",
+      "Message": "Stalactite_Trigger_P3"
+    },
+    {
+      "Type": "Simple",
+      "RunTime": 0.1,
+      "Effects": {
+        "ItemAnimationId": "Crouch",
+        "ClearAnimationOnFinish": true
+      }
+    }
+  ]
+}

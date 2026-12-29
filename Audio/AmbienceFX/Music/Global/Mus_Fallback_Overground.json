@@ -1,0 +1,11 @@
+{
+  "$Comment": "Fallback for overground day and night music if nothing else is defined.",
+  "Conditions": {
+    "SunLightLevel": {
+      "Min": 10,
+      "Max": 15
+    }
+  },
+  "MusicContainer": "MC_Fallback_Overground",
+  "Priority": 0
+}

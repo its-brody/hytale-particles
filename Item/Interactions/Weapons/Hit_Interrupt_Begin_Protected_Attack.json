@@ -1,0 +1,13 @@
+{
+  "Type": "EffectCondition",
+  "Entity": "User",
+  "EntityEffectIds": [
+    "Hit_Interrupt_Enraged"
+  ],
+  "Match": "All",
+  "Next": {
+    "Type": "ApplyEffect",
+    "Entity": "User",
+    "EffectId": "Hit_Interrupt_Protected_Attack"
+  }
+}

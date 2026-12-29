@@ -1,0 +1,22 @@
+{
+  "$Comment": "Fades out and removes a barrel that has not started a fuse or an impact.",
+  "Type": "EffectCondition",
+  "EntityEffectIds": ["Gobliterator_Explosive_Barrel", "Explosive_Barrel_Vanish_Effect"],
+  "Match": "None",
+  "Next": {
+    "Type": "Serial",
+    "Interactions": [
+      {
+        "Type": "ApplyEffect",
+        "EffectId": "Explosive_Barrel_Vanish_Effect"
+      },
+      {
+        "Type": "Simple",
+        "RunTime": 0.3
+      },
+      {
+        "Type": "RemoveEntity"
+      }
+    ]
+  }
+}

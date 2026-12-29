@@ -1,0 +1,16 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/Items/Goblin_Gobliterator_Difficulty_Button/Goblin_Gobliterator_Difficulty_Button_Deactivate.ogg"
+      ],
+      "RandomSettings": {
+        "MinPitch": -1,
+        "MaxPitch": 1
+      },
+      "Volume": -2
+    }
+  ],
+  "Volume": 2.0,
+  "Parent": "SFX_Attn_Moderate"
+}

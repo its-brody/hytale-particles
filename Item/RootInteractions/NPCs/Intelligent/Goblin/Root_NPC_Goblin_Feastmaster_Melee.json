@@ -1,0 +1,20 @@
+{
+  "Interactions": [
+    {
+      "Type": "Chaining",
+      "ChainingAllowance": 15,
+      "Next": [
+        "Goblin_Feastmaster_Punch_Left",
+        "Goblin_Feastmaster_Punch_Right",
+        "Goblin_Feastmaster_Uppercut",
+        "Goblin_Feastmaster_Clap",
+        "Goblin_Feastmaster_Slam"
+      ]
+    }
+  ],
+  "Tags": {
+    "Attack": [
+      "Melee"
+    ]
+  }
+}

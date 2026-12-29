@@ -1,0 +1,72 @@
+{
+  "Type": "Simple",
+  "RunTime": 0.2,
+  "Effects": {
+    "ItemAnimationId": "CastLeftCharged",
+    "Particles": [
+      {
+        "SystemId": "NatureBeam",
+        "DetachedFromModel": true,
+        "PositionOffset": {
+          "X": -0.5,
+          "Z": 3.2
+        },
+        "TargetEntityPart": "Entity",
+        "TargetNodeName": "Head",
+        "RotationOffset": {
+          "Pitch": 180
+        }
+      }
+    ],
+    "WorldSoundEventId": "SFX_Skeleton_Mage_Spellbook_Impact",
+    "LocalSoundEventId": "SFX_Skeleton_Mage_Spellbook_Impact",
+    "FirstPersonParticles": [
+      {
+        "SystemId": "NatureBeam",
+        "TargetEntityPart": "Entity",
+        "TargetNodeName": "Body",
+        "PositionOffset": {
+          "Y": 1.5,
+          "Z": 3,
+          "X": -0.2
+        },
+        "RotationOffset": {
+          "Pitch": 180
+        }
+      }
+    ]
+  },
+  "Next": {
+    "Type": "Selector",
+    "Selector": {
+      "Id": "Raycast",
+      "Offset": {
+        "Y": 1.6
+      }
+    },
+    "HitEntityRules": [
+      {
+        "Matchers": [
+          {
+            "Type": "Vulnerable"
+          }
+        ],
+        "Next": {
+          "Interactions": [
+            {
+              "Type": "ApplyEffect",
+              "EffectId": "Stoneskin",
+              "Entity": "Target"
+            }
+          ]
+        }
+      }
+    ],
+    "FailOn": "Entity",
+    "Failed": {
+      "Type": "ApplyEffect",
+      "EffectId": "Stoneskin",
+      "Entity": "User"
+    }
+  }
+}

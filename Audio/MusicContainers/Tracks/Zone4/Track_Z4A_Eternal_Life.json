@@ -1,0 +1,7 @@
+{
+  "AudioCategory": "AudioCat_Music_In_Game",
+  "Type": "SingleTrack",
+  "NameTranslationKey": "server_no_translation.music.Track_Z4A_Eternal_Life.name",
+  "Track": "Music/Zone4/Z4A_Eternal_Life.ogg",
+  "LoopCount": 1
+}

@@ -1,0 +1,33 @@
+{
+  "Conditions": {
+    "SunLightLevel": {
+      "Min": 10,
+      "Max": 15
+    },
+    "EnvironmentIds": [
+      "Env_Zone1_Kweebec"
+    ],
+    "Shelter": [
+      "Open",
+      "Partial",
+      "Sheltered"
+    ]
+  },
+  "Sounds": [
+    {
+      "SoundEventId": "SFX_Z1_Emit_Kweebec_Village_Wind",
+      "Radius": {
+        "Min": 3,
+        "Max": 15
+      },
+      "Frequency": {
+        "Min": 1,
+        "Max": 4
+      },
+      "SunlightRange": {
+        "Min": 12,
+        "Max": 15
+      }
+    }
+  ]
+}

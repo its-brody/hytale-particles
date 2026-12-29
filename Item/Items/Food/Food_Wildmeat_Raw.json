@@ -1,0 +1,60 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Food_Wildmeat_Raw.name"
+  },
+  "Parent": "Template_Food",
+  "Quality": "Common",
+  "Icon": "Icons/ItemsGenerated/Food_Wildmeat_Raw.png",
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Model",
+    "CustomModel": "Items/Consumables/Food/Wildmeat.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Consumables/Food/Wildmeat_Raw.png",
+        "Weight": 1
+      }
+    ],
+    "ParticleColor": "#d5825d",
+    "CustomModelScale": 0.5,
+    "TextureComputedColor": "#9C6047"
+  },
+  "ResourceTypes": [
+    {
+      "Id": "Meats"
+    }
+  ],
+  "InteractionVars": {
+    "Consume_Charge": {
+      "Interactions": [
+        {
+          "Parent": "Consume_Charge_Food_T1_Inner",
+          "Effects": {
+          "ItemPlayerAnimationsId": "Item",
+          "ItemAnimationId": "ConsumeDisgustSide",
+            "Particles": [
+              {
+                "SystemId": "Food_Eat",
+                "Color": "#EE988D",
+                "TargetNodeName": "Mouth",
+                "TargetEntityPart": "Entity"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "Effect": {
+      "Interactions": [
+        {
+          "Type": "ApplyEffect",
+          "EffectId": "Food_Instant_Heal_T1",
+          "TooltipKey": "server.items.tooltips.instantHeal"
+        }
+      ]
+    }
+  },
+  "MaxStack": 25,
+  "Scale": 2,
+  "DropOnDeath": true
+}

@@ -1,0 +1,23 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/Events/Breach/Event_Goblin_Title_Stereo_01.ogg"
+      ],
+      "Volume": 0
+    }
+  ],
+  "Volume": -6,
+  "PreventSoundInterruption": true,
+  "AudioCategory": "AudioCat_SFX",
+  "DuckingRules": [
+    {
+      "TargetCategory": "AudioCat_Music",
+      "DuckingVolumeDb": -6,
+      "AttackMs": 500,
+      "ReleaseMs": 2500,
+      "Curve": "SCurve",
+      "ReleaseCurve": "SCurve"
+    }
+  ]
+}

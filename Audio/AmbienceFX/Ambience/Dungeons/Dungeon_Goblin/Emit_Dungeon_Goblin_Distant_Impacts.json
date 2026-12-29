@@ -1,0 +1,23 @@
+{
+  "Conditions": {
+    "EnvironmentTagPattern": {
+      "Op": "Equals",
+      "Tag": "Dungeon_Goblin"
+    }
+  },
+  "Sounds": [
+    {
+      "SoundEventId": "SFX_Emit_Dungeon_Goblin_Distant_Impacts",
+      "Frequency": {
+        "Min": 2,
+        "Max": 6
+      },
+      "Radius": {
+        "Min": 12,
+        "Max": 40
+      },
+      "Altitude": "Random",
+      "Play3D": "Random"
+    }
+  ]
+}

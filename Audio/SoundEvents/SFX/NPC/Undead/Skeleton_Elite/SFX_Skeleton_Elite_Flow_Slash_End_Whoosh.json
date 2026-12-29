@@ -1,0 +1,22 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/NPC/Undead/Skeleton_Elite/NPC_Skeleton_Elite_Flow_Slash_Whoosh_End_01.ogg",
+        "Sounds/NPC/Undead/Skeleton_Elite/NPC_Skeleton_Elite_Flow_Slash_Whoosh_End_02.ogg",
+        "Sounds/NPC/Undead/Skeleton_Elite/NPC_Skeleton_Elite_Flow_Slash_Whoosh_End_03.ogg",
+        "Sounds/NPC/Undead/Skeleton_Elite/NPC_Skeleton_Elite_Flow_Slash_Whoosh_End_04.ogg"
+      ],
+      "RandomSettings": {
+        "MinVolume": -0.2,
+        "MaxVolume": 0,
+        "MinPitch": -1.5,
+        "MaxPitch": 1.5
+      }
+    }
+  ],
+  "Volume": 6.0,
+  "PreventSoundInterruption": true,
+  "AudioCategory": "AudioCat_NPC_Skeleton_Elite",
+  "Parent": "SFX_Attn_Moderate"
+}

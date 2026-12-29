@@ -1,0 +1,23 @@
+{
+  "Interactions": [
+    {
+      "Type": "SignalNearbyVolumes",
+      "MatchKey": "RequiresPower",
+      "MatchValue": "true",
+      "Radius": 100,
+      "SignalKeys": [
+        "Power"
+      ],
+      "SignalValues": [
+        "On"
+      ],
+      "Next": {
+        "Type": "ChangeState",
+        "UpdateBlockState": true,
+        "Changes": {
+          "default": "On"
+        }
+      }
+    }
+  ]
+}

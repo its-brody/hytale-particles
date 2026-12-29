@@ -1,0 +1,23 @@
+{
+  "AudioCategory": "AudioCat_Ambient",
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Pipes_Activate_01.ogg",
+        "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Pipes_Activate_02.ogg",
+        "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Pipes_Activate_03.ogg",
+        "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Pipes_Activate_04.ogg"
+      ],
+      "RandomSettings": {
+        "MinVolume": -2,
+        "MinPitch": -1,
+        "MaxPitch": 1
+      },
+      "RoundRobinHistorySize": 3,
+      "Volume": 0
+    }
+  ],
+  "PreventSoundInterruption": true,
+  "Volume": 0,
+  "Parent": "SFX_Attn_Moderate"
+}

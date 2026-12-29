@@ -1,0 +1,44 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/Weapons/Bomb/Tool_Bomb_Fuse_Loop_01.ogg"
+      ],
+      "Looping": true,
+      "RandomSettings": {
+        "MinPitch": -1,
+        "MaxPitch": 1,
+        "MaxStartOffset": 2
+      },
+      "Volume": -18
+    },
+    {
+      "Files": [
+        "Sounds/Weapons/Bomb/Tool_Bomb_Fuse_Loop_02.ogg"
+      ],
+      "Looping": true,
+      "RandomSettings": {
+        "MinPitch": -1,
+        "MaxPitch": 1,
+        "MaxStartOffset": 2
+      },
+      "Volume": -18
+    },
+    {
+      "Files": [
+        "Sounds/Weapons/Bomb/Tool_Bomb_Fuse_Loop_03.ogg"
+      ],
+      "Looping": true,
+      "RandomSettings": {
+        "MinPitch": -1,
+        "MaxPitch": 1,
+        "MaxStartOffset": 2
+      },
+      "Volume": -18
+    }
+  ],
+  "Volume": 0,
+  "PreventSoundInterruption": false,
+  "AudioCategory": "AudioCat_NPC_Goblin_Lobber",
+  "Parent": "SFX_Attn_VeryQuiet"
+}

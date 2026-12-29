@@ -1,0 +1,9 @@
+{
+  "Parent": "Template_Lore_Note_Goblin_Journal_Open",
+  "Quality": "Common",
+  "BlockType": {},
+  "TranslationProperties": {
+    "Name": "server.items.Lore_Note_Goblin_Musings_Translocation.name",
+    "Description": "server.items.Lore_Note_Goblin_Musings_Translocation.description"
+  }
+}

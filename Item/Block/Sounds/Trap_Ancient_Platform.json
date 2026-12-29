@@ -1,0 +1,6 @@
+{
+  "Parent": "Wood",
+  "SoundEvents": {
+    "Break": "SFX_Trap_Ancient_Platform_Break"
+  }
+}

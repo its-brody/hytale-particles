@@ -1,0 +1,43 @@
+{
+  "$Comment": "The effects applied after shield blocking was interrupted",
+  "Type": "StatsCondition",
+  "OnItemChangeBehavior": "Ignore",
+  "Lenient": true,
+  "Costs": {
+    "Stamina": 0
+  },
+  "Failed": {
+    "$Comment": "Remove the broken offhand shield before playing its one-second break reaction.",
+    "Type": "Serial",
+    "Interactions": [
+      {
+        "Type": "ModifyInventory",
+        "AdjustHeldItemQuantity": -1,
+        "OnItemChangeBehavior": "Ignore"
+      },
+      {
+        "$Comment": "Apply the break animation, metal shield effects, and regeneration delay.",
+        "Type": "ChangeStat",
+        "Behaviour": "Add",
+        "StatModifiers": {
+          "StaminaRegenDelay": -1.0
+        },
+        "OnItemChangeBehavior": "Ignore",
+        "RunTime": 1.0,
+        "Effects": {
+          "ItemPlayerAnimationsId": "Skeleton_Elite_Sword_Dual",
+          "ItemAnimationId": "GuardBroken",
+          "ClearAnimationOnFinish": true,
+          "WorldSoundEventId": "SFX_Shield_T1_Break",
+          "Particles": [
+            {
+              "SystemId": "Shield_Shatter",
+              "TargetEntityPart": "Entity",
+              "TargetNodeName": "L-Hand"
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

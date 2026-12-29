@@ -1,0 +1,126 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Rock_Gold_Brick_Wall.name"
+  },
+  "Icon": "Icons/ItemsGenerated/Rock_Gold_Brick_Wall.png",
+  "Categories": [
+    "Blocks.Metal"
+  ],
+  "Set": "Metal_Gold",
+  "Recipe": {
+    "Input": [
+      {
+        "Quantity": 1,
+        "ResourceTypeId": "Rock_Gold_Brick"
+      }
+    ],
+    "BenchRequirement": [
+      {
+        "Id": "Builders",
+        "Type": "StructuralCrafting",
+        "Categories": [
+          "Wall"
+        ]
+      }
+    ],
+    "OutputQuantity": 2,
+    "TimeSeconds": 0
+  },
+  "BlockType": {
+    "CustomModel": "Blocks/Structures/Walls/Wall_Gold_Brick.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Blocks/Structures/Walls/Wall_Gold_Brick_Texture.png",
+        "Weight": 1
+      }
+    ],
+    "Gathering": {
+      "Breaking": {
+        "GatherType": "Rocks"
+      }
+    },
+    "HitboxType": "Fence_Thin",
+    "BlockParticleSetId": "Metal",
+    "BlockSoundSetId": "Metal",
+    "PhysicalMaterialId": "Metal",
+    "ParticleColor": "#feb03f",
+    "State": {
+      "Definitions": {
+        "Corner": {
+          "CustomModel": "Blocks/Structures/Walls/Wall_Gold_Brick_Corner.blockymodel",
+          "HitboxType": "Fence_Corner_Thin",
+          "Gathering": {
+            "Breaking": {
+              "ItemId": "Rock_Gold_Brick_Wall",
+              "GatherType": "Rocks"
+            }
+          },
+          "FlipType": "OrthogonalInverse"
+        },
+        "T": {
+          "CustomModel": "Blocks/Structures/Walls/Wall_Gold_Brick_T.blockymodel",
+          "Gathering": {
+            "Breaking": {
+              "ItemId": "Rock_Gold_Brick_Wall",
+              "GatherType": "Rocks"
+            }
+          },
+          "FlipType": "Symmetric"
+        },
+        "Cross": {
+          "CustomModel": "Blocks/Structures/Walls/Wall_Gold_Brick_Cross.blockymodel",
+          "Gathering": {
+            "Breaking": {
+              "ItemId": "Rock_Gold_Brick_Wall",
+              "GatherType": "Rocks"
+            }
+          }
+        }
+      }
+    },
+    "ConnectedBlockRuleSet": {
+      "Type": "Patterned",
+      "RuleSetId": "Wall",
+      "TemplatedShapes": {
+        "Straight": {
+          "Block": "Rock_Gold_Brick_Wall"
+        },
+        "Corner": {
+          "Block": "Rock_Gold_Brick_Wall",
+          "State": "Corner"
+        },
+        "T_Junction": {
+          "Block": "Rock_Gold_Brick_Wall",
+          "State": "T"
+        },
+        "Cross_Junction": {
+          "Block": "Rock_Gold_Brick_Wall",
+          "State": "Cross"
+        }
+      }
+    },
+    "TextureComputedColor": "#E0B135"
+  },
+  "Tags": {
+    "Family": [
+      "Gold"
+    ],
+    "Type": [
+      "Rock"
+    ]
+  },
+  "Parent": "Rock_Stone_Brick_Wall",
+  "ItemSoundSetId": "ISS_Items_Metal",
+  "IconProperties": {
+    "Scale": 0.58823,
+    "Rotation": [
+      22.5,
+      45,
+      22.5
+    ],
+    "Translation": [
+      0,
+      -13.5
+    ]
+  }
+}

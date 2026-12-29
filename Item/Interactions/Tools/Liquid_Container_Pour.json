@@ -1,0 +1,28 @@
+{
+  "Type": "Condition",
+  "Crouching": false,
+  "Failed": "Block_Secondary",
+  "Next": {
+    "Type": "PlaceFluid",
+    "Effects": {
+      "LocalSoundEventId": "SFX_Water_MoveOut",
+      "ClearSoundEventOnFinish": true
+    },
+    "Next": {
+      "Type": "Replace",
+      "Var": "EmptyContainer",
+      "DefaultOk": false,
+      "DefaultValue": {
+        "Interactions": [
+          {
+            "Type": "ModifyInventory",
+            "AdjustHeldItemDurability": -1,
+            "BrokenItem": "Empty"
+          }
+        ]
+      }
+    },
+    "FluidToPlace": "Water_Source",
+    "RemoveItemInHand": false
+  }
+}

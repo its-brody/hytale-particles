@@ -1,0 +1,32 @@
+{
+  "Type": "TriggerCooldown",
+  "Cooldown": {
+    "Id": "Root_Ability_ChargedShot",
+    "Cooldown": 1.0
+  },
+  "Next": {
+    "Type": "ApplyEffect",
+    "EffectId": "Ability_ChargedShot_Charge_1",
+    "Duration": 0.05,
+    "Next": {
+      "Type": "ApplyEffect",
+      "EffectId": "Ability_ChargedShot_Charge_2",
+      "Duration": 0.05,
+      "Next": {
+        "Type": "ApplyEffect",
+        "EffectId": "Ability_ChargedShot_Charge_3",
+        "Duration": 0.05,
+        "Next": {
+          "Type": "ApplyEffect",
+          "EffectId": "Ability_ChargedShot_Charge_4",
+          "Duration": 0.05,
+          "Next": {
+            "Type": "ApplyEffect",
+            "EffectId": "Ability_ChargedShot_Charge_Root",
+            "Duration": 0.05
+          }
+        }
+      }
+    }
+  }
+}

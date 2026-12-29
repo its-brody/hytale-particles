@@ -1,0 +1,29 @@
+{
+  "AudioCategory": "AudioCat_Ambient",
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/Environments/Emitters/Toxic_Water/Emit_Toxic_Water_01.ogg",
+        "Sounds/Environments/Emitters/Toxic_Water/Emit_Toxic_Water_02.ogg",
+        "Sounds/Environments/Emitters/Toxic_Water/Emit_Toxic_Water_03.ogg",
+        "Sounds/Environments/Emitters/Toxic_Water/Emit_Toxic_Water_04.ogg",
+        "Sounds/Environments/Emitters/Toxic_Water/Emit_Toxic_Water_05.ogg"
+      ],
+      "RandomSettings": {
+        "MinVolume": -2,
+        "MinPitch": -4,
+        "MaxPitch": 2
+      },
+      "Looping": true,
+      "Probability": 50,
+      "ProbabilityRerollDelay": 3,
+      "RoundRobinHistorySize": 2
+    }
+  ],
+  "PreventSoundInterruption": false,
+  "MaxInstance": 8,
+  "Volume": -4.0,
+  "StartAttenuationDistance": 3,
+  "MaxDistance": 15,
+  "SpatialBlend": 0.2
+}

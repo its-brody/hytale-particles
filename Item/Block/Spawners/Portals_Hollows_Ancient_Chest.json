@@ -1,0 +1,17 @@
+{
+  "$Comment": "Hollows prefabs only. Places Furniture_Ancient_Chest_Small with the Hollows table. Do not use this spawner in the main world. Zone undead spawners keep their own tables. The furniture item itself has no loot.",
+  "Entries": [
+    {
+      "Name": "Furniture_Ancient_Chest_Small",
+      "Weight": 100,
+      "Components": {
+        "Components": {
+          "ItemContainerBlock": {
+            "Droplist": "Portals_Hollows_Ancient_Chest",
+            "StayOpenWhenEmpty": true
+          }
+        }
+      }
+    }
+  ]
+}

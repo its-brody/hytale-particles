@@ -1,0 +1,24 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/PlayerActions/Sleep/Sleep_Success_Stereo_01.ogg"
+      ],
+      "Looping": false,
+      "Volume": 0
+    }
+  ],
+  "Volume": 0,
+  "PreventSoundInterruption": true,
+  "AudioCategory": "AudioCat_UI_Sleep",
+  "DuckingRules": [
+    {
+      "TargetCategory": "AudioCat_Music",
+      "DuckingVolumeDb": -60,
+      "AttackMs": 750,
+      "ReleaseMs": 4000,
+      "Curve": "SCurve",
+      "ReleaseCurve": "Logarithmic"
+    }
+  ]
+}

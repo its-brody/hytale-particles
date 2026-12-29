@@ -1,0 +1,62 @@
+{
+  "Type": "Segment",
+  "NameTranslationKey": "server_no_translation.music.Track_Z1D_The_Deepworks.name",
+  "AudioCategory": "AudioCat_Music_In_Game",
+  "Volume": 1,
+  "LoopCount": 0,
+  "FadeInDuration": 0,
+  "TransitionType": "Immediate",
+  "Tempo": {
+    "Bpm": 120,
+    "BeatsPerBar": 4,
+    "BeatValue": 4
+  },
+  "Stingers": [
+    {
+      "MusicEvent": "Combat_Enter",
+      "Stinger": "Stinger_Z1D_The_Deepworks_Combat",
+      "PlayAt": { "Point": "NextBar" }
+    },
+    {
+      "MusicEvent": "Combat_Exit",
+      "Stinger": "Stinger_Z1D_The_Deepworks_Explore",
+      "PlayAt": { "Point": "NextBar" }
+    }
+  ],
+  "Layers": [
+    {
+      "Name": "explore",
+      "Container": {
+        "Type": "SingleTrack",
+        "Track": "Music/Zone1/Z1D_The_Deepworks_Explore_Loop_120_4-4.ogg",
+        "LoopCount": 0
+      },
+      "StateBindings": [
+        {
+          "AudioState": "AudioState_Dungeon_Intensity",
+          "Deltas": [
+            { "Value": "Explore", "VolumeDb": 0.0 },
+            { "Value": "Combat", "Mute": true }
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "combat",
+      "Container": {
+        "Type": "SingleTrack",
+        "Track": "Music/Zone1/Z1D_The_Deepworks_Combat_Loop_120_4-4.ogg",
+        "LoopCount": 0
+      },
+      "StateBindings": [
+        {
+          "AudioState": "AudioState_Dungeon_Intensity",
+          "Deltas": [
+            { "Value": "Explore", "Mute": true },
+            { "Value": "Combat", "VolumeDb": 0.0 }
+          ]
+        }
+      ]
+    }
+  ]
+}

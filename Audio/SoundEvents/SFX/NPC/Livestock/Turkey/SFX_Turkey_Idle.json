@@ -1,0 +1,31 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/NPC/Livestock/Turkey/NPC_Turkey_Idle_Gobble_01.ogg",
+        "Sounds/NPC/Livestock/Turkey/NPC_Turkey_Idle_Gobble_02.ogg",
+        "Sounds/NPC/Livestock/Turkey/NPC_Turkey_Idle_Gobble_03.ogg",
+        "Sounds/NPC/Livestock/Turkey/NPC_Turkey_Idle_Gobble_04.ogg",
+        "Sounds/NPC/Livestock/Turkey/NPC_Turkey_Idle_Gobble_05.ogg",
+        "Sounds/NPC/Livestock/Turkey/NPC_Turkey_Idle_Gobble_06.ogg",
+        "Sounds/NPC/Livestock/Turkey/NPC_Turkey_Idle_Gobble_07.ogg",
+        "Sounds/NPC/Livestock/Turkey/NPC_Turkey_Idle_Gobble_08.ogg",
+        "Sounds/NPC/Livestock/Turkey/NPC_Turkey_Idle_Gobble_09.ogg",
+        "Sounds/NPC/Livestock/Turkey/NPC_Turkey_Idle_Gobble_10.ogg"
+      ],
+      "RandomSettings": {
+        "MinPitch": -2,
+        "MaxPitch": 1,
+        "MinVolume": -4
+      },
+      "Probability": 45,
+      "ProbabilityRerollDelay": 3,
+      "Volume": 0
+    }
+  ],
+  "MaxInstance": 2,
+  "Volume": -19,
+  "PreventSoundInterruption": true,
+  "AudioCategory": "AudioCat_NPC_Turkey",
+  "Parent": "SFX_Attn_Quiet"
+}

@@ -1,0 +1,22 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/Tools/Goblin/Tool_Goblin_Rocket_Boots_Stereo_01.ogg",
+        "Sounds/Tools/Goblin/Tool_Goblin_Rocket_Boots_Stereo_02.ogg",
+        "Sounds/Tools/Goblin/Tool_Goblin_Rocket_Boots_Stereo_03.ogg",
+        "Sounds/Tools/Goblin/Tool_Goblin_Rocket_Boots_Stereo_04.ogg"
+      ],
+      "RandomSettings": {
+        "MinPitch": -2,
+        "MaxPitch": 2,
+        "MinVolume": -2
+      },
+      "RoundRobinHistorySize": 2,
+      "Volume": 0
+    }
+  ],
+  "Volume": -7,
+  "PreventSoundInterruption": true,
+  "AudioCategory": "AudioCat_SFX"
+}

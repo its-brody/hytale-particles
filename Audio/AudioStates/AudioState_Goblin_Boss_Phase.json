@@ -1,0 +1,15 @@
+{
+  "Authority": "Server",
+  "Values": [
+    "Phase1",
+    "Interlude",
+    "Phase2",
+    "Phase3",
+    "Ending"
+  ],
+  "DefaultValue": "Phase1",
+  "DefaultTransition": {
+    "Duration": { "Ms": 0 },
+    "Curve": "Linear"
+  }
+}

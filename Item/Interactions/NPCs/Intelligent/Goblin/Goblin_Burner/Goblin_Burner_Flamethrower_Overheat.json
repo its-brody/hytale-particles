@@ -1,0 +1,12 @@
+{
+  "Type": "Simple",
+  "Effects": {
+    "ItemPlayerAnimationsId": "Goblin_Flamethrower",
+    "ItemAnimationId": "Overheat",
+    "WorldSoundEventId": "SFX_Goblin_Flamethrower_Overheat",
+    "MovementEffects": {
+      "DisableAll": true
+    }
+  },
+  "RunTime": 2.5
+}

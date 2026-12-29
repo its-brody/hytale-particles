@@ -1,0 +1,108 @@
+{
+  "Type": "Serial",
+  "Interactions": [
+    {
+      "Type": "SignalNearbyVolumes",
+      "Radius": 10,
+      "MatchKey": "C_Lower",
+      "SignalKeys": [
+        "Active"
+      ]
+    },
+    {
+      "Type": "ApplyEffect",
+      "EffectId": "Gobliterator_Explosive_Barrel"
+    },
+    {
+      "Type": "SignalNearbyVolumes",
+      "MatchKey": "C_Lower",
+      "Radius": 5,
+      "SignalKeys": [
+        "OffCycle"
+      ]
+    },
+    {
+      "Type": "Simple",
+      "RunTime": 5,
+      "Effects": {
+        "Particles": [
+          {
+            "SystemId": "Fuse_Bomb",
+            "TargetEntityPart": "Entity",
+            "PositionOffset": {},
+            "TargetNodeName": "Cork"
+          },
+          {
+            "SystemId": "Indicator_PieTimer8_Reverse",
+            "PositionOffset": {
+              "Y": 0.5
+            },
+            "TargetEntityPart": "Entity",
+            "TargetNodeName": "Middle",
+            "Scale": 0.5
+          }
+        ],
+        "WorldSoundEventId": "SFX_Bomb_Fuse",
+        "ClearSoundEventOnFinish": true
+      }
+    },
+    {
+      "Type": "SignalNearbyVolumes",
+      "MatchKey": "C_Lower",
+      "Radius": 5,
+      "SignalKeys": [
+        "OffCycle"
+      ]
+    },
+    {
+      "Type": "Simple",
+      "RunTime": 5,
+      "Effects": {
+        "WorldSoundEventId": "SFX_Bomb_Fuse",
+        "ClearSoundEventOnFinish": true
+      }
+    },
+    {
+      "Type": "SignalNearbyVolumes",
+      "MatchKey": "C_Lower",
+      "Radius": 5,
+      "SignalKeys": [
+        "OffCycle"
+      ]
+    },
+    {
+      "Type": "Simple",
+      "RunTime": 10,
+      "Effects": {
+        "WorldSoundEventId": "SFX_Bomb_Fuse",
+        "ClearSoundEventOnFinish": true
+      }
+    },
+    {
+      "Type": "Selector",
+      "Selector": {
+        "Id": "AOECircle",
+        "Range": 6
+      },
+      "HitEntityRules": [
+        {
+          "Matchers": [
+            {
+              "Type": "Player"
+            }
+          ],
+          "Next": {
+            "Interactions": [
+              "Gobliterator_Explosive_Barrel_Damage"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "Type": "SendBeacon",
+      "Message": "Gobliterator_Fuse_Barrel_Detonated"
+    },
+    "Gobliterator_Explosive_Barrel_Detonate"
+  ]
+}

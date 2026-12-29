@@ -1,0 +1,133 @@
+{
+  "Type": "StatsCondition",
+  "UseAbilityCost": true,
+  "Failed": "Ability_Cast_Fail",
+  "Next": {
+    "Type": "Parallel",
+    "Interactions": [
+      {
+        "Interactions": [
+          {
+            "Type": "Charging",
+            "AllowIndefiniteHold": true,
+            "RunTime": 3.0,
+            "DisplayProgress": true,
+            "CancelOnOtherClick": false,
+            "MouseSensitivityAdjustmentTarget": 0.7,
+            "MouseSensitivityAdjustmentDuration": 0.2,
+            "Effects": {
+              "ItemPlayerAnimationsId": "Sword",
+              "ItemAnimationId": "StabDashCharging",
+              "ClearAnimationOnFinish": true,
+              "WorldSoundEventId": "SFX_Ability_Charged_Shot_Charge",
+              "LocalSoundEventId": "SFX_Ability_Charged_Shot_Charge_Local",
+              "ClearSoundEventOnFinish": true,
+              "Particles": [
+                {
+                  "SystemId": "Ability_ChargedShot_Charge",
+                  "TargetEntityPart": "PrimaryItem",
+                  "TargetNodeName": "Handle",
+                  "PositionOffset": {
+                    "X": 0.9,
+                    "Y": 0,
+                    "Z": 0
+                  }
+                },
+                {
+                  "SystemId": "Ability_ChargedShot_Hand",
+                  "TargetEntityPart": "Entity",
+                  "TargetNodeName": "R-Hand",
+                  "Scale": 0.4
+                }
+              ],
+              "FirstPersonParticles": [
+                {
+                  "SystemId": "Ability_ChargedShot_Hand",
+                  "TargetEntityPart": "Entity",
+                  "TargetNodeName": "R-Hand",
+                  "Scale": 0.4
+                }
+              ]
+            },
+            "Next": {
+              "0.0": "Ability_ChargedShot_Release_None",
+              "0.6": "Ability_ChargedShot_Release_1",
+              "1.35": "Ability_ChargedShot_Release_2",
+              "2.1": "Ability_ChargedShot_Release_3",
+              "3.0": "Ability_ChargedShot_Release_4"
+            }
+          }
+        ]
+      },
+      {
+        "Interactions": [
+          {
+            "Type": "ApplyEffect",
+            "EffectId": "Ability_ChargedShot_Charge_1",
+            "Duration": 0.8,
+            "Next": {
+              "Type": "Simple",
+              "RunTime": 0.6,
+              "Next": {
+                "Type": "EffectCondition",
+                "EntityEffectIds": [
+                  "Ability_ChargedShot_Charge_1"
+                ],
+                "Match": "All",
+                "Next": {
+                  "Type": "ApplyEffect",
+                  "EffectId": "Ability_ChargedShot_Charge_2",
+                  "Duration": 0.95,
+                  "Effects": {
+                    "WorldSoundEventId": "SFX_Ability_Charged_Shot_Crack",
+                    "LocalSoundEventId": "SFX_Ability_Charged_Shot_Crack_Local"
+                  },
+                  "Next": {
+                    "Type": "Simple",
+                    "RunTime": 0.75,
+                    "Next": {
+                      "Type": "EffectCondition",
+                      "EntityEffectIds": [
+                        "Ability_ChargedShot_Charge_2"
+                      ],
+                      "Match": "All",
+                      "Next": {
+                        "Type": "ApplyEffect",
+                        "EffectId": "Ability_ChargedShot_Charge_3",
+                        "Duration": 0.95,
+                        "Effects": {
+                          "WorldSoundEventId": "SFX_Ability_Charged_Shot_Crack",
+                          "LocalSoundEventId": "SFX_Ability_Charged_Shot_Crack_Local"
+                        },
+                        "Next": {
+                          "Type": "Simple",
+                          "RunTime": 0.75,
+                          "Next": {
+                            "Type": "EffectCondition",
+                            "EntityEffectIds": [
+                              "Ability_ChargedShot_Charge_3"
+                            ],
+                            "Match": "All",
+                            "Next": {
+                              "Type": "ApplyEffect",
+                              "EffectId": "Ability_ChargedShot_Charge_4",
+                              "Duration": 1.1,
+                              "Effects": {
+                                "WorldSoundEventId": "SFX_Ability_Charged_Shot_Crack",
+                                "LocalSoundEventId": "SFX_Ability_Charged_Shot_Crack_Local"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

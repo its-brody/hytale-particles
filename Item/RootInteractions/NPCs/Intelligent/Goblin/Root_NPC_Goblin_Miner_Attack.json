@@ -1,0 +1,33 @@
+{
+  "Interactions": [
+    {
+      "Type": "EffectCondition",
+      "Entity": "User",
+      "EntityEffectIds": [
+        "Hit_Interrupt_Stunned"
+      ],
+      "Match": "None",
+      "Next": {
+        "Type": "Serial",
+        "Interactions": [
+          "Hit_Interrupt_Begin_Protected_Attack",
+          {
+            "Type": "Chaining",
+            "ChainingAllowance": 10,
+            "Next": [
+              "Goblin_Miner_Pickaxe_Swing_Down_Left",
+              "Goblin_Miner_Pickaxe_Swing_Down_Right",
+              "Goblin_Miner_Pickaxe_Swing_Down_Left",
+              "Goblin_Miner_Pickaxe_Downstrike"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "Tags": {
+    "Attack": [
+      "Melee"
+    ]
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Rune_WindStrike.name",
+    "Description": "server.items.Rune_WindStrike.description"
+  },
+  "Icon": "Icons/ItemsGenerated/Rune_WindStrike.png",
+  "Quality": "Rare",
+  "ItemLevel": 10,
+  "Categories": [
+    "Items.Ingredients"
+  ],
+  "Model": "Items/Runes/Rune_Ability.blockymodel",
+  "Texture": "Items/Runes/Rune_Textures/Rune_Ability_WindStrikes.png",
+  "PlayerAnimationsId": "Item",
+  "IconProperties": {
+    "Scale": 0.75,
+    "Rotation": [
+      0,
+      30,
+      15
+    ],
+    "Translation": [
+      4,
+      -18
+    ]
+  },
+  "MaxStack": 1,
+  "Scale": 0.8,
+  "ItemSoundSetId": "ISS_Items_Gems",
+  "Ability": {
+    "Slot": "Core",
+    "Cooldown": 2,
+    "Cost": 30,
+    "CostType": "Mana",
+    "AbilityKeywords": [
+      "Buff",
+      "Damage",
+      "Elemental",
+      "Wind",
+      "Aoe",
+      "Duration"
+    ],
+    "Attributes": {
+      "Charges": 3
+    },
+    "Cast": "Root_Ability_WindStrike"
+  },
+  "Recipe": {
+    "TimeSeconds": 1,
+    "KnowledgeRequired": false,
+    "Input": [
+      {
+        "ItemId": "Ingredient_Rune_Shard",
+        "Quantity": 2
+      }
+    ],
+    "BenchRequirement": [
+      {
+        "Id": "GoblinLab_Workbench",
+        "Type": "Crafting",
+        "Categories": [
+          "GoblinLab_Runes"
+        ],
+        "RequiredAugmentTags": [
+          "goblin_lab_power"
+        ]
+      }
+    ]
+  }
+}

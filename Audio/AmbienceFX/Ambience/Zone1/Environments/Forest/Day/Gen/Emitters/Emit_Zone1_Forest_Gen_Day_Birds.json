@@ -1,0 +1,48 @@
+{
+  "Conditions": {
+    "DayTime": {
+      "Min": 5,
+      "Max": 19
+    },
+    "EnvironmentTagPattern": {
+      "Op": "And",
+      "Patterns": [
+        {
+          "Op": "Equals",
+          "Tag": "Zone1"
+        },
+        {
+          "Op": "Equals",
+          "Tag": "Forests"
+        }
+      ]
+    },
+    "WeatherTagPattern": "Not_Rain_Or_Void",
+    "Altitude": {
+      "Min": 0,
+      "Max": 200
+    },
+    "Shelter": [
+      "Open",
+      "Partial",
+      "Sheltered"
+    ]
+  },
+  "Sounds": [
+    {
+      "SoundEventId": "SFX_Z1_Emit_Forest_Gen_Day_Birds",
+      "Frequency": {
+        "Min": 1,
+        "Max": 3
+      },
+      "Radius": {
+        "Min": 1,
+        "Max": 24
+      },
+      "SunlightRange": {
+        "Min": 12,
+        "Max": 15
+      }
+    }
+  ]
+}

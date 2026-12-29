@@ -1,0 +1,25 @@
+{
+  "Type": "DamageEntity",
+  "DamageCalculator": {
+    "BaseDamage": {
+      "Command": 500
+    }
+  },
+  "DamageEffects": {
+    "Knockback": {
+      "Type": "Angled",
+      "Force": 55,
+      "VelocityY": 1,
+      "VelocityType": "Set",
+      "VelocityConfig": {
+        "Threshold": 0.9
+      }
+    },
+    "WorldParticles": [
+      {
+        "SystemId": "Explosion_Small"
+      }
+    ]
+  },
+  "Parent": "DamageEntityParent"
+}

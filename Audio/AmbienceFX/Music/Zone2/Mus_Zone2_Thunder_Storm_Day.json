@@ -1,0 +1,17 @@
+{
+  "Conditions": {
+    "DayTime": {
+      "Min": 5,
+      "Max": 19
+    },
+    "WeatherIds": [
+      "Zone2_Thunder_Storm"
+    ]
+  },
+  "MusicContainer": {
+    "Parent": "Track_Silence",
+    "AudioCategory": "AudioCat_Music_In_Game",
+    "LoopCount": 0
+  },
+  "Priority": 70
+}

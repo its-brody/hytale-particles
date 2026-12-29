@@ -1,0 +1,69 @@
+{
+  "Parent": "Battleaxe",
+  "Animations": {
+    "Glide": {
+      "ThirdPerson": "Characters/Animations/Glide/Glide.blockyanim",
+      "FirstPerson": "Characters/Animations/Glide/Glide_FPS.blockyanim"
+    },
+    "GlideIdle": {
+      "ThirdPerson": "Characters/Animations/Glide/Glide_Idle.blockyanim",
+      "FirstPerson": "Characters/Animations/Glide/Glide_Idle_FPS.blockyanim"
+    },
+    "GlideBackward": {
+      "ThirdPerson": "Characters/Animations/Glide/Glide_Backward.blockyanim",
+      "FirstPerson": "Characters/Animations/Glide/Glide_Backward_FPS.blockyanim"
+    },
+    "GlideFast": {
+      "ThirdPerson": "Characters/Animations/Glide/Glide_Fast.blockyanim",
+      "FirstPerson": "Characters/Animations/Glide/Glide_Fast_FPS.blockyanim"
+    },
+    "Fall": {
+      "BlendingDuration": 0.4,
+      "Speed": 1,
+      "ThirdPerson": "Characters/Animations/Items/Dual_Handed/Battleaxe/Fall.blockyanim",
+      "FirstPerson": "Characters/Animations/Items/Dual_Handed/Battleaxe/Fall_FPS.blockyanim",
+      "Looping": true
+    },
+    "FallFar": {
+      "BlendingDuration": 0.4,
+      "Speed": 1,
+      "ThirdPerson": "Characters/Animations/Items/Dual_Handed/Battleaxe/Fall_Far.blockyanim",
+      "FirstPerson": "Characters/Animations/Items/Dual_Handed/Battleaxe/Fall_Far_FPS.blockyanim",
+      "Looping": true
+    }
+  },
+  "Camera": {
+    "Pitch": {
+      "AngleRange": {
+        "Max": 45,
+        "Min": -45
+      },
+      "TargetNodes": [
+        "Head",
+        "LShoulder",
+        "RShoulder"
+      ]
+    },
+    "Yaw": {
+      "AngleRange": {
+        "Max": 45,
+        "Min": -45
+      },
+      "TargetNodes": [
+        "Belly"
+      ]
+    }
+  },
+  "WiggleWeights": {
+    "Pitch": 2.5,
+    "PitchDeceleration": 0.1,
+    "Roll": 0.1,
+    "RollDeceleration": 0.1,
+    "X": 2.5,
+    "XDeceleration": 0.1,
+    "Y": 0.1,
+    "YDeceleration": 0.1,
+    "Z": 0.1,
+    "ZDeceleration": 0.1
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "Type": "Condition",
+  "RequiredGameMode": "Adventure",
+  "Next": {
+    "Type": "BreakBlock",
+    "SoftOnly": true,
+    "Next": {
+      "Parent": "Trigger_Explosion_State_Generic",
+      "Next": "Common_Projectile_Despawn"
+    }
+  },
+  "Failed": {
+    "Type": "Simple"
+  }
+}

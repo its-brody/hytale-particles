@@ -1,0 +1,38 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Ingredient_Scraps.name",
+    "Description": "server.items.Ingredient_Scraps.description"
+  },
+  "Categories": [
+    "Items.Ingredients"
+  ],
+  "Icon": "Icons/ItemsGenerated/Ingredient_Scraps.png",
+  "Model": "Resources/Materials/Metal_Iron_Scrap.blockymodel",
+  "Texture": "Resources/Materials/Metal_Scrap_Texture.png",
+  "Quality": "Common",
+  "ItemLevel": 10,
+  "PlayerAnimationsId": "Item",
+  "IconProperties": {
+    "Scale": 0.57323,
+    "Rotation": [
+      22.5,
+      45,
+      22.5
+    ],
+    "Translation": [
+      -3.6,
+      -16.2
+    ]
+  },
+  "Tags": {
+    "Type": [
+      "Ingredient"
+    ]
+  },
+  "ItemEntity": {
+    "ParticleSystemId": null
+  },
+  "MaxStack": 250,
+  "ItemSoundSetId": "ISS_Items_Metal",
+  "DropOnDeath": true
+}

@@ -1,0 +1,10 @@
+{
+  "RequireNewClick": true,
+  "ClickQueuingTimeout": 0.2,
+  "Cooldown": {
+    "Cooldown": 0.217
+  },
+  "Interactions": [
+    "Weapon_Sword_Primary"
+  ]
+}

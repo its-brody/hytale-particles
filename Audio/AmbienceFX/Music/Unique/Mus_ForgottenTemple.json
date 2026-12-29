@@ -1,0 +1,14 @@
+{
+  "Conditions": {
+    "EnvironmentTagPattern": {
+      "Op": "Equals",
+      "Tag": "ForgottenTemple"
+    }
+  },
+  "MusicContainer": {
+    "Parent": "Track_Forgotten_Temple",
+    "AudioCategory": "AudioCat_Music_In_Game",
+    "LoopCount": 0
+  },
+  "Priority": 60
+}

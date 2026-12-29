@@ -1,0 +1,284 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Goblin_Gobliterator_Difficulty_Button.name"
+  },
+  "Icon": "Icons/ItemsGenerated/Goblin_Gobliterator_Difficulty_Button.png",
+  "Categories": [
+    "Blocks.Deco"
+  ],
+  "Quality": "Technical",
+  "Interactions": {
+    "Secondary": "Block_Secondary"
+  },
+  "BlockType": {
+    "Group": "Goblin_Gobliterator_Difficulty_Standard",
+    "Material": "Solid",
+    "DrawType": "Model",
+    "BlockSoundSetId": "Metal",
+    "PhysicalMaterialId": "Metal",
+    "Opacity": "Solid",
+    "CustomModel": "Blocks/Decorative_Sets/Goblin/Goblin_Hardmode_Buttons/Goblin_Hardmode_Button.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Blocks/Decorative_Sets/Goblin/Goblin_Hardmode_Buttons/Goblin_Hardmode_Button_Texture.png",
+        "Weight": 1
+      }
+    ],
+    "HitboxType": "Goblin_Button",
+    "PlacementSettings": {
+      "RotationMode": "BlockNormal",
+      "PlaceInEmptyBlocks": true
+    },
+    "VariantRotation": "NESW",
+    "Support": {
+      "North": [
+        {
+          "FaceType": "Full"
+        }
+      ]
+    },
+    "Flags": {},
+    "Gathering": {
+      "Soft": {}
+    },
+    "BlockParticleSetId": "Grass",
+    "TextureComputedColor": "#4F4D41",
+    "InteractionHint": "server.interactionHints.gobliteratorButtonActivate",
+    "InteractionSoundEventId": "SFX_Goblinterator_Diffuculty_Deactivate",
+    "Interactions": {
+      "Use": {
+        "Interactions": [
+          {
+            "Type": "Condition",
+            "Crouching": true,
+            "Next": {
+              "Type": "ChangeState",
+              "Changes": {
+                "default": "Closed"
+              }
+            },
+            "Failed": {
+              "Type": "ChangeState",
+              "Changes": {
+                "default": "Active"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "State": {
+      "Definitions": {
+        "Active": {
+          "Group": "Goblin_Gobliterator_Difficulty_Hard",
+          "DrawType": "Model",
+          "Opacity": "Transparent",
+          "CustomModel": "Blocks/Decorative_Sets/Goblin/Goblin_Hardmode_Buttons/Goblin_Hardmode_Button_Active.blockymodel",
+          "CustomModelTexture": [
+            {
+              "Texture": "Blocks/Decorative_Sets/Goblin/Goblin_Hardmode_Buttons/Goblin_Hardmode_Button_Active_Texture.png",
+              "Weight": 1
+            }
+          ],
+          "Light": {
+            "Radius": 4,
+            "Color": "#f42"
+          },
+          "InteractionHint": "server.interactionHints.gobliteratorButtonDeactivate",
+          "InteractionSoundEventId": "SFX_Goblinterator_Diffuculty_Activate",
+          "Interactions": {
+            "Use": {
+              "Interactions": [
+                {
+                  "Type": "Condition",
+                  "Crouching": true,
+                  "Next": {
+                    "Type": "ChangeState",
+                    "Changes": {
+                      "Active": "Closed"
+                    }
+                  },
+                  "Failed": {
+                    "Type": "ChangeState",
+                    "Changes": {
+                      "Active": "default"
+                    }
+                  }
+                }
+              ]
+            }
+          },
+          "Particles": [
+            {
+              "SystemId": "Candle_Fire",
+              "TargetEntityPart": "Entity",
+              "TargetNodeName": "L-Wick",
+              "Scale": 0.9,
+              "PositionOffset": {
+                "Y": 0.05
+              },
+              "Color": "#fcb630"
+            },
+            {
+              "SystemId": "Candle_Fire",
+              "TargetEntityPart": "Entity",
+              "TargetNodeName": "R-Wick",
+              "Scale": 0.9,
+              "PositionOffset": {
+                "Y": 0.05
+              },
+              "Color": "#fcb630"
+            }
+          ]
+        },
+        "Closed": {
+          "Group": "Goblin_Gobliterator_Difficulty_Closed",
+          "DrawType": "Model",
+          "Opacity": "Transparent",
+          "CustomModel": "Blocks/Decorative_Sets/Goblin/Goblin_Hardmode_Buttons/Goblin_Hardmode_Button_Closed.blockymodel",
+          "CustomModelTexture": [
+            {
+              "Texture": "Blocks/Decorative_Sets/Goblin/Goblin_Hardmode_Buttons/Goblin_Hardmode_Button_Texture.png",
+              "Weight": 1
+            }
+          ],
+          "InteractionHint": "server.interactionHints.gobliteratorButtonSealed",
+          "InteractionSoundEventId": "SFX_Metal_Hit",
+          "Interactions": {
+            "Use": {
+              "Interactions": [
+                {
+                  "Type": "Condition",
+                  "Crouching": true,
+                  "Next": {
+                    "Type": "ChangeState",
+                    "Changes": {
+                      "Closed": "default"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "Locked_Closed": {
+          "$Comment": "Closed lid, locked by the arena start volume. Use does nothing until the arena reset or the post-win timer restores the Closed state.",
+          "Group": "Goblin_Gobliterator_Difficulty_Closed",
+          "DrawType": "Model",
+          "Opacity": "Transparent",
+          "CustomModel": "Blocks/Decorative_Sets/Goblin/Goblin_Hardmode_Buttons/Goblin_Hardmode_Button_Closed.blockymodel",
+          "CustomModelTexture": [
+            {
+              "Texture": "Blocks/Decorative_Sets/Goblin/Goblin_Hardmode_Buttons/Goblin_Hardmode_Button_Texture.png",
+              "Weight": 1
+            }
+          ],
+          "InteractionHint": "server.interactionHints.gobliteratorButtonLocked",
+          "InteractionSoundEventId": "SFX_Metal_Hit",
+          "Interactions": {
+            "Use": {
+              "Interactions": [
+                {
+                  "Type": "Simple",
+                  "Effects": {
+                    "WorldSoundEventId": "SFX_Metal_Hit"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "Locked": {
+          "$Comment": "Standard mode, locked by the arena start volume. Use does nothing until the arena reset or the post-win timer restores the default state.",
+          "Group": "Goblin_Gobliterator_Difficulty_Standard",
+          "InteractionHint": "server.interactionHints.gobliteratorButtonLocked",
+          "InteractionSoundEventId": "SFX_Metal_Hit",
+          "Interactions": {
+            "Use": {
+              "Interactions": [
+                {
+                  "Type": "Simple",
+                  "Effects": {
+                    "WorldSoundEventId": "SFX_Metal_Hit"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "Locked_Hard": {
+          "$Comment": "Hard mode, locked by the arena start volume. Use does nothing until the arena reset or the post-win timer restores the Active state.",
+          "Group": "Goblin_Gobliterator_Difficulty_Hard",
+          "DrawType": "Model",
+          "Opacity": "Transparent",
+          "CustomModel": "Blocks/Decorative_Sets/Goblin/Goblin_Hardmode_Buttons/Goblin_Hardmode_Button_Active.blockymodel",
+          "CustomModelTexture": [
+            {
+              "Texture": "Blocks/Decorative_Sets/Goblin/Goblin_Hardmode_Buttons/Goblin_Hardmode_Button_Active_Texture.png",
+              "Weight": 1
+            }
+          ],
+          "Light": {
+            "Radius": 4,
+            "Color": "#f42"
+          },
+          "InteractionHint": "server.interactionHints.gobliteratorButtonLocked",
+          "InteractionSoundEventId": "SFX_Metal_Hit",
+          "Interactions": {
+            "Use": {
+              "Interactions": [
+                {
+                  "Type": "Simple",
+                  "Effects": {
+                    "WorldSoundEventId": "SFX_Metal_Hit"
+                  }
+                }
+              ]
+            }
+          },
+          "Particles": [
+            {
+              "SystemId": "Candle_Fire",
+              "TargetEntityPart": "Entity",
+              "TargetNodeName": "L-Wick",
+              "Scale": 0.9,
+              "PositionOffset": {
+                "Y": 0.05
+              },
+              "Color": "#fcb630"
+            },
+            {
+              "SystemId": "Candle_Fire",
+              "TargetEntityPart": "Entity",
+              "TargetNodeName": "R-Wick",
+              "Scale": 0.9,
+              "PositionOffset": {
+                "Y": 0.05
+              },
+              "Color": "#fcb630"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "PlayerAnimationsId": "Block",
+  "Tags": {
+    "Type": [
+      "Deco"
+    ]
+  },
+  "ItemSoundSetId": "ISS_Items_Metal",
+  "IconProperties": {
+    "Scale": 0.58823,
+    "Rotation": [
+      22.5,
+      21,
+      0
+    ],
+    "Translation": [
+      1,
+      -24
+    ]
+  }
+}

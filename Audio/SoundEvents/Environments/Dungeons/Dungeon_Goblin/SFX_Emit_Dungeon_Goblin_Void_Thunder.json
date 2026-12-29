@@ -1,0 +1,21 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/Environments/Global/Weather/Emitters/Thunder_Stereo_02.ogg"
+      ],
+      "RandomSettings": {
+        "MinVolume": -4,
+        "MaxPitch": 0,
+        "MinPitch": -6,
+        "MaxVolume": 0
+      },
+      "StartDelay": 1.5
+    }
+  ],
+  "PreventSoundInterruption": true,
+  "Volume": 0,
+  "AudioCategory": "AudioCat_Ambient",
+  "Parent": "SFX_Attn_Quiet",
+  "Pitch": -12
+}

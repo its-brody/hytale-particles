@@ -1,0 +1,11 @@
+{
+  "Interactions": [
+    {
+      "Type": "EffectCondition",
+      "Next": "Goblin_Gobliterator_Furnace_Burst_Close",
+      "EntityEffectIds": [
+        "Goblin_Gobliterator_Engine"
+      ]
+    }
+  ]
+}

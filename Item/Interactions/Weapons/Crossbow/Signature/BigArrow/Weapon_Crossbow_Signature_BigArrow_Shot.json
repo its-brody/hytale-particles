@@ -1,0 +1,20 @@
+{
+  "Type": "Serial",
+  "Interactions": [
+    {
+      "Type": "ChangeStat",
+      "ValueType": "Percent",
+      "StatModifiers": {
+        "SignatureCharges": -100
+      }
+    },
+    {
+      "Parent": "Weapon_Crossbow_Shot_Standard_Projectile",
+      "Config": "Projectile_Config_Arrow_Crossbow_Signature",
+      "$Comment": "Overrides the parent's Next so the signature shot does not reset StaminaRegenDelay",
+      "Next": {
+        "Type": "Simple"
+      }
+    }
+  ]
+}

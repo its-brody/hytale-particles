@@ -1,0 +1,65 @@
+{
+  "Type": "Simple",
+  "Effects": {
+    "ItemPlayerAnimationsId": "Goblin_Shield",
+    "ItemAnimationId": "GuardBash",
+    "WorldSoundEventId": "SFX_Goblin_Guardian_VO_Shield_Bash"
+  },
+  "$Comment": "Prepare Delay",
+  "RunTime": 0.233,
+  "Next": {
+    "Type": "Parallel",
+    "$Comment": "Make sure this parallel interaction is needed and can't be optimized away",
+    "Interactions": [
+      {
+        "Interactions": [
+          {
+            "Type": "Selector",
+            "$Comment": "Length of Combat",
+            "RunTime": 0.117,
+            "Selector": {
+              "Id": "Stab",
+              "TestLineOfSight": true,
+              "ExtendTop": 0.5,
+              "ExtendLeft": 0.5,
+              "ExtendRight": 0.5,
+              "ExtendBottom": 0.5,
+              "StartDistance": 0.1,
+              "EndDistance": 3
+            },
+            "HitEntity": {
+              "Interactions": [
+                {
+                  "Type": "Replace",
+                  "DefaultValue": {
+                    "Interactions": [
+                      "Goblin_Guardian_Shield_Bash_Damage"
+                    ]
+                  },
+                  "Var": "Shield_Bash_Damage"
+                }
+              ]
+            },
+            "Next": {
+              "Type": "Simple",
+              "$Comment": "Pad the interaction length",
+              "RunTime": 0.483
+            }
+          }
+        ]
+      },
+      {
+        "Interactions": [
+          {
+            "Type": "Simple",
+            "$Comment": "Length of Effect",
+            "RunTime": 0.2,
+            "Effects": {
+              "WorldSoundEventId": "SFX_Shield_T2_Swing"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

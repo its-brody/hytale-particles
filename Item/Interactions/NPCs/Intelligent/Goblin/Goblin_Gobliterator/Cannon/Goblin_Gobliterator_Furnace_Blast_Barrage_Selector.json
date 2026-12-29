@@ -1,0 +1,37 @@
+{
+  "Type": "Selector",
+  "Selector": {
+    "Id": "Donut",
+    "MaxRadius": 4.5,
+    "Height": 2,
+    "Width": 4.5,
+    "Offset": {
+      "Y": -1
+    }
+  },
+  "RunTime": 0.25,
+  "Effects": {
+    "Particles": [
+      {
+        "SystemId": "Gobliterator_Furnace_Blast",
+        "TargetEntityPart": "Entity",
+        "TargetNodeName": "Origin",
+        "PositionOffset": {}
+      }
+    ]
+  },
+  "HitEntity": {
+    "Interactions": [
+      {
+        "Type": "Replace",
+        "Var": "Furnace_Burst_Damage",
+        "DefaultValue": {
+          "Interactions": [
+            "Goblin_Gobliterator_Furnace_Burst_Damage"
+          ]
+        },
+        "DefaultOk": true
+      }
+    ]
+  }
+}

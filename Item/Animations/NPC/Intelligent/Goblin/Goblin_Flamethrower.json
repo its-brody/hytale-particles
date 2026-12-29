@@ -1,0 +1,26 @@
+{
+  "Parent": "Rifle",
+  "Animations": {
+    "Idle": {
+      "Speed": 0.5,
+      "Looping": true,
+      "ThirdPerson": "NPC/Intelligent/Goblin/Animations/Items/Flamethrower/Idle.blockyanim",
+      "FirstPerson": "Characters/Animations/Items/Dual_Handed/Rifle/Idle_FPS.blockyanim"
+    },
+    "Burn": {
+      "ThirdPerson": "NPC/Intelligent/Goblin/Animations/Items/Flamethrower/Attacks/Burn/Burn.blockyanim",
+      "ThirdPersonMoving": "NPC/Intelligent/Goblin/Animations/Items/Flamethrower/Attacks/Burn/Burn_Moving.blockyanim",
+      "Looping": true
+    },
+    "Overheat": {
+      "ThirdPerson": "NPC/Intelligent/Goblin/Animations/Items/Flamethrower/Attacks/Overheat/Overheat.blockyanim",
+      "ThirdPersonMoving": "NPC/Intelligent/Goblin/Animations/Items/Flamethrower/Attacks/Overheat/Overheat_Moving.blockyanim",
+      "Looping": false
+    },
+    "Reload": {
+      "ThirdPerson": "NPC/Intelligent/Goblin/Animations/Items/Flamethrower/Attacks/Reload/Reload.blockyanim",
+      "ThirdPersonMoving": "NPC/Intelligent/Goblin/Animations/Items/Flamethrower/Attacks/Reload/Reload_Moving.blockyanim",
+      "Looping": false
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "Interactions": [
+    {
+      "Type": "ApplyEffect",
+      "EffectId": "Void_Dissolve",
+      "Entity": "Owner",
+      "Duration": 10,
+      "Next": {
+        "Type": "Simple",
+        "RunTime": 8,
+        "Next": {
+          "Type": "TriggerAbilityFX",
+          "SystemId": "Dungeon_Goblin_Void_Soul_Dragon",
+          "Next": {
+            "Type": "RemoveEntity",
+            "Entity": "Owner"
+          }
+        }
+      }
+    }
+  ]
+}

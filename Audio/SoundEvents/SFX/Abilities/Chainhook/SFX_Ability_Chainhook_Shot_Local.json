@@ -1,0 +1,22 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/Abilities/Chainhook/Ability_ChainHook_Shot_Stereo_01.ogg",
+        "Sounds/Abilities/Chainhook/Ability_ChainHook_Shot_Stereo_02.ogg",
+        "Sounds/Abilities/Chainhook/Ability_ChainHook_Shot_Stereo_03.ogg",
+        "Sounds/Abilities/Chainhook/Ability_ChainHook_Shot_Stereo_03.ogg"
+      ],
+      "RandomSettings": {
+        "MinPitch": -1,
+        "MaxPitch": 1,
+        "MinVolume": -1.5
+      },
+      "RoundRobinHistorySize": 1
+    }
+  ],
+  "Volume": -2,
+  "PreventSoundInterruption": true,
+  "AudioCategory": "AudioCat_Abilities",
+  "Parent": "SFX_Attn_Moderate"
+}

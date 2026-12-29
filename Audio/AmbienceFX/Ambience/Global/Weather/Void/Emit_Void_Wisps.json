@@ -1,0 +1,30 @@
+{
+  "Conditions": {
+    "WeatherTagPattern": "Void_Tier2_Or_Higher"
+  },
+  "Sounds": [
+    {
+      "SoundEventId": "SFX_Emit_Void_Wisps",
+      "Frequency": {
+        "Min": 4,
+        "Max": 12
+      },
+      "Play3D": "No",
+      "StateBindings": [
+        {
+          "AudioState": "AudioState_Void_Escalation",
+          "Deltas": [
+            {
+              "Value": "Tier2",
+              "VolumeDb": -4.0
+            },
+            {
+              "Value": "Tier3",
+              "VolumeDb": 0.0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

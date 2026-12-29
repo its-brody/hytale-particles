@@ -1,0 +1,42 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Debug_Launch_Projectile_Fixed_Yaw.name"
+  },
+  "Categories": [],
+  "Icon": "Icons/ItemsGenerated/Weapon_Shield_Iron.png",
+  "IconProperties": {
+    "Scale": 0.35,
+    "Translation": [
+      -2.91,
+      1.29
+    ],
+    "Rotation": [
+      315,
+      270,
+      0
+    ]
+  },
+  "Quality": "Debug",
+  "ItemLevel": 40,
+  "Model": "Items/Weapons/Shield/Iron.blockymodel",
+  "Texture": "Items/Weapons/Shield/Iron_Texture.png",
+  "PlayerAnimationsId": "Shield",
+  "Weapon": {},
+  "Interactions": {
+    "Primary": {
+      "Interactions": [
+        "Debug_Launch_Projectile_Fixed_Yaw"
+      ],
+      "Cooldown": {
+        "Id": "Debug_Launch_Projectile_Fixed_Yaw",
+        "Cooldown": 0.3,
+        "ClickBypass": false
+      }
+    }
+  },
+  "Tags": {
+    "Type": [
+      "Debug"
+    ]
+  }
+}

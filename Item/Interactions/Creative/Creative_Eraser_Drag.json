@@ -1,0 +1,10 @@
+{
+  "Type": "DragEraseBlock",
+  "MaxBlocksPerTick": 4,
+  "MaxBlocksPerGesture": 512,
+  "ForkInteractions": {
+    "Interactions": [
+      "Creative_Erase_Single"
+    ]
+  }
+}

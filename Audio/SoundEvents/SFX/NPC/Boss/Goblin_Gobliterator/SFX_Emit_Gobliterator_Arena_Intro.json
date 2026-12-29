@@ -1,0 +1,54 @@
+{
+  "AudioCategory": "AudioCat_Ambient",
+  "Layers": [
+    {
+      "Files": [ "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Steam_A_01.ogg", "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Steam_A_02.ogg", "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Steam_A_03.ogg", "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Steam_A_04.ogg", "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Steam_A_05.ogg" ]
+    },
+    {
+      "Files": [ "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Steam_A_01.ogg", "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Steam_A_02.ogg", "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Steam_A_03.ogg", "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Steam_A_04.ogg", "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Steam_A_05.ogg" ],
+      "StartDelay": 0.19
+    },
+    {
+      "Files": [ "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Steam_B_01.ogg", "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Steam_B_02.ogg", "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Steam_B_03.ogg", "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Steam_B_04.ogg", "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Steam_B_05.ogg" ],
+      "StartDelay": 0.3
+    },
+    {
+      "Files": [ "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Steam_A_01.ogg", "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Steam_A_02.ogg", "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Steam_A_03.ogg", "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Steam_A_04.ogg", "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Steam_A_05.ogg" ],
+      "StartDelay": 0.45
+    },
+    {
+      "Files": [ "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Steam_A_01.ogg", "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Steam_A_02.ogg", "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Steam_A_03.ogg", "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Steam_A_04.ogg", "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Steam_A_05.ogg" ],
+      "StartDelay": 0.71
+    },
+    {
+      "Files": [ "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Arena_Mechanism_01.ogg", "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Arena_Mechanism_02.ogg", "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Arena_Mechanism_03.ogg", "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Arena_Mechanism_04.ogg" ],
+      "Looping": false,
+      "StartDelay": 0.86,
+      "Volume": -10,
+      "RandomSettings": {
+        "MinVolume": -3,
+        "MaxVolume": 1,
+        "MinPitch": -2,
+        "MaxPitch": 2,
+        "MaxStartOffset": 0
+      }
+    },
+    {
+      "Files": [ "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Arena_Mechanism_01.ogg", "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Arena_Mechanism_02.ogg", "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Arena_Mechanism_03.ogg", "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Arena_Mechanism_04.ogg" ],
+      "Looping": false,
+      "StartDelay": 1.07,
+      "Volume": -14,
+      "RandomSettings": {
+        "MinVolume": -3,
+        "MaxVolume": 1,
+        "MinPitch": -2,
+        "MaxPitch": 2,
+        "MaxStartOffset": 0
+      }
+    }
+  ],
+  "PreventSoundInterruption": true,
+  "Volume": 0,
+  "Parent": "SFX_Attn_Loud",
+  "SpatialBlend": 0.1
+}

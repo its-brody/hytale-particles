@@ -1,0 +1,25 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Lab_Hammering_01.ogg",
+        "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Lab_Hammering_02.ogg",
+        "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Lab_Hammering_03.ogg",
+        "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Lab_Hammering_04.ogg"
+      ],
+      "RandomSettings": {
+        "MinPitch": -0.5,
+        "MaxPitch": 0.5,
+        "MinVolume": -4
+      },
+      "RoundRobinHistorySize": 2,
+      "Probability": 100,
+      "StartDelay": 0,
+      "Volume": 0
+    }
+  ],
+  "Volume": -3,
+  "PreventSoundInterruption": true,
+  "AudioCategory": "AudioCat_NPC_Goblin",
+  "Parent": "SFX_Attn_Quiet"
+}

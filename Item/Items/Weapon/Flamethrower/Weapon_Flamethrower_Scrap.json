@@ -1,0 +1,65 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Weapon_Flamethrower_Scrap.name"
+  },
+  "Categories": [
+    "Items.Weapons"
+  ],
+  "Icon": "Icons/ItemsGenerated/Flamethrower_Scrap.png",
+  "ItemLevel": 40,
+  "Model": "NPC/Intelligent/Goblin/Models/Weapons/Flamethrower/Scrap.blockymodel",
+  "Texture": "NPC/Intelligent/Goblin/Models/Weapons/Flamethrower/Scrap_Texture.png",
+  "PlayerAnimationsId": "Goblin_Flamethrower",
+  "Interactions": {
+    "Primary": "Root_Weapon_Flamethrower_Primary"
+  },
+  "InteractionVars": {
+    "Burn_Damage": {
+      "Interactions": [
+        {
+          "Parent": "Weapon_Flamethrower_Primary_Burn_Damage",
+          "DamageCalculator": {
+            "BaseDamage": {
+              "Fire": 4
+            }
+          }
+        }
+      ]
+    }
+  },
+  "IconProperties": {
+    "Scale": 0.35,
+    "Rotation": [
+      318,
+      102,
+      0
+    ],
+    "Translation": [
+      -5,
+      -31
+    ]
+  },
+  "Particles": [
+    {
+      "TargetNodeName": "Flame",
+      "SystemId": "Candle_Fire",
+      "Color": "#ffb537"
+    }
+  ],
+  "Light": {
+    "Radius": 1,
+    "Color": "#a73"
+  },
+  "DroppedItemAnimation": "Items/Animations/Dropped/Dropped_Diagonal_Right.blockyanim",
+  "Tags": {
+    "Family": [
+      "Gun"
+    ],
+    "Type": [
+      "Weapon"
+    ]
+  },
+  "Weapon": {},
+  "SoundEventId": "SFX_Goblin_Flamethrower_Candle",
+  "ItemSoundSetId": "ISS_Weapons_Wood"
+}

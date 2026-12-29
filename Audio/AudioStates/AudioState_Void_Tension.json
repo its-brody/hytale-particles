@@ -1,0 +1,12 @@
+{
+  "Authority": "Server",
+  "Values": [
+    "Tension",
+    "Attack"
+  ],
+  "DefaultValue": "Tension",
+  "DefaultTransition": {
+    "Duration": { "Ms": 0 },
+    "Curve": "Linear"
+  }
+}

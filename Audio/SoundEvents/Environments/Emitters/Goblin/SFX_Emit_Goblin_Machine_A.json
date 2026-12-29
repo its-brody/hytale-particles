@@ -1,0 +1,20 @@
+{
+  "AudioCategory": "AudioCat_Ambient",
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Machine_A_Loop_01.ogg"
+      ],
+      "RandomSettings": {
+        "MinVolume": -2,
+        "MinPitch": -2,
+        "MaxPitch": 2,
+        "MaxStartOffset": 4
+      },
+      "Looping": true,
+      "Volume": -12
+    }
+  ],
+  "Volume": 0,
+  "Parent": "SFX_Attn_VeryQuiet"
+}

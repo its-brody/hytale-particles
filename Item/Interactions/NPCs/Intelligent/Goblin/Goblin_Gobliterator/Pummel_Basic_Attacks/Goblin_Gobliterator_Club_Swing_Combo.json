@@ -1,0 +1,48 @@
+{
+  "Type": "Serial",
+  "Interactions": [
+    {
+      "Type": "Simple",
+      "RunTime": 0.75,
+      "Effects": {
+        "ItemAnimationId": "ClubSwingStraight",
+        "ItemPlayerAnimationsId": "Goblin_Gobliterator"
+      }
+    },
+    {
+      "Type": "Simple",
+      "RunTime": 0.32,
+      "Effects": {
+        "WorldSoundEventId": "SFX_Gobliterator_Chain_Swing_A"
+      }
+    },
+    "Goblin_Gobliterator_Club_Swing_Straight_Selector",
+    {
+      "Type": "Simple",
+      "Effects": {
+        "ItemAnimationId": "ClubSwingCombo",
+        "ItemPlayerAnimationsId": "Goblin_Gobliterator"
+      },
+      "RunTime": 0.25
+    },
+    {
+      "Type": "Simple",
+      "Effects": {
+        "WorldSoundEventId": "SFX_Gobliterator_Chain_Swing_B",
+        "MovementEffects": {
+          "SpeedMultiplier": 0.2
+        }
+      },
+      "RunTime": 0.55
+    },
+    "Goblin_Gobliterator_Club_Swing_Left_Selector",
+    {
+      "Type": "Simple",
+      "RunTime": 0.2,
+      "Effects": {
+        "WorldSoundEventId": "SFX_Gobliterator_Chain_Swing_C"
+      }
+    },
+    "Goblin_Gobliterator_Club_Swing_Right_Selector"
+  ]
+}

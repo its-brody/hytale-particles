@@ -1,0 +1,20 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/Abilities/Ground_Slam/Ability_Ground_Slam_Impact_01.ogg",
+        "Sounds/Abilities/Ground_Slam/Ability_Ground_Slam_Impact_02.ogg",
+        "Sounds/Abilities/Ground_Slam/Ability_Ground_Slam_Impact_03.ogg"
+      ],
+      "RandomSettings": {
+        "MinPitch": -2,
+        "MaxPitch": 2
+      },
+      "RoundRobinHistorySize": 1
+    }
+  ],
+  "Volume": 0,
+  "PreventSoundInterruption": true,
+  "AudioCategory": "AudioCat_Abilities",
+  "Parent": "SFX_Attn_Moderate"
+}

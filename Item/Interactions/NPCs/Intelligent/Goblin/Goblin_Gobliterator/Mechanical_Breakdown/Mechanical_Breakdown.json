@@ -1,0 +1,14 @@
+{
+  "Type": "Serial",
+  "Interactions": [
+    "Mechanical_Breakdown_Start",
+    {
+      "Type": "ChangeStat",
+      "ValueType": "Percent",
+      "StatModifiers": {
+        "Health": -3.5
+      }
+    },
+    "Mechanical_Breakdown_Stagger"
+  ]
+}

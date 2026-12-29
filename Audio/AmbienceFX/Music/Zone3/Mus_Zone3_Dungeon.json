@@ -1,0 +1,27 @@
+{
+  "Conditions": {
+    "Altitude": {
+      "Min": 0,
+      "Max": 150
+    },
+    "EnvironmentTagPattern": {
+      "Op": "And",
+      "Patterns": [
+        {
+          "Op": "Equals",
+          "Tag": "Zone3"
+        },
+        {
+          "Op": "Equals",
+          "Tag": "Dungeons"
+        }
+      ]
+    }
+  },
+  "MusicContainer": {
+    "Parent": "Track_Z3D_Outlander_Dungeon",
+    "AudioCategory": "AudioCat_Music_In_Game",
+    "LoopCount": 0
+  },
+  "Priority": 80
+}

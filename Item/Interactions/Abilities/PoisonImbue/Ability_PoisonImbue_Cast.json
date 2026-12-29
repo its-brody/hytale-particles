@@ -1,0 +1,72 @@
+{
+  "Type": "StatsCondition",
+  "UseAbilityCost": true,
+  "Failed": "Ability_Cast_Fail",
+  "Next": {
+    "Type": "Parallel",
+    "Interactions": [
+      {
+        "Interactions": [
+          {
+            "Type": "Simple",
+            "RunTime": 0.5,
+            "HorizontalSpeedMultiplier": 0.6,
+            "Effects": {
+              "ItemPlayerAnimationsId": "Sword",
+              "ItemAnimationId": "CastEnchant",
+              "CameraEffect": "Ability_Cast_Generic",
+              "WorldSoundEventId": "SFX_Ability_Poison_Imbue",
+              "LocalSoundEventId": "SFX_Ability_Poison_Imbue_Local"
+            }
+          },
+          {
+            "Type": "GrantAbilityCharges",
+            "Effect": "Ability_Poison_Imbue_Buff",
+            "DurationAttribute": "Duration",
+            "TooltipParamPrefix": "imbue",
+            "Trigger": "OnHit",
+            "PerActivationInteraction": {
+              "Interactions": [
+                {
+                  "Type": "EffectCondition",
+                  "Entity": "Target",
+                  "EntityEffectIds": [
+                    "Antidote"
+                  ],
+                  "Match": "None",
+                  "Next": {
+                    "Type": "ApplyAbilityEffects",
+                    "AbilityEffects": [
+                      "Ability_Poison_Stack_A",
+                      "Ability_Poison_Stack_B",
+                      "Ability_Poison_Stack_C"
+                    ],
+                    "DurationAttribute": "Duration",
+                    "DamageAttribute": "Damage",
+                    "TooltipParamPrefix": "poison"
+                  }
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "Interactions": [
+          {
+            "Type": "TriggerCooldown",
+            "UseAbilityCooldown": true
+          }
+        ]
+      },
+      {
+        "Interactions": [
+          {
+            "Type": "ChangeStat",
+            "UseAbilityCost": true
+          }
+        ]
+      }
+    ]
+  }
+}

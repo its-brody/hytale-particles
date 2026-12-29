@@ -1,0 +1,51 @@
+{
+  "Parent": "Ingredient_Stud_Iron",
+  "TranslationProperties": {
+    "Name": "server.items.Ingredient_Gadget_Assembly.name",
+    "Description": "server.items.Ingredient_Gadget_Assembly.description"
+  },
+  "Quality": "Uncommon",
+  "ItemLevel": 12,
+  "Recipe": {
+    "TimeSeconds": 1,
+    "KnowledgeRequired": false,
+    "Input": [
+      {
+        "ItemId": "Ingredient_Scraps",
+        "Quantity": 25
+      },
+      {
+        "ItemId": "Ingredient_Crystal_Void",
+        "Quantity": 2
+      }
+    ],
+    "BenchRequirement": [
+      {
+        "Id": "GoblinLab_Workbench",
+        "Type": "Crafting",
+        "Categories": [
+          "GoblinLab_Gadgets"
+        ],
+        "RequiredAugmentTags": [
+          "goblin_lab_power"
+        ]
+      }
+    ]
+  },
+  "Model": "Resources/Materials/Gadget_Assembly.blockymodel",
+  "Texture": "Resources/Materials/Ingredient_Gadget_Assembly.png",
+  "Icon": "Icons/ItemsGenerated/Ingredient_Gadget_Assembly.png",
+  "IconProperties": {
+    "Scale": 0.5,
+    "Rotation": [
+      22.5,
+      48,
+      22.5
+    ],
+    "Translation": [
+      -5,
+      -12
+    ]
+  },
+  "ItemSoundSetId": "ISS_Items_Shells"
+}

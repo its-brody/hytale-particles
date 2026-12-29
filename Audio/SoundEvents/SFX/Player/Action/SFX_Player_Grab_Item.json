@@ -1,0 +1,14 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/Weapons/Unarmed/Player_Punch_Swing_01.ogg",
+        "Sounds/Weapons/Unarmed/Player_Punch_Swing_02.ogg",
+        "Sounds/Weapons/Unarmed/Player_Punch_Swing_03.ogg",
+        "Sounds/Weapons/Unarmed/Player_Punch_Swing_04.ogg"
+      ]
+    }
+  ],
+  "PreventSoundInterruption": true,
+  "Parent": "SFX_Attn_Moderate"
+}

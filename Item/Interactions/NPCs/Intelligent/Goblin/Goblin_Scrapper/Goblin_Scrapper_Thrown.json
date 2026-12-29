@@ -1,0 +1,27 @@
+{
+  "Type": "Selector",
+  "$Comment": "Length of Combat",
+  "RunTime": 0.25,
+  "Selector": {
+    "Id": "AOECircle",
+    "Range": 2
+  },
+  "HitEntity": {
+    "Interactions": [
+      {
+        "Type": "Replace",
+        "Var": "Thrown_Damage",
+        "DefaultValue": {
+          "Interactions": [
+            "Goblin_Scrapper_Thrown_Damage"
+          ]
+        }
+      }
+    ]
+  },
+  "Next": {
+    "Type": "Simple",
+    "$Comment": "Pad the interaction length",
+    "RunTime": 0.333
+  }
+}

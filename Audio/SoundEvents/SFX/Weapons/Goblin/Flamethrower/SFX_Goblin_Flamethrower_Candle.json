@@ -1,0 +1,23 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/Weapons/Goblin/Flamethrower/Weapon_Flamethrower_Candle_Burn_Loop_01.ogg",
+        "Sounds/Weapons/Goblin/Flamethrower/Weapon_Flamethrower_Candle_Burn_Loop_02.ogg"
+      ],
+      "RandomSettings": {
+        "MinVolume": -4,
+        "MinPitch": 0,
+        "MaxPitch": 0,
+        "MaxStartOffset": 4
+      },
+      "RoundRobinHistorySize": 2,
+      "Looping": true
+    }
+  ],
+  "Volume": -8,
+  "AudioCategory": "AudioCat_Ambient",
+  "SpatialBlend": 0.5,
+  "MaxInstance": 25,
+  "Parent": "SFX_Attn_ExtremelyQuiet"
+}

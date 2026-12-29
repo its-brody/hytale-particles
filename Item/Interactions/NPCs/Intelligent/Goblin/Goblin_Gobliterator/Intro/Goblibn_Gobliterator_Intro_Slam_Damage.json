@@ -1,0 +1,19 @@
+{
+  "Type": "DamageEntity",
+  "Parent": "DamageEntityParent",
+  "DamageCalculator": {
+    "BaseDamage": {
+      "Physical": 65
+    }
+  },
+  "DamageEffects": {
+    "WorldSoundEventId": "SFX_Mace_T2_Signature_Impact",
+    "LocalSoundEventId": "SFX_Mace_T2_Signature_Impact_Local",
+    "ModelParticles": [
+      {
+        "SystemId": "Impact_Battleaxe_Bash",
+        "DetachedFromModel": true
+      }
+    ]
+  }
+}

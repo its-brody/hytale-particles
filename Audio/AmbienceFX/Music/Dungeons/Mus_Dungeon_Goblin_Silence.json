@@ -1,0 +1,20 @@
+{
+  "Conditions": {
+    "EnvironmentTagPattern": {
+      "Op": "And",
+      "Patterns": [
+        {
+          "Op": "Equals",
+          "Tag": "Dungeon_Goblin"
+        },
+        {
+          "Op": "Equals",
+          "Tag": "No_Music"
+        }
+      ]
+    }
+  },
+  "Priority": 150,
+  "AudioCategory": "AudioCat_Music",
+  "MusicContainer": "Track_Silence"
+}

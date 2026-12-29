@@ -1,0 +1,27 @@
+{
+  "Type": "Parallel",
+  "Interactions": [
+    {
+      "Interactions": [
+        {
+          "Type": "Simple",
+          "Effects": {
+            "ItemPlayerAnimationsId": "Goblin_Gobliterator",
+            "ItemAnimationId": "ClubSlamRecover"
+          },
+          "RunTime": 1
+        }
+      ]
+    },
+    {
+      "Interactions": [
+        "Goblin_Gobliterator_Club_Slam_Shockwave_Selector"
+      ]
+    },
+    {
+      "Interactions": [
+        "Goblin_Gobliterator_Club_Slam_SFX_Selector"
+      ]
+    }
+  ]
+}

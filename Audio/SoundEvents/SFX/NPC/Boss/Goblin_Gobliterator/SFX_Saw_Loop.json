@@ -1,0 +1,20 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/NPC/Intelligent/Goblins/Gobliterator/NPC_Goblin_Gobliterator_Sawblade_Flying_Loop_01.ogg"
+      ],
+      "Volume": 2,
+      "RandomSettings": {
+        "MinPitch": -2,
+        "MaxPitch": 2,
+        "MinVolume": -1,
+        "MaxStartOffset": 6
+      },
+      "Looping": true
+    }
+  ],
+  "Volume": 0,
+  "Parent": "SFX_Attn_Quiet",
+  "AudioCategory": "AudioCat_NPC_Goblin_Gobliterator"
+}

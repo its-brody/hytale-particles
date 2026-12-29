@@ -1,0 +1,34 @@
+{
+  "Quality": "Developer",
+  "Icon": "Icons/ItemsGenerated/Ingredient_Crystal_Fragments_Yellow.png",
+  "MaxStack": 1,
+  "Categories": [
+    "Tool.PrefabEditing"
+  ],
+  "SubCategory": "PrefabBlocks",
+  "PlayerAnimationsId": "Block",
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Empty",
+    "Opacity": "Transparent",
+    "Support": {
+      "Down": [
+        {
+          "Support": "Ignored"
+        }
+      ]
+    },
+    "BlockEntity": {
+      "Components": {
+        "BlockMapMarker": {
+          "Name": "server.items.Goblin_Breach_Portal.name",
+          "Icon": "GoblinBreach.png",
+          "CompassIcon": "GoblinBreachCompass.png"
+        }
+      }
+    }
+  },
+  "TranslationProperties": {
+    "Name": "server.items.Block_Spawner_GoblinInitialBreachMarker.name"
+  }
+}

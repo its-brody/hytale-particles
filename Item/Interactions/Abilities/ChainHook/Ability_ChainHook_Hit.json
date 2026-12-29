@@ -1,0 +1,29 @@
+{
+  "Parent": "DamageEntityParent",
+  "DamageCalculator": {
+    "BaseDamage": {
+      "Bludgeoning": 3
+    }
+  },
+  "DamageAttribute": "Damage",
+  "DamageEffects": {
+  "WorldSoundEventId": "SFX_Ability_Chainhook_Hit"
+  },
+  "Next": {
+    "Type": "Serial",
+    "Interactions": [
+      "DamageEntityParent_Hit_Interrupt_On_Hit",
+      {
+        "Type": "PullEntityAbility",
+        "Delay": 0.25,
+        "ReelTime": 0.35,
+        "Arc": 3.0,
+        "StopRange": 1.5,
+        "MaxTargetWidth": 2.0,
+        "Effect": "Ability_Hooked",
+        "EffectDuration": 0.8,
+        "EffectDurationAttribute": "Duration"
+      }
+    ]
+  }
+}

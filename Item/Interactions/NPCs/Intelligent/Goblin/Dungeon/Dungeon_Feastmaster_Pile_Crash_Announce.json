@@ -1,0 +1,10 @@
+{
+  "$Comment": "Announces a destroyed food pile. Run by a pile volume on the boss when it receives the Explode signal.",
+  "Type": "Serial",
+  "Interactions": [
+    {
+      "Type": "SendBeacon",
+      "Message": "Dungeon_Feastmaster_Pile_Crash"
+    }
+  ]
+}

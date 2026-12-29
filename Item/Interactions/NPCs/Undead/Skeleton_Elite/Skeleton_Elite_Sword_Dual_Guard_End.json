@@ -1,0 +1,9 @@
+{
+  "$Comment": "The default end of a guard. It lowers the swords. The Sword_Dual_Guard_End var replaces it with the shield bash.",
+  "Type": "Simple",
+  "RunTime": 1.5,
+  "Effects": {
+    "ItemPlayerAnimationsId": "Skeleton_Elite_Sword_Dual",
+    "ItemAnimationId": "GuardEnd"
+  }
+}

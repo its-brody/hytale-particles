@@ -1,0 +1,19 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/Items/Lever/Lever_Metal_On.ogg"
+      ],
+      "Volume": -4,
+      "RandomSettings": {
+        "MinVolume": -1,
+        "MinPitch": -1,
+        "MaxPitch": 1
+      }
+    }
+  ],
+  "Volume": 0,
+  "PreventSoundInterruption": true,
+  "MaxInstance": 10,
+  "Parent": "SFX_Attn_Moderate"
+}

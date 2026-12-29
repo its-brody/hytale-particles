@@ -1,0 +1,19 @@
+{
+  "MaxInstance": 3,
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/NPC/Livestock/Turkey/NPC_Turkey_Sleep_Loop.ogg"
+      ],
+      "RandomSettings": {
+        "MinVolume": -8
+      },
+      "Looping": true,
+      "Probability": 50,
+      "Volume": -8
+    }
+  ],
+  "Volume": -14,
+  "AudioCategory": "AudioCat_NPC_Turkey",
+  "Parent": "SFX_Attn_VeryQuiet"
+}

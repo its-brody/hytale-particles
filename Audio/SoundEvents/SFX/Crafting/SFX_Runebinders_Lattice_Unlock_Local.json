@@ -1,0 +1,23 @@
+{
+  "AudioCategory": "AudioCat_SFX",
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/UI/Rune_Binders_Lattice/UI_RuneBinders_Lattice_Unlock_Stereo.ogg"
+      ],
+      "Volume": 0
+    }
+  ],
+  "Volume": 0.0,
+  "PreventSoundInterruption": true,
+  "DuckingRules": [
+    {
+      "TargetCategory": "AudioCat_Music",
+      "DuckingVolumeDb": -12,
+      "AttackMs": 500,
+      "ReleaseMs": 2500,
+      "Curve": "SCurve",
+      "ReleaseCurve": "SCurve"
+    }
+  ]
+}

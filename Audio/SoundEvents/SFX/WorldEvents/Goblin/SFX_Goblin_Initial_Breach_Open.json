@@ -1,0 +1,15 @@
+{
+  "$Comment": "The pre-temple breach letting its goblins through as the beam goes out. This is the last layer of SFX_Goblin_World_Breach_Open on its own. That event leads with the passive and crack layers and holds the open hit back by five seconds, which suits the portal breach wind-up. The pre-temple breach has no wind-up, so it needs the hit alone and on time.",
+  "AudioCategory": "AudioCat_Ambient",
+  "Volume": 0,
+  "StartAttenuationDistance": 45,
+  "MaxDistance": 60,
+  "PreventSoundInterruption": true,
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/Events/Breach/Goblin_Breach_Open_01.ogg"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "Parent": "Shield",
+  "Animations": {
+    "Idle": {
+      "Speed": 0.5,
+      "Looping": true,
+      "ThirdPerson": "NPC/Undead/Skeleton_Elite/Animations/Items/Shield/Idle.blockyanim"
+    },
+    "GuardPrepare": {
+      "ThirdPerson": "NPC/Undead/Skeleton_Elite/Animations/Items/Shield/Attacks/Guard/Guard_Prepare.blockyanim",
+      "ThirdPersonMoving": "NPC/Undead/Skeleton_Elite/Animations/Items/Shield/Attacks/Guard/Guard_Prepare_Moving.blockyanim",
+      "Looping": false
+    },
+    "Guard": {
+      "ThirdPerson": "NPC/Undead/Skeleton_Elite/Animations/Items/Shield/Attacks/Guard/Guard.blockyanim",
+      "ThirdPersonMoving": "NPC/Undead/Skeleton_Elite/Animations/Items/Shield/Attacks/Guard/Guard_Moving.blockyanim",
+      "Looping": true
+    },
+    "GuardEnd": {
+      "ThirdPerson": "NPC/Undead/Skeleton_Elite/Animations/Items/Shield/Attacks/Guard/Guard_End.blockyanim",
+      "ThirdPersonMoving": "NPC/Undead/Skeleton_Elite/Animations/Items/Shield/Attacks/Guard/Guard_End_Moving.blockyanim",
+      "Looping": false
+    },
+    "GuardBroken": {
+      "ThirdPerson": "NPC/Undead/Skeleton_Elite/Animations/Items/Shield/Attacks/Guard/Guard_Broken.blockyanim",
+      "ThirdPersonMoving": "NPC/Undead/Skeleton_Elite/Animations/Items/Shield/Attacks/Guard/Guard_Broken_Moving.blockyanim",
+      "Looping": false
+    },
+    "GuardBash": {
+      "ThirdPerson": "NPC/Undead/Skeleton_Elite/Animations/Items/Shield/Attacks/Guard_Bash/Guard_Bash.blockyanim",
+      "ThirdPersonMoving": "NPC/Undead/Skeleton_Elite/Animations/Items/Shield/Attacks/Guard_Bash/Guard_Bash_Moving.blockyanim",
+      "Looping": false
+    },
+    "GuardHurt": {
+      "ThirdPerson": "NPC/Undead/Skeleton_Elite/Animations/Items/Shield/Attacks/Guard_Hurt/Guard_Hurt.blockyanim",
+      "ThirdPersonMoving": "NPC/Undead/Skeleton_Elite/Animations/Items/Shield/Attacks/Guard_Hurt/Guard_Hurt.blockyanim",
+      "BlendingDuration": 0.05,
+      "Looping": false
+    }
+  }
+}

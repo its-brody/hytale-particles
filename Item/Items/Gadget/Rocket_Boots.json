@@ -1,0 +1,75 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Rocket_Boots.name",
+    "Description": "server.items.Rocket_Boots.description"
+  },
+  "Parent": "Armor_Iron_Legs",
+  "DurabilityLossOnHit": 0,
+  "Quality": "Rare",
+  "ItemLevel": 17,
+  "Icon": "Icons/ItemsGenerated/Rocket_Boots.png",
+  "IconProperties": {
+    "Scale": 0.6,
+    "Rotation": [
+      22.5,
+      55,
+      22.5
+    ],
+    "Translation": [
+      1,
+      -2
+    ]
+  },
+  "Model": "Items/Armors/Gadget/Rocket_Boots_Goblin.blockymodel",
+  "Texture": "Items/Armors/Gadget/Rocket_Boots_Texture.png",
+  "Armor": {
+    "ArmorSlot": "Legs",
+    "MovementSettings": {
+      "ExtraJumpCount": 1,
+      "ExtraJumpParticleSystem": "Flamethrower_Burst",
+      "ExtraJumpSoundEvent": "SFX_Tool_Goblin_Rocket_Boots_Jump",
+      "ExtraJumpLocalSoundEvent": "SFX_Tool_Goblin_Rocket_Boots_Jump_Local"
+    }
+  },
+  "Tags": {
+    "Type": [
+      "Armor"
+    ]
+  },
+  "MaxDurability": 120,
+  "ItemSoundSetId": "ISS_Armor_Cloth",
+  "Recipe": {
+    "Input": [
+      {
+        "ItemId": "Ingredient_Scraps",
+        "Quantity": 30
+      },
+      {
+        "ItemId": "Ingredient_Gadget_Assembly",
+        "Quantity": 4
+      },
+      {
+        "ItemId": "Weapon_Bangstick",
+        "Quantity": 2
+      },
+      {
+        "ItemId": "Ingredient_Voidtaken_Grizzly_Hide",
+        "Quantity": 1
+      }
+    ],
+    "BenchRequirement": [
+      {
+        "Id": "GoblinLab_Workbench",
+        "Categories": [
+          "GoblinLab_Gadgets"
+        ],
+        "RequiredAugmentTags": [
+          "goblin_lab_power",
+          "goblin_lab_recipe_c"
+        ]
+      }
+    ],
+    "TimeSeconds": 1,
+    "KnowledgeRequired": false
+  }
+}

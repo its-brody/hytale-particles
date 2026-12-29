@@ -1,0 +1,35 @@
+{
+  "Interactions": [
+    {
+      "Type": "EffectCondition",
+      "Entity": "User",
+      "EntityEffectIds": [
+        "Hit_Interrupt_Stunned"
+      ],
+      "Match": "None",
+      "Next": {
+        "Type": "Serial",
+        "Interactions": [
+          "Hit_Interrupt_Begin_Protected_Attack",
+          {
+            "Type": "Chaining",
+            "ChainId": "Slashes",
+            "ChainingAllowance": 15,
+            "Next": [
+              "Skeleton_Frost_Fighter_Club_Swing_Left",
+              "Skeleton_Frost_Fighter_Club_Swing_Right",
+              "Skeleton_Frost_Fighter_Club_Swing_Down",
+              "Skeleton_Frost_Fighter_Club_Swing_Up_Left"
+            ]
+          },
+          "Hit_Interrupt_Finish_Protected_Attack"
+        ]
+      }
+    }
+  ],
+  "Tags": {
+    "Attack": [
+      "Melee"
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "Type": "Simple",
+  "Effects": {
+    "ItemPlayerAnimationsId": "Item",
+    "ItemAnimationId": "Throw",
+    "WorldSoundEventId": "SFX_Unarmed_Swing"
+  },
+  "$Comment": "Prepare Delay",
+  "RunTime": 0.2,
+  "Next": {
+    "Type": "Projectile",
+    "Config": "Projectile_Config_Goblin_Brawl_Taunt"
+  }
+}

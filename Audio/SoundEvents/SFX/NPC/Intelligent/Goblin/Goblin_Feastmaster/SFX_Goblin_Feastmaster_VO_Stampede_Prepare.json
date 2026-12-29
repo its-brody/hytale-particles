@@ -1,0 +1,94 @@
+{
+  "Layers": [
+    {
+      "$Comment": "Vocal roar",
+      "Files": [
+        "Sounds/NPC/Intelligent/Goblins/Feastmaster/NPC_Goblin_Feastmaster_VO_Stampede_Prepare_01.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Feastmaster/NPC_Goblin_Feastmaster_VO_Stampede_Prepare_02.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Feastmaster/NPC_Goblin_Feastmaster_VO_Stampede_Prepare_03.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Feastmaster/NPC_Goblin_Feastmaster_VO_Stampede_Prepare_04.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Feastmaster/NPC_Goblin_Feastmaster_VO_Stampede_Prepare_05.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Feastmaster/NPC_Goblin_Feastmaster_VO_Stampede_Prepare_06.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Feastmaster/NPC_Goblin_Feastmaster_VO_Stampede_Prepare_07.ogg"
+      ],
+      "RandomSettings": {
+        "MinPitch": -1.5,
+        "MaxPitch": 1.5,
+        "MinVolume": -1.5
+      },
+      "RoundRobinHistorySize": 3,
+      "Probability": 100,
+      "StartDelay": 0,
+      "Volume": 0
+    },
+    {
+      "$Comment": "First foot scrape",
+      "Files": [
+        "Sounds/NPC/Intelligent/Goblins/Feastmaster/NPC_Feastmaster_Charge_01.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Feastmaster/NPC_Feastmaster_Charge_02.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Feastmaster/NPC_Feastmaster_Charge_03.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Feastmaster/NPC_Feastmaster_Charge_04.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Feastmaster/NPC_Feastmaster_Charge_05.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Feastmaster/NPC_Feastmaster_Charge_06.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Feastmaster/NPC_Feastmaster_Charge_07.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Feastmaster/NPC_Feastmaster_Charge_08.ogg"
+      ],
+      "RandomSettings": {
+        "MinPitch": -1.8240371213405997,
+        "MaxPitch": 1.6500422849992202
+      },
+      "RoundRobinHistorySize": 2
+    },
+    {
+      "$Comment": "Second foot scrape",
+      "Files": [
+        "Sounds/NPC/Intelligent/Goblins/Feastmaster/NPC_Feastmaster_Charge_01.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Feastmaster/NPC_Feastmaster_Charge_02.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Feastmaster/NPC_Feastmaster_Charge_03.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Feastmaster/NPC_Feastmaster_Charge_04.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Feastmaster/NPC_Feastmaster_Charge_05.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Feastmaster/NPC_Feastmaster_Charge_06.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Feastmaster/NPC_Feastmaster_Charge_07.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Feastmaster/NPC_Feastmaster_Charge_08.ogg"
+      ],
+      "RandomSettings": {
+        "MinPitch": -1.8240371213405997,
+        "MaxPitch": 1.6500422849992202
+      },
+      "RoundRobinHistorySize": 2,
+      "StartDelay": 0.4
+    },
+    {
+      "$Comment": "Shockwave, delayed past both scrapes",
+      "Files": [
+        "Sounds/NPC/Intelligent/Goblins/Feastmaster/NPC_Feastmaster_Shockwave_01.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Feastmaster/NPC_Feastmaster_Shockwave_02.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Feastmaster/NPC_Feastmaster_Shockwave_03.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Feastmaster/NPC_Feastmaster_Shockwave_04.ogg"
+      ],
+      "RandomSettings": {
+        "MinPitch": -1.8240371213405997,
+        "MaxPitch": 1.6500422849992202
+      },
+      "RoundRobinHistorySize": 2,
+      "StartDelay": 0.9
+    }
+  ],
+  "MaxInstance": 5,
+  "Volume": -2,
+  "PreventSoundInterruption": true,
+  "AudioCategory": "AudioCat_NPC_Goblin_Feastmaster",
+  "Parent": "SFX_Attn_Loud",
+  "SpatialBlend": 0.5,
+  "DuckingRules": [
+    {
+      "TargetCategory": "AudioCat_NPC_Goblin_Crowd",
+      "DuckingVolumeDb": -10,
+      "AttackMs": 150,
+      "HoldMs": 300,
+      "ReleaseMs": 500,
+      "Curve": "SCurve",
+      "ReleaseCurve": "SCurve"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "Layers": [
+    {
+      "Files": [ "Sounds/NPC/Intelligent/Goblins/Feastmaster/NPC_Goblin_Feastmaster_VO_Stampede_Prepare_03.ogg" ],
+      "RandomSettings": {
+        "MinPitch": -1.5,
+        "MaxPitch": 1.5,
+        "MinVolume": -1.5
+      },
+      "RoundRobinHistorySize": 3,
+      "Probability": 100,
+      "StartDelay": 0.4,
+      "Volume": 0
+    }
+  ],
+  "MaxInstance": 5,
+  "PreventSoundInterruption": true,
+  "AudioCategory": "AudioCat_NPC_Goblin_Feastmaster",
+  "Parent": "SFX_Attn_Loud",
+  "SpatialBlend": 0.5,
+  "DuckingRules": [
+    {
+      "TargetCategory": "AudioCat_NPC_Goblin_Crowd",
+      "DuckingVolumeDb": -10,
+      "AttackMs": 150,
+      "HoldMs": 300,
+      "ReleaseMs": 500,
+      "Curve": "SCurve",
+      "ReleaseCurve": "SCurve"
+    }
+  ]
+}

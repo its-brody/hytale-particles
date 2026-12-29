@@ -1,0 +1,11 @@
+{
+  "Conditions": {
+    "Space": ["Tiny", "Small"],
+    "Shelter": ["Sheltered"]
+  },
+  "Priority": 1,
+  "SoundEffect": {
+    "ReverbEffectId": "Rev_Sheltered",
+    "IsInstant": false
+  }
+}

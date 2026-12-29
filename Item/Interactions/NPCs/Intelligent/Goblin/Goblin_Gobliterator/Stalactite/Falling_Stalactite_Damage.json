@@ -1,0 +1,8 @@
+{
+  "Type": "DamageEntity",
+  "DamageCalculator": {
+    "BaseDamage": {
+      "Command": 45
+    }
+  }
+}

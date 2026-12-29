@@ -1,0 +1,74 @@
+{
+  "Type": "Horizontal",
+  "NameTranslationKey": "server.music.Track_Void_Tension.name",
+  "AudioCategory": "AudioCat_Music_In_Game",
+  "Volume": 4,
+  "LoopCount": 0,
+  "DefaultPhaseTransitionType": "Immediate",
+  "DefaultPhaseTransitionDuration": 0.0,
+  "AudioState": "AudioState_Void_Tension",
+  "Phases": [
+    {
+      "Value": "Tension",
+      "Phase": 0
+    },
+    {
+      "Value": "Attack",
+      "Phase": 1
+    }
+  ],
+  "Children": [
+    {
+      "$Comment": "Both phases loop 16 bars, so SamePosition keeps them in step and the crossfade needs no boundary.",
+      "Type": "Segment",
+      "LoopCount": 0,
+      "TransitionType": "Crossfade",
+      "TransitionDuration": 2.0,
+      "ExitAt": {
+        "Point": "Immediate"
+      },
+      "Align": "SamePosition",
+      "Tempo": {
+        "Bpm": 120,
+        "BeatsPerBar": 4,
+        "BeatValue": 4
+      },
+      "ExitMarker": {
+        "Bars": 16
+      },
+      "Layers": [
+        {
+          "Name": "tension",
+          "Container": {
+            "Type": "SingleTrack",
+            "Track": "Music/Events/Event_Void_Tension_120_4-4_E16.ogg"
+          }
+        }
+      ]
+    },
+    {
+      "Type": "Segment",
+      "LoopCount": 0,
+      "Tempo": {
+        "Bpm": 120,
+        "BeatsPerBar": 4,
+        "BeatValue": 4
+      },
+      "EntryMarker": {
+        "Bars": 1
+      },
+      "ExitMarker": {
+        "Bars": 17
+      },
+      "Layers": [
+        {
+          "Name": "attack",
+          "Container": {
+            "Type": "SingleTrack",
+            "Track": "Music/Events/Event_Void_Attack_120_4-4_S1_E17.ogg"
+          }
+        }
+      ]
+    }
+  ]
+}

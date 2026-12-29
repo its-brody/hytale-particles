@@ -1,0 +1,24 @@
+{
+  "AudioCategory": "AudioCat_BlockSounds",
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/Blocks/Cactus/Cactus_Hit_01.ogg",
+        "Sounds/Blocks/Cactus/Cactus_Hit_02.ogg",
+        "Sounds/Blocks/Cactus/Cactus_Hit_03.ogg",
+        "Sounds/Blocks/Cactus/Cactus_Hit_04.ogg",
+        "Sounds/Blocks/Cactus/Cactus_Hit_05.ogg"
+      ],
+      "Volume": -1,
+      "RoundRobinHistorySize": 2,
+      "RandomSettings": {
+        "MinVolume": -2,
+        "MinPitch": -2,
+        "MaxPitch": 2
+      }
+    }
+  ],
+  "Volume": 0,
+  "PreventSoundInterruption": true,
+  "Parent": "SFX_Attn_Quiet"
+}

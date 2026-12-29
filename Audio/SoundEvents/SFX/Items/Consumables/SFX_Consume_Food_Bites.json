@@ -1,0 +1,90 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/PlayerActions/Eat/Mid/Eat_Mid_01.ogg",
+        "Sounds/PlayerActions/Eat/Mid/Eat_Mid_02.ogg",
+        "Sounds/PlayerActions/Eat/Mid/Eat_Mid_03.ogg",
+        "Sounds/PlayerActions/Eat/Mid/Eat_Mid_04.ogg",
+        "Sounds/PlayerActions/Eat/Mid/Eat_Mid_05.ogg",
+        "Sounds/PlayerActions/Eat/Mid/Eat_Mid_06.ogg"
+      ],
+      "RandomSettings": {
+        "MinPitch": 0,
+        "MaxPitch": 2
+      },
+      "Volume": 2,
+      "StartDelay": 0.0,
+      "Looping": false
+    },
+    {
+      "Files": [
+        "Sounds/PlayerActions/Movement/Player_Clth_Foley_Swing_01.ogg",
+        "Sounds/PlayerActions/Movement/Player_Clth_Foley_Swing_02.ogg",
+        "Sounds/PlayerActions/Movement/Player_Clth_Foley_Swing_03.ogg",
+        "Sounds/PlayerActions/Movement/Player_Clth_Foley_Swing_04.ogg"
+      ],
+      "Volume": -9.0,
+      "StartDelay": 0,
+      "RandomSettings": {
+        "MinVolume": -4,
+        "MinPitch": -1,
+        "MaxPitch": 1
+      }
+    },
+    {
+      "Files": [
+        "Sounds/PlayerActions/Eat/Mid/Eat_Mid_01.ogg",
+        "Sounds/PlayerActions/Eat/Mid/Eat_Mid_02.ogg",
+        "Sounds/PlayerActions/Eat/Mid/Eat_Mid_03.ogg",
+        "Sounds/PlayerActions/Eat/Mid/Eat_Mid_04.ogg",
+        "Sounds/PlayerActions/Eat/Mid/Eat_Mid_05.ogg",
+        "Sounds/PlayerActions/Eat/Mid/Eat_Mid_06.ogg"
+      ],
+      "RandomSettings": {
+        "MinPitch": 0,
+        "MaxPitch": 2
+      },
+      "Volume": 2,
+      "StartDelay": 0.5,
+      "Looping": false
+    },
+    {
+      "Files": [
+        "Sounds/PlayerActions/Eat/Mid/Eat_Mid_01.ogg",
+        "Sounds/PlayerActions/Eat/Mid/Eat_Mid_02.ogg",
+        "Sounds/PlayerActions/Eat/Mid/Eat_Mid_03.ogg",
+        "Sounds/PlayerActions/Eat/Mid/Eat_Mid_04.ogg",
+        "Sounds/PlayerActions/Eat/Mid/Eat_Mid_05.ogg",
+        "Sounds/PlayerActions/Eat/Mid/Eat_Mid_06.ogg"
+      ],
+      "RandomSettings": {
+        "MinPitch": 0,
+        "MaxPitch": 2
+      },
+      "Volume": 2,
+      "StartDelay": 1,
+      "Looping": false
+    },
+    {
+      "Files": [
+        "Sounds/PlayerActions/Eat/Mid/Eat_Mid_01.ogg",
+        "Sounds/PlayerActions/Eat/Mid/Eat_Mid_02.ogg",
+        "Sounds/PlayerActions/Eat/Mid/Eat_Mid_03.ogg",
+        "Sounds/PlayerActions/Eat/Mid/Eat_Mid_04.ogg",
+        "Sounds/PlayerActions/Eat/Mid/Eat_Mid_05.ogg",
+        "Sounds/PlayerActions/Eat/Mid/Eat_Mid_06.ogg"
+      ],
+      "RandomSettings": {
+        "MinPitch": 0,
+        "MaxPitch": 2
+      },
+      "Volume": 2,
+      "StartDelay": 1.5,
+      "Looping": false
+    }
+  ],
+  "Volume": -2,
+  "PreventSoundInterruption": false,
+  "Parent": "SFX_Attn_Moderate"
+}

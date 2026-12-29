@@ -1,0 +1,33 @@
+{
+  "Interactions": [
+    {
+      "Type": "EffectCondition",
+      "Entity": "User",
+      "EntityEffectIds": [
+        "Hit_Interrupt_Stunned"
+      ],
+      "Match": "None",
+      "Next": {
+        "Type": "Serial",
+        "Interactions": [
+          "Hit_Interrupt_Begin_Protected_Attack",
+          {
+            "Type": "Chaining",
+            "ChainingAllowance": 5,
+            "Next": [
+              "Goblin_Scrapper_Sword_Swing_Left_Right",
+              "Goblin_Scrapper_Sword_Swing_Left_Right",
+              "Goblin_Scrapper_Sword_Swing_Left_Right",
+              "Goblin_Scrapper_Sword_Swing_Left_Right_Down"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "Tags": {
+    "Attack": [
+      "Melee"
+    ]
+  }
+}

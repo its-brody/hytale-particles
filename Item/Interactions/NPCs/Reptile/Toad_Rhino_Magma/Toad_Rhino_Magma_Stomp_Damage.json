@@ -1,0 +1,24 @@
+{
+  "Parent": "DamageEntityParent",
+  "DamageCalculator": {
+    "Type": "Absolute",
+    "BaseDamage": {
+      "Physical": 5
+    },
+    "RandomPercentageModifier": 0.1
+  },
+  "DamageEffects": {
+    "Knockback": {
+        "Type": "Angled",
+        "Force": 25,
+        "VelocityY": 1,
+        "VelocityType": "Add"
+      },
+    "WorldSoundEventId": "SFX_Toad_Rhino_Magma_Tongue_Impact",
+    "WorldParticles": [
+      {
+        "SystemId": "Mace_Signature_Ground_Hit"
+      }
+    ]
+  }
+}

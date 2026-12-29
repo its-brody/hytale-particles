@@ -1,0 +1,158 @@
+{
+  "Type": "Simple",
+  "Effects": {
+    "ItemPlayerAnimationsId": "Skeleton_Elite_Sword_Dual",
+    "ItemAnimationId": "SwingDown"
+  },
+  "$Comment": "Prepare Delay",
+  "RunTime": 0.433,
+  "Next": {
+    "Type": "Parallel",
+    "$Comment": "Make sure this parallel interaction is needed and can't be optimized away",
+    "Interactions": [
+      {
+        "Interactions": [
+          {
+            "Type": "Selector",
+            "$Comment": "Length of Combat",
+            "RunTime": 0.100,
+            "Selector": {
+              "Id": "Horizontal",
+              "Direction": "ToLeft",
+              "TestLineOfSight": true,
+              "ExtendTop": 1.5,
+              "ExtendBottom": 1.0,
+              "StartDistance": 0.5,
+              "EndDistance": 4.0,
+              "Length": 90,
+              "RollOffset": 90,
+              "YawStartOffset": -45
+            },
+            "HitEntity": {
+              "Interactions": [
+                {
+                  "Type": "Replace",
+                  "DefaultValue": {
+                    "Interactions": [
+                      "Skeleton_Elite_Sword_Dual_Swing_Down_Damage"
+                    ]
+                  },
+                  "Var": "Sword_Dual_Swing_Down_Damage"
+                }
+              ]
+            },
+            "Next": {
+              "Type": "Simple",
+              "$Comment": "Pad the interaction length",
+              "RunTime": 0.05,
+              "Next": {
+                "Type": "Parallel",
+                "$Comment": "Make sure this parallel interaction is needed and can't be optimized away",
+                "Interactions": [
+                  {
+                    "Interactions": [
+                      {
+                        "Type": "Selector",
+                        "$Comment": "Length of Combat",
+                        "RunTime": 0.100,
+                        "Selector": {
+                          "Id": "Horizontal",
+                          "Direction": "ToLeft",
+                          "TestLineOfSight": true,
+                          "ExtendTop": 1.0,
+                          "ExtendBottom": 1.5,
+                          "StartDistance": 0.5,
+                          "EndDistance": 4.0,
+                          "Length": 90,
+                          "RollOffset": 90,
+                          "YawStartOffset": -45
+                        },
+                        "HitEntity": {
+                          "Interactions": [
+                            {
+                              "Type": "Replace",
+                              "DefaultValue": {
+                                "Interactions": [
+                                  "Skeleton_Elite_Sword_Dual_Swing_Down_Damage"
+                                ]
+                              },
+                              "Var": "Sword_Dual_Swing_Down_Damage"
+                            }
+                          ]
+                        },
+                        "Next": {
+                          "Type": "Simple",
+                          "$Comment": "Pad the interaction length",
+                          "RunTime": 0.400
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "Interactions": [
+                      {
+                        "Type": "Simple",
+                        "$Comment": "Length of Effect",
+                        "RunTime": 0.2,
+                        "Effects": {
+                          "Trails": [
+                            {
+                              "PositionOffset": {
+                                "X": 1.5,
+                                "Y": 0,
+                                "Z": 0
+                              },
+                              "RotationOffset": {
+                                "Pitch": 0,
+                                "Roll": 90,
+                                "Yaw": 0
+                              },
+                              "TargetNodeName": "Handle",
+                              "TargetEntityPart": "PrimaryItem",
+                              "TrailId": "Large_Default"
+                            }
+                          ],
+                          "WorldSoundEventId": "SFX_Light_Melee_T2_Lunge"
+
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      },
+      {
+        "Interactions": [
+          {
+            "Type": "Simple",
+            "$Comment": "Length of Effect",
+            "RunTime": 0.2,
+            "Effects": {
+              "Trails": [
+                {
+                  "PositionOffset": {
+                    "X": 1.5,
+                    "Y": 0,
+                    "Z": 0
+                  },
+                  "RotationOffset": {
+                    "Pitch": 0,
+                    "Roll": 90,
+                    "Yaw": 0
+                  },
+                  "TargetNodeName": "Handle",
+                  "TargetEntityPart": "SecondaryItem",
+                  "TrailId": "Large_Default"
+                }
+              ],
+              "WorldSoundEventId": "SFX_Light_Melee_T2_Swing"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

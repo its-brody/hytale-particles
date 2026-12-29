@@ -1,0 +1,25 @@
+{
+  "Parent": "Goblin_Gobliterator",
+  "Animations": {
+    "ClubSlamCharging": {
+      "ThirdPerson": "NPC/Boss/Goblin_Gobliterator/Animations/Attacks/Club_Slam/Club_Slam_Charging.blockyanim",
+      "Speed": 1.25
+    },
+    "ClubSlamCharging2": {
+      "ThirdPerson": "NPC/Boss/Goblin_Gobliterator/Animations/Attacks/Club_Slam/Club_Slam_Charging.blockyanim",
+      "Speed": 1.5625
+    },
+    "ClubSlamCharging3": {
+      "ThirdPerson": "NPC/Boss/Goblin_Gobliterator/Animations/Attacks/Club_Slam/Club_Slam_Charging.blockyanim",
+      "Speed": 1.875
+    },
+    "ClubSlamSwing": {
+      "ThirdPerson": "NPC/Boss/Goblin_Gobliterator/Animations/Attacks/Club_Slam/Club_Slam_Swing.blockyanim",
+      "Speed": 2.5
+    },
+    "ClubSlamRecover": {
+      "ThirdPerson": "NPC/Boss/Goblin_Gobliterator/Animations/Attacks/Club_Slam/Club_Slam_Recovery.blockyanim",
+      "Speed": 1.25
+    }
+  }
+}

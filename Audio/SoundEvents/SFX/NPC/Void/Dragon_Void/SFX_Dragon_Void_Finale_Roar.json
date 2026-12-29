@@ -1,0 +1,16 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/NPC/Void/Dragon/NPC_Void_Dragon_Roar_CS_01.ogg"
+      ],
+      "Volume": 0
+    }
+  ],
+  "MaxInstance": 5,
+  "Volume": 0,
+  "PreventSoundInterruption": true,
+  "AudioCategory": "AudioCat_NPC_Dragon",
+  "Parent": "SFX_Attn_VeryLoud",
+  "StartAttenuationDistance": 35
+}

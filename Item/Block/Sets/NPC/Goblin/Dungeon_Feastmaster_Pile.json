@@ -1,0 +1,10 @@
+{
+  "$Comment": "Blocks of an intact Feastmaster food pile. Used to detect a player standing on a pile.",
+  "IncludeBlockTypes": [
+    "Deco_Trash_Pile_Large",
+    "Deco_Trash",
+    "Food_Beef_Raw",
+    "Food_Pork_Raw",
+    "Food_Fish_Raw"
+  ]
+}

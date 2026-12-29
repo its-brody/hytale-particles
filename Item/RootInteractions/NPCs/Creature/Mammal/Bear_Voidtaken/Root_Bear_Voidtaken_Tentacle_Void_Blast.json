@@ -1,0 +1,26 @@
+{
+  "$Comment": "Root interaction for the Hunt tentacle's ranged void blast.",
+  "Interactions": [
+    {
+      "Type": "EffectCondition",
+      "Entity": "User",
+      "EntityEffectIds": [
+        "Hit_Interrupt_Stunned"
+      ],
+      "Match": "None",
+      "Next": {
+        "Type": "Serial",
+        "Interactions": [
+          "Hit_Interrupt_Begin_Protected_Attack",
+          "Bear_Voidtaken_Tentacle_Void_Blast",
+          "Hit_Interrupt_Finish_Protected_Attack"
+        ]
+      }
+    }
+  ],
+  "Tags": {
+    "Attack": [
+      "Ranged"
+    ]
+  }
+}

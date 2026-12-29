@@ -1,0 +1,8 @@
+{
+  "Parent": "Cloth",
+  "SoundEvents": {
+    "Break": "SFX_Plushie_Break",
+    "Hit": "SFX_Plushie_Hit",
+    "Build": "SFX_Default_Build"
+  }
+}

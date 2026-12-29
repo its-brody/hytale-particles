@@ -1,0 +1,107 @@
+{
+  "Recipe": {
+    "Input": [
+      {
+        "Quantity": 1,
+        "ResourceTypeId": "Rock_Chalk_Brick"
+      }
+    ],
+    "OutputQuantity": 2,
+    "TimeSeconds": 0,
+    "BenchRequirement": [
+      {
+        "Categories": [
+          "Wall"
+        ],
+        "Id": "Builders",
+        "Type": "StructuralCrafting"
+      }
+    ]
+  },
+  "Parent": "Rock_Stone_Brick_Wall",
+  "Icon": "Icons/ItemsGenerated/Rock_Chalk_Brick_Wall.png",
+  "TranslationProperties": {
+    "Name": "server.items.Rock_Chalk_Brick_Wall.name"
+  },
+  "BlockType": {
+    "CustomModelTexture": [
+      {
+        "Weight": 1,
+        "Texture": "Blocks/Structures/Fences/Dev_Fence_Texture/Rock_Chalk_Brick_Fence.png"
+      }
+    ],
+    "ParticleColor": "#d0ccc6",
+    "CustomModel": "Blocks/Structures/Fences/Dev_Fence.blockymodel",
+    "State": {
+      "Definitions": {
+        "Corner": {
+          "CustomModel": "Blocks/Structures/Fences/Dev_Fence_Corner.blockymodel",
+          "HitboxType": "Fence_Corner",
+          "FlipType": "OrthogonalInverse",
+          "Gathering": {
+            "Breaking": {
+              "GatherType": "Rocks",
+              "ItemId": "Rock_Chalk_Brick_Wall"
+            }
+          }
+        },
+        "T": {
+          "CustomModel": "Blocks/Structures/Fences/Dev_Fence_T.blockymodel",
+          "HitboxType": "Fence",
+          "Gathering": {
+            "Breaking": {
+              "ItemId": "Rock_Chalk_Brick_Wall",
+              "GatherType": "Rocks"
+            }
+          },
+          "FlipType": "Symmetric"
+        },
+        "Cross": {
+          "CustomModel": "Blocks/Structures/Fences/Dev_Fence_Cross.blockymodel",
+          "HitboxType": "Fence",
+          "Gathering": {
+            "Breaking": {
+              "ItemId": "Rock_Chalk_Brick_Wall",
+              "GatherType": "Rocks"
+            }
+          }
+        }
+      }
+    },
+    "ConnectedBlockRuleSet": {
+      "Type": "Patterned",
+      "RuleSetId": "Wall",
+      "TemplatedShapes": {
+        "Straight": {
+          "Block": "Rock_Chalk_Brick_Wall"
+        },
+        "Corner": {
+          "Block": "Rock_Chalk_Brick_Wall",
+          "State": "Corner"
+        },
+        "T_Junction": {
+          "Block": "Rock_Chalk_Brick_Wall",
+          "State": "T"
+        },
+        "Cross_Junction": {
+          "Block": "Rock_Chalk_Brick_Wall",
+          "State": "Cross"
+        }
+      }
+    },
+    "TextureComputedColor": "#D2CDC2"
+  },
+  "IconProperties": {
+    "Scale": 0.58823,
+    "Rotation": [
+      22.5,
+      45,
+      22.5
+    ],
+    "Translation": [
+      0,
+      -13.5
+    ]
+  },
+  "Set": "Rock_Chalk"
+}

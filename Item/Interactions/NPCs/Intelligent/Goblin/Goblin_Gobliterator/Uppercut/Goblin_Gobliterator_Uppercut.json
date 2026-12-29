@@ -1,0 +1,122 @@
+{
+  "Type": "Serial",
+  "Interactions": [
+    {
+      "Type": "ApplyEffect",
+      "EffectId": "Uppercut_Charge"
+    },
+    {
+      "Type": "Simple",
+      "Effects": {
+        "ItemPlayerAnimationsId": "Goblin_Gobliterator",
+        "ItemAnimationId": "UppercutEntry"
+      },
+      "RunTime": 0.25
+    },
+    {
+      "Type": "Parallel",
+      "Interactions": [
+        {
+          "Interactions": [
+            {
+              "Type": "Simple",
+              "Effects": {
+                "Particles": [
+                  {
+                    "SystemId": "Gobliterator_Uppercut",
+                    "TargetEntityPart": "Entity",
+                    "TargetNodeName": "Boulder",
+                    "PositionOffset": {
+                      "Y": -0.6
+                    }
+                  }
+                ],
+                "ItemPlayerAnimationsId": "Goblin_Gobliterator",
+                "ItemAnimationId": "UppercutCharging",
+                "ClearAnimationOnFinish": true,
+                "Trails": [
+                  {
+                    "TargetEntityPart": "Entity",
+                    "TargetNodeName": "Boulder",
+                    "TrailId": "Daggers_Dash_Distortion",
+                    "RotationOffset": {
+                      "Roll": 45
+                    }
+                  },
+                  {
+                    "TargetEntityPart": "Entity",
+                    "TargetNodeName": "Boulder",
+                    "TrailId": "Out_Of_Control_Trail",
+                    "PositionOffset": {
+                      "Y": -0.5
+                    },
+                    "RotationOffset": {
+                      "Roll": 45
+                    }
+                  },
+                  {
+                    "TargetEntityPart": "Entity",
+                    "TargetNodeName": "Boulder",
+                    "TrailId": "Out_Of_Control_Trail",
+                    "PositionOffset": {
+                      "Y": -1
+                    },
+                    "RotationOffset": {
+                      "Roll": 45
+                    }
+                  },
+                  {
+                    "TargetEntityPart": "Entity",
+                    "TargetNodeName": "Boulder",
+                    "TrailId": "Daggers_Dash_Distortion",
+                    "RotationOffset": {
+                      "Roll": 45
+                    },
+                    "PositionOffset": {
+                      "Y": 0.5
+                    }
+                  }
+                ]
+              },
+              "RunTime": 2.2
+            }
+          ]
+        },
+        {
+          "Interactions": [
+            {
+              "Type": "Repeat",
+              "Repeat": 7,
+              "ForkInteractions": {
+                "Interactions": [
+                  {
+                    "Type": "Simple",
+                    "Effects": {
+                      "WorldSoundEventId": "SFX_Gobliterator_Uppercut_Loop"
+                    },
+                    "RunTime": 0.25
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "Simple",
+      "Effects": {
+        "WorldSoundEventId": "SFX_Gobliterator_Uppercut_Swing",
+        "ItemAnimationId": "UppercutSwing",
+        "ItemPlayerAnimationsId": "Goblin_Gobliterator"
+      },
+      "RunTime": 0.1,
+      "HorizontalSpeedMultiplier": 0.1
+    },
+    "Goblin_Gobliterator_Uppercut_Selector",
+    {
+      "Type": "Simple",
+      "RunTime": 1
+    }
+  ]
+}

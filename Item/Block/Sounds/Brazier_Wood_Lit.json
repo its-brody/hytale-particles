@@ -1,0 +1,7 @@
+{
+  "Parent": "Stone",
+  "SoundEvents": {
+    "Break": "SFX_Brazier_Wood_Break_Lit",
+    "Build": "SFX_Brazier_Build"
+  }
+}

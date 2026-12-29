@@ -1,0 +1,157 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/Weapons/Explosives/Explosion_Transients_01.ogg",
+        "Sounds/Weapons/Explosives/Explosion_Transients_02.ogg",
+        "Sounds/Weapons/Explosives/Explosion_Transients_03.ogg",
+        "Sounds/Weapons/Explosives/Explosion_Transients_04.ogg",
+        "Sounds/Weapons/Explosives/Explosion_Transients_05.ogg",
+        "Sounds/Weapons/Explosives/Explosion_Transients_06.ogg"
+      ],
+      "RandomSettings": {
+        "MinPitch": -6,
+        "MaxPitch": 6,
+        "MinVolume": -4
+      },
+      "RoundRobinHistorySize": 3,
+      "StartDelay": 0,
+      "Volume": -3
+    },
+    {
+      "Files": [
+        "Sounds/Weapons/Explosives/Explosion_Transients_01.ogg",
+        "Sounds/Weapons/Explosives/Explosion_Transients_02.ogg",
+        "Sounds/Weapons/Explosives/Explosion_Transients_03.ogg",
+        "Sounds/Weapons/Explosives/Explosion_Transients_04.ogg",
+        "Sounds/Weapons/Explosives/Explosion_Transients_05.ogg",
+        "Sounds/Weapons/Explosives/Explosion_Transients_06.ogg"
+      ],
+      "Probability": 60,
+      "RandomSettings": {
+        "MinPitch": -6,
+        "MaxPitch": 6,
+        "MinVolume": -4
+      },
+      "RoundRobinHistorySize": 3,
+      "StartDelay": 0.06,
+      "Volume": -3
+    },
+    {
+      "Files": [
+        "Sounds/Weapons/Explosives/Explosion_Transients_01.ogg",
+        "Sounds/Weapons/Explosives/Explosion_Transients_02.ogg",
+        "Sounds/Weapons/Explosives/Explosion_Transients_03.ogg",
+        "Sounds/Weapons/Explosives/Explosion_Transients_04.ogg",
+        "Sounds/Weapons/Explosives/Explosion_Transients_05.ogg",
+        "Sounds/Weapons/Explosives/Explosion_Transients_06.ogg"
+      ],
+      "RandomSettings": {
+        "MinPitch": -6,
+        "MaxPitch": 6,
+        "MinVolume": -4
+      },
+      "RoundRobinHistorySize": 3,
+      "StartDelay": 0.12,
+      "Volume": -3
+    },
+    {
+      "Files": [
+        "Sounds/Weapons/Explosives/Explosion_Transients_01.ogg",
+        "Sounds/Weapons/Explosives/Explosion_Transients_02.ogg",
+        "Sounds/Weapons/Explosives/Explosion_Transients_03.ogg",
+        "Sounds/Weapons/Explosives/Explosion_Transients_04.ogg",
+        "Sounds/Weapons/Explosives/Explosion_Transients_05.ogg",
+        "Sounds/Weapons/Explosives/Explosion_Transients_06.ogg"
+      ],
+      "Probability": 60,
+      "RandomSettings": {
+        "MinPitch": -6,
+        "MaxPitch": 6,
+        "MinVolume": -4
+      },
+      "RoundRobinHistorySize": 3,
+      "StartDelay": 0.18,
+      "Volume": -3
+    },
+    {
+      "Files": [
+        "Sounds/Weapons/Explosives/Explosion_Boomshroom_Barrel_01.ogg",
+        "Sounds/Weapons/Explosives/Explosion_Boomshroom_Barrel_02.ogg",
+        "Sounds/Weapons/Explosives/Explosion_Boomshroom_Barrel_03.ogg",
+        "Sounds/Weapons/Explosives/Explosion_Boomshroom_Barrel_04.ogg",
+        "Sounds/Weapons/Explosives/Explosion_Boomshroom_Barrel_05.ogg",
+        "Sounds/Weapons/Explosives/Explosion_Boomshroom_Barrel_06.ogg",
+        "Sounds/Weapons/Explosives/Explosion_Boomshroom_Barrel_07.ogg"
+      ],
+      "RandomSettings": {
+        "MinPitch": -6,
+        "MaxPitch": 1,
+        "MinVolume": -4
+      },
+      "RoundRobinHistorySize": 4,
+      "StartDelay": 0.18
+    },
+    {
+      "Files": [
+        "Sounds/Weapons/Explosives/Explosion_Boomshroom_01.ogg",
+        "Sounds/Weapons/Explosives/Explosion_Boomshroom_02.ogg",
+        "Sounds/Weapons/Explosives/Explosion_Boomshroom_03.ogg",
+        "Sounds/Weapons/Explosives/Explosion_Boomshroom_04.ogg",
+        "Sounds/Weapons/Explosives/Explosion_Boomshroom_05.ogg",
+        "Sounds/Weapons/Explosives/Explosion_Boomshroom_06.ogg",
+        "Sounds/Weapons/Explosives/Explosion_Boomshroom_07.ogg"
+      ],
+      "RandomSettings": {
+        "MinPitch": -6,
+        "MaxPitch": 1,
+        "MinVolume": -4
+      },
+      "RoundRobinHistorySize": 4,
+      "StartDelay": 0.2,
+      "Volume": -4
+    },
+    {
+      "Files": [
+        "Sounds/Weapons/Explosives/Explosion_Whistler_Tail_01.ogg",
+        "Sounds/Weapons/Explosives/Explosion_Whistler_Tail_02.ogg",
+        "Sounds/Weapons/Explosives/Explosion_Whistler_Tail_03.ogg",
+        "Sounds/Weapons/Explosives/Explosion_Whistler_Tail_04.ogg",
+        "Sounds/Weapons/Explosives/Explosion_Whistler_Tail_05.ogg",
+        "Sounds/Weapons/Explosives/Explosion_Whistler_Tail_06.ogg"
+      ],
+      "Probability": 50,
+      "RandomSettings": {
+        "MinPitch": -5,
+        "MaxPitch": 5,
+        "MinVolume": -4
+      },
+      "RoundRobinHistorySize": 1,
+      "StartDelay": 0.26,
+      "Volume": -10
+    }
+  ],
+  "Volume": -2,
+  "PreventSoundInterruption": true,
+  "Parent": "SFX_Attn_VeryLoud",
+  "DuckingRules": [
+    {
+      "TargetCategory": "AudioCat_Ambient",
+      "DuckingVolumeDb": -9,
+      "AttackMs": 30,
+      "HoldMs": 300,
+      "ReleaseMs": 700,
+      "Curve": "SCurve",
+      "ReleaseCurve": "SCurve"
+    },
+    {
+      "TargetCategory": "AudioCat_NPC",
+      "DuckingVolumeDb": -6,
+      "AttackMs": 30,
+      "HoldMs": 300,
+      "ReleaseMs": 700,
+      "Curve": "SCurve",
+      "ReleaseCurve": "SCurve"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/NPC/Intelligent/Trork_Chieftain/Trork_Chieftain_Hurt_01.ogg",
+        "Sounds/NPC/Intelligent/Trork_Chieftain/Trork_Chieftain_Hurt_02.ogg",
+        "Sounds/NPC/Intelligent/Trork_Chieftain/Trork_Chieftain_Hurt_03.ogg"
+      ],
+      "RandomSettings": {
+        "MinPitch": -1.8240371213405997,
+        "MinVolume": -2.874,
+        "MaxPitch": 0
+      },
+      "Probability": 15,
+      "StartDelay": 0.1
+    }
+  ],
+  "MaxInstance": 2,
+  "Volume": 0,
+  "PreventSoundInterruption": true,
+  "Pitch": 0,
+  "AudioCategory": "AudioCat_NPC_Trork_Chieftain",
+  "Parent": "SFX_Attn_Moderate"
+}

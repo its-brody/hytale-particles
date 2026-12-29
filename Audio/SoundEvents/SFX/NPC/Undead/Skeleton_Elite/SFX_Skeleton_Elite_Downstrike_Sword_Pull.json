@@ -1,0 +1,22 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/NPC/Undead/Skeleton_Elite/NPC_Skeleton_Elite_Downstrike_Sword_Pull_01.ogg",
+        "Sounds/NPC/Undead/Skeleton_Elite/NPC_Skeleton_Elite_Downstrike_Sword_Pull_02.ogg",
+        "Sounds/NPC/Undead/Skeleton_Elite/NPC_Skeleton_Elite_Downstrike_Sword_Pull_03.ogg",
+        "Sounds/NPC/Undead/Skeleton_Elite/NPC_Skeleton_Elite_Downstrike_Sword_Pull_04.ogg"
+      ],
+      "RandomSettings": {
+        "MinVolume": -0.2,
+        "MaxVolume": 0,
+        "MinPitch": -1.8240371213405997,
+        "MaxPitch": 1.6500422849992202
+      }
+    }
+  ],
+  "Volume": 8.0,
+  "PreventSoundInterruption": true,
+  "AudioCategory": "AudioCat_NPC_Skeleton_Elite",
+  "Parent": "SFX_Attn_Moderate"
+}

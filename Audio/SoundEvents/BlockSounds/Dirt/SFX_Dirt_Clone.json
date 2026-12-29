@@ -1,0 +1,11 @@
+{
+  "AudioCategory": "AudioCat_BlockSounds",
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/Blocks/Building/Clone_1.ogg"
+      ]
+    }
+  ],
+  "Parent": "SFX_Attn_Quiet"
+}

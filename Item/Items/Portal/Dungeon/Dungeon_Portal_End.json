@@ -1,0 +1,88 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Dungeon_Portal_End.name",
+    "Description": "server.items.Dungeon_Portal_End.description"
+  },
+  "Icon": "Icons/ItemsGenerated/Portal_Return.png",
+  "Categories": [
+    "Blocks.Portals"
+  ],
+  "BlockType": {
+    "AmbientSoundEventId": "SFX_Portal_Neutral",
+    "DrawType": "Model",
+    "Material": "Solid",
+    "Opacity": "Transparent",
+    "CustomModel": "Blocks/Miscellaneous/Platform_Magic_Exit.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Blocks/Miscellaneous/Platform_Magic_Blue2.png",
+        "Weight": 1
+      }
+    ],
+    "HitboxType": "Dungeon_Portal",
+    "BlockParticleSetId": "Stone",
+    "BlockSoundSetId": "Stone",
+    "PhysicalMaterialId": "Stone",
+    "VariantRotation": "NESW",
+    "Gathering": {
+      "Breaking": {
+        "GatherType": "Unbreakable"
+      }
+    },
+    "Particles": [
+      {
+        "SystemId": "MagicPortal_VoidKeyArt",
+        "PositionOffset": {
+          "Y": 2.5
+        }
+      }
+    ],
+    "TextureComputedColor": "#736940",
+    "State": {
+      "Definitions": {
+        "Chapter1_TheDeepworks": {
+          "Interactions": {
+            "Use": {
+              "Interactions": [
+                {
+                  "Type": "OpenChapterRewards",
+                  "ChapterId": "fe093c59-8900-4b87-b30c-e536f5cc7491",
+                  "TitleKey": "server.portals.dungeon.complete.title",
+                  "SubtitleKey": "server.portals.dungeon.complete.subtitle",
+                  "LeaveKey": "server.portals.dungeon.leave",
+                  "StayKey": "server.portals.dungeon.stay",
+                  "SoundEventId": "SFX_Event_Chapter_1_Complete_Sting",
+                  "Success": {
+                    "Interactions": [
+                      "Portal_Return"
+                    ]
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "PlayerAnimationsId": "Block",
+  "Tags": {
+    "Type": [
+      "Portal"
+    ]
+  },
+  "Quality": "Technical",
+  "IconProperties": {
+    "Scale": 0.35,
+    "Rotation": [
+      22.5,
+      45.0,
+      22.5
+    ],
+    "Translation": [
+      0.0,
+      -13.5
+    ]
+  },
+  "ItemSoundSetId": "ISS_Blocks_Stone"
+}

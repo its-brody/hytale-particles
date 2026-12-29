@@ -1,0 +1,19 @@
+{
+  "$Comment": "Check if T1, T2 or T3 HealthRegen buff is NOT active - allows Raw to apply",
+  "Type": "EffectCondition",
+  "EntityEffectIds": [
+    "HealthRegen_Buff_T1",
+    "HealthRegen_Buff_T2",
+    "HealthRegen_Buff_T3"
+  ],
+  "Match": "None",
+  "Next": {
+    "Type": "ApplyEffect",
+    "EffectId": "HealthRegen_Buff_Raw",
+    "TooltipKey": "server.items.tooltips.healthRegen1"
+  },
+  "Failed": {
+    "Type": "Simple",
+    "RunTime": 0
+  }
+}

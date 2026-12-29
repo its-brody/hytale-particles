@@ -1,0 +1,5 @@
+{
+  "Type": "Projectile",
+  "Config": "Projectile_Config_Debug_Fixed_Yaw",
+  "IgnoreYaw": true
+}

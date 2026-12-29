@@ -1,0 +1,16 @@
+{
+  "Type": "Serial",
+  "Interactions": [
+    {
+      "Type": "ApplyEffect",
+      "EffectId": "Furnace_Blast_Charge",
+      "RunTime": 1.5,
+      "Effects": {
+        "ItemPlayerAnimationsId": "Goblin_Gobliterator",
+        "ItemAnimationId": "CannonCharge",
+        "ClearAnimationOnFinish": true
+      }
+    },
+    "Goblin_Gobliterator_Furnace_Blast_Close_Selector"
+  ]
+}

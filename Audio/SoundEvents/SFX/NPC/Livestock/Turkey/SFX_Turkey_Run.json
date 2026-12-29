@@ -1,0 +1,24 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/NPC/Livestock/Turkey/NPC_Turkey_Step_Generic_01.ogg",
+        "Sounds/NPC/Livestock/Turkey/NPC_Turkey_Step_Generic_02.ogg",
+        "Sounds/NPC/Livestock/Turkey/NPC_Turkey_Step_Generic_03.ogg",
+        "Sounds/NPC/Livestock/Turkey/NPC_Turkey_Step_Generic_04.ogg",
+        "Sounds/NPC/Livestock/Turkey/NPC_Turkey_Step_Generic_06.ogg"
+      ],
+      "RandomSettings": {
+        "MinPitch": 0,
+        "MaxPitch": 3,
+        "MinVolume": -4
+      },
+      "Looping": true,
+      "Volume": 0
+    }
+  ],
+  "Volume": -19,
+  "PreventSoundInterruption": true,
+  "AudioCategory": "AudioCat_NPC_Turkey",
+  "Parent": "SFX_Attn_Quiet"
+}

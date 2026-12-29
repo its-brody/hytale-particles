@@ -1,0 +1,5 @@
+{
+  "Type": "SplitAbilityProjectile",
+  "ForkSpread": 22.5,
+  "ForkProjectile": "Projectile_Config_Ability_ChargedShot_4_Fork"
+}

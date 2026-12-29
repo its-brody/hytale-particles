@@ -1,0 +1,22 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/NPC/Livestock/Mouflon/NPC_Mouflon_Laydown_01.ogg",
+        "Sounds/NPC/Livestock/Mouflon/NPC_Mouflon_Laydown_02.ogg"
+      ],
+      "RandomSettings": {
+        "MinPitch": -2,
+        "MaxPitch": 1,
+        "MinVolume": -3
+      },
+      "StartDelay": 0.05,
+      "Volume": -2
+    }
+  ],
+  "MaxInstance": 1,
+  "Volume": -16,
+  "PreventSoundInterruption": true,
+  "AudioCategory": "AudioCat_NPC_Mouflon",
+  "Parent": "SFX_Attn_Quiet"
+}

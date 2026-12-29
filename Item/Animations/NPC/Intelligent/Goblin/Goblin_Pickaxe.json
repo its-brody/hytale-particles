@@ -1,0 +1,71 @@
+{
+  "Parent": "Goblin_Sword",
+  "Animations": {
+    "Mine": {
+      "ThirdPerson": "NPC/Intelligent/Goblin/Animations/Items/Pickaxe/Attacks/Mine/Mine.blockyanim",
+      "ThirdPersonMoving": "NPC/Intelligent/Goblin/Animations/Items/Pickaxe/Attacks/Mine/Mine_Moving.blockyanim"
+    },
+    "SwingLeft": {
+      "ThirdPerson": "NPC/Intelligent/Goblin/Animations/Items/Club/Attacks/Swing_Left/Swing_Left.blockyanim",
+      "ThirdPersonMoving": "NPC/Intelligent/Goblin/Animations/Items/Club/Attacks/Swing_Left/Swing_Left_Moving.blockyanim",
+      "Speed": 0.6
+    },
+    "SwingRight": {
+      "ThirdPerson": "NPC/Intelligent/Goblin/Animations/Items/Club/Attacks/Swing_Right/Swing_Right.blockyanim",
+      "ThirdPersonMoving": "NPC/Intelligent/Goblin/Animations/Items/Club/Attacks/Swing_Right/Swing_Right_Moving.blockyanim",
+      "Speed": 0.6
+    },
+    "SwingDownHeavy": {
+      "ThirdPerson": "NPC/Intelligent/Goblin/Animations/Items/Club/Attacks/Swing_Down_Heavy/Swing_Down_Heavy.blockyanim",
+      "ThirdPersonMoving": "NPC/Intelligent/Goblin/Animations/Items/Club/Attacks/Swing_Down_Heavy/Swing_Down_Heavy_Moving.blockyanim",
+      "Speed": 0.6
+    },
+    "SwingDownLeft": {
+      "ThirdPerson": "NPC/Intelligent/Goblin/Animations/Items/Pickaxe/Attacks/Swing_Down_Left/Swing_Down_Left.blockyanim",
+      "ThirdPersonMoving": "NPC/Intelligent/Goblin/Animations/Items/Pickaxe/Attacks/Swing_Down_Left/Swing_Down_Left_Moving.blockyanim"
+    },
+    "SwingDownRight": {
+      "ThirdPerson": "NPC/Intelligent/Goblin/Animations/Items/Pickaxe/Attacks/Swing_Down_Right/Swing_Down_Right.blockyanim",
+      "ThirdPersonMoving": "NPC/Intelligent/Goblin/Animations/Items/Pickaxe/Attacks/Swing_Down_Right/Swing_Down_Right_Moving.blockyanim"
+    },
+    "DownstrikeCharging": {
+      "ThirdPerson": "NPC/Intelligent/Goblin/Animations/Items/Pickaxe/Attacks/Downstrike/Downstrike_Charging.blockyanim"
+    },
+    "DownstrikeLeap": {
+      "ThirdPerson": "NPC/Intelligent/Goblin/Animations/Items/Pickaxe/Attacks/Downstrike/Downstrike_Leap.blockyanim",
+      "Looping": true
+    },
+    "DownstrikeCharged": {
+      "ThirdPerson": "NPC/Intelligent/Goblin/Animations/Items/Pickaxe/Attacks/Downstrike/Downstrike_Charged.blockyanim",
+      "BlendingDuration": 0.05
+    },
+    "DownstrikeStuck": {
+      "ThirdPerson": "NPC/Intelligent/Goblin/Animations/Items/Pickaxe/Attacks/Downstrike/Downstrike_Stuck.blockyanim",
+      "Looping": true
+    },
+    "DownstrikeStuckEnd": {
+      "ThirdPerson": "NPC/Intelligent/Goblin/Animations/Items/Pickaxe/Attacks/Downstrike/Downstrike_Stuck_End.blockyanim"
+    },
+    "WhirlwindCharging": {
+      "ThirdPerson": "NPC/Intelligent/Goblin/Animations/Items/Pickaxe/Attacks/Whirlwind/Whirlwind_Charging.blockyanim"
+    },
+    "WhirlwindChargedSpin": {
+      "ThirdPerson": "NPC/Intelligent/Goblin/Animations/Items/Pickaxe/Attacks/Whirlwind/Whirlwind_Charged_Spin.blockyanim",
+      "BlendingDuration": 0.05,
+      "Speed": 5,
+      "Looping": true
+    },
+    "WhirlwindCharged": {
+      "ThirdPerson": "NPC/Intelligent/Goblin/Animations/Items/Pickaxe/Attacks/Whirlwind/Whirlwind_Charged.blockyanim",
+      "BlendingDuration": 0.05
+    },
+    "WhirlwindDizzy": {
+      "ThirdPerson": "NPC/Intelligent/Goblin/Animations/Items/Pickaxe/Attacks/Whirlwind/Whirlwind_Dizzy.blockyanim",
+      "BlendingDuration": 0.5,
+      "Looping": true
+    },
+    "WhirlwindDizzyEnd": {
+      "ThirdPerson": "NPC/Intelligent/Goblin/Animations/Items/Pickaxe/Attacks/Whirlwind/Whirlwind_Dizzy_End.blockyanim"
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "Conditions": {
+    "Shelter": ["Open"],
+    "Altitude": { "Min": 150, "Max": 512 }
+  },
+  "Priority": 1,
+  "SoundEffect": {
+    "ReverbEffectId": "Rev_Mountain",
+    "IsInstant": false
+  }
+}

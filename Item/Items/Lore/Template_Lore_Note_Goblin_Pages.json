@@ -1,0 +1,33 @@
+{
+  "Parent": "Template_Lore_Note",
+  "Quality": "Template",
+  "TranslationProperties": {
+    "Name": "server.items.Template_Lore_Note_Goblin_Pages.name"
+  },
+  "Icon": "Icons/ItemsGenerated/Template_Lore_Note_Goblin_Pages.png",
+  "BlockType": {
+    "CustomModel": "Blocks/Miscellaneous/Note_Goblin_Pages.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Blocks/Miscellaneous/Note_Golbin_Journal_Texture.png",
+        "Weight": 1
+      }
+    ],
+    "HitboxType": "Block_Flat",
+    "ParticleColor": "#D4B0AD",
+    "TextureComputedColor": "#AA8D8B"
+  },
+  "IconProperties": {
+    "Scale": 1.2,
+    "Rotation": [
+      165,
+      135,
+      130
+    ],
+    "Translation": [
+      -0.5,
+      -1
+    ]
+  },
+  "ItemSoundSetId": "ISS_Items_Paper"
+}

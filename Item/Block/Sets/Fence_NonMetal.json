@@ -1,0 +1,6 @@
+{
+  "Parent": "Fence",
+  "ExcludeBlockTypes": [
+    "Metal_*_Fence"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "AudioCategory": "AudioCat_BlockSounds",
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/Blocks/Wood/Wood_Break_01.ogg"
+      ],
+      "RandomSettings": {
+        "MinVolume": -0.938,
+        "MinPitch": -1.8240371213405997,
+        "MaxPitch": 1.6500422849992202
+      },
+      "StartDelay": 0
+    },
+    {
+      "Files": [
+        "Sounds/Items/Torch/Torch_Off.ogg"
+      ],
+      "RandomSettings": {
+        "MinPitch": -1.8240371213405997,
+        "MaxPitch": 1.6500422849992202
+      },
+      "StartDelay": 0.1
+    },
+    {
+      "Files": [
+        "Sounds/Blocks/Generic/Block_Break_Success_01.ogg"
+      ]
+    }
+  ],
+  "PreventSoundInterruption": true,
+  "Volume": 0,
+  "MaxInstance": 4,
+  "Parent": "SFX_Attn_Quiet"
+}

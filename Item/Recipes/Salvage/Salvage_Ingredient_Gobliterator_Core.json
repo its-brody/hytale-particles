@@ -1,0 +1,33 @@
+{
+  "Input": [
+    {
+      "ItemId": "Ingredient_Gobliterator_Core",
+      "Quantity": 1
+    }
+  ],
+  "PrimaryOutput": {
+    "ItemId": "Ingredient_Scraps",
+    "Quantity": 40
+  },
+  "Output": [
+    {
+      "ItemId": "Ingredient_Scraps",
+      "Quantity": 40
+    },
+    {
+      "ItemId": "Ingredient_Gadget_Assembly",
+      "Quantity": 2
+    },
+    {
+      "ItemId": "Food_Cheese",
+      "Quantity": 1
+    }
+  ],
+  "BenchRequirement": [
+    {
+      "Type": "Processing",
+      "Id": "Salvagebench"
+    }
+  ],
+  "TimeSeconds": 4
+}

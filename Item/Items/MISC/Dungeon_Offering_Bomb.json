@@ -1,0 +1,19 @@
+{
+  "$Comment": "Held goblin bomb for the Feastmaster bomb carrier (the rare carrier that damages the boss instead of healing it).",
+  "TranslationProperties": {
+    "Name": "server.items.Weapon_Bomb_Large_Fire.name"
+  },
+  "Quality": "Technical",
+  "Icon": "Icons/ItemsGenerated/Weapon_Bomb_Large_Fire.png",
+  "Model": "NPC/Intelligent/Goblin/Models/Weapons/Bomb_Large/Fire.blockymodel",
+  "Texture": "NPC/Intelligent/Goblin/Models/Weapons/Bomb_Large/Fire_Texture.png",
+  "PlayerAnimationsId": "Goblin_Block",
+  "Particles": [
+    {
+      "SystemId": "Fuse_Bomb",
+      "TargetNodeName": "Fuse_Lit",
+      "TargetEntityPart": "PrimaryItem"
+    }
+  ],
+  "MaxStack": 1
+}

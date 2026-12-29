@@ -1,0 +1,11 @@
+{
+  "$Comment": "The leap and downstrike. The combat action evaluator runs it as a gap closer, so it is not part of the basic attack pool.",
+  "Interactions": [
+    "Skeleton_Elite_Sword_Downstrike"
+  ],
+  "Tags": {
+    "Attack": [
+      "Melee"
+    ]
+  }
+}

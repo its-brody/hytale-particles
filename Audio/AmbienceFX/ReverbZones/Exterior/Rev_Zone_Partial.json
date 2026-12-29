@@ -1,0 +1,9 @@
+{
+  "Conditions": {
+    "Shelter": ["Partial"]
+  },
+  "SoundEffect": {
+    "ReverbEffectId": "Rev_Reflective_Slap",
+    "IsInstant": false
+  }
+}

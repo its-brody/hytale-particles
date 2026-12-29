@@ -1,0 +1,25 @@
+{
+  "Conditions": {
+    "Altitude": {
+      "Min": 80,
+      "Max": 150
+    },
+    "EnvironmentTagPattern": {
+      "Op": "And",
+      "Patterns": [
+        {
+        "Op": "Equals",
+        "Tag":"Caves"
+        },
+        {
+        "Op": "Equals",
+        "Tag": "Zone2"
+        }
+      ]
+    }
+  },
+  "SetStates": [
+    { "AudioState": "AudioState_CaveRegion", "Value": "Shallow" }
+  ],
+  "Priority": 40
+}

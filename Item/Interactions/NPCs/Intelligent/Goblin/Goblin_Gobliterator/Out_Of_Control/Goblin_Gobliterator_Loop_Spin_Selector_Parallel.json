@@ -1,0 +1,15 @@
+{
+  "Type": "Parallel",
+  "Interactions": [
+    {
+      "Interactions": [
+        "Goblin_Gobliterator_Spin_Selector_R2"
+      ]
+    },
+    {
+      "Interactions": [
+        "Goblin_Gobliterator_Spin_Selector_L2"
+      ]
+    }
+  ]
+}

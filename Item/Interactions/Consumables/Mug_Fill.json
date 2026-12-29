@@ -1,0 +1,30 @@
+{
+  "Type": "Simple",
+  "RunTime": 0.1,
+  "Next": {
+    "Type": "RefillContainer",
+    "Effects": {
+      "ItemAnimationId": "Interact",
+      "ClearSoundEventOnFinish": true,
+      "ClearAnimationOnFinish": true,
+      "LocalSoundEventId": "SFX_WATER_MoveIn"
+    },
+    "States": {
+      "Filled_Water": {
+        "AllowedFluids": [
+          "Water_Source",
+          "Water",
+          "Water_Source_NoRegen",
+          "Water_NoRegen"
+        ]
+      }
+    },
+    "RunTime": 0.1,
+    "Failed": {
+      "Type": "Simple",
+      "Effects": {
+        "LocalSoundEventId": "SFX_Generic_Crafting_Failed"
+      }
+    }
+  }
+}

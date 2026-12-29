@@ -1,0 +1,7 @@
+{
+  "AudioCategory": "AudioCat_Music_In_Game",
+  "Type": "SingleTrack",
+  "NameTranslationKey": "server_no_translation.music.Track_ZO_Sungleam_Lagoon.name",
+  "Track": "Music/Oceans/ZO_Sungleam_Lagoon.ogg",
+  "LoopCount": 1
+}

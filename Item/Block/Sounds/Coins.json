@@ -1,0 +1,9 @@
+{
+  "SoundEvents": {
+    "Walk": "SFX_Coins_Walk",
+    "Land": "SFX_Coins_Land",
+    "Hit": "SFX_Coins_Hit",
+    "Break": "SFX_Coins_Break",
+    "Build": "SFX_Metal_Build"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "$Comment": "Encounter Manager root interaction for the Hunt bear tentacle: the paw-storm impact burst and NPC spawn share the same projected-player position.",
+  "Interactions": [
+    {
+      "Type": "Parallel",
+      "Interactions": [
+        "Root_Bear_Voidtaken_Tentacle_Impact",
+        "Root_Bear_Voidtaken_Tentacle_Spawn"
+      ]
+    }
+  ],
+  "Tags": {
+    "Attack": [
+      "Melee"
+    ]
+  }
+}

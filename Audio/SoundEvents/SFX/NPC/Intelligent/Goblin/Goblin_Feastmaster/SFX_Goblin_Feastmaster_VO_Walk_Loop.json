@@ -1,0 +1,28 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/NPC/Intelligent/Goblins/Feastmaster/NPC_Goblin_Feastmaster_VO_Walk_Loop_01.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Feastmaster/NPC_Goblin_Feastmaster_VO_Walk_Loop_02.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Feastmaster/NPC_Goblin_Feastmaster_VO_Walk_Loop_03.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Feastmaster/NPC_Goblin_Feastmaster_VO_Walk_Loop_04.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Feastmaster/NPC_Goblin_Feastmaster_VO_Walk_Loop_05.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Feastmaster/NPC_Goblin_Feastmaster_VO_Walk_Loop_06.ogg"
+      ],
+      "Looping": true,
+      "RandomSettings": {
+        "MinPitch": -1,
+        "MaxPitch": 1,
+        "MinVolume": -1,
+        "MaxStartOffset": 2
+      },
+      "RoundRobinHistorySize": 3,
+      "Volume": 0
+    }
+  ],
+  "MaxInstance": 4,
+  "Volume": 0,
+  "PreventSoundInterruption": false,
+  "AudioCategory": "AudioCat_NPC_Goblin_Feastmaster",
+  "Parent": "SFX_Attn_Moderate"
+}

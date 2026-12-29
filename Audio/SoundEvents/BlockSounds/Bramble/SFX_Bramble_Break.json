@@ -1,0 +1,24 @@
+{
+  "AudioCategory": "AudioCat_BlockSounds",
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/Blocks/Foliage/Bramble_Break_01.ogg",
+        "Sounds/Blocks/Foliage/Bramble_Break_02.ogg",
+        "Sounds/Blocks/Foliage/Bramble_Break_03.ogg",
+        "Sounds/Blocks/Foliage/Bramble_Break_04.ogg",
+        "Sounds/Blocks/Foliage/Bramble_Break_05.ogg"
+      ],
+      "RandomSettings": {
+        "MinPitch": -1,
+        "MaxPitch": 1
+      },
+      "StartDelay": 0,
+      "RoundRobinHistorySize": 2
+    }
+  ],
+  "PreventSoundInterruption": true,
+  "Volume": 0.0,
+  "MaxInstance": 5,
+  "Parent": "SFX_Attn_Quiet"
+}

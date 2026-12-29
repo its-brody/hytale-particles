@@ -1,0 +1,88 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Wood_Lightwood_Fence.name"
+  },
+  "Parent": "Wood_Softwood_Fence",
+  "Icon": "Icons/ItemsGenerated/Wood_Lightwood_Fence.png",
+  "Set": "Wood_Lightwood_Planks",
+  "Recipe": {
+    "Input": [
+      {
+        "ResourceTypeId": "Wood_Lightwood",
+        "Quantity": 1
+      }
+    ],
+    "BenchRequirement": [
+      {
+        "Id": "Builders",
+        "Type": "StructuralCrafting",
+        "Categories": [
+          "Wall"
+        ]
+      }
+    ],
+    "OutputQuantity": 2
+  },
+  "BlockType": {
+    "CustomModelTexture": [
+      {
+        "Texture": "Blocks/Structures/Fences/Fence_Lightwood_Lightwood.png",
+        "Weight": 1
+      }
+    ],
+    "Gathering": {
+      "Breaking": {
+        "ItemId": "Wood_Lightwood_Fence",
+        "GatherType": "Woods"
+      }
+    },
+    "ParticleColor": "#bba58b",
+    "CustomModel": "Blocks/Structures/Fences/Fence_Lightwood.blockymodel",
+    "State": {
+      "Definitions": {
+        "Corner": {
+          "CustomModel": "Blocks/Structures/Fences/Fence_Lightwood_Corner.blockymodel",
+          "HitboxType": "Fence_Corner_Thin",
+          "FlipType": "OrthogonalInverse"
+        },
+        "T": {
+          "CustomModel": "Blocks/Structures/Fences/Fence_Lightwood_T.blockymodel",
+          "FlipType": "Symmetric"
+        },
+        "Cross": {
+          "CustomModel": "Blocks/Structures/Fences/Fence_Lightwood_Cross.blockymodel"
+        }
+      }
+    },
+    "ConnectedBlockRuleSet": {
+      "Type": "Patterned",
+      "RuleSetId": "Wall",
+      "TemplatedShapes": {
+        "Straight": {
+          "Block": "Wood_Lightwood_Fence"
+        },
+        "Corner": {
+          "Block": "Wood_Lightwood_Fence",
+          "State": "Corner"
+        },
+        "T_Junction": {
+          "Block": "Wood_Lightwood_Fence",
+          "State": "T"
+        },
+        "Cross_Junction": {
+          "Block": "Wood_Lightwood_Fence",
+          "State": "Cross"
+        }
+      }
+    },
+    "TextureComputedColor": "#C4AE92"
+  },
+  "Tags": {
+    "Type": [
+      "Wood"
+    ],
+    "Family": [
+      "Lightwood"
+    ]
+  }
+}

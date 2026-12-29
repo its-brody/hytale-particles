@@ -1,0 +1,36 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/NPC/Void/Tentacles_Void/Tentacle_Void_Attack_01.ogg",
+        "Sounds/NPC/Void/Tentacles_Void/Tentacle_Void_Attack_02.ogg",
+        "Sounds/NPC/Void/Tentacles_Void/Tentacle_Void_Attack_03.ogg",
+        "Sounds/NPC/Void/Tentacles_Void/Tentacle_Void_Attack_04.ogg"
+      ],
+      "RandomSettings": {
+        "MinPitch": -1.8240371213405997,
+        "MinVolume": -0.267
+      },
+      "Probability": 25,
+      "Volume": 3.0
+    },
+    {
+      "Files": [
+        "Sounds/NPC/Intelligent/Goblins/Feastmaster/NPC_Feastmaster_Whoosh_Long_01.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Feastmaster/NPC_Feastmaster_Whoosh_Long_02.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Feastmaster/NPC_Feastmaster_Whoosh_Long_03.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Feastmaster/NPC_Feastmaster_Whoosh_Long_04.ogg"
+      ],
+      "RandomSettings": {
+        "MinPitch": -1.8240371213405997,
+        "MinVolume": 0
+      },
+      "Volume": 0
+    }
+  ],
+  "PreventSoundInterruption": true,
+  "Volume": -4.436974992327127,
+  "MaxInstance": 1,
+  "AudioCategory": "AudioCat_NPC_Tentacle_Void",
+  "Parent": "SFX_Attn_Moderate"
+}

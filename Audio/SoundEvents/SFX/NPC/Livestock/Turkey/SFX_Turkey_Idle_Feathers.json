@@ -1,0 +1,24 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/NPC/Livestock/Turkey/NPC_Turkey_Idle_Feathers_01.ogg",
+        "Sounds/NPC/Livestock/Turkey/NPC_Turkey_Idle_Feathers_02.ogg",
+        "Sounds/NPC/Livestock/Turkey/NPC_Turkey_Idle_Feathers_03.ogg",
+        "Sounds/NPC/Livestock/Turkey/NPC_Turkey_Idle_Feathers_04.ogg",
+        "Sounds/NPC/Livestock/Turkey/NPC_Turkey_Idle_Feathers_05.ogg"
+      ],
+      "RandomSettings": {
+        "MinPitch": -2,
+        "MaxPitch": 2,
+        "MinVolume": -3
+      },
+      "Probability": 60,
+      "Volume": 0
+    }
+  ],
+  "MaxInstance": 1,
+  "Volume": -22,
+  "AudioCategory": "AudioCat_NPC_Turkey",
+  "Parent": "SFX_Attn_Quiet"
+}

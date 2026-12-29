@@ -1,0 +1,121 @@
+{
+  "Type": "Repeat",
+  "Repeat": 3,
+  "ForkInteractions": {
+    "Interactions": [
+      {
+        "Type": "Simple",
+        "Effects": {
+          "ItemPlayerAnimationsId": "Spawn_Void_Sword",
+          "ItemAnimationId": "SwingDownHeavy"
+        },
+        "$Comment": "Prepare Delay",
+        "RunTime": 0.5,
+        "Next": {
+          "Type": "Parallel",
+          "$Comment": "Make sure this parallel interaction is needed and can't be optimized away",
+          "Interactions": [
+            {
+              "Interactions": [
+                {
+                  "$Comment": "Sword selector",
+                  "Type": "Selector",
+                  "RunTime": 0.16,
+                  "Selector": {
+                    "Id": "Horizontal",
+                    "Direction": "ToLeft",
+                    "TestLineOfSight": true,
+                    "ExtendTop": 0.5,
+                    "ExtendBottom": 0.5,
+                    "StartDistance": 0.5,
+                    "EndDistance": 4,
+                    "Length": 90,
+                    "RollOffset": 80,
+                    "YawStartOffset": -30
+                  },
+                  "HitEntity": {
+                    "Interactions": [
+                      {
+                        "Type": "Replace",
+                        "DefaultValue": {
+                          "Interactions": [
+                            "Void_Spawn_Entombed_Sword_Swing_Left_Damage"
+                          ]
+                        },
+                        "Var": "Swing_Down_Damage"
+                      }
+                    ]
+                  },
+                  "Next": {
+                    "Type": "Selector",
+                    "RunTime": 0.02,
+                    "Selector": {
+                      "Id": "AOECircle",
+                      "Range": 4
+                    },
+                    "Effects": {
+                      "WorldSoundEventId": "SFX_Goblin_Feastmaster_Slam",
+                      "Particles": [
+                        {
+                          "SystemId": "Goblin_Feastmaster_Slam",
+                          "TargetEntityPart": "Entity",
+                          "DetachedFromModel": true
+                        }
+                      ]
+                    },
+                    "HitEntity": {
+                      "Interactions": [
+                        {
+                          "Type": "Replace",
+                          "DefaultValue": {
+                            "Interactions": [
+                              "Void_Spawn_Entombed_Sword_Swing_Down_Damage"
+                            ]
+                          },
+                          "Var": "Swing_Down_Damage"
+                        }
+                      ]
+                    },
+                    "Next": {
+                      "Type": "Simple",
+                      "$Comment": "Pad the interaction length",
+                      "RunTime": 0.267
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "Interactions": [
+                {
+                  "Type": "Simple",
+                  "$Comment": "Length of Effect",
+                  "RunTime": 0.5,
+                  "Effects": {
+                    "Trails": [
+                      {
+                        "PositionOffset": {
+                          "X": 0.8,
+                          "Y": 0,
+                          "Z": 0
+                        },
+                        "RotationOffset": {
+                          "Pitch": 0,
+                          "Roll": 90,
+                          "Yaw": 0
+                        },
+                        "TargetNodeName": "Handle",
+                        "TrailId": "Medium_Default"
+                      }
+                    ],
+                    "WorldSoundEventId": "SFX_Light_Melee_T2_Swing"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

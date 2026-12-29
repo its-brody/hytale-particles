@@ -1,0 +1,6 @@
+{
+  "$Comment": "Beacon the hunt-site director so it spawns the predator near the baiting player.",
+  "Type": "SendBeacon",
+  "Message": "Hunt_Request_Predator",
+  "Range": 64.0
+}

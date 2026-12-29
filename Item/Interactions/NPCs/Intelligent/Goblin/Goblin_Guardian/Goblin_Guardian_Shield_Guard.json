@@ -1,0 +1,33 @@
+{
+  "$Comment": "The shield requires a certain amount of stamina to begin the blocking state",
+  "Type": "StatsCondition",
+  "Costs": {
+    "Stamina": 2
+  },
+  "Next": {
+    "Type": "EffectCondition",
+    "EntityEffectIds": [
+      "Stamina_Broken"
+    ],
+    "Match": "None",
+    "Next": {
+      "Type": "Simple",
+      "Effects": {
+      "ItemPlayerAnimationsId": "Goblin_Shield",
+      "ItemAnimationId": "GuardPrepare"
+      },
+      "RunTime": 0.5,
+      "Next": {
+        "Type": "Replace",
+        "DefaultOk": true,
+        "DefaultValue": {
+          "Interactions": [
+            "Goblin_Guardian_Shield_Guard_Damage"
+          ]
+        },
+        "Var": "Block_Damage"
+      }
+    }
+  },
+  "Failed": "Stamina_Bar_Flash"
+}

@@ -1,0 +1,58 @@
+{
+  "Parent": "Trork_Sword_Dual",
+  "Animations": {
+    "SwingLeft": {
+      "ThirdPerson": "NPC/Undead/Skeleton_Elite/Animations/Items/Sword_Dual/Attacks/Swing_Left/Swing_Left.blockyanim",
+      "ThirdPersonMoving": "NPC/Undead/Skeleton_Elite/Animations/Items/Sword_Dual/Attacks/Swing_Left/Swing_Left_Moving.blockyanim",
+      "Looping": false
+    },
+    "SwingRight": {
+      "ThirdPerson": "NPC/Undead/Skeleton_Elite/Animations/Items/Sword_Dual/Attacks/Swing_Right/Swing_Right.blockyanim",
+      "ThirdPersonMoving": "NPC/Undead/Skeleton_Elite/Animations/Items/Sword_Dual/Attacks/Swing_Right/Swing_Right_Moving.blockyanim",
+      "Looping": false
+    },
+    "SwingDown": {
+      "ThirdPerson": "NPC/Undead/Skeleton_Elite/Animations/Items/Sword_Dual/Attacks/Swing_Down/Swing_Down.blockyanim",
+      "ThirdPersonMoving": "NPC/Undead/Skeleton_Elite/Animations/Items/Sword_Dual/Attacks/Swing_Down/Swing_Down_Moving.blockyanim",
+      "Looping": false
+    },
+    "FlowingSlashes": {
+      "ThirdPerson": "NPC/Undead/Skeleton_Elite/Animations/Items/Sword_Dual/Attacks/Flowing_Slashes/Flowing_Slashes.blockyanim",
+      "Looping": false
+    },
+    "Equip": {
+      "ThirdPerson": "NPC/Undead/Skeleton_Elite/Animations/Items/Sword_Dual/Equip_Sword.blockyanim",
+      "Looping": false
+    },
+    "EquipKneel": {
+      "ThirdPerson": "NPC/Undead/Skeleton_Elite/Animations/Items/Sword_Dual/Equip_Kneel.blockyanim",
+      "Looping": false
+    },
+    "GuardPrepare": {
+      "ThirdPerson": "NPC/Undead/Skeleton_Elite/Animations/Items/Sword_Dual/Attacks/Guard/Guard_Prepare.blockyanim",
+      "ThirdPersonMoving": "NPC/Undead/Skeleton_Elite/Animations/Items/Sword_Dual/Attacks/Guard/Guard_Prepare_Moving.blockyanim",
+      "Looping": false
+    },
+    "Guard": {
+      "ThirdPerson": "NPC/Undead/Skeleton_Elite/Animations/Items/Sword_Dual/Attacks/Guard/Guard.blockyanim",
+      "ThirdPersonMoving": "NPC/Undead/Skeleton_Elite/Animations/Items/Sword_Dual/Attacks/Guard/Guard_Moving.blockyanim",
+      "Looping": true
+    },
+    "GuardEnd": {
+      "ThirdPerson": "NPC/Undead/Skeleton_Elite/Animations/Items/Sword_Dual/Attacks/Guard/Guard_End.blockyanim",
+      "ThirdPersonMoving": "NPC/Undead/Skeleton_Elite/Animations/Items/Sword_Dual/Attacks/Guard/Guard_End_Moving.blockyanim",
+      "Looping": false
+    },
+    "GuardBroken": {
+      "ThirdPerson": "NPC/Undead/Skeleton_Elite/Animations/Items/Sword_Dual/Attacks/Guard/Guard_Broken.blockyanim",
+      "ThirdPersonMoving": "NPC/Undead/Skeleton_Elite/Animations/Items/Sword_Dual/Attacks/Guard/Guard_Broken_Moving.blockyanim",
+      "Looping": false
+    },
+    "GuardHurt": {
+      "ThirdPerson": "NPC/Undead/Skeleton_Elite/Animations/Items/Sword_Dual/Attacks/Guard_Hurt/Guard_Hurt.blockyanim",
+      "ThirdPersonMoving": "NPC/Undead/Skeleton_Elite/Animations/Items/Sword_Dual/Attacks/Guard_Hurt/Guard_Hurt.blockyanim",
+      "BlendingDuration": 0.05,
+      "Looping": false
+    }
+  }
+}

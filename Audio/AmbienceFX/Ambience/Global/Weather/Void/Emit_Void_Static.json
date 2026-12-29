@@ -1,0 +1,34 @@
+{
+  "Conditions": {
+    "WeatherTagPattern": "Void_Any"
+  },
+  "Sounds": [
+    {
+      "SoundEventId": "SFX_Emit_Void_Static",
+      "Frequency": {
+        "Min": 2,
+        "Max": 6
+      },
+      "Play3D": "No",
+      "StateBindings": [
+        {
+          "AudioState": "AudioState_Void_Escalation",
+          "Deltas": [
+            {
+              "Value": "Tier1",
+              "VolumeDb": -10.0
+            },
+            {
+              "Value": "Tier2",
+              "VolumeDb": -4.0
+            },
+            {
+              "Value": "Tier3",
+              "VolumeDb": 0.0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

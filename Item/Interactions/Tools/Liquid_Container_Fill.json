@@ -1,0 +1,33 @@
+{
+  "Type": "Condition",
+  "Crouching": false,
+  "Failed": "Block_Secondary",
+  "Next": {
+    "Type": "RefillContainer",
+    "States": {
+      "Filled_Water": {
+        "AllowedFluids": [
+          "Water_Source",
+          "Water_Source_NoRegen"
+        ],
+        "TransformFluid": "Empty"
+      }
+    },
+    "Next": {
+      "Type": "Simple",
+      "Effects": {
+        "LocalSoundEventId": "SFX_Water_MoveIn",
+        "ClearSoundEventOnFinish": true
+      }
+    },
+    "Failed": {
+      "Parent": "Bucket_Milk_Cow",
+      "Failed": {
+        "Type": "Simple",
+        "Effects": {
+          "LocalSoundEventId": "SFX_Generic_Crafting_Failed"
+        }
+      }
+    }
+  }
+}

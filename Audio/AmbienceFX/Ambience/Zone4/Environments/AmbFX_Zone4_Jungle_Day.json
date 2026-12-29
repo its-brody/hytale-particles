@@ -1,0 +1,25 @@
+{
+  "AudioCategory": "AudioCat_Ambient",
+  "Conditions": {
+    "DayTime": {
+      "Min": 5,
+      "Max": 19
+    },
+    "EnvironmentTagPattern": {
+      "Op": "And",
+      "Patterns": [
+        {
+          "Op": "Equals",
+          "Tag": "Zone4"
+        },
+        {
+          "Op": "Equals",
+          "Tag": "Jungles"
+        }
+      ]
+    }
+  },
+  "AmbientBed": {
+    "Track": "Sounds/Environments/Zone4/Jungle/Zone4_Jungle_Day_Loop_Stereo_01.ogg"
+  }
+}

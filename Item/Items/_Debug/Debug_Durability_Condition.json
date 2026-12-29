@@ -1,0 +1,27 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Debug_Durability_Condition.name"
+  },
+  "Categories": [],
+  "Icon": "Icons/ItemsGenerated/Weapon_Sword_Iron.png",
+  "Quality": "Debug",
+  "ItemLevel": 1,
+  "Model": "Items/Weapons/Sword/Iron.blockymodel",
+  "Texture": "Items/Weapons/Sword/Iron_Texture.png",
+  "PlayerAnimationsId": "Sword",
+  "Weapon": {},
+  "MaxDurability": 20,
+  "Interactions": {
+    "Primary": {
+      "ClickQueuingTimeout": 0.2,
+      "Interactions": [
+        "Debug_Durability_Condition_Primary"
+      ]
+    }
+  },
+  "Tags": {
+    "Type": [
+      "Debug"
+    ]
+  }
+}

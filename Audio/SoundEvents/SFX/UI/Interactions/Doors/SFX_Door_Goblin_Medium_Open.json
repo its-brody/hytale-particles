@@ -1,0 +1,15 @@
+{
+  "AudioCategory": "AudioCat_SFX",
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/Items/Door/Goblin/Door_Goblin_Medium_Open.ogg"
+      ],
+      "Volume": -5
+    }
+  ],
+  "Volume": 5,
+  "PreventSoundInterruption": true,
+  "MaxInstance": 10,
+  "Parent": "SFX_Attn_Quiet"
+}

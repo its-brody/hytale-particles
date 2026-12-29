@@ -1,0 +1,7 @@
+{
+  "Type": "TriggerCooldown",
+  "Cooldown": {
+    "Id": "Potion_Consume_Stamina",
+    "Cooldown": 30
+  }
+}

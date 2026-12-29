@@ -1,0 +1,10 @@
+{
+  "$Comment": "Raise the shield once, then guard. The NPC repeats Skeleton_Elite_Shield_Guard_Hold afterwards.",
+  "Type": "Simple",
+  "Effects": {
+    "ItemPlayerAnimationsId": "Skeleton_Elite_Shield",
+    "ItemAnimationId": "GuardPrepare"
+  },
+  "RunTime": 1.25,
+  "Next": "Skeleton_Elite_Shield_Guard_Hold"
+}

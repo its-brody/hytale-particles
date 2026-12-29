@@ -1,0 +1,16 @@
+{
+  "DryGain": 0,
+  "ModalDensity": 1,
+  "Diffusion": 0.75,
+  "Gain": -12,
+  "HighFrequencyGain": -8,
+  "DecayTime": 2.0,
+  "HighFrequencyDecayRatio": 0.6,
+  "ReflectionGain": -6,
+  "ReflectionDelay": 0.01,
+  "LateReverbGain": -4,
+  "LateReverbDelay": 0.025,
+  "RoomRolloffFactor": 0,
+  "AirAbsorbptionHighFrequencyGain": -0.05,
+  "LimitDecayHighFrequency": true
+}

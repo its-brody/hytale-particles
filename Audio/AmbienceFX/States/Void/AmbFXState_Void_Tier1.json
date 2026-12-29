@@ -1,0 +1,14 @@
+{
+  "Conditions": {
+    "WeatherTagPattern": {
+      "Op": "Equals",
+      "Tag": "Void=Tier1"
+    }
+  },
+  "SetStates": [
+    {
+      "AudioState": "AudioState_Void_Escalation",
+      "Value": "Tier1"
+    }
+  ]
+}

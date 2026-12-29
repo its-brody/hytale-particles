@@ -1,0 +1,66 @@
+{
+  "$Comment": "The bash that ends a guard. The guard pose is cleared when the bash finishes. This run time is the prepare delay.",
+  "Type": "Simple",
+  "Effects": {
+    "ItemPlayerAnimationsId": "Skeleton_Elite_Shield",
+    "ItemAnimationId": "GuardBash",
+    "ClearAnimationOnFinish": true
+  },
+  "RunTime": 0.583,
+  "Next": {
+    "Type": "Parallel",
+    "$Comment": "Make sure this parallel interaction is needed and can't be optimized away",
+    "Interactions": [
+      {
+        "Interactions": [
+          {
+            "Type": "Selector",
+            "$Comment": "Length of Combat",
+            "RunTime": 0.100,
+            "Selector": {
+              "Id": "Stab",
+              "TestLineOfSight": true,
+              "ExtendTop": 1.0,
+              "ExtendLeft": 1.0,
+              "ExtendRight": 1.0,
+              "ExtendBottom": 1.0,
+              "StartDistance": 0.1,
+              "EndDistance": 3.5
+            },
+            "HitEntity": {
+              "Interactions": [
+                {
+                  "Type": "Replace",
+                  "DefaultOk": true,
+                  "DefaultValue": {
+                    "Interactions": [
+                      "Skeleton_Elite_Shield_Guard_Bash_Damage"
+                    ]
+                  },
+                  "Var": "Shield_Guard_Bash_Damage"
+                }
+              ]
+            },
+            "Next": {
+              "Type": "Simple",
+              "$Comment": "Pad the interaction length",
+              "RunTime": 0.567
+            }
+          }
+        ]
+      },
+      {
+        "Interactions": [
+          {
+            "Type": "Simple",
+            "$Comment": "Length of Effect",
+            "RunTime": 0.2,
+            "Effects": {
+              "WorldSoundEventId": "SFX_Shield_T2_Swing"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "Interactions": [
+    {
+      "Type": "EffectCondition",
+      "Entity": "User",
+      "EntityEffectIds": [
+        "Hit_Interrupt_Stunned"
+      ],
+      "Match": "None",
+      "Next": {
+        "Type": "Serial",
+        "Interactions": [
+          "Hit_Interrupt_Begin_Protected_Attack",
+          {
+            "Type": "Chaining",
+            "ChainId": "Slashes",
+            "ChainingAllowance": 15,
+            "Next": [
+              "Skeleton_Sand_Assassin_Daggers_Swing_Left_Right",
+              "Skeleton_Sand_Assassin_Daggers_Stab_Right_Left",
+              "Skeleton_Sand_Assassin_Daggers_Swing_Right_Left",
+              "Skeleton_Sand_Assassin_Daggers_Stab_Left_Right"
+            ]
+          },
+          "Hit_Interrupt_Finish_Protected_Attack"
+        ]
+      }
+    }
+  ],
+  "Tags": {
+    "Attack": [
+      "Melee"
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "Parent": "Ingredient_Hide_Dark",
+  "TranslationProperties": {
+    "Name": "server.items.Ingredient_Voidtaken_Grizzly_Hide.name",
+    "Description": "server.items.Ingredient_Voidtaken_Grizzly_Hide.description"
+  },
+  "Quality": "Rare",
+  "ItemLevel": 20,
+  "Texture": "Resources/Materials/Hide_Textures/VoidTaken_Grizzly.png",
+  "Icon": "Icons/ItemsGenerated/Ingredient_Voidtaken_Grizzly_Hide.png",
+  "IconProperties": {
+    "Scale": 0.8,
+    "Rotation": [
+      22.5,
+      45,
+      22.5
+    ],
+    "Translation": [
+      0,
+      -3
+    ]
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "$Comment": "Vomit cast with a shorter telegraph. Used once some food piles are destroyed.",
+  "Type": "Serial",
+  "Interactions": [
+    {
+      "Type": "Simple",
+      "RunTime": 1.5,
+      "Effects": {
+        "Particles": [
+          {
+            "SystemId": "Goblin_Feastmaster_Vomit_Warning",
+            "TargetEntityPart": "Entity",
+            "TargetNodeName": "Origin",
+            "DetachedFromModel": true,
+            "RotationOffset": {
+              "Yaw": 180
+            },
+            "PositionOffset": {},
+            "Scale": 0.714
+          },
+          {
+            "SystemId": "Goblin_Feastmaster_Vomit_Charge",
+            "TargetEntityPart": "Entity",
+            "TargetNodeName": "Head",
+            "RotationOffset": {
+              "Yaw": 180,
+              "Pitch": -25
+            },
+            "PositionOffset": {
+              "Y": -0.2
+            },
+            "Scale": 0.714
+          }
+        ]
+      }
+    },
+    {
+      "Type": "Parallel",
+      "Interactions": [
+        {
+          "Interactions": [
+            {
+              "Type": "Simple",
+              "RunTime": 0.8,
+              "Effects": {
+                "Particles": [
+                  {
+                    "SystemId": "Goblin_Feastmaster_Vomit",
+                    "TargetEntityPart": "Entity",
+                    "TargetNodeName": "Origin",
+                    "RotationOffset": {
+                      "Yaw": 180
+                    },
+                    "PositionOffset": {
+                      "Y": 2
+                    },
+                    "DetachedFromModel": true,
+                    "Scale": 0.714
+                  }
+                ],
+                "WorldSoundEventId": "SFX_Goblin_Feastmaster_VO_Stampede_Prepare"
+              }
+            }
+          ]
+        },
+        {
+          "Interactions": [
+            {
+              "Type": "Selector",
+              "RunTime": 0.25,
+              "Selector": {
+                "Id": "Donut",
+                "MinRadius": 0.5,
+                "MaxRadius": 15,
+                "AngleDeg": 45,
+                "Width": 5,
+                "Height": 6,
+                "Offset": {
+                  "Y": -1
+                }
+              },
+              "HitEntity": {
+                "Interactions": [
+                  "Dungeon_Feastmaster_Vomit_Damage"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "Interactions": [
+            {
+              "Type": "Projectile",
+              "Config": "Goblin_Feastmaster_Vomit_Cone",
+              "RunTime": 0.05,
+              "IgnorePitch": true,
+              "IgnoreRoll": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

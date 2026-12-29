@@ -1,0 +1,59 @@
+{
+  "Parent": "Soil_Gravel",
+  "TranslationProperties": {
+    "Name": "server.items.Soil_Gravel_Sand.name"
+  },
+  "Icon": "Icons/ItemsGenerated/Soil_Gravel_Sand.png",
+  "Categories": [
+    "Blocks.Rocks"
+  ],
+  "Recipe": {
+    "TimeSeconds": 0,
+    "Input": [
+      {
+        "ItemId": "Rubble_Sandstone",
+        "Quantity": 3
+      }
+    ],
+    "BenchRequirement": [
+      {
+        "Type": "Crafting",
+        "Id": "Farmingbench",
+        "Categories": [
+          "Decorative"
+        ]
+      }
+    ],
+    "OutputQuantity": 1
+  },
+  "Set": "Rock_Sandstone",
+  "BlockType": {
+    "Textures": [
+      {
+        "All": "BlockTextures/Soil_Gravel_Sand.png",
+        "Weight": 1
+      }
+    ],
+    "Gathering": {
+      "Breaking": {
+        "GatherType": "Soils",
+        "DropList": "Rubble_Sandstone"
+      }
+    },
+    "ParticleColor": "#c69f4f",
+    "TransitionTexture": "BlockTextures/Transition_Gravel_Sand.png",
+    "TextureComputedColor": "#C39B48"
+  },
+  "IconProperties": {
+    "Scale": 0.58823,
+    "Rotation": [
+      22.5,
+      45,
+      22.5
+    ],
+    "Translation": [
+      0,
+      -13.5
+    ]
+  }
+}

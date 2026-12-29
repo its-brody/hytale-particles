@@ -1,0 +1,6 @@
+{
+  "$Comment": "Parallel fork root that creates the Hunt tentacle at the marked ground position.",
+  "Interactions": [
+    "Bear_Voidtaken_Tentacle_Spawn"
+  ]
+}

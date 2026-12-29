@@ -1,0 +1,29 @@
+{
+  "Type": "Random",
+  "AudioCategory": "AudioCat_Music_In_Game",
+  "Mode": "Random",
+  "LoopCount": 0,
+  "AvoidRepeatCount": 4,
+  "Children": [
+    { "Parent": "Track_Z1AN_Aurora_Cascade", "SilenceAfter": { "Min": 10, "Max": 20 } },
+    { "Parent": "Track_Z1AN_A_Wizards_Discipline", "SilenceAfter": { "Min": 10, "Max": 20 } },
+    { "Parent": "Track_Z1AN_By_The_Campfire", "SilenceAfter": { "Min": 10, "Max": 20 } },
+    { "Parent": "Track_Z1AN_Knights_Of_The_Broken_Order", "SilenceAfter": { "Min": 10, "Max": 20 } },
+    { "Parent": "Track_Z1AN_Reflection", "SilenceAfter": { "Min": 10, "Max": 20 } },
+    { "Parent": "Track_Z1AN_Shadows_Of_The_Past", "SilenceAfter": { "Min": 10, "Max": 20 } },
+    { "Parent": "Track_Z1AN_Tides_Of_Darkness", "SilenceAfter": { "Min": 10, "Max": 20 } },
+    { "Parent": "Track_Z1AN_Twisted_Shadows", "SilenceAfter": { "Min": 10, "Max": 20 } },
+    { "Parent": "Track_Z3AD_Traveling_Band", "SilenceAfter": { "Min": 10, "Max": 20 } },
+    { "Parent": "Track_Z1AN_Ambient_Fragments_01", "SilenceAfter": { "Min": 10, "Max": 20 } },
+    { "Parent": "Track_Z1AN_Ambient_Fragments_02", "SilenceAfter": { "Min": 10, "Max": 20 } },
+    { "Parent": "Track_Z1AN_Ambient_Fragments_03", "SilenceAfter": { "Min": 10, "Max": 20 } },
+    { "Parent": "Track_Z1AN_Ambient_Fragments_04", "SilenceAfter": { "Min": 10, "Max": 20 } },
+    { "Parent": "Track_Z1AN_Ambient_Fragments_05", "SilenceAfter": { "Min": 10, "Max": 20 } },
+    { "Parent": "Track_Z1AN_Ambient_Fragments_06", "SilenceAfter": { "Min": 10, "Max": 20 } },
+    { "Parent": "Track_Z1AN_Ambient_Fragments_07", "SilenceAfter": { "Min": 10, "Max": 20 } },
+    { "Parent": "Track_Z1AN_Ambient_Fragments_08", "SilenceAfter": { "Min": 10, "Max": 20 } },
+    { "Parent": "Track_Z1AN_Ambient_Fragments_09", "SilenceAfter": { "Min": 10, "Max": 20 } },
+    { "Parent": "Track_Z1AN_Ambient_Fragments_10", "SilenceAfter": { "Min": 10, "Max": 20 } },
+    { "Parent": "Track_Silence", "Weight": 2.59 }
+  ]
+}

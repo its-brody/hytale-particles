@@ -1,0 +1,13 @@
+{
+  "Interactions": [
+    {
+      "Type": "ClearEntityEffect",
+      "EntityEffectId": "Gobliterator_Phase1_Projectile_DR_HM"
+    }
+  ],
+  "Tags": {
+    "Attack": [
+      "Melee"
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "Type": "Simple",
+  "Effects": {
+    "ItemAnimationId": "ThrowCharged",
+    "WorldSoundEventId": "SFX_Unarmed_Swing"
+  },
+  "$Comment": "Prepare Delay",
+  "RunTime": 0,
+  "Next": {
+    "Type": "Serial",
+    "Interactions": [
+      {
+        "Type": "ModifyInventory",
+        "AdjustHeldItemQuantity": -1
+      },
+      {
+        "Type": "Replace",
+        "DefaultValue": {
+          "Interactions": [
+            "Knife_Throw_Charged_Projectile"
+          ]
+        },
+        "Var": "Knife_Throw_Charged_Projectile"
+      }
+    ]
+  }
+}

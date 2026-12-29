@@ -1,0 +1,18 @@
+{
+  "Conditions": {
+    "DayTime": {
+      "Min": 5,
+      "Max": 19
+    },
+    "EnvironmentTagPattern": {
+      "Op": "Equals",
+      "Tag": "Trork"
+    }
+  },
+  "MusicContainer": {
+    "Parent": "Track_Z1V_Trork_Village_Day",
+    "AudioCategory": "AudioCat_Music_In_Game",
+    "LoopCount": 0
+  },
+  "Priority": 50
+}

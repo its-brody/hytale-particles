@@ -1,0 +1,14 @@
+{
+  "IncludeBlockTypes": [
+    "Furniture_*",
+    "Cloth_*",
+    "*Explosive*",
+    "*Wood*",
+    "*Rug*",
+    "Deco_*"
+  ],
+  "ExcludeBlockTypes": [
+    "Deco_Iron_Bars*",
+    "Furniture_Goblin_Window"
+  ]
+}

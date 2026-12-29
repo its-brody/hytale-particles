@@ -1,0 +1,32 @@
+{
+  "Interactions": [
+    {
+      "Type": "EffectCondition",
+      "EntityEffectIds": [
+        "Saw_Charge_Effect"
+      ],
+      "Next": {
+        "Type": "EffectCondition",
+        "EntityEffectIds": [
+          "Gobliterator_Hard_Mode"
+        ],
+        "Next": "Mechanical_Breakdown_HM",
+        "Failed": "Mechanical_Breakdown"
+      }
+    },
+    {
+      "Type": "EffectCondition",
+      "EntityEffectIds": [
+        "Out_Of_Control_Effect"
+      ],
+      "Next": {
+        "Type": "EffectCondition",
+        "EntityEffectIds": [
+          "Gobliterator_Hard_Mode"
+        ],
+        "Next": "Mechanical_Breakdown_HM",
+        "Failed": "Mechanical_Breakdown"
+      }
+    }
+  ]
+}

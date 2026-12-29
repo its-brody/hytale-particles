@@ -1,0 +1,10 @@
+{
+  "Type": "PlaceBlock",
+  "QuickReplace": true,
+  "NoPhysics": true,
+  "RunTime": 0.125,
+  "Effects": {
+    "WaitForAnimationToFinish": false,
+    "ItemAnimationId": "Build"
+  }
+}

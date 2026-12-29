@@ -1,0 +1,48 @@
+{
+  "$Comment": "The shield guard implementation that transitions directly into a shield bash",
+  "Type": "Wielding",
+  "OnItemChangeBehavior": "Ignore",
+  "Effects": {
+    "ItemPlayerAnimationsId": "Goblin_Shield",
+    "ItemAnimationId": "Guard",
+    "ClearAnimationOnFinish": false
+  },
+  "AngledWielding": {
+    "Angle": 0,
+    "AngleDistance": 95,
+    "DamageModifiers": {
+      "Physical": 0,
+      "Projectile": 0,
+      "Poison": 0,
+      "Fire": 0,
+      "Wind": 0,
+      "Earth": 0,
+      "Water": 0,
+      "Bludgeoning": 0
+    },
+    "KnockbackModifiers": {
+      "Physical": 0.25,
+      "Projectile": 0.25,
+      "Fire": 0.25,
+      "Wind": 0.25,
+      "Earth": 0.25,
+      "Water": 0.25,
+      "Bludgeoning": 0.25
+    }
+  },
+  "StaminaCost": {
+    "Value": 25,
+    "CostType": "Damage"
+  },
+  "CancelOnOtherClick": false,
+  "BlockedEffects": {
+    "WorldSoundEventId": "SFX_Shield_T2_Impact",
+    "WorldParticles": [
+      {
+        "SystemId": "Shield_Block"
+      }
+    ]
+  },
+  "Next": "Goblin_Guardian_Shield_Bash",
+  "Failed": "Goblin_Guardian_Shield_Guard_Broken_Effects"
+}

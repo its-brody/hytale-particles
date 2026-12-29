@@ -1,0 +1,14 @@
+{
+  "Conditions": {
+    "Shelter": ["Open"],
+    "Altitude": { "Min": 150, "Max": 512 },
+    "SurfacePhysicalMaterials": [
+      { "PhysicalMaterialId": "Snow", "Percent": { "Min": 0.3, "Max": 1.0 } }
+    ]
+  },
+  "Priority": 2,
+  "SoundEffect": {
+    "ReverbEffectId": "Rev_Mountain_Snow",
+    "IsInstant": false
+  }
+}

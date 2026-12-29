@@ -1,0 +1,36 @@
+{
+  "Volume": 0,
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/NPC/Beasts/Yeti/Yeti_Alerted_VO_01.ogg",
+        "Sounds/NPC/Beasts/Yeti/Yeti_Alerted_VO_02.ogg",
+        "Sounds/NPC/Beasts/Yeti/Yeti_Alerted_VO_03.ogg",
+        "Sounds/NPC/Beasts/Yeti/Yeti_Alerted_VO_04.ogg"
+      ],
+      "RandomSettings": {
+        "MinPitch": -1.8240371213405997,
+        "MaxPitch": 1.6500422849992202
+      },
+      "StartDelay": 0.3,
+      "Probability": 100
+    },
+    {
+      "Files": [
+        "Sounds/NPC/Beasts/Yeti/Yeti_Alerted_Foley_01.ogg",
+        "Sounds/NPC/Beasts/Yeti/Yeti_Alerted_Foley_02.ogg",
+        "Sounds/NPC/Beasts/Yeti/Yeti_Alerted_Foley_03.ogg",
+        "Sounds/NPC/Beasts/Yeti/Yeti_Alerted_Foley_04.ogg"
+      ],
+      "RandomSettings": {
+        "MinPitch": -1.8240371213405997,
+        "MaxPitch": 1.6500422849992202
+      },
+      "StartDelay": 0
+    }
+  ],
+  "PreventSoundInterruption": true,
+  "AudioCategory": "AudioCat_NPC_Yeti",
+  "Parent": "SFX_Attn_Moderate",
+  "SpatialBlend": 0.5
+}

@@ -1,0 +1,21 @@
+{
+  "Parent": "Template_Weapon_Daggers",
+  "TranslationProperties": {
+    "Name": "server.items.Weapon_Daggers_Void_Crystal.name"
+  },
+  "Model": "NPC/Intelligent/Goblin/Models/Weapons/Dagger/Void_Crystal.blockymodel",
+  "Texture": "NPC/Intelligent/Goblin/Models/Weapons/Dagger/Void_Crystal_Texture.png",
+  "Icon": "Icons/ItemsGenerated/Weapon_Daggers_Void_Crystal.png",
+  "IconProperties": {
+    "Scale": 0.55,
+    "Rotation": [
+      45,
+      90,
+      0
+    ],
+    "Translation": [
+      -19,
+      -18
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "Interactions": [
+    "Goblin_Burner_Flamethrower_Overheat"
+  ],
+  "Tags": {
+    "Attack": [
+      "Melee"
+    ]
+  },
+  "Rules": {
+    "Interrupting": [
+      "Primary"
+    ]
+  }
+}

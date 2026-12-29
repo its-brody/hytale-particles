@@ -1,0 +1,20 @@
+{
+  "Type": "Serial",
+  "Interactions": [
+    {
+      "Type": "ApplyEffect",
+      "EffectId": "Explosive_Barrel_Vanish_Effect"
+    },
+    {
+      "Type": "SendBeacon",
+      "Message": "Gobliterator_Barrel_Detonated"
+    },
+    {
+      "Type": "Simple",
+      "RunTime": 0.3
+    },
+    {
+      "Type": "RemoveEntity"
+    }
+  ]
+}

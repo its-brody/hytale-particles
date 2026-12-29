@@ -1,0 +1,25 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/NPC/Livestock/Goat/NPC_Goat_Death_01.ogg",
+        "Sounds/NPC/Livestock/Goat/NPC_Goat_Death_02.ogg",
+        "Sounds/NPC/Livestock/Goat/NPC_Goat_Death_03.ogg",
+        "Sounds/NPC/Livestock/Goat/NPC_Goat_Death_04.ogg",
+        "Sounds/NPC/Livestock/Goat/NPC_Goat_Death_05.ogg"
+      ],
+      "RandomSettings": {
+        "MinPitch": -2,
+        "MaxPitch": 1,
+        "MinVolume": -2
+      },
+      "StartDelay": 0.05,
+      "Volume": -1
+    }
+  ],
+  "MaxInstance": 3,
+  "Volume": -10,
+  "PreventSoundInterruption": true,
+  "AudioCategory": "AudioCat_NPC_Goat",
+  "Parent": "SFX_Attn_Moderate"
+}

@@ -1,0 +1,12 @@
+{
+  "$Comment": "Launch the Hunt tentacle's light void projectile at its aimed target.",
+  "Type": "LaunchProjectile",
+  "RunTime": 0.2,
+  "Effects": {
+    "WorldSoundEventId": "SFX_Eye_Void_Attack_Blast"
+  },
+  "ProjectileId": "Bear_Voidtaken_Tentacle_Void_Blast",
+  "Tags": {
+    "AimingReference": []
+  }
+}

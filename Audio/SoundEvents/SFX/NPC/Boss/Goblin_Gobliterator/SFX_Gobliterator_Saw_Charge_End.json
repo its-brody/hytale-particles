@@ -1,0 +1,35 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/NPC/Intelligent/Goblins/Gobliterator/NPC_Goblin_Gobliterator_Saw_Charge_End_01.ogg"
+      ]
+    }
+  ],
+  "Volume": -6,
+  "PreventSoundInterruption": true,
+  "AudioCategory": "AudioCat_NPC_Goblin_Gobliterator",
+  "Parent": "SFX_Attn_Loud",
+  "StateBindings": [
+    {
+      "AudioState": "AudioState_Gobliterator_Saw_Charge_Pitch",
+      "Deltas": [
+        { "Value": "Lower", "PitchSemitones": -1.5 },
+        { "Value": "Low", "PitchSemitones": -0.75 },
+        { "Value": "High", "PitchSemitones": 0.75 },
+        { "Value": "Higher", "PitchSemitones": 1.5 }
+      ]
+    }
+  ],
+  "DuckingRules": [
+    {
+      "TargetCategory": "AudioCat_NPC_Goblin_Gobliterator_Idle",
+      "DuckingVolumeDb": -5,
+      "AttackMs": 80,
+      "HoldMs": 200,
+      "ReleaseMs": 400,
+      "Curve": "SCurve",
+      "ReleaseCurve": "SCurve"
+    }
+  ]
+}

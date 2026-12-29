@@ -1,0 +1,54 @@
+{
+  "Type": "Segment",
+  "NameTranslationKey": "server_no_translation.music.Track_Z1C_Guttering_Hollows.name",
+  "AudioCategory": "AudioCat_Music_In_Game",
+  "Volume": 3.5,
+  "LoopCount": 0,
+  "TransitionType": "FadeOutFadeIn",
+  "TransitionDuration": 3.0,
+  "ExitAt": {
+    "Point": "Immediate"
+  },
+  "FadeInDuration": 2.0,
+  "Tempo": {
+    "Bpm": 74,
+    "BeatsPerBar": 4,
+    "BeatValue": 4
+  },
+  "ExitMarker": {
+    "Bars": 64
+  },
+  "Layers": [
+    {
+      "Name": "explore",
+      "Container": {
+        "Type": "SingleTrack",
+        "Track": "Music/Zone1/Z1C_Guttering_Hollows_Explore_74_4-4_S1_E65.ogg",
+        "LoopCount": 0
+      },
+      "ClipStart": {
+        "Bars": -1
+      }
+    },
+    {
+      "Name": "combat",
+      "Container": {
+        "Type": "SingleTrack",
+        "Track": "Music/Zone1/Z1C_Guttering_Hollows_Combat_74_4-4_S1_E65.ogg",
+        "LoopCount": 0
+      },
+      "ClipStart": {
+        "Bars": -1
+      },
+      "StateBindings": [
+        {
+          "AudioState": "AudioState_Combat",
+          "Deltas": [
+            { "Value": "Explore", "Mute": true },
+            { "Value": "Combat", "VolumeDb": 0.0 }
+          ]
+        }
+      ]
+    }
+  ]
+}

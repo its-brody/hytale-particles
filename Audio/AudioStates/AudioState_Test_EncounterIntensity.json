@@ -1,0 +1,9 @@
+{
+  "Authority": "Server",
+  "Values": ["Calm", "Building", "Climax"],
+  "DefaultValue": "Calm",
+  "DefaultTransition": {
+    "Duration": { "Ms": 1500 },
+    "Curve": "SCurve"
+  }
+}

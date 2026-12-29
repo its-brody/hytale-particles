@@ -1,0 +1,11 @@
+{
+  "$Comment": "Fallback for underground music if nothing else is defined.",
+  "Conditions": {
+    "SunLightLevel": {
+      "Min": 0,
+      "Max": 11
+    }
+  },
+  "MusicContainer": "MC_Fallback_Underground",
+  "Priority": 10
+}

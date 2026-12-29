@@ -1,0 +1,24 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/UI/Memories_Bench/Memories_Unlock_Stereo_01.ogg"
+      ],
+      "Volume": -4
+    }
+  ],
+  "Volume": 0,
+  "PreventSoundInterruption": true,
+  "AudioCategory": "AudioCat_SFX",
+  "Pitch": -9,
+  "DuckingRules": [
+    {
+      "TargetCategory": "AudioCat_Music",
+      "DuckingVolumeDb": -12,
+      "AttackMs": 500,
+      "ReleaseMs": 2500,
+      "Curve": "SCurve",
+      "ReleaseCurve": "SCurve"
+    }
+  ]
+}

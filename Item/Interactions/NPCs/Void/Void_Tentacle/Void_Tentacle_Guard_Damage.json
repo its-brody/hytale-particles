@@ -1,0 +1,45 @@
+{
+  "$Comment": "The blocking implementation. No Next, so the hold expires silently and the role renews it. No StaminaCost, so blocked hits never break the guard",
+  "Type": "Wielding",
+  "Effects": {
+    "ItemPlayerAnimationsId": "Void_Tentacle_Default",
+    "ItemAnimationId": "Guard",
+    "ClearAnimationOnFinish": false
+  },
+  "AngledWielding": {
+    "Angle": 0,
+    "AngleDistance": 95,
+    "DamageModifiers": {
+      "Physical": 0,
+      "Projectile": 0,
+      "Poison": 0
+    },
+    "KnockbackModifiers": {
+      "Physical": 0.25,
+      "Projectile": 0.25
+    }
+  },
+  "CancelOnOtherClick": false,
+  "BlockedEffects": {
+    "WorldSoundEventId": "SFX_Shield_T2_Impact",
+    "WorldParticles": [
+      {
+        "SystemId": "Shield_Block"
+      }
+    ]
+  },
+  "BlockedInteractions": {
+    "Interactions": [
+      {
+        "Type": "Simple",
+        "RunTime": 0.4167,
+        "Effects": {
+          "ItemPlayerAnimationsId": "Void_Tentacle_Default",
+          "ItemAnimationId": "GuardHurt",
+          "ClearAnimationOnFinish": false
+        }
+      }
+    ]
+  },
+  "Failed": "Void_Tentacle_Guard_Out"
+}

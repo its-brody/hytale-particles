@@ -1,0 +1,22 @@
+{
+  "Type": "DamageEntity",
+  "Parent": "DamageEntityParent",
+  "DamageCalculator": {
+    "BaseDamage": {
+      "Projectile": 21
+    }
+  },
+  "DamageEffects": {
+    "WorldParticles": [
+      {
+        "SystemId": "Impact_Daggers_Signature",
+        "Scale": 2,
+        "PositionOffset": {
+          "Y": 1
+        }
+      }
+    ],
+    "WorldSoundEventId": "SFX_Axe_Iron_Impact",
+    "CameraEffect": "Impact_Light"
+  }
+}

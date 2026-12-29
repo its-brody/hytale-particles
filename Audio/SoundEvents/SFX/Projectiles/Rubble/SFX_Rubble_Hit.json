@@ -1,0 +1,17 @@
+{
+  "PreventSoundInterruption": true,
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/Projectiles/Rubble/Rubble_Hit_01.ogg",
+        "Sounds/Projectiles/Rubble/Rubble_Hit_03.ogg"
+      ],
+      "RandomSettings": {
+        "MinPitch": -2,
+        "MaxPitch": 2
+      }
+    }
+  ],
+  "Volume": 0,
+  "Parent": "SFX_Attn_Loud"
+}

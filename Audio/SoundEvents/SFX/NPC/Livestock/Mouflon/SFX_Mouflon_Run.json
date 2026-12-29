@@ -1,0 +1,24 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/NPC/Livestock/NPC_Generic_Step_Hooved_01.ogg",
+        "Sounds/NPC/Livestock/NPC_Generic_Step_Hooved_02.ogg",
+        "Sounds/NPC/Livestock/NPC_Generic_Step_Hooved_03.ogg",
+        "Sounds/NPC/Livestock/NPC_Generic_Step_Hooved_04.ogg",
+        "Sounds/NPC/Livestock/NPC_Generic_Step_Hooved_05.ogg"
+      ],
+      "RandomSettings": {
+        "MinPitch": 0,
+        "MaxPitch": 3,
+        "MinVolume": -4
+      },
+      "Looping": true,
+      "Volume": 0
+    }
+  ],
+  "Volume": -19,
+  "PreventSoundInterruption": true,
+  "AudioCategory": "AudioCat_NPC_Mouflon",
+  "Parent": "SFX_Attn_Quiet"
+}

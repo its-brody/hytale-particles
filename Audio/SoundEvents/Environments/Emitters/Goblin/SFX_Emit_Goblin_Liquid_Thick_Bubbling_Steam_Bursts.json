@@ -1,0 +1,41 @@
+{
+  "AudioCategory": "AudioCat_Ambient",
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Liquid_Thick_Bubbling_Loop_01.ogg"
+      ],
+      "RandomSettings": {
+        "MinVolume": -2,
+        "MinPitch": -3,
+        "MaxPitch": 3,
+        "MaxStartOffset": 5
+      },
+      "Looping": true,
+      "Volume": -2
+    },
+    {
+      "Files": [
+        "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Steam_A_01.ogg",
+        "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Steam_A_02.ogg",
+        "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Steam_A_03.ogg",
+        "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Steam_A_04.ogg",
+        "Sounds/Environments/Emitters/Goblin/Emit_Goblin_Steam_A_05.ogg"
+      ],
+      "RandomSettings": {
+        "MinVolume": -4,
+        "MinPitch": -3,
+        "MaxPitch": 2
+      },
+      "RoundRobinHistorySize": 2,
+      "Looping": true,
+      "Probability": 40,
+      "ProbabilityRerollDelay": 3,
+      "StartDelay": 1.0,
+      "Volume": -2
+    }
+  ],
+  "Volume": 0,
+  "Parent": "SFX_Attn_VeryQuiet",
+  "SpatialBlend": 0.5
+}

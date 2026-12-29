@@ -1,0 +1,91 @@
+{
+    "Shapes": {
+        "Full": {
+            "Type": "Templated",
+            "FaceTags": {
+                "Up": ["VillageConnection"],
+                "Down": ["VillageConnection"]
+            },
+            "TemplateId": "Full"
+        },
+        "Bottom": {
+            "Type": "Templated",
+            "FaceTags": {
+                "Up": ["VillageConnection"],
+                "Down": ["VillageConnection"]
+            },
+            "TemplateId": "Bottom"
+        },
+        "Middle": {
+            "Type": "Templated",
+            "FaceTags": {
+                "Up": ["VillageConnection"],
+                "Down": ["VillageConnection"]
+            },
+            "TemplateId": "Middle"
+        },
+        "Top": {
+            "Type": "Templated",
+            "FaceTags": {
+                "Up": ["VillageConnection"],
+                "Down": ["VillageConnection"]
+            },
+            "TemplateId": "Top"
+        }
+    },
+    "Patterns": [
+        {
+            "Rule": {
+                "Type": "FaceTag",
+                "FaceTags": {
+                    "Up": [ "VillageConnection" ],
+                    "Down": [ "VillageConnection" ]
+                },
+                "MatchType": "All"
+            },
+            "Output": {
+                "ShapeId": "Middle"
+            }
+        },
+        {
+            "Rule": {
+                "Type": "FaceTag",
+                "FaceTags": {
+                    "Up": [ "VillageConnection" ]
+                },
+                "MatchType": "All"
+            },
+            "Output": {
+                "ShapeId": "Bottom"
+            }
+        },
+        {
+            "Rule": {
+                "Type": "FaceTag",
+                "FaceTags": {
+                    "Down": [ "VillageConnection" ]
+                },
+                "MatchType": "All"
+            },
+            "Output": {
+                "ShapeId": "Top"
+            }
+        },
+        {
+            "Rule": {
+                "Type": "Not",
+                "Rule": {
+                    "Type": "FaceTag",
+                    "FaceTags": {
+                        "Up": [ "VillageConnection" ],
+                        "Down": [ "VillageConnection" ]
+                    },
+                    "MatchType": "Any"
+                }
+            },
+            "Output": {
+                "ShapeId": "Full"
+            }
+        }
+    ]
+}

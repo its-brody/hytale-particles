@@ -1,0 +1,35 @@
+{
+  "$Comment": "The Model, Texture and Icon are placeholders borrowed from Ingredient_Lightning_Essence. Dedicated art replaces them later.",
+  "TranslationProperties": {
+    "Name": "server.items.Ingredient_Gobliterator_Core.name",
+    "Description": "server.items.Ingredient_Gobliterator_Core.description"
+  },
+  "Categories": [
+    "Items.Ingredients"
+  ],
+  "Quality": "Legendary",
+  "ItemLevel": 40,
+  "PlayerAnimationsId": "Block",
+  "Model": "Resources/Materials/Goblin_Power_Core.blockymodel",
+  "Texture": "Resources/Materials/Goblin_Power_Core.png",
+  "Icon": "Icons/ItemsGenerated/Ingredient_Gobliterator_Core.png",
+  "Scale": 1.2,
+  "IconProperties": {
+    "Scale": 0.45,
+    "Rotation": [
+      24,
+      48,
+      0
+    ],
+    "Translation": [
+      -10,
+      -25
+    ]
+  },
+  "Tags": {
+    "Type": [
+      "Ingredient"
+    ]
+  },
+  "ItemSoundSetId": "ISS_Items_Gadget"
+}

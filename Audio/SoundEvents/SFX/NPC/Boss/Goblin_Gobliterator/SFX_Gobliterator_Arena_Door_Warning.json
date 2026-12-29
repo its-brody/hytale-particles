@@ -1,0 +1,37 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/Blocks/Crystal/Crystal_Magic_Sweetener_01.ogg"
+      ],
+      "Volume": -5
+    },
+    {
+      "Files": [ "Sounds/Blocks/Crystal/Crystal_Magic_Sweetener_02.ogg" ],
+      "Volume": 0,
+      "StartDelay": 1
+    },
+    {
+      "Files": [ "Sounds/Blocks/Crystal/Crystal_Magic_Sweetener_01.ogg" ],
+      "Volume": -5,
+      "StartDelay": 2
+    },
+    {
+      "Files": [ "Sounds/Blocks/Crystal/Crystal_Magic_Sweetener_02.ogg" ],
+      "StartDelay": 3
+    },
+    {
+      "Files": [ "Sounds/Blocks/Crystal/Crystal_Magic_Sweetener_01.ogg" ],
+      "StartDelay": 4,
+      "Volume": -5
+    },
+    {
+      "Files": [ "Sounds/Blocks/Crystal/Crystal_Magic_Sweetener_01.ogg" ],
+      "StartDelay": 5,
+      "Volume": 0
+    }
+  ],
+  "Parent": "SFX_Attn_Quiet",
+  "AudioCategory": "AudioCat_NPC_Goblin_Gobliterator",
+  "SpatialBlend": 0.6
+}

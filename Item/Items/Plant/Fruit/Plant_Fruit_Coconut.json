@@ -1,0 +1,43 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Plant_Fruit_Coconut.name"
+  },
+  "Quality": "Common",
+  "Icon": "Icons/ItemsGenerated/Plant_Crop_Coconut.png",
+  "Parent": "Template_Fruit",
+  "BlockType": {
+    "CustomModel": "Resources/Ingredients/Coconut.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Resources/Ingredients/Coconut_Texture.png",
+        "Weight": 1
+      }
+    ],
+    "BlockSoundSetId": "Wood",
+    "PhysicalMaterialId": "Wood",
+    "BlockParticleSetId": "Flower",
+    "ParticleColor": "#ad755d",
+    "TextureComputedColor": "#87543C"
+  },
+  "InteractionVars": {
+    "Consume_Charge": {
+      "Interactions": [
+        {
+          "Parent": "Consume_Charge_Food_T1_Inner",
+          "Effects": {
+            "Particles": [
+              {
+                "SystemId": "Food_Eat",
+                "Color": "#995C42",
+                "TargetNodeName": "Mouth",
+                "TargetEntityPart": "Entity"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "Scale": 2,
+  "DropOnDeath": true
+}

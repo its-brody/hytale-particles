@@ -1,0 +1,15 @@
+{
+  "Type": "Parallel",
+  "Interactions": [
+    {
+      "Interactions": [
+        "Goblin_Gobliterator_Furnace_Burst_Rocket"
+      ]
+    },
+    {
+      "Interactions": [
+        "Goblin_Gobliterator_Furnace_Blast_Close_Selector"
+      ]
+    }
+  ]
+}

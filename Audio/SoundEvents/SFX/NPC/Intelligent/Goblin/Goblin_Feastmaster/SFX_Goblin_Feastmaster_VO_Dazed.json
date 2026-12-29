@@ -1,0 +1,28 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/NPC/Intelligent/Goblins/Feastmaster/NPC_Goblin_Feastmaster_VO_Dazed_01.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Feastmaster/NPC_Goblin_Feastmaster_VO_Dazed_02.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Feastmaster/NPC_Goblin_Feastmaster_VO_Dazed_03.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Feastmaster/NPC_Goblin_Feastmaster_VO_Dazed_04.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Feastmaster/NPC_Goblin_Feastmaster_VO_Dazed_05.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Feastmaster/NPC_Goblin_Feastmaster_VO_Dazed_06.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Feastmaster/NPC_Goblin_Feastmaster_VO_Dazed_07.ogg"
+      ],
+      "RandomSettings": {
+        "MinPitch": -1.5,
+        "MaxPitch": 1.5
+      },
+      "RoundRobinHistorySize": 3,
+      "Probability": 100,
+      "StartDelay": 0,
+      "Volume": -5
+    }
+  ],
+  "MaxInstance": 5,
+  "Volume": 5,
+  "PreventSoundInterruption": true,
+  "AudioCategory": "AudioCat_NPC_Goblin_Feastmaster",
+  "Parent": "SFX_Attn_Moderate"
+}

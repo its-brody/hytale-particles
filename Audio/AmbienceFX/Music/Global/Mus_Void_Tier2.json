@@ -1,0 +1,10 @@
+{
+  "Conditions": {
+    "WeatherTagPattern": {
+      "Op": "Equals",
+      "Tag": "Void=Tier2"
+    }
+  },
+  "MusicContainer": "Track_The_Veil_Draws_In",
+  "Priority": 90
+}

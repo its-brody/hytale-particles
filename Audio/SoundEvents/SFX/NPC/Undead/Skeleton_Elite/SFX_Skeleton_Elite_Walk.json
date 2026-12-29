@@ -1,0 +1,26 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/NPC/Undead/Skeleton_Elite/NPC_Skeleton_Elite_Walk_01.ogg",
+        "Sounds/NPC/Undead/Skeleton_Elite/NPC_Skeleton_Elite_Walk_02.ogg",
+        "Sounds/NPC/Undead/Skeleton_Elite/NPC_Skeleton_Elite_Walk_03.ogg",
+        "Sounds/NPC/Undead/Skeleton_Elite/NPC_Skeleton_Elite_Walk_04.ogg"
+      ],
+      "RandomSettings": {
+        "MinVolume": -0.5,
+        "MaxVolume": 0,
+        "MinPitch": -1.8240371213405997,
+        "MaxPitch": 1.6500422849992202
+      },
+
+      "Looping": true,
+      "StartDelay": 0.2
+
+    }
+  ],
+  "Volume": 3.0,
+  "PreventSoundInterruption": true,
+  "AudioCategory": "AudioCat_NPC_Skeleton_Elite",
+  "Parent": "SFX_Attn_Moderate"
+}

@@ -1,0 +1,7 @@
+{
+  "$Comment": "Blocks that block Gobliterator line of sight. Copies the Opaque set and adds Barrier.",
+  "IncludeBlockTypes": [
+    "*_Window",
+    "Barrier"
+  ]
+}

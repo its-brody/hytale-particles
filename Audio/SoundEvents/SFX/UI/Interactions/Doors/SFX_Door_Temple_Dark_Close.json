@@ -1,0 +1,21 @@
+{
+  "AudioCategory": "AudioCat_SFX",
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/Items/Door/Temple_Dark/Door_Temple_Dark_Close_01.ogg",
+        "Sounds/Items/Door/Temple_Dark/Door_Temple_Dark_Close_02.ogg",
+        "Sounds/Items/Door/Temple_Dark/Door_Temple_Dark_Close_03.ogg"
+      ],
+      "RandomSettings": {
+        "MinPitch": -1.8240371213405997,
+        "MaxPitch": 1.6500422849992202
+      },
+      "Volume": -4.062
+    }
+  ],
+  "Volume": 4.0617997398388725,
+  "PreventSoundInterruption": true,
+  "MaxInstance": 10,
+  "Parent": "SFX_Attn_Quiet"
+}

@@ -1,0 +1,22 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/Abilities/Charged_Shot/Ability_Charged_Shot_Crack_Stereo_01.ogg",
+        "Sounds/Abilities/Charged_Shot/Ability_Charged_Shot_Crack_Stereo_02.ogg",
+        "Sounds/Abilities/Charged_Shot/Ability_Charged_Shot_Crack_Stereo_03.ogg",
+        "Sounds/Abilities/Charged_Shot/Ability_Charged_Shot_Crack_Stereo_04.ogg"
+      ],
+      "RandomSettings": {
+        "MinPitch": -1,
+        "MaxPitch": 1,
+        "MinVolume": -1.5
+      },
+      "RoundRobinHistorySize": 2,
+      "Volume": 0
+    }
+  ],
+  "Volume": -2,
+  "PreventSoundInterruption": true,
+  "AudioCategory": "AudioCat_Abilities"
+}

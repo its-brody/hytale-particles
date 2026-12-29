@@ -1,0 +1,127 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/Debris/Metal/Debris_Can_C_01.ogg",
+        "Sounds/Debris/Metal/Debris_Can_C_02.ogg",
+        "Sounds/Debris/Metal/Debris_Can_C_03.ogg",
+        "Sounds/Debris/Metal/Debris_Can_C_04.ogg",
+        "Sounds/Debris/Metal/Debris_Can_C_05.ogg",
+        "Sounds/Debris/Metal/Debris_Can_C_06.ogg",
+        "Sounds/Debris/Metal/Debris_Can_C_07.ogg",
+        "Sounds/Debris/Metal/Debris_Can_C_08.ogg",
+        "Sounds/Debris/Metal/Debris_Can_C_09.ogg",
+        "Sounds/Debris/Metal/Debris_Can_C_10.ogg",
+        "Sounds/Debris/Metal/Debris_Can_C_11.ogg",
+        "Sounds/Debris/Metal/Debris_Can_C_12.ogg"
+      ],
+      "RandomSettings": {
+        "MinVolume": -3,
+        "MinPitch": -3,
+        "MaxPitch": 3
+      },
+      "RoundRobinHistorySize": 5,
+      "StartDelay": 0,
+      "Volume": 0
+    },
+    {
+      "Files": [
+        "Sounds/PlayerActions/Footsteps/Block_Steps/FS_Walk_Trashpile_01.ogg",
+        "Sounds/PlayerActions/Footsteps/Block_Steps/FS_Walk_Trashpile_02.ogg",
+        "Sounds/PlayerActions/Footsteps/Block_Steps/FS_Walk_Trashpile_03.ogg",
+        "Sounds/PlayerActions/Footsteps/Block_Steps/FS_Walk_Trashpile_04.ogg",
+        "Sounds/PlayerActions/Footsteps/Block_Steps/FS_Walk_Trashpile_05.ogg",
+        "Sounds/PlayerActions/Footsteps/Block_Steps/FS_Walk_Trashpile_06.ogg"
+      ],
+      "RandomSettings": {
+        "MinVolume": -3,
+        "MinPitch": -3,
+        "MaxPitch": 3
+      },
+      "RoundRobinHistorySize": 3,
+      "StartDelay": 0.04,
+      "Volume": 8
+    },
+    {
+      "Files": [
+        "Sounds/Movement/Landing/FS_Land_Trashpile_01.ogg",
+        "Sounds/Movement/Landing/FS_Land_Trashpile_02.ogg",
+        "Sounds/Movement/Landing/FS_Land_Trashpile_03.ogg",
+        "Sounds/Movement/Landing/FS_Land_Trashpile_04.ogg",
+        "Sounds/Movement/Landing/FS_Land_Trashpile_05.ogg",
+        "Sounds/Movement/Landing/FS_Land_Trashpile_06.ogg"
+      ],
+      "RandomSettings": {
+        "MinVolume": -3,
+        "MinPitch": -3,
+        "MaxPitch": 3
+      },
+      "RoundRobinHistorySize": 3,
+      "StartDelay": 0.02,
+      "Volume": 0
+    },
+    {
+      "Files": [
+        "Sounds/Debris/Metal/Debris_Can_A_01.ogg",
+        "Sounds/Debris/Metal/Debris_Can_A_02.ogg",
+        "Sounds/Debris/Metal/Debris_Can_A_03.ogg",
+        "Sounds/Debris/Metal/Debris_Can_A_04.ogg",
+        "Sounds/Debris/Metal/Debris_Can_A_05.ogg",
+        "Sounds/Debris/Metal/Debris_Can_A_06.ogg",
+        "Sounds/Debris/Metal/Debris_Can_A_07.ogg",
+        "Sounds/Debris/Metal/Debris_Can_A_08.ogg"
+      ],
+      "RandomSettings": {
+        "MinVolume": -3,
+        "MinPitch": -3,
+        "MaxPitch": 3
+      },
+      "RoundRobinHistorySize": 3,
+      "Probability": 65,
+      "StartDelay": 0.06,
+      "Volume": 0
+    },
+    {
+      "Files": [
+        "Sounds/Debris/Metal/Debris_Can_B_01.ogg",
+        "Sounds/Debris/Metal/Debris_Can_B_02.ogg",
+        "Sounds/Debris/Metal/Debris_Can_B_03.ogg",
+        "Sounds/Debris/Metal/Debris_Can_B_04.ogg",
+        "Sounds/Debris/Metal/Debris_Can_B_05.ogg",
+        "Sounds/Debris/Metal/Debris_Can_B_06.ogg",
+        "Sounds/Debris/Metal/Debris_Can_B_07.ogg"
+      ],
+      "RandomSettings": {
+        "MinVolume": -3,
+        "MinPitch": -3,
+        "MaxPitch": 3
+      },
+      "RoundRobinHistorySize": 3,
+      "Probability": 55,
+      "StartDelay": 0.1,
+      "Volume": 0
+    },
+    {
+      "Files": [
+        "Sounds/Debris/Metal/Debris_Dull_Metal_A_01.ogg",
+        "Sounds/Debris/Metal/Debris_Dull_Metal_A_02.ogg",
+        "Sounds/Debris/Metal/Debris_Dull_Metal_A_03.ogg",
+        "Sounds/Debris/Metal/Debris_Dull_Metal_A_04.ogg"
+      ],
+      "RandomSettings": {
+        "MinVolume": -3,
+        "MinPitch": -3,
+        "MaxPitch": 3
+      },
+      "RoundRobinHistorySize": 2,
+      "Probability": 45,
+      "StartDelay": 0.14,
+      "Volume": 0
+    }
+  ],
+  "MaxInstance": 8,
+  "Volume": 0,
+  "PreventSoundInterruption": false,
+  "AudioCategory": "AudioCat_SFX",
+  "Parent": "SFX_Attn_Moderate"
+}

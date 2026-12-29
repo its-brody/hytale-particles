@@ -1,0 +1,13 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/Events/Chapter/Event_Chapter_1_Complete_Sting.ogg"
+      ],
+      "Volume": 0
+    }
+  ],
+  "Volume": 3,
+  "PreventSoundInterruption": true,
+  "AudioCategory": "AudioCat_Music_In_Game"
+}

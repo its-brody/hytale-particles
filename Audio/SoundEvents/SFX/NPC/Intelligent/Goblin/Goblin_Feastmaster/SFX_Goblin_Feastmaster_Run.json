@@ -1,0 +1,23 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/NPC/Mythic/Rex/Rex_Footstep_01.ogg",
+        "Sounds/NPC/Mythic/Rex/Rex_Footstep_02.ogg"
+      ],
+      "Looping": true,
+      "RandomSettings": {
+        "MinPitch": -2,
+        "MaxPitch": 2,
+        "MinVolume": -5
+      },
+      "Volume": -7
+    }
+  ],
+  "MaxInstance": 4,
+  "Volume": 0,
+  "PreventSoundInterruption": true,
+  "AudioCategory": "AudioCat_NPC_Goblin_Feastmaster",
+  "Parent": "SFX_Attn_Moderate",
+  "SpatialBlend": 0.35
+}

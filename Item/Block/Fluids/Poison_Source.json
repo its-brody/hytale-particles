@@ -1,0 +1,41 @@
+{
+  "MaxFluidLevel": 1,
+  "Opacity": "Transparent",
+  "Textures": [
+    {
+      "Weight": 1,
+      "All": "BlockTextures/Fluid_Poison.png"
+    }
+  ],
+  "BlockParticleSetId": "Water",
+  "BlockSoundSetId": "Mud",
+  "FluidFXId": "Water",
+  "ParticleColor": "#cdeb13",
+  "Light": {
+    "Color": "#ac3",
+    "Radius": 0
+  },
+  "Ticker": {
+    "CanDemote": false,
+    "SpreadFluid": "Poison",
+    "Collisions": {
+      "Lava": {
+        "BlockToPlace": "Rock_Stone_Cobble",
+        "SoundEvent": "SFX_Flame_Break"
+      },
+      "Lava_Source": {
+        "BlockToPlace": "Rock_Magma_Cooled",
+        "SoundEvent": "SFX_Flame_Break"
+      }
+    }
+  },
+  "Tags": {
+    "Fluid": [
+      "Poison"
+    ]
+  },
+  "Effect": [
+    "Lava"
+  ],
+  "RequiresAlphaBlending": true
+}

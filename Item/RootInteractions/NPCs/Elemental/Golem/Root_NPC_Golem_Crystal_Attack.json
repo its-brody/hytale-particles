@@ -1,0 +1,39 @@
+{
+  "Interactions": [
+    {
+      "Type": "EffectCondition",
+      "Entity": "User",
+      "EntityEffectIds": [
+        "Hit_Interrupt_Stunned"
+      ],
+      "Match": "None",
+      "Next": {
+        "Type": "Serial",
+        "Interactions": [
+          "Hit_Interrupt_Begin_Protected_Attack",
+          {
+            "Type": "Chaining",
+            "ChainId": "Slashes",
+            "ChainingAllowance": 15,
+            "Next": [
+              "Golem_Crystal_Swing_Left",
+              "Golem_Crystal_Swing_Right",
+              "Golem_Crystal_Spin",
+              "Golem_Crystal_Ground_Slam",
+              "Golem_Crystal_Spin",
+              "Golem_Crystal_Stomp",
+              "Golem_Crystal_Spin_Heavy",
+              "Golem_Crystal_Clap"
+            ]
+          },
+          "Hit_Interrupt_Finish_Protected_Attack"
+        ]
+      }
+    }
+  ],
+  "Tags": {
+    "Attack": [
+      "Melee"
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "Type": "Selector",
+  "Effects": {
+    "Particles": [
+      {
+        "SystemId": "Gobliterator_Slam",
+        "TargetEntityPart": "Entity",
+        "TargetNodeName": "Origin",
+        "PositionOffset": {
+          "Z": 5.5,
+          "Y": 0,
+          "X": -1
+        }
+      }
+    ],
+    "WorldSoundEventId": "SFX_Gobliterator_Club_Slam_Impact"
+  },
+  "HitEntity": {
+    "Interactions": [
+      {
+        "Type": "Replace",
+        "Var": "Shockwave_Damage",
+        "DefaultValue": {
+          "Interactions": [
+            "Goblin_Gobliterator_Club_Slam_Shockwave_Damage"
+          ]
+        },
+        "DefaultOk": true
+      }
+    ]
+  },
+  "RunTime": 2.25,
+  "Selector": {
+    "Id": "Donut",
+    "Height": 2,
+    "Width": 2,
+    "MaxRadius": 50,
+    "Offset": {
+      "Z": -5.5,
+      "Y": -1,
+      "X": 1
+    }
+  }
+}

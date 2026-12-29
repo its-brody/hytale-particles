@@ -1,0 +1,24 @@
+{
+  "Type": "EffectCondition",
+  "Entity": "User",
+  "EntityEffectIds": [
+    "Hit_Interrupt_Enraged",
+    "Hit_Interrupt_Protected_Attack"
+  ],
+  "Match": "All",
+  "Next": {
+    "Type": "Serial",
+    "Interactions": [
+      {
+        "Type": "ClearEntityEffect",
+        "Entity": "User",
+        "EntityEffectId": "Hit_Interrupt_Enraged"
+      },
+      {
+        "Type": "ClearEntityEffect",
+        "Entity": "User",
+        "EntityEffectId": "Hit_Interrupt_Protected_Attack"
+      }
+    ]
+  }
+}

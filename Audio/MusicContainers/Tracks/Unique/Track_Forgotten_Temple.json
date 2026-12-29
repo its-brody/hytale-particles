@@ -1,0 +1,25 @@
+{
+  "AudioCategory": "AudioCat_Music_In_Game",
+  "Type": "Sequence",
+  "NameTranslationKey": "server_no_translation.music.Track_Forgotten_Temple.name",
+  "LoopCount": 1,
+  "Children": [
+    {
+      "Type": "Segment",
+      "LoopCount": 1,
+      "ExitMarker": { "Ms": 16000 },
+      "Layers": [
+        { "Name": "intro", "Container": { "Type": "SingleTrack", "Track": "Music/Unique/ZG_Forgotten_Temple_Intro.ogg" } }
+      ]
+    },
+    {
+      "Type": "Segment",
+      "LoopCount": 0,
+      "EntryMarker": { "Ms": 2000 },
+      "ExitMarker": { "Ms": 290500 },
+      "Layers": [
+        { "Name": "body", "Container": { "Type": "SingleTrack", "Track": "Music/Unique/ZG_Forgotten_Temple_Body.ogg" } }
+      ]
+    }
+  ]
+}

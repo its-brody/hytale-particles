@@ -1,0 +1,150 @@
+{
+  "$Comment": "Hard mode out of control burst. Fifteen sawblades instead of twelve, tightened to 0.5s each so the sequence still ends with the spin cycle.",
+  "Type": "Parallel",
+  "Interactions": [
+    {
+      "Interactions": [
+        {
+          "Type": "Repeat",
+          "ForkInteractions": {
+            "Interactions": [
+              "Goblin_Gobliterator_Loop_Spin_Selector_Parallel"
+            ]
+          },
+          "Repeat": 15
+        }
+      ]
+    },
+    {
+      "Interactions": [
+        {
+          "Type": "Serial",
+          "Interactions": [
+            {
+              "Type": "Projectile",
+              "Config": "Projectile_Config_Sawblade_HM",
+              "RunTime": 0.5,
+              "IgnorePitch": true,
+              "Lifetime": 11
+            },
+            {
+              "Type": "Projectile",
+              "Config": "Projectile_Config_Sawblade120_HM",
+              "RunTime": 0.5,
+              "IgnorePitch": true,
+              "Lifetime": 11
+            },
+            {
+              "Type": "Projectile",
+              "Config": "Projectile_Config_Sawblade240_HM",
+              "RunTime": 0.5,
+              "IgnorePitch": true,
+              "Lifetime": 11
+            },
+            {
+              "Type": "Projectile",
+              "Config": "Projectile_Config_Sawblade_HM",
+              "RunTime": 0.5,
+              "IgnorePitch": true,
+              "Lifetime": 11
+            },
+            {
+              "Type": "Projectile",
+              "Config": "Projectile_Config_Sawblade120_HM",
+              "RunTime": 0.5,
+              "IgnorePitch": true,
+              "Lifetime": 11
+            },
+            {
+              "Type": "Projectile",
+              "Config": "Projectile_Config_Sawblade240_HM",
+              "RunTime": 0.5,
+              "IgnorePitch": true,
+              "Lifetime": 11
+            },
+            {
+              "Type": "Projectile",
+              "Config": "Projectile_Config_Sawblade_HM",
+              "RunTime": 0.5,
+              "IgnorePitch": true,
+              "Lifetime": 11
+            },
+            {
+              "Type": "Projectile",
+              "Config": "Projectile_Config_Sawblade120_HM",
+              "RunTime": 0.5,
+              "IgnorePitch": true,
+              "Lifetime": 11
+            },
+            {
+              "Type": "Projectile",
+              "Config": "Projectile_Config_Sawblade240_HM",
+              "RunTime": 0.5,
+              "IgnorePitch": true,
+              "Lifetime": 11
+            },
+            {
+              "Type": "Projectile",
+              "Config": "Projectile_Config_Sawblade_HM",
+              "RunTime": 0.5,
+              "IgnorePitch": true,
+              "Lifetime": 11
+            },
+            {
+              "Type": "Projectile",
+              "Config": "Projectile_Config_Sawblade120_HM",
+              "RunTime": 0.5,
+              "Effects": {
+                "WorldSoundEventId": "SFX_Goblin_Scrapper_VO_Hurt"
+              },
+              "IgnorePitch": true,
+              "Lifetime": 11
+            },
+            {
+              "Type": "Projectile",
+              "Config": "Projectile_Config_Sawblade_HM",
+              "RunTime": 0.5,
+              "IgnorePitch": true,
+              "Lifetime": 11
+            },
+            {
+              "Type": "Projectile",
+              "Config": "Projectile_Config_Sawblade120_HM",
+              "RunTime": 0.5,
+              "IgnorePitch": true,
+              "Lifetime": 11
+            },
+            {
+              "Type": "Projectile",
+              "Config": "Projectile_Config_Sawblade240_HM",
+              "RunTime": 0.5,
+              "IgnorePitch": true,
+              "Lifetime": 11
+            },
+            {
+              "Type": "Projectile",
+              "Config": "Projectile_Config_Sawblade_HM",
+              "RunTime": 0.5,
+              "IgnorePitch": true,
+              "Lifetime": 11
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Interactions": [
+        {
+          "Type": "ApplyEffect",
+          "EffectId": "Out_Of_Control_Effect",
+          "Effects": {}
+        }
+      ]
+    }
+  ],
+  "Effects": {
+    "ItemPlayerAnimationsId": "Goblin_Gobliterator",
+    "ItemAnimationId": "OutOfControl",
+    "WorldSoundEventId": "SFX_Gobliterator_Control_Loss_D"
+  }
+}

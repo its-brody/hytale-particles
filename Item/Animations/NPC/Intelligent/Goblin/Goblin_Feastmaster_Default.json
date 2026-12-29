@@ -1,0 +1,96 @@
+{
+  "Animations": {
+    "PunchLeft": {
+      "ThirdPerson": "NPC/Intelligent/Goblin_Feastmaster/Animations/Attacks/Punch_Left.blockyanim"
+    },
+    "PunchRight": {
+      "ThirdPerson": "NPC/Intelligent/Goblin_Feastmaster/Animations/Attacks/Punch_Right.blockyanim"
+    },
+    "Slam": {
+      "ThirdPerson": "NPC/Intelligent/Goblin_Feastmaster/Animations/Attacks/Slam.blockyanim"
+    },
+    "Clap": {
+      "ThirdPerson": "NPC/Intelligent/Goblin_Feastmaster/Animations/Attacks/Clap.blockyanim",
+      "ThirdPersonMoving": "NPC/Intelligent/Goblin_Feastmaster/Animations/Attacks/Clap_Moving.blockyanim"
+    },
+    "Uppercut": {
+      "ThirdPerson": "NPC/Intelligent/Goblin_Feastmaster/Animations/Attacks/Uppercut.blockyanim"
+    },
+    "GuardPrepare": {
+      "ThirdPerson": "NPC/Intelligent/Goblin_Feastmaster/Animations/Attacks/Guard/Guard_Prepare.blockyanim",
+      "ThirdPersonMoving": "NPC/Intelligent/Goblin_Feastmaster/Animations/Attacks/Guard/Guard_Prepare_Moving.blockyanim"
+    },
+    "Guard": {
+      "ThirdPerson": "NPC/Intelligent/Goblin_Feastmaster/Animations/Attacks/Guard/Guard.blockyanim",
+      "ThirdPersonMoving": "NPC/Intelligent/Goblin_Feastmaster/Animations/Attacks/Guard/Guard_Moving.blockyanim",
+      "Looping": true
+    },
+    "GuardBroken": {
+      "ThirdPerson": "NPC/Intelligent/Goblin_Feastmaster/Animations/Attacks/Guard/Guard_Broken.blockyanim",
+      "ThirdPersonMoving": "NPC/Intelligent/Goblin_Feastmaster/Animations/Attacks/Guard/Guard_Broken_Moving.blockyanim"
+    },
+    "GuardEnd": {
+      "ThirdPerson": "NPC/Intelligent/Goblin_Feastmaster/Animations/Attacks/Guard/Guard_End.blockyanim",
+      "ThirdPersonMoving": "NPC/Intelligent/Goblin_Feastmaster/Animations/Attacks/Guard/Guard_End_Moving.blockyanim"
+    },
+    "StampedePrepare": {
+      "ThirdPerson": "NPC/Intelligent/Goblin_Feastmaster/Animations/Attacks/Stampede/Stampede_Prepare.blockyanim"
+    },
+    "StampedeSprint": {
+      "ThirdPerson": "NPC/Intelligent/Goblin_Feastmaster/Animations/Attacks/Stampede/Stampede_Sprint.blockyanim",
+      "Looping": true
+    },
+    "StampedeImpact": {
+      "ThirdPerson": "NPC/Intelligent/Goblin_Feastmaster/Animations/Attacks/Stampede/Stampede_Impact.blockyanim"
+    },
+    "StampedeEndMiss": {
+      "ThirdPerson": "NPC/Intelligent/Goblin_Feastmaster/Animations/Attacks/Stampede/Stampede_End_Miss.blockyanim"
+    },
+    "StampedeEndCrash": {
+      "ThirdPerson": "NPC/Intelligent/Goblin_Feastmaster/Animations/Attacks/Stampede/Stampede_End_Crash.blockyanim"
+    },
+    "GrabMinion": {
+      "ThirdPerson": "NPC/Intelligent/Goblin_Feastmaster/Animations/Attacks/Grab_Minion/Grab_Minion.blockyanim",
+      "ThirdPersonMoving": "NPC/Intelligent/Goblin_Feastmaster/Animations/Attacks/Grab_Minion/Grab_Minion_Moving.blockyanim"
+    },
+    "GrabMinionIdle": {
+      "ThirdPerson": "NPC/Intelligent/Goblin_Feastmaster/Animations/Attacks/Grab_Minion/Grab_Minion_Idle.blockyanim"
+    },
+    "GrabMinionThrow": {
+      "ThirdPerson": "NPC/Intelligent/Goblin_Feastmaster/Animations/Attacks/Grab_Minion/Grab_Minion_Throw.blockyanim",
+      "ThirdPersonMoving": "NPC/Intelligent/Goblin_Feastmaster/Animations/Attacks/Grab_Minion/Grab_Minion_Throw_Moving.blockyanim"
+    }
+  },
+   "Camera": {
+    "Pitch": {
+      "AngleRange": {
+        "Max": 15,
+        "Min": -15
+      },
+      "TargetNodes": [
+        "Head"
+      ]
+    },
+    "Yaw": {
+      "AngleRange": {
+        "Max": 15,
+        "Min": -15
+      },
+      "TargetNodes": [
+        "Head"
+      ]
+    }
+  },
+  "WiggleWeights": {
+    "Pitch": 2,
+    "PitchDeceleration": 0.1,
+    "Roll": 0.1,
+    "RollDeceleration": 0.1,
+    "X": 3,
+    "XDeceleration": 0.1,
+    "Y": 0.1,
+    "YDeceleration": 0.1,
+    "Z": 0.1,
+    "ZDeceleration": 0.1
+  }
+}

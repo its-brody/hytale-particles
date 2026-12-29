@@ -1,0 +1,18 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/NPC/Intelligent/Goblins/Gobliterator/NPC_Goblin_Gobliterator_Stage_3_Horn.ogg"
+      ],
+      "Volume": -1
+    }
+  ],
+  "Parent": "SFX_Attn_VeryLoud",
+  "PreventSoundInterruption": true,
+  "AudioCategory": "AudioCat_NPC_Goblin_Gobliterator",
+  "StartAttenuationDistance": 85,
+  "MaxInstance": 1,
+  "SpatialBlend": 0.1,
+  "MaxDistance": 90,
+  "Volume": 3
+}

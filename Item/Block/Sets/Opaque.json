@@ -1,0 +1,13 @@
+{
+  "IncludeBlockTypes": [
+    "Furniture_Kweebec_Window",
+    "Furniture_Temple_Scarak_Window",
+    "VFX_Dungeon_Goblin_Electric_Fence"
+  ],
+  "IncludeHitboxTypes": [
+    "Window*",
+    "Fence*",
+    "Door*",
+    "GoblinLab_Fence"
+  ]
+}

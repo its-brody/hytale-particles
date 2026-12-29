@@ -1,0 +1,33 @@
+{
+  "Interactions": [
+    {
+      "Type": "ApplyForce",
+      "Direction": {
+        "Y": -10
+      },
+      "Force": 15,
+      "WaitForGround": true,
+      "Effects": {
+        "WorldSoundEventId": "SFX_Goblin_Pilot_Fall_Scream",
+        "ItemAnimationId": "PilotFall",
+        "ItemPlayerAnimationsId": "Goblin_Gobliterator"
+      },
+      "GroundNext": {
+        "Type": "Simple",
+        "RunTime": 3.4,
+        "Effects": {
+          "WorldSoundEventId": "SFX_Goblin_Pilot_Land",
+          "Particles": [
+            {
+              "SystemId": "Block_Land_Hard_Dirt",
+              "TargetEntityPart": "Entity",
+              "Scale": 2
+            }
+          ],
+          "ItemPlayerAnimationsId": "Goblin_Gobliterator",
+          "ItemAnimationId": "PilotLand"
+        }
+      }
+    }
+  ]
+}

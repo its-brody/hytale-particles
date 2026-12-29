@@ -1,0 +1,28 @@
+{
+  "Base": ["UI/Reticles/Default.png"],
+  "ServerEvents": {
+    "OnHit": {
+      "Parts": [
+        "UI/Reticles/ServerEvents/OnHit/Default.png"
+      ]
+    },
+    "OnKill": {
+      "Parts": [
+        "UI/Reticles/ServerEvents/OnKill/Default.png"
+      ]
+    }
+  },
+  "ClientEvents": {
+    "OnHit": {
+      "Parts": [
+        "UI/Reticles/ServerEvents/OnHit/Default.png"
+      ]
+    },
+    "Wielding": {
+      "HideBase": true,
+      "Parts": [
+        "UI/Reticles/ClientEvents/Wielding/Blocking.png"
+      ]
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "Interactions": [
+    "Test_Encounter_Projectile_Shot"
+  ],
+  "Tags": {
+    "Attack": [
+      "Ranged"
+    ]
+  }
+}

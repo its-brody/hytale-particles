@@ -1,0 +1,20 @@
+{
+  "Type": "TriggerAbilityFX",
+  "SystemId": "Explosion_Big",
+  "SoundEventId": "SFX_Fireball_Death",
+  "ScaleAttribute": "AoeScale",
+  "Next": {
+    "Type": "Selector",
+    "RunTime": 0.05,
+    "Selector": {
+      "Id": "AOECircle",
+      "Range": 2.5,
+      "SizeAttribute": "AoeScale"
+    },
+    "HitEntity": {
+      "Interactions": [
+        "Ability_Fireball_Hit"
+      ]
+    }
+  }
+}

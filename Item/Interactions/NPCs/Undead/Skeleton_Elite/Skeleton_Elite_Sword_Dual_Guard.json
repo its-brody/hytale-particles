@@ -1,0 +1,33 @@
+{
+  "$Comment": "The shield requires a certain amount of stamina to begin the blocking state",
+  "Type": "StatsCondition",
+  "Costs": {
+    "Stamina": 2
+  },
+  "Next": {
+    "Type": "EffectCondition",
+    "EntityEffectIds": [
+      "Stamina_Broken"
+    ],
+    "Match": "None",
+    "Next": {
+      "Type": "Simple",
+      "Effects": {
+      "ItemPlayerAnimationsId": "Skeleton_Elite_Sword_Dual",
+      "ItemAnimationId": "GuardPrepare"
+      },
+      "RunTime": 1.25,
+      "Next": {
+        "Type": "Replace",
+        "DefaultOk": true,
+        "DefaultValue": {
+          "Interactions": [
+            "Skeleton_Elite_Sword_Dual_Guard_Damage"
+          ]
+        },
+        "Var": "Sword_Dual_Guard_Damage"
+      }
+    }
+  },
+  "Failed": "Stamina_Bar_Flash"
+}

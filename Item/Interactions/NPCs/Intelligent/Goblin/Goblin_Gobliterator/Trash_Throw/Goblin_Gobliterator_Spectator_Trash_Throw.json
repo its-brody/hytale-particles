@@ -1,0 +1,21 @@
+{
+  "Type": "Serial",
+  "Interactions": [
+    {
+      "Type": "Simple",
+      "RunTime": 0.4,
+      "Effects": {
+        "ItemPlayerAnimationsId": "Goblin_Bomb",
+        "ItemAnimationId": "Throw",
+        "WorldSoundEventId": "SFX_Goblin_Lobber_VO_Taunt"
+      }
+    },
+    {
+      "Type": "Projectile",
+      "Config": "Projectile_Config_Goblin_Gobliterator_Trash",
+      "Tags": {
+        "AimingReference": []
+      }
+    }
+  ]
+}

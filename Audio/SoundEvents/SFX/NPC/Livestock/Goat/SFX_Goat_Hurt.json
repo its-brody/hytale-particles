@@ -1,0 +1,26 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/NPC/Livestock/Goat/NPC_Goat_Hurt_01.ogg",
+        "Sounds/NPC/Livestock/Goat/NPC_Goat_Hurt_02.ogg",
+        "Sounds/NPC/Livestock/Goat/NPC_Goat_Hurt_03.ogg",
+        "Sounds/NPC/Livestock/Goat/NPC_Goat_Hurt_05.ogg",
+        "Sounds/NPC/Livestock/Goat/NPC_Goat_Hurt_06.ogg"
+      ],
+      "RandomSettings": {
+        "MinPitch": -2,
+        "MaxPitch": 2,
+        "MinVolume": -3
+      },
+      "Probability": 50,
+      "StartDelay": 0.05,
+      "Volume": -3
+    }
+  ],
+  "MaxInstance": 3,
+  "Volume": -14,
+  "PreventSoundInterruption": true,
+  "AudioCategory": "AudioCat_NPC_Goat",
+  "Parent": "SFX_Attn_Moderate"
+}

@@ -1,0 +1,36 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/Blocks/Metal/Metal_Break_01.ogg",
+        "Sounds/Blocks/Metal/Metal_Break_02.ogg"
+      ],
+      "RandomSettings": {
+        "MinVolume": -0.9151498112135024,
+        "MinPitch": 0,
+        "MaxPitch": 2
+      },
+      "StartDelay": 0,
+      "Volume": -4.436974992327127
+    },
+    {
+      "Files": [
+        "Sounds/Blocks/Metal/Metal_Break_01.ogg",
+        "Sounds/Blocks/Metal/Metal_Break_02.ogg"
+      ],
+      "RandomSettings": {
+        "MinVolume": -0.9151498112135024,
+        "MinPitch": 0,
+        "MaxPitch": 7
+      },
+      "StartDelay": 0.07,
+      "Volume": -4.436974992327127
+    }
+  ],
+  "Volume": 1.0,
+  "PreventSoundInterruption": true,
+  "Parent": "SFX_Attn_Loud",
+  "AudioCategory": "AudioCat_NPC_Goblin_Gobliterator",
+  "StartAttenuationDistance": 10,
+  "Pitch": 6
+}

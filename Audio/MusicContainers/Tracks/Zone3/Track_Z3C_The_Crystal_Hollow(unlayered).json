@@ -1,0 +1,7 @@
+{
+  "AudioCategory": "AudioCat_Music_In_Game",
+  "Type": "SingleTrack",
+  "NameTranslationKey": "server_no_translation.music.Track_Z3C_The_Crystal_Hollow(unlayered).name",
+  "Track": "Music/Zone3/Z3C_The_Crystal_Hollow(unlayered).ogg",
+  "LoopCount": 1
+}

@@ -1,0 +1,7 @@
+{
+  "AudioCategory": "AudioCat_Music_In_Game",
+  "Type": "SingleTrack",
+  "NameTranslationKey": "server_no_translation.music.Track_Z2AD_Short_Form_03.name",
+  "Track": "Music/Zone2/Z2AD_Short_Form_03.ogg",
+  "LoopCount": 1
+}

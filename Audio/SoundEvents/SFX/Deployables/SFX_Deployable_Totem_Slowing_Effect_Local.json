@@ -1,0 +1,21 @@
+{
+  "AudioCategory": "AudioCat_SFX",
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/Deployables/Totem_Slowing/Deployable_Totem_Slowing_Loop_Stereo_01.ogg",
+        "Sounds/Deployables/Totem_Slowing/Deployable_Totem_Slowing_Loop_Stereo_02.ogg",
+        "Sounds/Deployables/Totem_Slowing/Deployable_Totem_Slowing_Loop_Stereo_03.ogg",
+        "Sounds/Deployables/Totem_Slowing/Deployable_Totem_Slowing_Loop_Stereo_04.ogg"
+      ],
+      "RandomSettings": {
+        "MinPitch": 0,
+        "MaxPitch": 0
+      },
+      "StartDelay": 0,
+      "Looping": true
+    }
+  ],
+  "Volume": 0,
+  "PreventSoundInterruption": true
+}

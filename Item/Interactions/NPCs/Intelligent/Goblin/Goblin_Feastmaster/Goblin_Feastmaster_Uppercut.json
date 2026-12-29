@@ -1,0 +1,67 @@
+{
+  "Type": "Simple",
+  "Effects": {
+    "ItemPlayerAnimationsId": "Goblin_Feastmaster_Default",
+    "ItemAnimationId": "Uppercut",
+    "WorldSoundEventId": "SFX_Goblin_Feastmaster_VO_Punch"
+  },
+  "$Comment": "Prepare Delay",
+  "RunTime": 0.45,
+  "Next": {
+    "Type": "Parallel",
+    "$Comment": "Make sure this parallel interaction is needed and can't be optimized away",
+    "Interactions": [
+      {
+        "Interactions": [
+          {
+            "Type": "Selector",
+            "$Comment": "Length of Combat",
+            "RunTime": 0.09,
+            "Selector": {
+              "Id": "Horizontal",
+              "Direction": "ToLeft",
+              "TestLineOfSight": true,
+              "ExtendTop": 0.5,
+              "ExtendBottom": 0.5,
+              "StartDistance": 1,
+              "EndDistance": 3.5,
+              "Length": 90,
+              "RollOffset": -60,
+              "YawStartOffset": -45
+            },
+            "HitEntity": {
+              "Interactions": [
+                {
+                  "Type": "Replace",
+                  "DefaultValue": {
+                    "Interactions": [
+                      "Goblin_Feastmaster_Uppercut_Damage"
+                    ]
+                  },
+                  "Var": "Uppercut_Damage"
+                }
+              ]
+            },
+            "Next": {
+              "Type": "Simple",
+              "$Comment": "Pad the interaction length",
+              "RunTime": 0.167
+            }
+          }
+        ]
+      },
+      {
+        "Interactions": [
+          {
+            "Type": "Simple",
+            "$Comment": "Length of Effect",
+            "RunTime": 0.167,
+            "Effects": {
+              "WorldSoundEventId": "SFX_Goblin_Feastmaster_Whoosh_Long"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.PortalKey_Henges.name",
+    "Description": "server.items.PortalKey_Henges.description"
+  },
+  "Icon": "Icons/ItemsGenerated/PortalKey_Henges.png",
+  "Categories": [
+    "Blocks.Portals"
+  ],
+  "PortalKey": {
+    "PortalType": "Henges"
+  },
+  "BlockType": {
+    "DrawType": "Model",
+    "Material": "Solid",
+    "Opacity": "Transparent",
+    "CustomModel": "Blocks/Miscellaneous/Portal_Shard.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Blocks/Miscellaneous/Portal_Shard_Texture.png",
+        "Weight": 1
+      }
+    ],
+    "TextureComputedColor": "#81C4EC"
+  },
+  "PlayerAnimationsId": "Item",
+  "Tags": {
+    "Type": [
+      "Portal",
+      "Temporary"
+    ]
+  },
+  "ItemLevel": 51,
+  "IconProperties": {
+    "Scale": 0.8,
+    "Rotation": [
+      22.5,
+      137,
+      22.5
+    ],
+    "Translation": [
+      -9,
+      -15
+    ]
+  }
+}

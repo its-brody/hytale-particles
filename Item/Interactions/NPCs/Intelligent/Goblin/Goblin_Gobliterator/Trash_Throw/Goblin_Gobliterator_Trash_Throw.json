@@ -1,0 +1,145 @@
+{
+  "Type": "Serial",
+  "Interactions": [
+    {
+      "Type": "Simple",
+      "Effects": {
+        "ItemPlayerAnimationsId": "Goblin_Gobliterator",
+        "ItemAnimationId": "TrashThrowTaunt",
+        "WorldSoundEventId": "SFX_Goblin_Scrapper_VO_Taunt",
+        "MovementEffects": {
+          "SpeedMultiplier": 0.5
+        }
+      },
+      "RunTime": 2
+    },
+    {
+      "Type": "SendBeacon",
+      "Message": "Gobliterator_Spectator_Volley",
+      "Range": 60
+    },
+    {
+      "Type": "Simple",
+      "Effects": {
+        "ItemPlayerAnimationsId": "Goblin_Gobliterator",
+        "ItemAnimationId": "TrashThrow"
+      },
+      "RunTime": 0.45
+    },
+    {
+      "Type": "Projectile",
+      "Config": "Projectile_Config_Goblin_Gobliterator_Trash",
+      "RunTime": 0.85,
+      "Effects": {}
+    },
+    {
+      "Type": "Projectile",
+      "Config": "Projectile_Config_Goblin_Gobliterator_Trash2",
+      "RunTime": 0.7,
+      "Effects": {}
+    },
+    {
+      "Type": "Parallel",
+      "Interactions": [
+        {
+          "Interactions": [
+            {
+              "Type": "Projectile",
+              "Config": "Projectile_Config_Goblin_Gobliterator_Trash3",
+              "RunTime": 0.85,
+              "IgnorePitch": true,
+              "Effects": {
+                "WorldSoundEventId": "SFX_Gobliterator_Trash_Throw_Spin"
+              }
+            }
+          ]
+        },
+        {
+          "Interactions": [
+            {
+              "Type": "Selector",
+              "Selector": {
+                "Id": "Horizontal",
+                "IgnorePitch": true,
+                "Direction": "ToRight",
+                "Length": 270,
+                "StartDistance": 2.5,
+                "EndDistance": 3.5,
+                "Anchor": "Eyes",
+                "ExtendTop": -2.7,
+                "ExtendBottom": 3.6,
+                "YawStartOffset": 270
+              },
+              "RunTime": 0.43,
+              "HitEntity": {
+                "Interactions": [
+                  {
+                    "Type": "Replace",
+                    "Var": "Trash_Throw_Arm_Damage",
+                    "DefaultValue": {
+                      "Interactions": [
+                        "Goblin_Gobliterator_Trash_Throw_Arm_Damage"
+                      ]
+                    },
+                    "DefaultOk": true
+                  }
+                ]
+              },
+              "Effects": {
+                "Trails": [
+                  {
+                    "TargetEntityPart": "Entity",
+                    "TargetNodeName": "L-Hand",
+                    "TrailId": "Large_Charged"
+                  },
+                  {
+                    "TargetEntityPart": "Entity",
+                    "TargetNodeName": "Boulder",
+                    "TrailId": "Large_Charged",
+                    "PositionOffset": {
+                      "Y": -0.5
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "Interactions": [
+            {
+              "Type": "Selector",
+              "Selector": {
+                "Id": "Horizontal",
+                "IgnorePitch": true,
+                "Direction": "ToRight",
+                "Length": 360,
+                "StartDistance": 2.5,
+                "EndDistance": 4,
+                "Anchor": "Eyes",
+                "ExtendTop": -2,
+                "ExtendBottom": 3.2,
+                "YawStartOffset": 0
+              },
+              "RunTime": 0.55,
+              "HitEntity": {
+                "Interactions": [
+                  {
+                    "Type": "Replace",
+                    "Var": "Trash_Throw_Club_Damage",
+                    "DefaultValue": {
+                      "Interactions": [
+                        "Goblin_Gobliterator_Trash_Throw_Club_Damage"
+                      ]
+                    },
+                    "DefaultOk": true
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

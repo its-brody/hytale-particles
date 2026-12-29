@@ -1,0 +1,48 @@
+{
+  "BlockType": {
+    "DrawType": "Model",
+    "CustomModel": "Blocks/Dungeons/Eaten_Fish.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Blocks/Dungeons/Fish_Boneless.png",
+        "Weight": 1
+      },
+      {
+        "Texture": "Blocks/Dungeons/Fish_Eaten.png",
+        "Weight": 1
+      },
+      {
+        "Texture": "Blocks/Dungeons/Fish_Eaten_2.png",
+        "Weight": 1
+      }
+    ],
+    "RandomRotation": "YawStep1XZ",
+    "VariantRotation": "NESW",
+    "HitboxType": "Block_Half",
+    "Gathering": {
+      "Soft": {}
+    },
+    "CustomModelScale": 0.8,
+    "BlockParticleSetId": "Dirt",
+    "ParticleColor": "#cec885",
+    "TextureComputedColor": "#dc9ea1",
+    "BlockSoundSetId": "Bone"
+  },
+  "PlayerAnimationsId": "Block",
+  "Icon": "Icons/ItemsGenerated/Deco_Trash_Fish.png",
+  "IconProperties": {
+    "Scale": 0.58823,
+    "Rotation": [
+      123,
+      159,
+      313
+    ],
+    "Translation": [
+      0,
+      2
+    ]
+  },
+  "TranslationProperties": {
+    "Name": "server.items.Deco_Trash_Eaten_Fish.name"
+  }
+}

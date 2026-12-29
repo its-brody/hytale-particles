@@ -1,0 +1,9 @@
+{
+  "Parent": "DamageEntityParent",
+  "DamageCalculator": {
+    "BaseDamage": {
+      "Wind": 4
+    }
+  },
+  "DamageAttribute": "Damage"
+}

@@ -1,0 +1,14 @@
+{
+  "Entries": [
+    {
+      "Name": "Furniture_Ancient_Barrel",
+      "RotationMode": "Inherit",
+      "Weight": 50.0
+    },
+    {
+      "Name": "Throwable_Explosive_Barrel",
+      "RotationMode": "Inherit",
+      "Weight": 50.0
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "Type": "Segment",
+  "AudioCategory": "AudioCat_Music_In_Game",
+  "LoopCount": 1,
+  "Tempo": {
+    "Bpm": 168,
+    "BeatsPerBar": 3,
+    "BeatValue": 4
+  },
+  "EntryMarker": {
+    "Beats": 1
+  },
+  "Layers": [
+    {
+      "Name": "ending",
+      "Container": {
+        "Type": "SingleTrack",
+        "Track": "Music/Zone1/Z1D_Goblin_Boss_Ending_Stinger_168_3-4_S0-1.ogg"
+      }
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "AudioCategory": "AudioCat_Ambient",
+  "Layers": [
+    {
+      "Looping": true,
+      "Files": [
+        "Sounds/Items/Cauldron/Cauldron_Bubbling_Small.ogg"
+      ]
+    }
+  ],
+  "Volume": 0,
+  "Parent": "SFX_Attn_VeryQuiet",
+  "SpatialBlend": 0.4
+}

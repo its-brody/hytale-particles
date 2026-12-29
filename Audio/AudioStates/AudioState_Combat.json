@@ -1,0 +1,29 @@
+{
+  "Authority": "Server",
+  "Values": [
+    "Explore",
+    "Combat"
+  ],
+  "DefaultValue": "Explore",
+  "DefaultSyncTo": { "Point": "NextBeat" },
+  "DefaultTransition": {
+    "Duration": { "Beats": 1 },
+    "Curve": "SCurve"
+  },
+  "Transitions": [
+    {
+      "From": "Explore",
+      "To": "Combat",
+      "Duration": { "Beats": 0.75 },
+      "Curve": "SCurve",
+      "SyncTo": { "Point": "NextBeat" }
+    },
+    {
+      "From": "Combat",
+      "To": "Explore",
+      "Duration": { "Beats": 3 },
+      "Curve": "SCurve",
+      "SyncTo": { "Point": "NextBar" }
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "$Comment": "Holding secondary raises the spyglass. The zoom wield keeps the chain alive, and the marker scan runs beside it in a fork. The wield is listed first so it reuses this chain instead of a fork of it.",
+  "Interactions": [
+    {
+      "Type": "Simple",
+      "RunTime": 0.5,
+      "Effects": {
+        "LocalSoundEventId": "SFX_GENERIC_CRAFTING_FAILED",
+        "ItemAnimationId": "SpyglassLift"
+      },
+      "Next": {
+        "Type": "Parallel",
+        "Interactions": [
+          {
+            "Interactions": [
+              "Spyglass_Zoom_Wield"
+            ]
+          },
+          {
+            "Interactions": [
+              "Spyglass_Marker_Scan"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "Tags": {
+    "Type": [
+      "Spyglass"
+    ]
+  }
+}

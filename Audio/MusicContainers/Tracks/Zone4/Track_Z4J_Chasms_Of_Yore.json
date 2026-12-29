@@ -1,0 +1,7 @@
+{
+  "AudioCategory": "AudioCat_Music_In_Game",
+  "Type": "SingleTrack",
+  "NameTranslationKey": "server_no_translation.music.Track_Z4J_Chasms_Of_Yore.name",
+  "Track": "Music/Zone4/Z4J_Chasms_Of_Yore.ogg",
+  "LoopCount": 1
+}

@@ -1,0 +1,9 @@
+{
+  "Type": "Simple",
+  "RunTime": 1.0,
+  "Effects": {
+    "ItemPlayerAnimationsId": "Void_Tentacle_Default",
+    "ItemAnimationId": "GuardOut",
+    "ClearAnimationOnFinish": true
+  }
+}

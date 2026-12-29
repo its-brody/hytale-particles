@@ -1,0 +1,38 @@
+{
+  "Type": "Selector",
+  "Selector": {
+    "Id": "Stab",
+    "EndDistance": 6,
+    "StartDistance": 2,
+    "IgnorePitch": true,
+    "Anchor": "Feet",
+    "YawOffset": -25,
+    "ExtendLeft": 3,
+    "ExtendRight": -2,
+    "ExtendTop": 2
+  },
+  "RunTime": 0.22,
+  "HitEntity": {
+    "Interactions": [
+      {
+        "Type": "Replace",
+        "Var": "Saw_Swing_Up_Stab_Damage",
+        "DefaultValue": {
+          "Interactions": [
+            "Goblin_Gobliterator_Saw_Swing_Up_Stab_Damage"
+          ]
+        },
+        "DefaultOk": true
+      }
+    ]
+  },
+  "Effects": {
+    "Trails": [
+      {
+        "TargetNodeName": "L-Saw",
+        "TargetEntityPart": "Entity",
+        "TrailId": "Out_Of_Control_Trail"
+      }
+    ]
+  }
+}

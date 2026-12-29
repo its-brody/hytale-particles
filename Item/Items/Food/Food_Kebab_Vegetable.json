@@ -1,0 +1,85 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Food_Kebab_Vegetable.name"
+  },
+  "Parent": "Template_Food",
+  "Interactions": {
+    "Secondary": "Root_Secondary_Consume_Food_T2"
+  },
+  "Quality": "Uncommon",
+  "Icon": "Icons/ItemsGenerated/Food_Skewer_Vegetable.png",
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Model",
+    "CustomModel": "Items/Consumables/Food/Vegetable_Skewer.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Consumables/Food/Vegetable_Skewer_Vegetable.png",
+        "Weight": 1
+      }
+    ],
+    "ParticleColor": "#f2de88",
+    "TextureComputedColor": "#B75C33"
+  },
+  "InteractionVars": {
+    "Consume_Charge": {
+      "Interactions": [
+        {
+          "Parent": "Consume_Charge_Food_T1_Inner",
+          "Effects": {
+          "ItemPlayerAnimationsId": "Item",
+          "ItemAnimationId": "ConsumeSide",
+            "Particles": [
+              {
+                "SystemId": "Food_Eat",
+                "Color": "#DDD994",
+                "TargetNodeName": "Mouth",
+                "TargetEntityPart": "Entity"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "Effect": {
+      "Interactions": [
+        {
+          "Type": "ApplyEffect",
+          "EffectId": "Food_Instant_Heal_T1",
+          "TooltipKey": "server.items.tooltips.instantHeal"
+        },
+        "HealthRegen_TierCheck_T2",
+        "FruitVeggie_TierCheck_T2"
+      ]
+    }
+  },
+  "Recipe": {
+    "TimeSeconds": 1,
+    "Input": [
+      {
+        "ItemId": "Ingredient_Stick"
+      },
+      {
+        "ResourceTypeId": "Vegetables",
+        "Quantity": 4
+      }
+    ],
+    "Output": [
+      {
+        "ItemId": "Food_Kebab_Vegetable"
+      }
+    ],
+    "BenchRequirement": [
+      {
+        "Type": "Crafting",
+        "Id": "Cookingbench",
+        "Categories": [
+          "Prepared"
+        ]
+      }
+    ]
+  },
+  "ItemLevel": 4,
+  "MaxStack": 25,
+  "DropOnDeath": true
+}

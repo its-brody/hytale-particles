@@ -1,0 +1,10 @@
+{
+  "$Comment": "Overlay the authored guard-hit reaction without interrupting the active guard.",
+  "Type": "Simple",
+  "RunTime": 0.3333,
+  "Effects": {
+    "ItemPlayerAnimationsId": "Skeleton_Elite_Sword_Dual",
+    "ItemAnimationId": "GuardHurt",
+    "ClearAnimationOnFinish": false
+  }
+}

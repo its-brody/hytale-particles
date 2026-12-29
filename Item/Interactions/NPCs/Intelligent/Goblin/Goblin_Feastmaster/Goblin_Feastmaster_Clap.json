@@ -1,0 +1,64 @@
+{
+  "Type": "Simple",
+  "Effects": {
+    "ItemPlayerAnimationsId": "Goblin_Feastmaster_Default",
+    "ItemAnimationId": "Clap",
+    "WorldSoundEventId": "SFX_Goblin_Feastmaster_VO_Clap"
+  },
+  "$Comment": "Prepare Delay",
+  "RunTime": 0.584,
+  "Next": {
+    "Type": "Selector",
+    "$Comment": "Length of Combat",
+    "RunTime": 0.083,
+    "Effects": {
+      "WorldSoundEventId": "SFX_Goblin_Feastmaster_Whoosh_Quick"
+    },
+    "Selector": {
+      "Id": "Stab",
+      "TestLineOfSight": true,
+      "ExtendTop": 0.8,
+      "ExtendBottom": 0.8,
+      "ExtendLeft": 1.5,
+      "ExtendRight": 1.5,
+      "StartDistance": 1,
+      "EndDistance": 5
+    },
+    "HitEntity": {
+      "Interactions": [
+        {
+          "Type": "Replace",
+          "DefaultValue": {
+            "Interactions": [
+              "Goblin_Feastmaster_Clap_Damage"
+            ]
+          },
+          "Var": "Clap_Damage"
+        }
+      ]
+    },
+    "Next": {
+      "Type": "Simple",
+      "$Comment": "Length of Effect",
+      "RunTime": 0.333,
+      "Effects": {
+        "WorldSoundEventId": "SFX_Goblin_Feastmaster_Clap",
+        "Particles": [
+          {
+            "SystemId": "Goblin_Feastmaster_Clap",
+            "TargetEntityPart": "Entity",
+            "PositionOffset": {
+              "Y": 0.5,
+              "Z": 1.8
+            }
+          }
+        ]
+      },
+      "Next": {
+        "Type": "Simple",
+        "$Comment": "Pad the interaction length",
+        "RunTime": 0.501
+      }
+    }
+  }
+}

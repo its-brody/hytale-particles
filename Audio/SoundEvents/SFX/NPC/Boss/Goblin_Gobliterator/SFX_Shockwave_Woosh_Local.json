@@ -1,0 +1,24 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/NPC/Intelligent/Goblins/Gobliterator/NPC_Goblin_Gobliterator_Mace_Shockwave_Stereo_01.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Gobliterator/NPC_Goblin_Gobliterator_Mace_Shockwave_Stereo_02.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Gobliterator/NPC_Goblin_Gobliterator_Mace_Shockwave_Stereo_03.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Gobliterator/NPC_Goblin_Gobliterator_Mace_Shockwave_Stereo_04.ogg"
+      ],
+      "RoundRobinHistorySize": 2,
+      "RandomSettings": {
+        "MinVolume": -1,
+        "MinPitch": -2,
+        "MaxVolume": 1,
+        "MaxPitch": 2
+      }
+    }
+  ],
+  "Volume": -3,
+  "PreventSoundInterruption": true,
+  "Parent": "SFX_Attn_Loud",
+  "AudioCategory": "AudioCat_NPC_Goblin_Gobliterator_Attack",
+  "Pitch": 0
+}

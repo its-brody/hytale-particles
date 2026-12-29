@@ -1,0 +1,28 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/NPC/Intelligent/Goblins/Lobber/NPC_Goblin_Lobber_VO_Eat_01.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Lobber/NPC_Goblin_Lobber_VO_Eat_02.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Lobber/NPC_Goblin_Lobber_VO_Eat_03.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Lobber/NPC_Goblin_Lobber_VO_Eat_04.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Lobber/NPC_Goblin_Lobber_VO_Eat_05.ogg"
+      ],
+      "Looping": true,
+      "RandomSettings": {
+        "MinPitch": -1,
+        "MaxPitch": 1,
+        "MinVolume": -1.5
+      },
+      "RoundRobinHistorySize": 3,
+      "Probability": 100,
+      "StartDelay": 0,
+      "Volume": 0
+    }
+  ],
+  "MaxInstance": 5,
+  "Volume": 0,
+  "PreventSoundInterruption": true,
+  "AudioCategory": "AudioCat_NPC_Goblin_Lobber",
+  "Parent": "SFX_Attn_Quiet"
+}

@@ -1,0 +1,7 @@
+{
+  "AudioCategory": "AudioCat_Music_In_Game",
+  "Type": "SingleTrack",
+  "NameTranslationKey": "server_no_translation.music.Track_Z3V_Outlander_Village_Night.name",
+  "Track": "Music/Zone3/Z3V_Outlander_Village_Night.ogg",
+  "LoopCount": 1
+}

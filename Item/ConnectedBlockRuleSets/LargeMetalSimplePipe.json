@@ -1,0 +1,22 @@
+{
+    "Parent": "MetalSimplePipe",
+    "Shapes": {
+        "Mouthpiece": {
+            "Type": "Templated",
+            "FaceTags": {
+                "Up": ["PipeConnection"],
+                "Down": ["PipeConnection"]
+            },
+            "TemplateId": "Mouthpiece"
+        },
+        "Corner": {
+            "Type": "Templated",
+            "FaceTags": {
+                "Up": ["PipeConnection"],
+                "North": ["PipeConnection"]
+            },
+            "RelativeRotation": { "Pitch": "OneEighty" },
+            "TemplateId": "Corner"
+        }
+    }
+}

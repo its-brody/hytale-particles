@@ -1,0 +1,56 @@
+{
+  "Parent": "DamageEntityParent",
+  "DamageCalculator": {
+    "BaseDamage": {
+      "Water": 55
+    }
+  },
+  "DamageAttribute": "Damage",
+  "DamageEffects": {
+    "Knockback": {
+      "Type": "Force",
+      "VelocityConfig": {
+        "AirResistance": 0.97,
+        "AirResistanceMax": 0.96,
+        "GroundResistance": 0.94,
+        "GroundResistanceMax": 0.3,
+        "Threshold": 3.0,
+        "Style": "Exp"
+      },
+      "Direction": {
+        "X": 0,
+        "Y": 0.6,
+        "Z": -2
+      },
+      "Force": 9,
+      "VelocityType": "Add"
+    },
+    "WorldParticles": [
+      {
+        "SystemId": "IceBall_Explosion",
+        "Scale": 0.7
+      }
+    ],
+    "WorldSoundEventId": "SFX_Ability_Charged_Shot_Impact"
+  },
+  "Next": {
+    "Type": "Serial",
+    "Interactions": [
+      "DamageEntityParent_Hit_Interrupt_On_Hit",
+      {
+        "Type": "ApplyEffect",
+        "Entity": "Target",
+        "EffectId": "Ability_Frost_Freeze",
+        "Duration": 1.5,
+        "DurationAttribute": "Duration",
+        "Next": {
+          "Type": "ApplyEffect",
+          "Entity": "Target",
+          "EffectId": "Ability_Frost_Chill",
+          "Duration": 2.0,
+          "DurationAttribute": "Duration"
+        }
+      }
+    ]
+  }
+}

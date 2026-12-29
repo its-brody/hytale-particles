@@ -1,0 +1,10 @@
+{
+  "Type": "StatsCondition",
+  "UseAbilityCost": true,
+  "Failed": "Ability_ChargedShot_Release_None",
+  "Next": {
+    "Type": "ChangeStat",
+    "UseAbilityCost": true,
+    "Next": "Ability_ChargedShot_Fire_3"
+  }
+}

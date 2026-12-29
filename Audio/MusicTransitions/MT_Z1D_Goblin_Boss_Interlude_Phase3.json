@@ -1,0 +1,18 @@
+{
+  "From": {
+    "Container": "Track_Z1D_Goblin_Boss_Interlude"
+  },
+  "To": {
+    "Container": "Track_Z1D_Goblin_Boss_Phase3"
+  },
+  "ExitAt": {
+    "Point": "NextBar"
+  },
+  "Align": "EntryMarker",
+  "FadeOutDuration": { "Beats": 1 },
+  "FadeOutCurve": "Linear",
+  "FadeOutDelay": { "Beats": 0.5 },
+  "FadeInDuration": { "Ms": 0 },
+  "PlayPostExit": false,
+  "Priority": 40
+}

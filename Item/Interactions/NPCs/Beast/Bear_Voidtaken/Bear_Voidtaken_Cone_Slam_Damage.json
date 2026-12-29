@@ -1,0 +1,24 @@
+{
+  "Parent": "NPC_Attack_Melee_Damage",
+  "DamageCalculator": {
+    "Type": "Absolute",
+    "BaseDamage": {
+      "Physical": 36
+    },
+    "RandomPercentageModifier": 0.05
+  },
+  "DamageEffects": {
+    "Knockback": {
+      "Type": "Angled",
+      "Force": 0,
+      "VelocityY": 1,
+      "VelocityType": "Set"
+    },
+    "WorldSoundEventId": "SFX_Unarmed_Impact",
+    "WorldParticles": [
+      {
+        "SystemId": "Impact_Sword_Basic_Stronk"
+      }
+    ]
+  }
+}

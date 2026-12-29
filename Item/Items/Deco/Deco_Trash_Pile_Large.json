@@ -1,0 +1,82 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Deco_Trash_Pile_Large.name"
+  },
+  "Set": "Scrap",
+  "BlockType": {
+    "DrawType": "Model",
+    "CustomModel": "Blocks/Dungeons/Trash_Pile_Large.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Blocks/Dungeons/Trash_Pile_Texture.png",
+        "Weight": 1
+      },
+      {
+        "Texture": "Blocks/Dungeons/Trash_Pile_Texture2.png",
+        "Weight": 1
+      },
+      {
+        "Texture": "Blocks/Dungeons/Trash_Pile_Texture3.png",
+        "Weight": 1
+      }
+    ],
+    "Flags": {},
+    "Gathering": {
+      "Soft": {
+        "DropList": "Scrap_Pile_Large",
+        "IsWeaponBreakable": true
+      }
+    },
+    "Support": {
+      "Down": [
+        {
+          "FaceType": "Full"
+        }
+      ],
+      "Up": [
+        {
+          "FaceType": "Full"
+        },
+        {
+          "FaceType": "Branch"
+        }
+      ]
+    },
+    "Supporting": {
+      "Up": [
+        {
+          "FaceType": "Full"
+        }
+      ]
+    },
+    "BlockParticleSetId": "Metal",
+    "BlockSoundSetId": "Trashpile",
+    "PhysicalMaterialId": "Dirt",
+    "VariantRotation": "NESW",
+    "Material": "Solid",
+    "Opacity": "Semitransparent",
+    "RandomRotation": "YawStep1",
+    "ParticleColor": "#9db8b8",
+    "TextureComputedColor": "#797B71"
+  },
+  "PlayerAnimationsId": "Block",
+  "IconProperties": {
+    "Scale": 0.55,
+    "Rotation": [
+      7,
+      43,
+      10
+    ],
+    "Translation": [
+      0.352,
+      -17
+    ]
+  },
+  "Icon": "Icons/ItemsGenerated/Deco_Trash_Pile_Large.png",
+  "Tags": {
+    "Type": [
+      "Deco"
+    ]
+  },
+  "ItemSoundSetId": "ISS_Blocks_Wood"
+}

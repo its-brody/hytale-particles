@@ -1,0 +1,7 @@
+{
+  "AudioCategory": "AudioCat_Music_In_Game",
+  "Type": "SingleTrack",
+  "NameTranslationKey": "server_no_translation.music.Track_Z1V_Trork_Village_Day.name",
+  "Track": "Music/Zone1/Z1V_Trork_Village_Day.ogg",
+  "LoopCount": 1
+}

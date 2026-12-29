@@ -1,0 +1,54 @@
+{
+  "Type": "Serial",
+  "Interactions": [
+    {
+      "Type": "TriggerAbilityFX",
+      "SystemId": "Gobliterator_Explosive_Barrel_Explosion",
+      "SoundEventId": "SFX_Explosion_Boomshroom_Barrel"
+    },
+    {
+      "Type": "TriggerAbilityFX",
+      "SystemId": "Explosion_Barrel"
+    },
+    {
+      "Type": "Selector",
+      "Selector": {
+        "Id": "Donut",
+        "MaxRadius": 50,
+        "Width": 1.4,
+        "Height": 2,
+        "Offset": {
+          "Y": -1
+        }
+      },
+      "RunTime": 8.3,
+      "HitEntityRules": [
+        {
+          "Matchers": [
+            {
+              "Type": "Player"
+            }
+          ],
+          "Next": {
+            "Interactions": [
+              "Goblin_Gobliterator_Club_Slam_Shockwave_Damage"
+            ]
+          }
+        },
+        {
+          "Matchers": [
+            {
+              "Type": "Player",
+              "Invert": true
+            }
+          ],
+          "Next": {
+            "Interactions": [
+              "Gobliterator_Explosive_Barrel_Knockup_NPC"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "Type": "DamageEntity",
+  "DamageEffects": {},
+  "Next": "DamageEntityParent_On_Hit"
+}

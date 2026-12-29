@@ -1,0 +1,11 @@
+{
+  "Interactions": [
+    {
+      "Type": "StatsCondition",
+      "Next": "Gobliterator_Explosive_Barrel_Discard",
+      "Costs": {
+        "SignatureCharges": 42
+      }
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/NPC/Undead/Praetorian/Praetorian_Death_VO_03.ogg"
+
+      ],
+      "RandomSettings": {
+        "MinVolume": -0.2,
+        "MaxVolume": 0,
+        "MinPitch": -2.8240371213405997,
+        "MaxPitch": 2.6500422849992202
+      },
+      "Volume": -4
+    },
+
+    {
+      "Files": [
+        "Sounds/NPC/Undead/Praetorian/Praetorian_Walk_01.ogg",
+        "Sounds/NPC/Undead/Praetorian/Praetorian_Walk_02.ogg",
+        "Sounds/NPC/Undead/Praetorian/Praetorian_Walk_03.ogg",
+        "Sounds/NPC/Undead/Praetorian/Praetorian_Walk_04.ogg"
+
+      ],
+      "RandomSettings": {
+        "MinVolume": -0.2,
+        "MaxVolume": 0,
+        "MinPitch": -2.8240371213405997,
+        "MaxPitch": 2.6500422849992202
+      },
+      "Volume": 6,
+      "StartDelay": 0.2
+
+    }
+  ],
+  "Volume": 3.0,
+  "PreventSoundInterruption": true,
+  "AudioCategory": "AudioCat_NPC_Skeleton_Elite",
+  "Parent": "SFX_Attn_Moderate"
+}

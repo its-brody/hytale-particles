@@ -1,0 +1,78 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.PortalKey_The_Deepworks.name",
+    "Description": "server.items.PortalKey_The_Deepworks.description"
+  },
+  "Icon": "Icons/ItemsGenerated/PortalKey_The_Deepworks.png",
+  "Categories": [
+    "Blocks.Portals"
+  ],
+  "PortalKey": {
+    "PortalType": "The_Deepworks"
+  },
+  "BlockType": {
+    "DrawType": "Model",
+    "Material": "Solid",
+    "Opacity": "Transparent",
+    "CustomModel": "Blocks/Miscellaneous/Fragment_Deepworks.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Blocks/Miscellaneous/Fragment_Deepworks_Texture.png",
+        "Weight": 1
+      }
+    ],
+    "TextureComputedColor": "#5b9e28"
+  },
+  "Recipe": {
+    "TimeSeconds": 1,
+    "KnowledgeRequired": false,
+    "BenchRequirement": [
+      {
+        "Id": "GoblinLab_Workbench",
+        "Type": "Crafting",
+        "Categories": [
+          "GoblinLab_Fragments"
+        ],
+        "RequiredAugmentTags": [
+          "goblin_lab_power",
+          "goblin_lab_recipe_c"
+        ]
+      }
+    ],
+    "Input": [
+      {
+        "ItemId": "Ingredient_Scraps",
+        "Quantity": 30
+      },
+      {
+        "ItemId": "Ingredient_Crystal_Void",
+        "Quantity": 5
+      },
+      {
+        "ItemId": "Ingredient_Voidheart",
+        "Quantity": 1
+      }
+    ]
+  },
+  "PlayerAnimationsId": "Item",
+  "Tags": {
+    "Type": [
+      "Portal",
+      "Temporary"
+    ]
+  },
+  "Quality": "Legendary",
+  "ItemLevel": 60,
+  "IconProperties": {
+    "Scale": 0.42,
+    "Rotation": [
+      22.5,
+      165,
+      22.5
+    ],
+    "Translation": [
+      -17,
+      -29
+    ]
+  }
+}

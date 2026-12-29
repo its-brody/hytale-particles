@@ -1,0 +1,31 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/NPC/Intelligent/Goblins/Guardian/NPC_Goblin_Guardian_VO_Search_Confused_01.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Guardian/NPC_Goblin_Guardian_VO_Search_Confused_02.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Guardian/NPC_Goblin_Guardian_VO_Search_Confused_03.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Guardian/NPC_Goblin_Guardian_VO_Search_Confused_04.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Guardian/NPC_Goblin_Guardian_VO_Search_Confused_05.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Guardian/NPC_Goblin_Guardian_VO_Search_Confused_06.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Guardian/NPC_Goblin_Guardian_VO_Search_Confused_07.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Guardian/NPC_Goblin_Guardian_VO_Search_Confused_08.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Guardian/NPC_Goblin_Guardian_VO_Search_Confused_09.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Guardian/NPC_Goblin_Guardian_VO_Search_Confused_10.ogg"
+      ],
+      "RandomSettings": {
+        "MinPitch": -1.5,
+        "MaxPitch": 1.5
+      },
+      "RoundRobinHistorySize": 5,
+      "Probability": 100,
+      "StartDelay": 0,
+      "Volume": -8
+    }
+  ],
+  "MaxInstance": 5,
+  "Volume": 8,
+  "PreventSoundInterruption": true,
+  "AudioCategory": "AudioCat_NPC_Goblin_Guardian",
+  "Parent": "SFX_Attn_Moderate"
+}

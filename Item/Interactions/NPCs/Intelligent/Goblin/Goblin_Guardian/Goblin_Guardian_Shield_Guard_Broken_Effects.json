@@ -1,0 +1,34 @@
+{
+  "$Comment": "The effects applied after shield blocking was interrupted",
+  "Type": "StatsCondition",
+  "OnItemChangeBehavior": "Ignore",
+  "Lenient": true,
+  "Costs": {
+    "Stamina": 0
+  },
+  "Failed": {
+    "$Comment": "Additional regen delay and sound/particle effects when stamina is taken below zero",
+    "Type": "ChangeStat",
+    "Behaviour": "Add",
+    "StatModifiers": {
+      "StaminaRegenDelay": -1.0
+    },
+    "OnItemChangeBehavior": "Ignore",
+    "RunTime": 1.0,
+    "Effects": {
+      "ItemPlayerAnimationsId": "Goblin_Shield",
+      "ItemAnimationId": "GuardBroken",
+      "ClearAnimationOnFinish": true,
+      "WorldSoundEventId": "SFX_Goblin_Guardian_VO_Shield_Break",
+      "Particles": [
+        {
+          "SystemId": "Block_Break_Wood",
+          "TargetEntityPart": "Entity",
+          "TargetNodeName": "L-Hand",
+          "Color": "#605534",
+          "Scale": 1.5
+        }
+      ]
+    }
+  }
+}

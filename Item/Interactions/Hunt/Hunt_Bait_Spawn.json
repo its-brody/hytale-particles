@@ -1,0 +1,6 @@
+{
+  "$Comment": "Run on the baiting player by the hunt site volume. The WaitForSpawnRequest sensor of the nearby Hunt_Site director consumes the message and spawns the bear.",
+  "Type": "SendBeacon",
+  "Message": "Hunt_Request_Predator",
+  "Range": 64.0
+}

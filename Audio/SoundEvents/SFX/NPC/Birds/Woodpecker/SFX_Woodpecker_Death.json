@@ -1,0 +1,20 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/NPC/Birds/Woodpecker/Woodpecker_Death_01.ogg",
+        "Sounds/NPC/Birds/Woodpecker/Woodpecker_Death_02.ogg",
+        "Sounds/NPC/Birds/Woodpecker/Woodpecker_Death_03.ogg"
+      ],
+      "RandomSettings": {
+        "MinPitch": -1.8240371213405997,
+        "MaxPitch": 0
+      },
+      "Volume": -2.902
+    }
+  ],
+  "Volume": 2.9019608002851363,
+  "PreventSoundInterruption": true,
+  "AudioCategory": "AudioCat_NPC_Woodpecker",
+  "Parent": "SFX_Attn_Moderate"
+}

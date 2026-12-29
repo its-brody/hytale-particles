@@ -1,0 +1,33 @@
+{
+  "$Comment": "Applied to players hit by a cauldron goo bomb impact: poison damage with knockback, plus a lasting poison effect.",
+  "Type": "Serial",
+  "Interactions": [
+    {
+      "Type": "DamageEntity",
+      "DamageCalculator": {
+        "Type": "Absolute",
+        "BaseDamage": {
+          "Poison": 12
+        },
+        "RandomPercentageModifier": 0.05
+      },
+      "DamageEffects": {
+        "Knockback": {
+          "Type": "Angled",
+          "Force": 20,
+          "VelocityY": 3,
+          "VelocityType": "Set",
+          "VelocityConfig": {
+            "Threshold": 0.9
+          }
+        },
+        "WorldSoundEventId": "SFX_Effect_Poison_World"
+      }
+    },
+    {
+      "Type": "ApplyEffect",
+      "EffectId": "Dungeon_Cauldron_Bomb_Poison",
+      "Entity": "Target"
+    }
+  ]
+}

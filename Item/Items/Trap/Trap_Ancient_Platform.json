@@ -1,0 +1,141 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Trap_Ancient_Platform.name"
+  },
+  "PlayerAnimationsId": "Block",
+  "Categories": [
+    "Furniture.Shelves"
+  ],
+  "Set": "Furniture_Ancient",
+  "IconProperties": {
+    "Rotation": [
+      22.5,
+      45,
+      22.5
+    ],
+    "Scale": 0.635,
+    "Translation": [
+      0,
+      -27.3
+    ]
+  },
+  "Interactions": {
+    "Primary": "Block_Primary",
+    "Secondary": "Block_Secondary"
+  },
+  "BlockType": {
+    "BlockParticleSetId": "Wood",
+    "CustomModel": "Blocks/Decorative_Sets/Ancient/Platform.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Blocks/Decorative_Sets/Ancient/Platform_Cracked_Texture.png",
+        "Weight": 1
+      }
+    ],
+    "DrawType": "Model",
+    "Flags": {},
+    "Gathering": {
+      "Breaking": {
+        "GatherType": "SoftBlocks"
+      }
+    },
+    "Group": "Wood",
+    "HitboxType": "Platform",
+    "Material": "Solid",
+    "Opacity": "Transparent",
+    "ParticleColor": "#4e462c",
+    "VariantRotation": "Wall",
+    "BlockSoundSetId": "Wood",
+    "PhysicalMaterialId": "Wood",
+    "SupportDropType": "Fall",
+    "FallingBlockSettings": {
+      "Impact": {
+        "Type": "Break"
+      },
+      "HitboxCollisionConfig": "HardCollision"
+    },
+    "Interactions": {
+      "Primary": {
+        "Interactions": [
+          {
+            "Type": "Condition",
+            "RequiredGameMode": "Adventure",
+            "Next": {
+              "Type": "ChangeState",
+              "UpdateBlockState": true,
+              "Changes": {
+                "default": "Exploding"
+              }
+            },
+            "Failed": {
+              "Type": "BreakBlock"
+            }
+          }
+        ]
+      },
+      "Collision": {
+        "Interactions": [
+          {
+            "Type": "Condition",
+            "RequiredGameMode": "Adventure",
+            "Next": {
+              "Type": "Condition",
+              "Crouching": false,
+              "Next": {
+                "Type": "ChangeState",
+                "UpdateBlockState": true,
+                "Changes": {
+                  "default": "Exploding"
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    "ExplosionConfig": {
+      "SoundEventId": "SFX_Trap_Ancient_Platform_Break",
+      "DetonateExplosiveBlocks": true,
+      "DamageEntities": true,
+      "DamageBlocks": false,
+      "BlockDamageRadius": 1,
+      "BlockDropChance": 0.1,
+      "EntityDamage": 0,
+      "EntityDamageRadius": 1
+    },
+    "ExplosionReactionState": "Exploding",
+    "State": {
+      "Definitions": {
+        "Exploding": {
+          "BlockEntity": {
+            "Components": {
+              "BlockExplosive": {
+                "PrimedOnPlace": true,
+                "FuseDuration": 0.05
+              }
+            }
+          }
+        }
+      }
+    },
+    "TextureComputedColor": "#3E3422"
+  },
+  "ResourceTypes": [
+    {
+      "Id": "Fuel"
+    },
+    {
+      "Id": "Charcoal"
+    }
+  ],
+  "Icon": "Icons/ItemsGenerated/Trap_Ancient_Platform.png",
+  "Tags": {
+    "Family": [
+      "Ancient"
+    ],
+    "Type": [
+      "Trap"
+    ]
+  },
+  "ItemSoundSetId": "ISS_Blocks_Wood"
+}

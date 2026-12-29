@@ -1,0 +1,20 @@
+{
+  "$Comment": "Charge block-hit. Destroys the block, then signals FoodPile volumes within 5 blocks so only a real pile counts as smashed.",
+  "Type": "Serial",
+  "Interactions": [
+    {
+      "Type": "DestroyBlock",
+      "Next": {
+        "Type": "SignalNearbyVolumes",
+        "MatchKey": "FoodPile",
+        "Radius": 5,
+        "SignalKeys": [
+          "Explode"
+        ],
+        "SignalValues": [
+          "1"
+        ]
+      }
+    }
+  ]
+}

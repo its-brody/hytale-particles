@@ -1,0 +1,56 @@
+{
+  "Animations": {
+    "ConeSlam": {
+      "ThirdPerson": "NPC/Beast/Bear_Voidtaken/Animations/Attacks/Cone_Slam.blockyanim",
+      "Speed": 1,
+      "Looping": false
+    },
+    "Roar": {
+      "ThirdPerson": "NPC/Beast/Bear_Grizzly/Animations/Flavor/Roar.blockyanim",
+      "Speed": 1,
+      "Looping": false
+    },
+    "ChargeRoar": {
+      "ThirdPerson": "NPC/Beast/Bear_Voidtaken/Animations/Attacks/Charge_Roar.blockyanim",
+      "Speed": 1,
+      "Looping": false
+    },
+    "Run": {
+      "ThirdPerson": "NPC/Beast/Bear_Grizzly/Animations/Default/Run.blockyanim",
+      "Speed": 1,
+      "Looping": true
+    }
+  },
+  "Camera": {
+    "Pitch": {
+      "AngleRange": {
+        "Max": 45,
+        "Min": -45
+      },
+      "TargetNodes": [
+        "Head"
+      ]
+    },
+    "Yaw": {
+      "AngleRange": {
+        "Max": 45,
+        "Min": -45
+      },
+      "TargetNodes": [
+        "Head"
+      ]
+    }
+  },
+  "WiggleWeights": {
+    "Pitch": 2,
+    "PitchDeceleration": 0.1,
+    "Roll": 0.1,
+    "RollDeceleration": 0.1,
+    "X": 3,
+    "XDeceleration": 0.1,
+    "Y": 0.1,
+    "YDeceleration": 0.1,
+    "Z": 0.1,
+    "ZDeceleration": 0.1
+  }
+}

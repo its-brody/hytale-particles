@@ -1,0 +1,15 @@
+{
+  "Interactions": [
+    "Skeleton_Elite_Sword_Dual_Guard_Raise"
+  ],
+  "Tags": {
+    "Attack": [
+      "Block"
+    ]
+  },
+  "Rules": {
+    "Interrupting": [
+      "Primary"
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "Interactions": [
+    {
+      "Type": "Chaining",
+      "ChainId": "DualSlashes",
+      "ChainingAllowance": 15,
+      "Next": [
+        "Skeleton_Elite_Sword_Dual_Swing_Left",
+        "Skeleton_Elite_Sword_Dual_Swing_Right",
+        "Skeleton_Elite_Sword_Dual_Swing_Down"
+      ]
+    }
+  ],
+  "Tags": {
+    "Attack": [
+      "Melee"
+    ]
+  }
+}

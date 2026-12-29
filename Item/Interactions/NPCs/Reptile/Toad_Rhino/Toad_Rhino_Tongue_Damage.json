@@ -1,0 +1,25 @@
+{
+  "Parent": "DamageEntityParent",
+  "DamageCalculator": {
+    "Type": "Absolute",
+    "BaseDamage": {
+      "Physical": 5
+    },
+    "RandomPercentageModifier": 0.1
+  },
+  "DamageEffects": {
+    "Knockback": {
+        "Type": "Angled",
+        "Force": 37.5,
+        "Angle": 180,
+        "VelocityY": 1,
+        "VelocityType": "Set"
+      },
+    "WorldSoundEventId": "SFX_Toad_Rhino_Tongue_Impact",
+    "WorldParticles": [
+      {
+        "SystemId": "Impact_Sword_Basic"
+      }
+    ]
+  }
+}

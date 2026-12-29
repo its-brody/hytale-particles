@@ -1,0 +1,37 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/NPC/Intelligent/Goblins/Lobber/NPC_Goblin_Lobber_VO_Idle_Interact_01.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Lobber/NPC_Goblin_Lobber_VO_Idle_Interact_02.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Lobber/NPC_Goblin_Lobber_VO_Idle_Interact_03.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Lobber/NPC_Goblin_Lobber_VO_Idle_Interact_04.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Lobber/NPC_Goblin_Lobber_VO_Idle_Interact_05.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Lobber/NPC_Goblin_Lobber_VO_Idle_Interact_06.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Lobber/NPC_Goblin_Lobber_VO_Idle_Interact_07.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Lobber/NPC_Goblin_Lobber_VO_Idle_Interact_08.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Lobber/NPC_Goblin_Lobber_VO_Idle_Interact_09.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Lobber/NPC_Goblin_Lobber_VO_Idle_Interact_10.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Lobber/NPC_Goblin_Lobber_VO_Idle_Interact_11.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Lobber/NPC_Goblin_Lobber_VO_Idle_Interact_12.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Lobber/NPC_Goblin_Lobber_VO_Idle_Interact_13.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Lobber/NPC_Goblin_Lobber_VO_Idle_Interact_14.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Lobber/NPC_Goblin_Lobber_VO_Idle_Interact_15.ogg"
+      ],
+      "RandomSettings": {
+        "MinPitch": -1.5,
+        "MaxPitch": 1.5,
+        "MinVolume": -1.5
+      },
+      "RoundRobinHistorySize": 5,
+      "Probability": 100,
+      "StartDelay": 0,
+      "Volume": 0
+    }
+  ],
+  "MaxInstance": 5,
+  "Volume": 0,
+  "PreventSoundInterruption": true,
+  "AudioCategory": "AudioCat_NPC_Goblin_Lobber",
+  "Parent": "SFX_Attn_Quiet"
+}

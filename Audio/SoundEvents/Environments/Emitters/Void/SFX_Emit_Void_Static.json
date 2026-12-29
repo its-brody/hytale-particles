@@ -1,0 +1,23 @@
+{
+  "AudioCategory": "AudioCat_Ambient",
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/Environments/Emitters/Void/Emit_Void_Static_Stereo_01.ogg",
+        "Sounds/Environments/Emitters/Void/Emit_Void_Static_Stereo_02.ogg",
+        "Sounds/Environments/Emitters/Void/Emit_Void_Static_Stereo_03.ogg",
+        "Sounds/Environments/Emitters/Void/Emit_Void_Static_Stereo_04.ogg",
+        "Sounds/Environments/Emitters/Void/Emit_Void_Static_Stereo_05.ogg"
+      ],
+      "RandomSettings": {
+        "MinVolume": -4,
+        "MinPitch": -6,
+        "MaxPitch": 6
+      },
+      "RoundRobinHistorySize": 3
+    }
+  ],
+  "PreventSoundInterruption": true,
+  "Volume": -23.0,
+  "Parent": "SFX_Attn_Quiet"
+}

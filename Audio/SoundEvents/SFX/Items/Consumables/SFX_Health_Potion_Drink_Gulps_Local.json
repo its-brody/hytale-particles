@@ -1,0 +1,37 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/PlayerActions/Drink/Drink_Stereo_01.ogg",
+        "Sounds/PlayerActions/Drink/Drink_Stereo_02.ogg",
+        "Sounds/PlayerActions/Drink/Drink_Stereo_03.ogg",
+        "Sounds/PlayerActions/Drink/Drink_Stereo_04.ogg"
+      ],
+      "Volume": -4.062,
+      "StartDelay": 0.05
+    },
+    {
+      "Files": [
+        "Sounds/PlayerActions/Drink/Drink_Stereo_01.ogg",
+        "Sounds/PlayerActions/Drink/Drink_Stereo_02.ogg",
+        "Sounds/PlayerActions/Drink/Drink_Stereo_03.ogg",
+        "Sounds/PlayerActions/Drink/Drink_Stereo_04.ogg"
+      ],
+      "Volume": -10,
+      "StartDelay": 0.5
+    },
+    {
+      "Files": [
+        "Sounds/PlayerActions/Drink/Drink_Stereo_01.ogg",
+        "Sounds/PlayerActions/Drink/Drink_Stereo_02.ogg",
+        "Sounds/PlayerActions/Drink/Drink_Stereo_03.ogg",
+        "Sounds/PlayerActions/Drink/Drink_Stereo_04.ogg"
+      ],
+      "Volume": -10,
+      "StartDelay": 0.95
+    }
+  ],
+  "PreventSoundInterruption": false,
+  "Volume": 4.0617997398388725,
+  "Parent": "SFX_Attn_Moderate"
+}

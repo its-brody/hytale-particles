@@ -1,0 +1,34 @@
+{
+  "Type": "Selector",
+  "RunTime": 0.45,
+  "Selector": {
+    "Id": "Horizontal",
+    "Length": 360,
+    "Direction": "ToLeft",
+    "TestLineOfSight": true,
+    "IgnorePitch": true,
+    "Anchor": "Feet",
+    "EndDistance": 6,
+    "ExtendTop": 1.2,
+    "ExtendBottom": -0.7,
+    "YawStartOffset": 35
+  },
+  "HitEntity": {
+    "Interactions": [
+      {
+        "Type": "Replace",
+        "Var": "Out_Of_Control_Damage",
+        "DefaultValue": {
+          "Interactions": [
+            "Goblin_Gobliterator_Out_Of_Control_Damage"
+          ]
+        },
+        "DefaultOk": true
+      }
+    ]
+  },
+  "Next": {
+    "Type": "Simple",
+    "RunTime": 0.15
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "Authority": "Server",
+  "Values": [
+    "Bed",
+    "Reveal",
+    "Done"
+  ],
+  "DefaultValue": "Bed",
+  "DefaultTransition": {
+    "Duration": { "Ms": 0 },
+    "Curve": "Linear"
+  }
+}

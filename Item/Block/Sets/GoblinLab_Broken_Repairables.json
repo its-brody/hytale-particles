@@ -1,0 +1,8 @@
+{
+  "IncludeBlockTypes": [
+    "GoblinLab_*_Broken"
+  ],
+  "IncludeBlockGroups": [
+    "GoblinLab_Broken_Repairables"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "Conditions": {
+    "EnvironmentTagPattern": {
+      "Op": "And",
+      "Patterns": [
+        {
+          "Op": "Equals",
+          "Tag": "Zone1"
+        },
+        {
+          "Op": "Equals",
+          "Tag": "Caves"
+        },
+        {
+          "Op": "Equals",
+          "Tag": "Goblins"
+        }
+      ]
+    }
+  },
+  "MusicContainer": "Track_Z1C_Guttering_Hollows",
+  "Priority": 60
+}

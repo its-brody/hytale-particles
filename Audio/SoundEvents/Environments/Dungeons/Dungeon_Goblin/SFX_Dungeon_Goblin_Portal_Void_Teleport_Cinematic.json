@@ -1,0 +1,78 @@
+{
+  "AudioCategory": "AudioCat_SFX",
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/Magic/Portals/Portal_Teleport_01.ogg"
+      ],
+      "RandomSettings": {
+        "MinVolume": -2,
+        "MinPitch": -5,
+        "MaxPitch": 2
+      },
+      "Volume": -12
+    },
+    {
+      "Files": [
+        "Sounds/Items/Portal/Textures/Portal_Magic_01.ogg",
+        "Sounds/Items/Portal/Textures/Portal_Magic_02.ogg",
+        "Sounds/Items/Portal/Textures/Portal_Magic_03.ogg"
+      ],
+      "RandomSettings": {
+        "MinVolume": -2,
+        "MinPitch": -2,
+        "MaxPitch": 2,
+        "MaxVolume": 2
+      },
+      "RoundRobinHistorySize": 2,
+      "Volume": 0
+    },
+    {
+      "Files": [
+        "Sounds/NPC/Intelligent/Goblins/Gobliterator/NPC_Goblin_Gobliterator_Flame_Quadrant_Fire_01.ogg"
+      ],
+      "RandomSettings": {
+        "MinVolume": 0,
+        "MaxVolume": 4,
+        "MaxPitch": 0,
+        "MinPitch": -10
+      },
+      "Volume": 3,
+      "FadeIn": 0.25
+    },
+    {
+      "Files": [
+        "Sounds/Environments/Emitters/Void/Emit_Void_Whisper_01.ogg",
+        "Sounds/Environments/Emitters/Void/Emit_Void_Whisper_02.ogg",
+        "Sounds/Environments/Emitters/Void/Emit_Void_Whisper_03.ogg",
+        "Sounds/Environments/Emitters/Void/Emit_Void_Whisper_04.ogg",
+        "Sounds/Environments/Emitters/Void/Emit_Void_Whisper_05.ogg",
+        "Sounds/Environments/Emitters/Void/Emit_Void_Whisper_06.ogg",
+        "Sounds/Environments/Emitters/Void/Emit_Void_Whisper_07.ogg",
+        "Sounds/Environments/Emitters/Void/Emit_Void_Whisper_08.ogg",
+        "Sounds/Environments/Emitters/Void/Emit_Void_Whisper_09.ogg"
+      ],
+      "Volume": 6
+    },
+    {
+      "Files": [
+        "Sounds/Environments/Emitters/Void/Emit_Void_Whisper_01.ogg",
+        "Sounds/Environments/Emitters/Void/Emit_Void_Whisper_02.ogg",
+        "Sounds/Environments/Emitters/Void/Emit_Void_Whisper_03.ogg",
+        "Sounds/Environments/Emitters/Void/Emit_Void_Whisper_04.ogg",
+        "Sounds/Environments/Emitters/Void/Emit_Void_Whisper_05.ogg",
+        "Sounds/Environments/Emitters/Void/Emit_Void_Whisper_06.ogg",
+        "Sounds/Environments/Emitters/Void/Emit_Void_Whisper_07.ogg",
+        "Sounds/Environments/Emitters/Void/Emit_Void_Whisper_08.ogg",
+        "Sounds/Environments/Emitters/Void/Emit_Void_Whisper_09.ogg"
+      ],
+      "Volume": 4
+    }
+  ],
+  "PreventSoundInterruption": true,
+  "MaxDistance": 64,
+  "SpatialBlend": 0.6,
+  "Parent": "SFX_Attn_VeryLoud",
+  "Pitch": 4,
+  "MaxInstance": 8
+}

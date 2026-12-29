@@ -1,0 +1,6 @@
+{
+  "Type": "TriggerAbilityFX",
+  "SystemId": "Ability_Ice_Impact",
+  "SoundEventId": "SFX_Ability_Charged_Shot_Impact_Light",
+  "Scale": 0.6
+}

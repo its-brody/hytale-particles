@@ -1,0 +1,64 @@
+{
+  "Type": "StatsCondition",
+  "UseAbilityCost": true,
+  "Failed": "Ability_Cast_Fail",
+  "Next": {
+    "Type": "Parallel",
+    "Interactions": [
+      {
+        "Interactions": [
+          {
+            "$Comment": "Use explicit timing because WaitForAnimationToFinish multiplies duration by playback speed. The 60-frame StabDashCharging animation at speed 1.15 takes approximately 0.87 seconds. R-Hand exists in both first-person and third-person models.",
+            "Type": "Simple",
+            "RunTime": 0.87,
+            "HorizontalSpeedMultiplier": 0.6,
+            "Effects": {
+              "ItemPlayerAnimationsId": "Sword",
+              "ItemAnimationId": "StabDashCharging",
+              "WaitForAnimationToFinish": false,
+              "ClearAnimationOnFinish": true,
+              "Particles": [
+                {
+                  "SystemId": "Fireball_Cast_Charge",
+                  "TargetEntityPart": "Entity",
+                  "TargetNodeName": "R-Hand",
+                  "Scale": 0.4
+                }
+              ]
+            }
+          },
+          {
+            "Type": "LaunchAbilityProjectile",
+            "Projectile": "Projectile_Config_Ability_Fireball",
+            "Scale": 1.5,
+            "ScaleAttribute": "ProjectileSize",
+            "SpeedAttribute": "Speed",
+            "Lifetime": 0.5,
+            "Effects": {
+              "ItemPlayerAnimationsId": "Sword",
+              "ItemAnimationId": "StabDashCharged",
+              "WorldSoundEventId": "SFX_Staff_Flame_Fireball_Launch",
+              "LocalSoundEventId": "SFX_Staff_Flame_Fireball_Launch_Local"
+            }
+          }
+        ]
+      },
+      {
+        "Interactions": [
+          {
+            "Type": "TriggerCooldown",
+            "UseAbilityCooldown": true
+          }
+        ]
+      },
+      {
+        "Interactions": [
+          {
+            "Type": "ChangeStat",
+            "UseAbilityCost": true
+          }
+        ]
+      }
+    ]
+  }
+}

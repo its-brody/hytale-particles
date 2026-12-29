@@ -1,0 +1,8 @@
+{
+  "Parent": "Water",
+  "Ticker": {
+    "SpreadFluid": "Water_NoRegen",
+    "SupportedBy": "Water_Source_NoRegen",
+    "CanGenerateSources": false
+  }
+}

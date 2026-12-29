@@ -1,0 +1,10 @@
+{
+  "Type": "DragPlaceBlock",
+  "MaxBlocksPerTick": 4,
+  "MaxBlocksPerGesture": 512,
+  "ForkInteractions": {
+    "Interactions": [
+      "Creative_Place_Retype_Single"
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "AudioCategory": "AudioCat_Weapons",
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/Weapons/Axe/Crude/Axe_Crude_Impact_01.ogg",
+        "Sounds/Weapons/Axe/Crude/Axe_Crude_Impact_02.ogg",
+        "Sounds/Weapons/Axe/Crude/Axe_Crude_Impact_03.ogg"
+      ],
+      "RandomSettings": {
+        "MinPitch": 0,
+        "MaxPitch": 2
+      },
+      "Volume": -3
+    }
+  ],
+  "Volume": 3.0,
+  "PreventSoundInterruption": true,
+  "Parent": "SFX_Attn_Moderate"
+}

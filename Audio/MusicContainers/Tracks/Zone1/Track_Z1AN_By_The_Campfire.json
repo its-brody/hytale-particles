@@ -1,0 +1,7 @@
+{
+  "AudioCategory": "AudioCat_Music_In_Game",
+  "Type": "SingleTrack",
+  "NameTranslationKey": "server_no_translation.music.Track_Z1AN_By_The_Campfire.name",
+  "Track": "Music/Zone1/Z1AN_By_The_Campfire.ogg",
+  "LoopCount": 1
+}

@@ -1,0 +1,158 @@
+{
+  "Camera": {
+    "Pitch": {
+      "TargetNodes": [
+        "Head",
+        "RShoulder"
+      ]
+    },
+    "Yaw": {
+      "TargetNodes": [
+        "Belly"
+      ]
+    }
+  },
+  "WiggleWeights": {
+    "Pitch": 2.5,
+    "PitchDeceleration": 0.1,
+    "Roll": 0.1,
+    "RollDeceleration": 0.1,
+    "X": 2.5,
+    "XDeceleration": 0.1,
+    "Y": 0.1,
+    "YDeceleration": 0.1,
+    "Z": 0.1,
+    "ZDeceleration": 0.1
+  },
+  "Animations": {
+    "UppercutEntry": {
+      "ThirdPerson": "NPC/Boss/Goblin_Gobliterator/Animations/Attacks/Uppercut/Uppercut_Entry.blockyanim"
+    },
+    "UppercutCharging": {
+      "ThirdPerson": "NPC/Boss/Goblin_Gobliterator/Animations/Attacks/Uppercut/Uppercut_Charging.blockyanim",
+      "Looping": true,
+      "Speed": 1.5
+    },
+    "UppercutSwing": {
+      "ThirdPerson": "NPC/Boss/Goblin_Gobliterator/Animations/Attacks/Uppercut/Uppercut_Swing.blockyanim",
+      "Speed": 1.5
+    },
+    "CannonCharge": {
+      "ThirdPerson": "NPC/Boss/Goblin_Gobliterator/Animations/Attacks/Rocket_Barrage/Rocket_Barrage_Charge.blockyanim",
+      "ThirdPersonMoving": "NPC/Boss/Goblin_Gobliterator/Animations/Attacks/Rocket_Barrage/Rocket_Barrage_Charge_Moving.blockyanim"
+    },
+    "CannonShoot": {
+      "ThirdPerson": "NPC/Boss/Goblin_Gobliterator/Animations/Attacks/Rocket_Barrage/Rocket_Barrage_Shoot.blockyanim",
+      "ThirdPersonMoving": "NPC/Boss/Goblin_Gobliterator/Animations/Attacks/Rocket_Barrage/Rocket_Barrage_Shoot_Moving.blockyanim"
+    },
+    "ClubSlamCharging": {
+      "ThirdPerson": "NPC/Boss/Goblin_Gobliterator/Animations/Attacks/Club_Slam/Club_Slam_Charging.blockyanim"
+    },
+    "ClubSlamCharging2": {
+      "ThirdPerson": "NPC/Boss/Goblin_Gobliterator/Animations/Attacks/Club_Slam/Club_Slam_Charging.blockyanim",
+      "Speed": 1.25
+    },
+    "ClubSlamCharging3": {
+      "ThirdPerson": "NPC/Boss/Goblin_Gobliterator/Animations/Attacks/Club_Slam/Club_Slam_Charging.blockyanim",
+      "Speed": 1.5
+    },
+    "ClubSlamSwing": {
+      "ThirdPerson": "NPC/Boss/Goblin_Gobliterator/Animations/Attacks/Club_Slam/Club_Slam_Swing.blockyanim",
+      "Speed": 2
+    },
+    "ClubSlamRecover": {
+      "ThirdPerson": "NPC/Boss/Goblin_Gobliterator/Animations/Attacks/Club_Slam/Club_Slam_Recovery.blockyanim"
+    },
+    "OutOfControlEntry": {
+      "ThirdPerson": "NPC/Boss/Goblin_Gobliterator/Animations/Attacks/Out_Of_Control/OutofControl_Entry.blockyanim"
+    },
+    "OutOfControlChargeSpin": {
+      "ThirdPerson": "NPC/Boss/Goblin_Gobliterator/Animations/Attacks/Out_Of_Control/OutofControl_Chargeup.blockyanim"
+    },
+    "OutOfControl": {
+      "ThirdPerson": "NPC/Boss/Goblin_Gobliterator/Animations/Attacks/Out_Of_Control/OutofControl_Loop.blockyanim",
+      "Looping": true
+    },
+    "OutOfControlRecovery": {
+      "ThirdPerson": "NPC/Boss/Goblin_Gobliterator/Animations/Attacks/Out_Of_Control/OutofControl_Recover.blockyanim"
+    },
+    "ClubSwingCombo": {
+      "ThirdPerson": "NPC/Boss/Goblin_Gobliterator/Animations/Attacks/Club_Basic_Attacks/Club_Basic_LR_Combo.blockyanim"
+    },
+    "ClubSwingStraight": {
+      "ThirdPerson": "NPC/Boss/Goblin_Gobliterator/Animations/Attacks/Club_Basic_Attacks/Club_Basic_Straight.blockyanim"
+    },
+    "TrashThrowTaunt": {
+      "ThirdPerson": "NPC/Boss/Goblin_Gobliterator/Animations/Attacks/Trash_Throw/Trash_Throw_Taunt.blockyanim",
+      "ThirdPersonMoving": "NPC/Boss/Goblin_Gobliterator/Animations/Attacks/Trash_Throw/Trash_Throw_Taunt_Moving.blockyanim"
+    },
+    "TrashThrow": {
+      "ThirdPerson": "NPC/Boss/Goblin_Gobliterator/Animations/Attacks/Trash_Throw/Trash_Throw.blockyanim",
+      "ThirdPersonMoving": "NPC/Boss/Goblin_Gobliterator/Animations/Attacks/Trash_Throw/Trash_Throw_Moving.blockyanim"
+    },
+    "SawSwingLeft": {
+      "ThirdPerson": "NPC/Boss/Goblin_Gobliterator/Animations/Attacks/Saw_Basic_Attacks/Saw_Swing_Left.blockyanim"
+    },
+    "SawSwingUp": {
+      "ThirdPerson": "NPC/Boss/Goblin_Gobliterator/Animations/Attacks/Saw_Basic_Attacks/Saw_Swing_Up.blockyanim"
+    },
+    "MechanicalBreakdownEntry": {
+      "ThirdPerson": "NPC/Boss/Goblin_Gobliterator/Animations/Attacks/Mechanical_Breakdown/Mechanical_Breakdown_Entry.blockyanim"
+    },
+    "MechanicalBreakdownLoop": {
+      "ThirdPerson": "NPC/Boss/Goblin_Gobliterator/Animations/Attacks/Mechanical_Breakdown/Mechanical_Breakdown_Loop.blockyanim",
+      "Looping": true
+    },
+    "MechanicalBreakdownRecovery": {
+      "ThirdPerson": "NPC/Boss/Goblin_Gobliterator/Animations/Attacks/Mechanical_Breakdown/Mechanical_Breakdown_Recover.blockyanim"
+    },
+    "FlamethrowerShoot": {
+      "ThirdPerson": "NPC/Boss/Goblin_Gobliterator/Animations/Attacks/Flamethrower/Flamethrower_Shoot.blockyanim",
+      "Looping": true
+    },
+    "FlamethrowerCharge": {
+      "ThirdPerson": "NPC/Boss/Goblin_Gobliterator/Animations/Attacks/Flamethrower/Flamethrower_Charging.blockyanim",
+      "Speed": 0.9
+    },
+    "IntroJump": {
+      "ThirdPerson": "NPC/Boss/Goblin_Gobliterator/Animations/Attacks/Intro/Intro_Jump.blockyanim"
+    },
+    "IntroFall": {
+      "ThirdPerson": "NPC/Boss/Goblin_Gobliterator/Animations/Attacks/Intro/Intro_Fall.blockyanim",
+      "Looping": true
+    },
+    "IntroLand": {
+      "ThirdPerson": "NPC/Boss/Goblin_Gobliterator/Animations/Attacks/Intro/Entrance_Land.blockyanim"
+    },
+    "FlameQuadrantCharge": {
+      "ThirdPerson": "NPC/Boss/Goblin_Gobliterator/Animations/Attacks/Flame_Quadrant/Flame_Quadrant_Charging.blockyanim"
+    },
+    "FlameQuadrantShoot": {
+      "ThirdPerson": "NPC/Boss/Goblin_Gobliterator/Animations/Attacks/Flame_Quadrant/Flame_Quadrant_Shoot.blockyanim"
+    },
+    "MountCannonCharge": {
+      "ThirdPerson": "NPC/Boss/Goblin_Gobliterator/Animations/Attacks/Mounted_Cannon/Goblin_Cannon_Charge.blockyanim"
+    },
+    "MountCannonShoot": {
+      "ThirdPerson": "NPC/Boss/Goblin_Gobliterator/Animations/Attacks/Mounted_Cannon/Goblin_Cannon_Shoot.blockyanim"
+    },
+    "MountCannonLoaded": {
+      "ThirdPerson": "NPC/Boss/Goblin_Gobliterator/Animations/Attacks/Mounted_Cannon/Goblin_Cannon_Loaded.blockyanim",
+      "Looping": true
+    },
+    "PilotFall": {
+      "ThirdPerson": "NPC/Intelligent/Goblin/Animations/Flavor/Thrown.blockyanim",
+      "Looping": true
+    },
+    "PilotLand": {
+      "ThirdPerson": "NPC/Boss/Goblin_Gobliterator/Animations/Attacks/Phase_Transition/PilotLand.blockyanim"
+    },
+    "PilotUp": {
+      "ThirdPerson": "NPC/Intelligent/Goblin/Animations/Default/Wake.blockyanim"
+    },
+    "PilotLay": {
+      "ThirdPerson": "NPC/Intelligent/Goblin/Animations/Default/Sleep.blockyanim",
+      "Looping": true
+    }
+  }
+}

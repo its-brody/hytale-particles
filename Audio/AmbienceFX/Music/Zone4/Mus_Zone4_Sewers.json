@@ -1,0 +1,19 @@
+{
+  "Conditions": {
+    "EnvironmentTagPattern": {
+      "Op": "And",
+      "Patterns": [
+        {
+          "Op": "Equals",
+          "Tag": "Zone4"
+        },
+        {
+          "Op": "Equals",
+          "Tag": "Sewers"
+        }
+      ]
+    }
+  },
+  "MusicContainer": "Track_Z4D_Sewers",
+  "Priority": 80
+}

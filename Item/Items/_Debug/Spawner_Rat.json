@@ -1,0 +1,63 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Spawner_Rat.name"
+  },
+  "Icon": "Icons/ItemsGenerated/Debug_Block.png",
+  "Categories": [],
+  "Quality": "Developer",
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Cube",
+    "VariantRotation": "Debug",
+    "Textures": [
+      {
+        "Weight": 1,
+        "Up": "BlockTextures/_Debug/Up.png",
+        "Down": "BlockTextures/_Debug/Down.png",
+        "North": "BlockTextures/_Debug/North.png",
+        "South": "BlockTextures/_Debug/South.png",
+        "East": "BlockTextures/_Debug/East.png",
+        "West": "BlockTextures/_Debug/West.png"
+      }
+    ],
+    "Gathering": {
+      "Breaking": {
+        "GatherType": "Woods",
+        "DropList": "Empty"
+      }
+    },
+    "Interactions": {
+      "CollisionEnter": {
+        "Cooldown": {
+          "Id": "Spawner_Rat",
+          "Cooldown": 0.1
+        },
+        "Interactions": [
+          {
+            "Type": "Condition",
+            "RequiredGameMode": "Adventure",
+            "Next": {
+              "Type": "SpawnNPC",
+              "SpawnChance": 0.75,
+              "EntityId": "Rat",
+              "SpawnOffset": {
+                "X": 0,
+                "Y": 1.5,
+                "Z": 0
+              },
+              "SpawnYawOffset": 180,
+              "Effects": {
+                "WorldSoundEventId": "SFX_Stone_Coffin_Open_Close"
+              },
+              "Next": {
+                "Type": "DestroyBlock"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "ParticleColor": "#0000f4"
+  },
+  "PlayerAnimationsId": "Block"
+}

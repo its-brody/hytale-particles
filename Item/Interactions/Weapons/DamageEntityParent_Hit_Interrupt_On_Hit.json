@@ -1,0 +1,37 @@
+{
+  "Type": "Serial",
+  "Interactions": [
+    "DamageEntityParent_On_Hit",
+    {
+      "Type": "EffectCondition",
+      "Entity": "Target",
+      "EntityEffectIds": [
+        "Hit_Interrupt_Eligible"
+      ],
+      "Match": "All",
+      "Next": {
+        "Type": "EffectCondition",
+        "Entity": "Target",
+        "EntityEffectIds": [
+          "Hit_Interrupt_Flinch",
+          "Hit_Interrupt_Enraged",
+          "Hit_Interrupt_Recovery_Pending"
+        ],
+        "Match": "None",
+        "Next": {
+          "Type": "Serial",
+          "Interactions": [
+            "Hit_Interrupt_Cancel_Attack",
+            "Hit_Interrupt_Apply_Stun",
+            {
+              "Type": "ApplyEffect",
+              "Entity": "Target",
+              "EffectId": "Hit_Interrupt_Flinch"
+            },
+            "Hit_Interrupt_Record_Reaction"
+          ]
+        }
+      }
+    }
+  ]
+}

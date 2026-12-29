@@ -1,0 +1,93 @@
+{
+  "Type": "Serial",
+  "Interactions": [
+    {
+      "Type": "Simple",
+      "RunTime": 2,
+      "Effects": {
+        "Particles": [
+          {
+            "SystemId": "Goblin_Launcher_Aiming_Indicator",
+            "TargetEntityPart": "Entity",
+            "PositionOffset": {
+              "Z": 7.8
+            },
+            "RotationOffset": {
+              "Yaw": 180
+            },
+            "Scale": 0.33
+          },
+          {
+            "SystemId": "Goblin_Launcher_Charge",
+            "TargetEntityPart": "Entity",
+            "TargetNodeName": "C_Hatch",
+            "Scale": 0.33,
+            "RotationOffset": {
+              "Yaw": 90,
+              "Pitch": 90
+            }
+          }
+        ],
+        "WorldSoundEventId": "SFX_Weapon_Goblin_Cannon_Charge",
+        "ClearSoundEventOnFinish": true,
+        "ItemPlayerAnimationsId": "Goblin_Gobliterator",
+        "ItemAnimationId": "MountCannonCharge"
+      }
+    },
+    {
+      "Type": "Projectile",
+      "Config": "Projectile_Config_Goblin_Launcher_Shoot",
+      "Effects": {
+        "Particles": [
+          {
+            "SystemId": "Explosion_Medium",
+            "TargetEntityPart": "Entity",
+            "TargetNodeName": "B_Rim",
+            "Scale": 0.5,
+            "PositionOffset": {
+              "Z": 0.25,
+              "Y": -0.5
+            }
+          },
+          {
+            "SystemId": "Goblin_Launcher_Exhaust",
+            "TargetEntityPart": "Entity",
+            "TargetNodeName": "C_Hatch",
+            "Scale": 0.33,
+            "RotationOffset": {
+              "Yaw": 90,
+              "Pitch": 90
+            }
+          },
+          {
+            "SystemId": "Goblin_Launcher_Launch",
+            "Scale": 0.33,
+            "TargetNodeName": "B_Rim",
+            "PositionOffset": {
+              "Z": 0.25,
+              "Y": -0.25
+            },
+            "TargetEntityPart": "Entity",
+            "RotationOffset": {
+              "Yaw": 180
+            }
+          }
+        ],
+        "ItemPlayerAnimationsId": "Goblin_Gobliterator",
+        "ItemAnimationId": "MountCannonShoot"
+      }
+    },
+    {
+      "Type": "ClearEntityEffect",
+      "EntityEffectId": "Goblin_Launcher_Loaded"
+    },
+    {
+      "Type": "SignalNearbyVolumes",
+      "MatchKey": "Loaded",
+      "Radius": 5,
+      "SignalKeys": [
+        "shot"
+      ]
+    }
+  ]
+}

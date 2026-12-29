@@ -1,0 +1,8 @@
+{
+  "$Comment": "Dungeon variant for The Deepworks burner goblins. Same as the parent, but the flame stream places Fire_NoSpread so it cannot ignite the dungeon.",
+  "Parent": "Weapon_Flamethrower_Scrap",
+  "Quality": "Developer",
+  "Interactions": {
+    "Primary": "Root_Weapon_Flamethrower_Primary_Dungeon"
+  }
+}

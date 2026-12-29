@@ -1,0 +1,60 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Deco_Bone_Ribs.name"
+  },
+  "Parent": "Deco_Bone_Ribs_Long",
+  "Icon": "Icons/ItemsGenerated/Bone_Ribs.png",
+  "Categories": [
+    "Blocks.Deco"
+  ],
+  "Set": "Bones",
+  "BlockType": {
+    "CustomModel": "Blocks/Structures/Tubes/Corner.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Blocks/Structures/Tubes/Corner_Textures/Bone.png",
+        "Weight": 1
+      }
+    ],
+    "HitboxType": "Branch_Corner",
+    "VariantRotation": "UpDownNESW",
+    "Support": {
+      "North": [
+        {
+          "FaceType": "Full"
+        },
+        {
+          "Support": "Ignored",
+          "FaceType": "Branch"
+        }
+      ],
+      "Up": [
+        {
+          "FaceType": "Full"
+        }
+      ],
+      "Down": [
+        {
+          "Rotate": false,
+          "Support": "Ignored",
+          "FaceType": "Branch",
+          "SelfFaceType": "Branch"
+        }
+      ]
+    },
+    "Supporting": {
+      "North": [
+        {
+          "FaceType": "Branch"
+        }
+      ],
+      "Up": [
+        {
+          "FaceType": "Branch"
+        }
+      ]
+    },
+    "ParticleColor": "#dccd97",
+    "TextureComputedColor": "#D3C890"
+  }
+}

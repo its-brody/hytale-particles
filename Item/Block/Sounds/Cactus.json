@@ -1,0 +1,9 @@
+{
+  "SoundEvents": {
+    "Walk": "SFX_Cactus_Walk",
+    "Land": "SFX_Cactus_Land",
+    "Hit": "SFX_Cactus_Hit",
+    "Break": "SFX_Cactus_Break",
+    "Build": "SFX_Default_Build"
+  }
+}

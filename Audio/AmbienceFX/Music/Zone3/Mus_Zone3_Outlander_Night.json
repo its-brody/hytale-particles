@@ -1,0 +1,18 @@
+{
+  "Conditions": {
+    "DayTime": {
+      "Min": 19,
+      "Max": 5
+    },
+    "EnvironmentTagPattern": {
+      "Op": "Equals",
+      "Tag": "Outlander"
+    }
+  },
+  "MusicContainer": {
+    "Parent": "Track_Z3V_Outlander_Village_Night",
+    "AudioCategory": "AudioCat_Music_In_Game",
+    "LoopCount": 0
+  },
+  "Priority": 50
+}

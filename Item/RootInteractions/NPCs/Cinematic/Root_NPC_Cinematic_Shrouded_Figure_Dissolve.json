@@ -1,0 +1,34 @@
+{
+  "Interactions": [
+    {
+      "Type": "ClearEntityEffect",
+      "EntityEffectId": "Shrouded_Figure_Void_Glow",
+      "Entity": "Owner"
+    },
+    {
+      "Type": "SignalNearbyVolumes",
+      "Radius": 50,
+      "SignalKeys": [
+        "Cinematic_Trigger"
+      ],
+      "Next": {
+        "Type": "ApplyEffect",
+        "EffectId": "Void_Dissolve",
+        "Entity": "Owner",
+        "Duration": 10,
+        "Next": {
+          "Type": "Simple",
+          "RunTime": 7.5,
+          "Next": {
+            "Type": "TriggerAbilityFX",
+            "SystemId": "Dungeon_Goblin_Void_Soul_Figure",
+            "Next": {
+              "Type": "RemoveEntity",
+              "Entity": "Owner"
+            }
+          }
+        }
+      }
+    }
+  ]
+}

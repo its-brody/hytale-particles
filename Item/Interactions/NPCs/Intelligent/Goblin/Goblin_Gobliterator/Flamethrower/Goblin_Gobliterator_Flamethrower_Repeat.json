@@ -1,0 +1,9 @@
+{
+  "Type": "Repeat",
+  "Repeat": 35,
+  "ForkInteractions": {
+    "Interactions": [
+      "Goblin_Gobliterator_Flamethrower_Parallel"
+    ]
+  }
+}

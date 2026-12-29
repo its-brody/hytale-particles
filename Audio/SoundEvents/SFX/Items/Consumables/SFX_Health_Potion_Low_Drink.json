@@ -1,0 +1,17 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/PlayerActions/Drink/Drink_01.ogg",
+        "Sounds/PlayerActions/Drink/Drink_02.ogg",
+        "Sounds/PlayerActions/Drink/Drink_03.ogg",
+        "Sounds/PlayerActions/Drink/Drink_04.ogg"
+      ],
+      "Volume": -4.062,
+      "StartDelay": 0.1
+    }
+  ],
+  "PreventSoundInterruption": true,
+  "Volume": 4.0617997398388725,
+  "Parent": "SFX_Attn_Moderate"
+}

@@ -1,0 +1,26 @@
+{
+  "Parent": "Ingredient_Void_Essence",
+  "TranslationProperties": {
+    "Name": "server.items.Ingredient_Deep_Resource.name",
+    "Description": "server.items.Ingredient_Deep_Resource.description"
+  },
+  "Icon": "Icons/ItemsGenerated/Ingredient_Deep_Resource.png",
+  "Model": "NPC/Boss/Goblin_Gobliterator/Models/Cutlery.blockymodel",
+  "Texture": "Resources/Materials/Cutlery_Goblin.png",
+  "IconProperties": {
+    "Scale": 0.5,
+    "Rotation": [
+      350,
+      162,
+      349
+    ],
+    "Translation": [
+      3,
+      -17
+    ]
+  },
+  "Quality": "Rare",
+  "ItemLevel": 25,
+  "Scale": 1.1,
+  "ItemSoundSetId": "ISS_Items_Gems"
+}

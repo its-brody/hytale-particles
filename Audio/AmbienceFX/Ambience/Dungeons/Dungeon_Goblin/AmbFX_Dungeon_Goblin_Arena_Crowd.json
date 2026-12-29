@@ -1,0 +1,24 @@
+{
+  "Conditions": {
+    "EnvironmentTagPattern": {
+      "Op": "Equals",
+      "Tag": "Dungeon_Goblin_Arena"
+    }
+  },
+  "AmbientBed": {
+    "Track": "Sounds/Environments/Dungeons/Dungeon_Goblin/Goblin_Crowd_Loop_Stereo.ogg",
+    "Volume": -6,
+    "StateBindings": [
+      {
+        "AudioState": "AudioState_Dungeon_Intensity",
+        "Deltas": [
+          {
+            "Value": "Combat",
+            "VolumeDb": 3.0
+          }
+        ]
+      }
+    ]
+  },
+  "AudioCategory": "AudioCat_Ambient"
+}

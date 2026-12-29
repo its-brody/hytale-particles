@@ -1,0 +1,50 @@
+{
+  "$Comment": "A dual sword guard without the raise and lower animations, so that the NPC can repeat it with no gap. Angle is a rotation offset from the Z axis, and AngleDistance is the cone in degrees. The very large StaminaCost value makes blocked hits almost free, so ranged hits cannot break the guard.",
+  "Type": "Wielding",
+  "Effects": {
+    "ItemPlayerAnimationsId": "Skeleton_Elite_Sword_Dual",
+    "ItemAnimationId": "Guard",
+    "ClearAnimationOnFinish": false
+  },
+  "AngledWielding": {
+    "Angle": 0,
+    "AngleDistance": 95,
+    "DamageModifiers": {
+      "Physical": 0,
+      "Projectile": 0,
+      "Poison": 0,
+      "Fire": 0,
+      "Wind": 0,
+      "Earth": 0,
+      "Water": 0,
+      "Bludgeoning": 0
+    },
+    "KnockbackModifiers": {
+      "Physical": 0.25,
+      "Projectile": 0.25,
+      "Fire": 0.25,
+      "Wind": 0.25,
+      "Earth": 0.25,
+      "Water": 0.25,
+      "Bludgeoning": 0.25
+    }
+  },
+  "StaminaCost": {
+    "Value": 1000000,
+    "CostType": "Damage"
+  },
+  "CancelOnOtherClick": false,
+  "BlockedEffects": {
+    "WorldSoundEventId": "SFX_Shield_T2_Impact",
+    "WorldParticles": [
+      {
+        "SystemId": "Shield_Block"
+      }
+    ]
+  },
+  "BlockedInteractions": {
+    "Interactions": [
+      "Skeleton_Elite_Sword_Dual_Guard_Hurt"
+    ]
+  }
+}

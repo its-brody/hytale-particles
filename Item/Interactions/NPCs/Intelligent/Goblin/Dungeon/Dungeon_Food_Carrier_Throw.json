@@ -1,0 +1,12 @@
+{
+  "$Comment": "Cosmetic food lob from a carrier into the Feastmaster's mouth. The heal itself is applied by the carrier role, not the projectile.",
+  "Type": "Simple",
+  "RunTime": 0.3,
+  "Next": {
+    "Type": "Projectile",
+    "Config": "Dungeon_Food_Throw",
+    "Tags": {
+      "AimingReference": []
+    }
+  }
+}

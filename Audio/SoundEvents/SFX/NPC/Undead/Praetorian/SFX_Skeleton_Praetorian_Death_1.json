@@ -1,0 +1,37 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/NPC/Undead/Praetorian/Praetorian_Death_VO_01.ogg",
+        "Sounds/NPC/Undead/Praetorian/Praetorian_Death_VO_02.ogg",
+        "Sounds/NPC/Undead/Praetorian/Praetorian_Death_VO_03.ogg"
+      ],
+      "RandomSettings": {
+        "MinVolume": -2.196,
+        "MaxVolume": 0,
+        "MinPitch": -1.8240371213405997,
+        "MaxPitch": 1.6500422849992202
+      },
+      "Probability": 50,
+      "Volume": -1
+    },
+    {
+      "Files": [
+        "Sounds/NPC/Undead/Praetorian/Praetorian_Death_01_Foley_01.ogg",
+        "Sounds/NPC/Undead/Praetorian/Praetorian_Death_01_Foley_02.ogg",
+        "Sounds/NPC/Undead/Praetorian/Praetorian_Death_01_Foley_03.ogg"
+      ],
+      "RandomSettings": {
+        "MinPitch": -3.8631371386483475,
+        "MaxPitch": 3.1564128700055254
+      },
+      "Volume": 3
+    }
+  ],
+  "MaxInstance": 5,
+  "Volume": 0,
+  "PreventSoundInterruption": true,
+  "AudioCategory": "AudioCat_NPC_Skeleton_Praetorian",
+  "Parent": "SFX_Attn_Moderate"
+}
+

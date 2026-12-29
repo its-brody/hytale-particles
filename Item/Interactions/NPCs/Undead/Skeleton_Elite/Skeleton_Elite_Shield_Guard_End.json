@@ -1,0 +1,9 @@
+{
+  "$Comment": "The default end of a guard. It lowers the shield. The Shield_Guard_End var replaces it with the shield bash.",
+  "Type": "Simple",
+  "RunTime": 1.5,
+  "Effects": {
+    "ItemPlayerAnimationsId": "Skeleton_Elite_Shield",
+    "ItemAnimationId": "GuardEnd"
+  }
+}

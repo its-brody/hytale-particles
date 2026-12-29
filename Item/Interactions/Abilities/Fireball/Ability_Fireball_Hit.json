@@ -1,0 +1,9 @@
+{
+  "Parent": "DamageEntityParent_Hit_Interrupt",
+  "DamageCalculator": {
+    "BaseDamage": {
+      "Fire": 28
+    }
+  },
+  "DamageAttribute": "Damage"
+}

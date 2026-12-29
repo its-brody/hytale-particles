@@ -1,0 +1,50 @@
+{
+  "Type": "Serial",
+  "Interactions": [
+    {
+      "Type": "SignalNearbyVolumes",
+      "Radius": 12,
+      "MatchKey": "C_Lower",
+      "SignalKeys": [
+        "Collision"
+      ]
+    },
+    {
+      "Type": "SendBeacon",
+      "Message": "Stalactite_Trigger"
+    },
+    {
+      "Type": "Parallel",
+      "Interactions": [
+        {
+          "Interactions": [
+            {
+              "Type": "ClearEntityEffect",
+              "EntityEffectId": "Gobliterator_Phase2_DR"
+            }
+          ]
+        },
+        {
+          "Interactions": [
+            {
+              "Type": "ClearEntityEffect",
+              "EntityEffectId": "Out_Of_Control_Effect"
+            }
+          ]
+        },
+        {
+          "Interactions": [
+            {
+              "Type": "ClearEntityEffect",
+              "EntityEffectId": "Saw_Charge_Effect"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Type": "ApplyEffect",
+      "EffectId": "Mechanical_Breakdown_Effect"
+    }
+  ]
+}

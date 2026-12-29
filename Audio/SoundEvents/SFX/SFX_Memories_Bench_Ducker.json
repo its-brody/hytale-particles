@@ -1,0 +1,39 @@
+{
+  "AudioCategory": "AudioCat_Ambient",
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/Silence.ogg"
+      ],
+      "Looping": true
+    }
+  ],
+  "Volume": 0,
+  "MaxDistance": 7,
+  "DuckingRules": [
+    {
+      "TargetCategory": "AudioCat_Music",
+      "DuckingVolumeDb": -6,
+      "AttackMs": 1000,
+      "ReleaseMs": 5000,
+      "Curve": "SCurve",
+      "ReleaseCurve": "SCurve"
+    },
+    {
+      "TargetCategory": "AudioCat_NPC",
+      "DuckingVolumeDb": -100,
+      "AttackMs": 1000,
+      "ReleaseMs": 5000,
+      "Curve": "SCurve",
+      "ReleaseCurve": "SCurve"
+    },
+    {
+      "TargetCategory": "AudioCat_BlockSounds",
+      "DuckingVolumeDb": -100,
+      "AttackMs": 1000,
+      "ReleaseMs": 5000,
+      "Curve": "SCurve",
+      "ReleaseCurve": "SCurve"
+    }
+  ]
+}

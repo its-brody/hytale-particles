@@ -1,0 +1,58 @@
+{
+  "Parent": "Soil_Gravel",
+  "Categories": [
+    "Blocks.Rocks"
+  ],
+  "Recipe": {
+    "TimeSeconds": 0,
+    "Input": [
+      {
+        "ItemId": "Rubble_Quartzite",
+        "Quantity": 3
+      }
+    ],
+    "BenchRequirement": [
+      {
+        "Type": "Crafting",
+        "Id": "Farmingbench",
+        "Categories": [
+          "Decorative"
+        ]
+      }
+    ],
+    "OutputQuantity": 1
+  },
+  "Set": "Rock_Quartzite",
+  "TranslationProperties": {
+    "Name": "server.items.Soil_Quartzite_Gravel.name"
+  },
+  "BlockType": {
+    "Gathering": {
+      "Breaking": {
+        "GatherType": "Soils",
+        "DropList": "Rubble_Quartzite"
+      }
+    },
+    "Textures": [
+      {
+        "All": "BlockTextures/Soil_Quartzite_Gravel.png",
+        "Weight": 1
+      }
+    ],
+    "TransitionTexture": "BlockTextures/Transition_Soil_Quartzite_Gravel.png",
+    "TextureComputedColor": "#938150"
+  },
+  "Icon": "Icons/ItemsGenerated/Soil_Quartzite_Gravel.png",
+  "IconProperties": {
+    "Scale": 0.58823,
+    "Rotation": [
+      22.5,
+      45,
+      22.5
+    ],
+    "Translation": [
+      0,
+      -13.5
+    ]
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "$Comment": "Cauldron phase-transition barrage: every one of the nine standard mortar arcs fires in its usual pair grouping across about eight seconds, blanketing all nine marked landing points while the Feastmaster walks to the feeding spot.",
+  "Type": "Serial",
+  "Interactions": [
+    {
+      "Type": "Projectile",
+      "Config": "Dungeon_Cauldron_Goo_Bomb_1",
+      "IgnorePitch": true,
+      "IgnoreYaw": false,
+      "RunTime": 0.25
+    },
+    {
+      "Type": "Projectile",
+      "Config": "Dungeon_Cauldron_Goo_Bomb_8",
+      "IgnorePitch": true,
+      "IgnoreYaw": false,
+      "RunTime": 1.75
+    },
+    {
+      "Type": "Projectile",
+      "Config": "Dungeon_Cauldron_Goo_Bomb_5",
+      "IgnorePitch": true,
+      "IgnoreYaw": false,
+      "RunTime": 0.25
+    },
+    {
+      "Type": "Projectile",
+      "Config": "Dungeon_Cauldron_Goo_Bomb_2",
+      "IgnorePitch": true,
+      "IgnoreYaw": false,
+      "RunTime": 1.75
+    },
+    {
+      "Type": "Projectile",
+      "Config": "Dungeon_Cauldron_Goo_Bomb_7",
+      "IgnorePitch": true,
+      "IgnoreYaw": false,
+      "RunTime": 0.25
+    },
+    {
+      "Type": "Projectile",
+      "Config": "Dungeon_Cauldron_Goo_Bomb_4",
+      "IgnorePitch": true,
+      "IgnoreYaw": false,
+      "RunTime": 1.75
+    },
+    {
+      "Type": "Projectile",
+      "Config": "Dungeon_Cauldron_Goo_Bomb_3",
+      "IgnorePitch": true,
+      "IgnoreYaw": false,
+      "RunTime": 0.25
+    },
+    {
+      "Type": "Projectile",
+      "Config": "Dungeon_Cauldron_Goo_Bomb_9",
+      "IgnorePitch": true,
+      "IgnoreYaw": false,
+      "RunTime": 1.75
+    },
+    {
+      "Type": "Projectile",
+      "Config": "Dungeon_Cauldron_Goo_Bomb_6",
+      "IgnorePitch": true,
+      "IgnoreYaw": false,
+      "RunTime": 0.1
+    }
+  ]
+}

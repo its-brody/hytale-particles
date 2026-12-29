@@ -1,0 +1,71 @@
+{
+  "Type": "GroundedCondition",
+  "Tolerance": 1,
+  "Failed": "Ability_Cast_Fail",
+  "Next": {
+    "Type": "StatsCondition",
+    "UseAbilityCost": true,
+    "Failed": "Ability_Cast_Fail",
+    "Next": {
+      "Type": "Parallel",
+      "Interactions": [
+        {
+          "Interactions": [
+            {
+              "Type": "Simple",
+              "RunTime": 0.4,
+              "HorizontalSpeedMultiplier": 0.6,
+              "Effects": {
+                "ItemPlayerAnimationsId": "Mace",
+                "ItemAnimationId": "RuneSwingUpLeftCharging"
+              }
+            },
+            {
+              "$Comment": "Scale the wave launch delay with Mace.SwingUpLeftCharged playback speed: 0.15 / 1.15 seconds. Keep the animation playing after launch for its follow-through.",
+              "Type": "Simple",
+              "RunTime": 0.13,
+              "HorizontalSpeedMultiplier": 0.6,
+              "Effects": {
+                "ItemPlayerAnimationsId": "Mace",
+                "ItemAnimationId": "SwingUpLeftCharged"
+              }
+            },
+            {
+              "Type": "LaunchAbilityProjectile",
+              "Effects": {
+                "WorldSoundEventId": "SFX_Ability_Ground_Slam_Impact"
+              },
+              "Projectile": "Projectile_Config_GroundSlam",
+              "IgnorePitch": true,
+              "Pierce": true,
+              "Distance": 6,
+              "ScaleAttribute": "AoeScale",
+              "SpeedAttribute": "Speed",
+              "Lifetime": 2,
+              "TrailParticles": "Ability_GroundSlam_Line",
+              "TrailInterval": 0.03,
+              "TrailScale": 1.2,
+              "TrailColor": "#8a5a2c"
+            }
+          ]
+        },
+        {
+          "Interactions": [
+            {
+              "Type": "TriggerCooldown",
+              "UseAbilityCooldown": true
+            }
+          ]
+        },
+        {
+          "Interactions": [
+            {
+              "Type": "ChangeStat",
+              "UseAbilityCost": true
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

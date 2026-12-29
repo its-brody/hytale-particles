@@ -1,0 +1,24 @@
+{
+  "Type": "Selector",
+  "Selector": {
+    "Id": "Donut",
+    "Height": 3,
+    "Width": 0.75,
+    "MaxRadius": 12.5,
+    "Offset": {
+      "Z": -1.375,
+      "Y": -0.25,
+      "X": 0.25
+    }
+  },
+  "HitEntity": {
+    "Interactions": [
+      {
+        "Type": "ApplyEffect",
+        "Entity": "Target",
+        "EffectId": "Club_Slam_Shockwave_Effect"
+      }
+    ]
+  },
+  "RunTime": 1.0
+}

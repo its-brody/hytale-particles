@@ -1,0 +1,14 @@
+{
+  "Conditions": {
+    "EnvironmentTagPattern": {
+      "Op": "Equals",
+      "Tag": "Scarak"
+    }
+  },
+  "MusicContainer": {
+    "Parent": "Track_Z2_Scarak_Hives",
+    "AudioCategory": "AudioCat_Music_In_Game",
+    "LoopCount": 0
+  },
+  "Priority": 50
+}

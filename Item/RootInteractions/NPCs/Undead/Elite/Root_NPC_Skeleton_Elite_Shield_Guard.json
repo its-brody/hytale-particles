@@ -1,0 +1,15 @@
+{
+  "Interactions": [
+    "Skeleton_Elite_Shield_Guard"
+  ],
+  "Tags": {
+    "Attack": [
+      "Block"
+    ]
+  },
+  "Rules": {
+    "Interrupting": [
+      "Primary"
+    ]
+  }
+}

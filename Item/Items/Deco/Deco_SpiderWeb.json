@@ -1,0 +1,108 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Deco_SpiderWeb.name"
+  },
+  "Icon": "Icons/ItemsGenerated/Deco_SpiderWeb.png",
+  "Categories": [
+    "Blocks.Deco"
+  ],
+  "BlockType": {
+    "DrawType": "Model",
+    "Opacity": "Transparent",
+    "CustomModel": "Blocks/Dungeons/SpiderWeb.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Blocks/Dungeons/SpiderWeb_Texture.png",
+        "Weight": 1
+      }
+    ],
+    "VariantRotation": "UpDownNESW",
+    "Flags": {},
+    "IgnoreSupportWhenPlaced": true,
+    "Gathering": {
+      "Tools": [
+        {
+          "Type": "Shears"
+        }
+      ],
+      "Soft": {
+        "DropList": "Empty"
+      }
+    },
+    "Support": {
+      "Down": [
+        {
+          "FaceType": "Full"
+        }
+      ],
+      "North": [
+        {
+          "FaceType": "Full"
+        }
+      ]
+    },
+    "BlockParticleSetId": "Dust",
+    "BlockSoundSetId": "Web",
+    "PhysicalMaterialId": "Foliage",
+    "CustomModelScale": 0.7,
+    "ParticleColor": "#c4c3c3",
+    "Interactions": {
+      "Collision": {
+        "Interactions": [
+          {
+            "Type": "ApplyEffect",
+              "EffectId": {
+                "ApplyConditions": [
+                  {
+                    "Id": "HasEffect",
+                    "EffectId": "Immunity_Webs",
+                    "Inverse": true
+                  },
+                  {
+                    "$Comment": "Not applied to players as those are already subject to MovementSettings",
+                    "Id": "IsPlayer",
+                    "Inverse": true
+                  }
+                ],
+                "Duration": 1,
+                "OverlapBehavior": "Overwrite",
+                "ApplicationEffects": {
+                  "$Comment": "This value seems to match the player effect of a MovementSetting horizontal modifier of 0.65",
+                  "HorizontalSpeedMultiplier": 0.2
+                }
+              }
+          }
+        ]
+      }
+    },
+    "TextureComputedColor": "#C5C3C3",
+    "MovementSettings": {
+      "HorizontalSpeedMultiplier": 0.45,
+      "TerminalVelocityModifier": 0.45,
+      "JumpForceMultiplier": 0.45,
+      "Drag": 0.82
+    }
+  },
+  "PlayerAnimationsId": "Block",
+  "IconProperties": {
+    "Scale": 0.58823,
+    "Translation": [
+      4.3,
+      -17.3
+    ],
+    "Rotation": [
+      22.5,
+      45,
+      22.5
+    ]
+  },
+  "Tags": {
+    "Type": [
+      "Deco"
+    ],
+    "Family": [
+      "Web"
+    ]
+  },
+  "ItemSoundSetId": "ISS_Blocks_Wood"
+}

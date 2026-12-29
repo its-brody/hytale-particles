@@ -1,0 +1,18 @@
+{
+  "$Comment": "Aim-down-sights root for the test zoom rifle. Holding Secondary runs a chain of stages (Stage1 -> Stage2 -> terminal hold) that step the zoom up through three levels via each step's InteractionEffects.Zoom. Every stage is Charging with no 0.0 Next entry, so releasing Secondary at any point ends the chain immediately and the zoom clears (no timer to wait out); held past each stage's threshold the zoom steps up. Reticle overlay, no sniper scope.",
+  "Rules": {
+    "BlockedBy": [
+      "Secondary",
+      "Ability1",
+      "Ability2",
+      "Ability3",
+      "Use",
+      "Pick",
+      "SwapFrom",
+      "SwapTo"
+    ]
+  },
+  "Interactions": [
+    "Test_Zoom_Rifle_ADS_Stage1"
+  ]
+}

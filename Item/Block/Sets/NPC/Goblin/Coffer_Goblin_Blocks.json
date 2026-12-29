@@ -1,0 +1,6 @@
+{
+  "IncludeBlockTypes": [
+    "*Furniture_Goblin_Coffer_State_Definitions_Active",
+    "*Furniture_Goblin_Coffer_State_Definitions_Locked"
+  ]
+}

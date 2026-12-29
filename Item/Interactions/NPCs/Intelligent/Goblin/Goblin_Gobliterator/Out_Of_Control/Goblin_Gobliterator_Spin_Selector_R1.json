@@ -1,0 +1,70 @@
+{
+  "Type": "Selector",
+  "RunTime": 0.45,
+  "Selector": {
+    "Id": "Horizontal",
+    "Length": 360,
+    "Direction": "ToLeft",
+    "TestLineOfSight": true,
+    "YawStartOffset": 230,
+    "IgnorePitch": true,
+    "Anchor": "Feet",
+    "EndDistance": 6,
+    "ExtendTop": 1.2,
+    "ExtendBottom": -0.7
+  },
+  "HitEntity": {
+    "Interactions": [
+      {
+        "Type": "Replace",
+        "Var": "Out_Of_Control_Damage",
+        "DefaultValue": {
+          "Interactions": [
+            "Goblin_Gobliterator_Out_Of_Control_Damage"
+          ]
+        },
+        "DefaultOk": true
+      }
+    ]
+  },
+  "Effects": {
+    "Trails": [
+      {
+        "TrailId": "Out_Of_Control_Trail",
+        "TargetEntityPart": "Entity",
+        "TargetNodeName": "L-Forearm",
+        "PositionOffset": {
+          "Y": -1
+        },
+        "RotationOffset": {
+          "Roll": 25
+        }
+      },
+      {
+        "TrailId": "Out_Of_Control_Trail",
+        "TargetEntityPart": "Entity",
+        "TargetNodeName": "R-Forearm",
+        "PositionOffset": {
+          "Y": -1
+        },
+        "RotationOffset": {
+          "Roll": 25
+        }
+      }
+    ],
+    "Particles": [
+      {
+        "SystemId": "Gobliterator_Out_Of_Control_Spin",
+        "TargetNodeName": "Origin",
+        "TargetEntityPart": "Entity",
+        "PositionOffset": {
+          "Y": 1.5
+        }
+      }
+    ]
+  },
+  "Next": {
+    "Type": "Simple",
+    "RunTime": 0.15
+  }
+}

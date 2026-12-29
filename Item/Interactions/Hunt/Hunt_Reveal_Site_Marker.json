@@ -1,0 +1,7 @@
+{
+  "$Comment": "One full-sphere scan. Entering the hunt volume reveals the site marker when a spyglass has not found it.",
+  "Type": "RevealMapMarkersInView",
+  "FieldOfView": 360,
+  "MaxDistance": 256,
+  "ScanInterval": 0.25
+}

@@ -1,0 +1,5 @@
+{
+  "Authority": "Server",
+  "Values": [ "Lower", "Low", "Norm", "High", "Higher" ],
+  "DefaultValue": "Norm"
+}

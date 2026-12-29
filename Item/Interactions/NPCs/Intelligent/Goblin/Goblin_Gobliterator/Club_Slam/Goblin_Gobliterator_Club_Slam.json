@@ -1,0 +1,52 @@
+{
+  "Type": "Serial",
+  "Interactions": [
+    {
+      "Type": "ApplyEffect",
+      "EffectId": "Club_Slam_Charge"
+    },
+    {
+      "Type": "Simple",
+      "RunTime": 1.5,
+      "Effects": {
+        "ItemPlayerAnimationsId": "Goblin_Gobliterator",
+        "ItemAnimationId": "ClubSlamCharging",
+        "Particles": [
+          {
+            "SystemId": "Mace_Charging",
+            "TargetEntityPart": "Entity",
+            "TargetNodeName": "R-Hand",
+            "PositionOffset": {
+              "Y": -1.2
+            },
+            "Scale": 3
+          },
+          {
+            "SystemId": "Gobliterator_Slam_Warning",
+            "TargetEntityPart": "Entity",
+            "PositionOffset": {
+              "Z": 5.5,
+              "X": -1
+            },
+            "TargetNodeName": "Origin"
+          }
+        ]
+      }
+    },
+    {
+      "Type": "Simple",
+      "RunTime": 0.16,
+      "Effects": {
+        "ItemPlayerAnimationsId": "Goblin_Gobliterator",
+        "ItemAnimationId": "ClubSlamSwing",
+        "WorldSoundEventId": "SFX_Gobliterator_Club_Slam_Swing"
+      }
+    },
+    {
+      "Type": "SendBeacon",
+      "Message": "Stalactite_Trigger"
+    },
+    "Goblin_Gobliterator_Club_Slam_Swing_Selector",
+    "Goblin_Gobliterator_Club_Slam_Shockwave_Parallel"
+  ]
+}

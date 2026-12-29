@@ -1,0 +1,11 @@
+{
+  "Type": "Simple",
+  "OnItemChangeBehavior": "Ignore",
+  "Effects": {
+    "ItemPlayerAnimationsId": "Skeleton_Elite_Sword_Dual",
+    "ItemAnimationId": "EquipKneel",
+    "WaitForAnimationToFinish": false,
+    "WorldSoundEventId": "SFX_Skeleton_Elite_Dual_Sword_Equip"
+  },
+  "RunTime": 3.0
+}

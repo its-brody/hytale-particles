@@ -1,0 +1,32 @@
+{
+  "Parent": "Template_Lore_Note",
+  "Quality": "Template",
+  "TranslationProperties": {
+    "Name": "server.items.Template_Lore_Note_Pages_B.name"
+  },
+  "BlockType": {
+    "CustomModel": "Blocks/Miscellaneous/Note_Pages.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Blocks/Miscellaneous/Note_Journal_Texture02.png",
+        "Weight": 1
+      }
+    ],
+    "HitboxType": "Block_Flat",
+    "ParticleColor": "#FFDA9E",
+    "TextureComputedColor": "#D3AF7F"
+  },
+  "Icon": "Icons/ItemsGenerated/Template_Lore_Note_Pages_B.png",
+  "IconProperties": {
+    "Scale": 1.2,
+    "Rotation": [
+      165,
+      135,
+      130
+    ],
+    "Translation": [
+      -0.5,
+      -2.5
+    ]
+  }
+}

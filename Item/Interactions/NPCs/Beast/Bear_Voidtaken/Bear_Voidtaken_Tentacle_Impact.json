@@ -1,0 +1,16 @@
+{
+  "$Comment": "The paw-storm impact burst fires in the same interaction as the tentacle spawn, so it marks the actual eruption rather than an independent damage timer.",
+  "Type": "Simple",
+  "RunTime": 0,
+  "Effects": {
+    "Particles": [
+      {
+        "SystemId": "Bear_Voidtaken_Tentacle_Paw",
+        "TargetEntityPart": "Entity",
+        "DetachedFromModel": true,
+        "Scale": 1,
+        "PositionOffset": { "X": 0, "Y": 0, "Z": 0 }
+      }
+    ]
+  }
+}

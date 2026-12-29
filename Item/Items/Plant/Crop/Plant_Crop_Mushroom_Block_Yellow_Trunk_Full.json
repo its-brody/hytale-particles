@@ -1,0 +1,31 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Plant_Crop_Mushroom_Block_Yellow_Trunk_Full.name"
+  },
+  "Parent": "Plant_Crop_Mushroom_Block_Yellow_Trunk",
+  "Categories": [
+    "Blocks.Plants"
+  ],
+  "BlockType": {
+    "Textures": [
+      {
+        "Weight": 1,
+        "Sides": "BlockTextures/Mushroom_Block_Yellow_Trunk_Side.png",
+        "UpDown": "BlockTextures/Mushroom_Block_Yellow_Trunk_Full.png"
+      }
+    ]
+  },
+  "Icon": "Icons/ItemsGenerated/Plant_Crop_Mushroom_Block_Yellow_Trunk_Full.png",
+  "IconProperties": {
+    "Scale": 0.58823,
+    "Rotation": [
+      22.5,
+      45,
+      22.5
+    ],
+    "Translation": [
+      0,
+      -13.5
+    ]
+  }
+}

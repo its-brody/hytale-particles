@@ -1,0 +1,12 @@
+{
+  "Conditions": {
+    "Space": ["Tiny", "Small", "Medium"],
+    "Shelter": ["Enclosed"],
+    "Surfaces": ["Reflective"]
+  },
+  "Priority": 1,
+  "SoundEffect": {
+    "ReverbEffectId": "Rev_Cave",
+    "IsInstant": false
+  }
+}

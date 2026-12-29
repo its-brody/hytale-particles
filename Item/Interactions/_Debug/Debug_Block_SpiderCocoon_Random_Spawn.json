@@ -1,0 +1,42 @@
+{
+  "Type": "SpawnNPC",
+  "Effects": {
+    "WorldSoundEventId": "SFX_Cocoon_Break"
+  },
+  "SpawnChance": 1.0,
+  "WeightedEntityIds": [
+    {
+      "Id": "Spider_Cave_Spiderling",
+      "Weight": 150,
+      "CountRange": [3, 6]
+    },
+    {
+      "Id": "Goblin_Scrapper",
+      "Weight": 15,
+      "CountRange": [1, 2]
+    },
+    {
+      "Id": "Goblin_Turret",
+      "Weight": 15,
+      "CountRange": [1, 2]
+    },
+    {
+      "Id": "Goblin_Lobber",
+      "Weight": 10
+    },
+    {
+      "Id": "Goblin_Miner",
+      "Weight": 6
+    },
+    {
+      "Id": "Goblin_Burner",
+      "Weight": 4
+    }
+  ],
+  "DistanceRange": [0.75, 1.5],
+  "SpawnVelocity": 3.0,
+  "AllowMidAirSpawn": true,
+  "RequireFullCubeClearance": false,
+  "CenterHitboxOnPosition": true,
+  "SpawnState": "Alerted"
+}

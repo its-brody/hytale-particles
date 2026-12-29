@@ -1,0 +1,34 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/NPC/Beasts/Toad_Rhino/Toad_Rhino_Tongue_Whoosh_Foley_01.ogg",
+        "Sounds/NPC/Beasts/Toad_Rhino/Toad_Rhino_Tongue_Whoosh_Foley_02.ogg",
+        "Sounds/NPC/Beasts/Toad_Rhino/Toad_Rhino_Tongue_Whoosh_Foley_03.ogg"
+      ],
+      "RandomSettings": {
+        "MinPitch": -1.8240371213405997,
+        "MaxPitch": 1.6500422849992202,
+        "MinVolume": -4.458
+      },
+      "StartDelay": 0.1
+    },
+    {
+      "Files": [
+        "Sounds/NPC/Beasts/Toad_Rhino/Toad_Rhino_Tongue_Whoosh_VO_01.ogg",
+        "Sounds/NPC/Beasts/Toad_Rhino/Toad_Rhino_Tongue_Whoosh_VO_02.ogg",
+        "Sounds/NPC/Beasts/Toad_Rhino/Toad_Rhino_Tongue_Whoosh_VO_03.ogg"
+      ],
+      "Probability": 50,
+      "StartDelay": 0.2,
+      "RandomSettings": {
+        "MinPitch": -1.8240371213405997
+      }
+    }
+  ],
+  "PreventSoundInterruption": true,
+  "Volume": 0,
+  "AudioCategory": "AudioCat_NPC_Toad_Rhino",
+  "Parent": "SFX_Attn_Moderate",
+  "SpatialBlend": 0.5
+}

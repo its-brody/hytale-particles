@@ -1,0 +1,56 @@
+{
+  "AudioCategory": "AudioCat_Ambient",
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/Magic/Portals/Portal_Loop_Layer_1_01.ogg"
+      ],
+      "RandomSettings": {
+        "MinPitch": -2,
+        "MaxPitch": 2
+      },
+      "StartDelay": 0,
+      "Looping": true
+    },
+    {
+      "Files": [
+        "Sounds/Magic/Portals/Portal_Loop_Layer_2_01.ogg"
+      ],
+      "RandomSettings": {
+        "MinPitch": -2,
+        "MaxPitch": 2
+      },
+      "StartDelay": 0,
+      "Looping": true
+    },
+    {
+      "Files": [
+        "Sounds/Magic/Portals/Portal_Loop_Layer_3_01.ogg"
+      ],
+      "RandomSettings": {
+        "MinPitch": -2,
+        "MaxPitch": 2
+      },
+      "StartDelay": 0,
+      "Looping": true
+    },
+    {
+      "Files": [
+        "Sounds/Magic/Portals/Portal_Loop_Random_01.ogg",
+        "Sounds/Magic/Portals/Portal_Loop_Random_02.ogg",
+        "Sounds/Magic/Portals/Portal_Loop_Random_03.ogg",
+        "Sounds/Magic/Portals/Portal_Loop_Random_04.ogg"
+      ],
+      "RandomSettings": {
+        "MinPitch": -2,
+        "MaxPitch": 2
+      },
+      "StartDelay": 0,
+      "Looping": true
+    }
+  ],
+  "MaxInstance": 10,
+  "Volume": 0,
+  "Parent": "SFX_Attn_VeryQuiet",
+  "SpatialBlend": 0.4
+}

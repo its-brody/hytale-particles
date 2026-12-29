@@ -1,0 +1,12 @@
+{
+  "Type": "UseBlock",
+  "Failed": {
+    "Type": "PlaceModeSelect",
+    "DefaultInteractions": "Place_Drag",
+    "ReplaceInteractions": "Creative_Place_Replace",
+    "RetypeInteractions": "Creative_Place_Retype",
+    "ExtrudeInteractions": "Creative_Place_Extrude",
+    "SurfaceDrawInteractions": "Creative_Place_SurfaceDraw",
+    "FastPlaceInteractions": "Place_Drag"
+  }
+}
