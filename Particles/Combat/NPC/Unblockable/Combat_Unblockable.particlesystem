@@ -1,0 +1,30 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "Unblockable_Particles",
+      "PositionOffset": {
+        "Y": 1
+      }
+    },
+    {
+      "SpawnerId": "Unblockable_Mist",
+      "PositionOffset": {
+        "Y": 1
+      }
+    },
+    {
+      "SpawnerId": "Unblockable_Sparks",
+      "PositionOffset": {
+        "Y": 0.5
+      }
+    },
+    {
+      "SpawnerId": "Unblockable_Lines",
+      "PositionOffset": {
+        "Y": 1,
+        "X": 0
+      }
+    }
+  ],
+  "BoundingRadius": 10
+}

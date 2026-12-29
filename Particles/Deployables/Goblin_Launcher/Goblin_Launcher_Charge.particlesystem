@@ -1,0 +1,35 @@
+{
+  "$Comment": "Creates charging animation effects for the Goblin Launcher.",
+  "Spawners": [
+    {
+      "SpawnerId": "Goblin_Launcher_Charge_Glow"
+    },
+    {
+      "SpawnerId": "Goblin_Launcher_Charge_Electricity",
+      "PositionOffset": {
+        "Z": 0.5
+      }
+    },
+    {
+      "SpawnerId": "Goblin_Launcher_Charge_Vacuum_Air",
+      "RotationOffset": {
+        "Pitch": 90
+      },
+      "PositionOffset": {
+        "Z": -4
+      }
+    },
+    {
+      "SpawnerId": "Goblin_Launcher_Charge_Vacuum_Energy",
+      "RotationOffset": {
+        "Pitch": 90
+      },
+      "PositionOffset": {
+        "Z": -4
+      }
+    }
+  ],
+  "IsImportant": true,
+  "CullDistance": 128,
+  "LifeSpan": 2
+}

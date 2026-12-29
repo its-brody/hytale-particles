@@ -1,0 +1,115 @@
+{
+ "$Comment": "Sludge layer of the large goo pool left by the Feastmaster vomit, sized to match its damage area.",
+ "RenderMode": "Erosion",
+ "ParticleRotationInfluence": "None",
+ "ParticleLifeSpan": {
+  "Min": 5,
+  "Max": 8
+ },
+ "ParticleRotateWithSpawner": true,
+ "TrailSpawnerPositionMultiplier": 1,
+ "TrailSpawnerRotationMultiplier": 1,
+ "Particle": {
+  "Texture": "Particles/Textures/Rnd/Splash3.png",
+  "ScaleRatioConstraint": "OneToOne",
+  "UVOption": "RandomFlipUV",
+  "Animation": {
+   "0": {
+    "Opacity": 0,
+    "Color": "#636800",
+    "Scale": {
+     "X": {
+      "Min": 0,
+      "Max": 0
+     }
+    }
+   },
+   "5": {
+    "Opacity": 0
+   },
+   "20": {
+    "Opacity": 1,
+    "Scale": {
+     "X": {
+      "Min": 1,
+      "Max": 1
+     }
+    }
+   },
+   "40": {
+    "Opacity": 1
+   },
+   "100": {
+    "Opacity": 0,
+    "Color": "#414126",
+    "Scale": {
+     "X": {
+      "Min": 1,
+      "Max": 1
+     }
+    }
+   }
+  },
+  "SoftParticles": "Disable",
+  "InitialAnimationFrame": {
+   "Opacity": 1,
+   "Scale": {
+    "X": {
+     "Min": 0.5,
+     "Max": 1
+    }
+   },
+   "Rotation": {
+    "X": {
+     "Min": 90,
+     "Max": 90
+    },
+    "Z": {
+     "Min": 0,
+     "Max": 360
+    }
+   }
+  },
+  "CameraNearFadeStartDistance": 2,
+  "CameraNearFadeEndDistance": 3
+ },
+ "Shape": "Sphere",
+ "TotalParticles": {
+  "Min": 22,
+  "Max": 22
+ },
+ "SpawnRate": {
+  "Min": 56,
+  "Max": 56
+ },
+ "LinearFiltering": true,
+ "MaxConcurrentParticles": 22,
+ "UVMotion": {
+  "Texture": "Particles/Textures/UVMotion/FlowMapSmoke.png",
+  "AddRandomUVOffset": true,
+  "Strength": 4,
+  "Scale": 1,
+  "StrengthCurveType": "DecreaseQuartIn",
+  "SpeedX": -0.2,
+  "SpeedY": -1
+ },
+ "InitialVelocity": {
+  "Speed": {
+   "Min": 30,
+   "Max": 30
+  },
+  "Yaw": {
+   "Min": -180,
+   "Max": 180
+  },
+  "Pitch": {
+   "Min": -55,
+   "Max": -18
+  }
+ },
+ "ParticleCollision": {
+  "BlockType": "Solid",
+  "Action": "Linger"
+ },
+ "CameraOffset": -0.5
+}

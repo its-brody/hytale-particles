@@ -1,0 +1,41 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "Windstrike_Sparks",
+      "PositionOffset": {
+        "Z": 1
+      },
+      "RotationOffset": {
+        "Roll": 45
+      }
+    },
+    {
+      "SpawnerId": "Wind_Blade",
+      "RotationOffset": {
+        "Roll": 45
+      }
+    },
+    {
+      "SpawnerId": "Windstrike_Distortion",
+      "PositionOffset": {
+        "Z": 1
+      },
+      "RotationOffset": {
+        "Yaw": 90,
+        "Roll": 45
+      }
+    },
+    {
+      "SpawnerId": "Windstrike_Distortion2",
+      "RotationOffset": {
+        "Roll": 45
+      }
+    },
+    {
+      "SpawnerId": "Wind_Blade_Core",
+      "RotationOffset": {
+        "Roll": -45
+      }
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "Particle": {
+    "Texture": "Particles/Textures/Shapes/EarthSpike.png",
+    "Animation": {
+      "0": {
+        "Opacity": 0,
+        "Scale": {
+          "X": {
+            "Min": 1,
+            "Max": 1
+          },
+          "Y": {
+            "Max": 1,
+            "Min": 1
+          }
+        },
+        "Color": "#ffedcd"
+      },
+      "3": {
+        "Scale": {
+          "X": {
+            "Min": 1,
+            "Max": 1
+          },
+          "Y": {
+            "Max": 1,
+            "Min": 1
+          }
+        },
+        "Color": "#ff8b09"
+      },
+      "30": {},
+      "99": {
+        "Opacity": 1,
+        "Scale": {
+          "X": {
+            "Min": 1,
+            "Max": 1
+          },
+          "Y": {
+            "Max": 1,
+            "Min": 1
+          }
+        },
+        "Color": "#ce977e"
+      },
+      "100": {
+        "Opacity": 0
+      }
+    },
+    "InitialAnimationFrame": {
+      "Scale": {
+        "X": {
+          "Min": 0.35,
+          "Max": 0.35
+        },
+        "Y": {
+          "Min": 0.25,
+          "Max": 0.25
+        }
+      },
+      "Opacity": 1,
+      "Color": "#ce977e",
+      "FrameIndex": {
+        "Min": 0,
+        "Max": 1
+      }
+    },
+    "ScaleRatioConstraint": "None",
+    "FrameSize": {
+      "Width": 64,
+      "Height": 128
+    },
+    "UVOption": "RandomFlipU"
+  },
+  "SpawnRate": {
+    "Min": 22,
+    "Max": 22
+  },
+  "SpawnBurst": false,
+  "MaxConcurrentParticles": 1,
+  "TotalParticles": {
+    "Min": 1,
+    "Max": 1
+  },
+  "ParticleLifeSpan": {
+    "Min": 0.3,
+    "Max": 0.3
+  },
+  "RenderMode": "Erosion",
+  "ParticleRotationInfluence": "BillboardY",
+  "UseEmitDirection": false,
+  "CameraOffset": -0.24,
+  "ParticleRotateWithSpawner": false,
+  "Attractors": [
+    {
+      "DampingMultiplier": {
+        "X": 1,
+        "Z": 1,
+        "Y": 0.6
+      }
+    }
+  ],
+  "InitialVelocity": {
+    "Speed": {
+      "Min": 0.8,
+      "Max": 0.8
+    },
+    "Pitch": {
+      "Min": 90,
+      "Max": 90
+    }
+  },
+  "LightInfluence": 1
+}

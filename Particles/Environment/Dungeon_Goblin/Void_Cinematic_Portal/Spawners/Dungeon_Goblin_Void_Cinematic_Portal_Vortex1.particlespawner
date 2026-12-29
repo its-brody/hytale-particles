@@ -1,0 +1,120 @@
+{
+  "$Comment": "Large outer vortex of the void rift.",
+  "RenderMode": "BlendLinear",
+  "ParticleRotationInfluence": "None",
+  "LinearFiltering": true,
+  "ParticleLifeSpan": {
+    "Min": 10,
+    "Max": 10
+  },
+  "ParticleRotateWithSpawner": true,
+  "TrailSpawnerPositionMultiplier": 1,
+  "TrailSpawnerRotationMultiplier": 1,
+  "SpawnRate": {
+    "Min": 1,
+    "Max": 1
+  },
+  "Particle": {
+    "Texture": "Particles/Textures/Circles/Portal_Inside_Bright.png",
+    "ScaleRatioConstraint": "None",
+    "SoftParticles": "Disable",
+    "Animation": {
+      "0": {
+        "Opacity": 0,
+        "Color": "#000000",
+        "Scale": {
+          "X": {
+            "Min": 1,
+            "Max": 1
+          },
+          "Y": {
+            "Min": 1,
+            "Max": 1
+          }
+        },
+        "Rotation": {
+          "Z": {
+            "Min": 0,
+            "Max": 0
+          }
+        }
+      },
+      "5": {
+        "Opacity": 1,
+        "Color": "#000000"
+      },
+      "20": {
+        "Color": "#000000",
+        "Opacity": 1
+      },
+      "40": {
+        "FrameIndex": {
+          "Min": 0,
+          "Max": 0
+        },
+        "Opacity": 1,
+        "Color": "#000000"
+      },
+      "60": {
+        "Color": "#000000",
+        "Opacity": 1
+      },
+      "80": {
+        "Color": "#000000",
+        "Opacity": 1
+      },
+      "100": {
+        "Opacity": 0,
+        "Color": "#000000",
+        "Scale": {
+          "X": {
+            "Min": 0,
+            "Max": 0
+          },
+          "Y": {
+            "Min": 0,
+            "Max": 0
+          }
+        },
+        "Rotation": {
+          "Z": {
+            "Min": -720,
+            "Max": -720
+          }
+        }
+      }
+    },
+    "InitialAnimationFrame": {
+      "Scale": {
+        "X": {
+          "Min": 70,
+          "Max": 80
+        },
+        "Y": {
+          "Min": 70,
+          "Max": 80
+        }
+      },
+      "Opacity": 1
+    },
+    "UVOption": "RandomFlipUV"
+  },
+  "InitialVelocity": {
+    "Speed": {
+      "Min": 5,
+      "Max": 5
+    }
+  },
+  "UVMotion": {
+    "Texture": "Particles/Textures/UVMotion/FlowMapSwirl.png",
+    "SpeedX": 0,
+    "Strength": 5,
+    "Scale": 1
+  },
+  "MaxConcurrentParticles": 5,
+  "SpawnBurst": true,
+  "WaveDelay": {
+    "Min": 2,
+    "Max": 2
+  }
+}

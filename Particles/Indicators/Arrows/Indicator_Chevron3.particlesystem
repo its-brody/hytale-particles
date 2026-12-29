@@ -1,0 +1,10 @@
+{
+  "$Comment": "This particle system creates a floating set of 3 red chevron indicators. Useful for drawing attention to things.",
+  "Spawners": [
+    {
+      "SpawnerId": "Indicator_Chevron3"
+    }
+  ],
+  "CullDistance": 128,
+  "IsImportant": true
+}

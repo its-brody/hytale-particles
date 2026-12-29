@@ -1,0 +1,26 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "Furnace_Sparks",
+      "RotationOffset": {
+        "Roll": -90
+      },
+      "PositionOffset": {
+        "Y": 0.2,
+        "Z": -0.3
+      }
+    },
+    {
+      "SpawnerId": "Fireplace_Distortion"
+    },
+    {
+      "SpawnerId": "Sparks_Directional_Salvage",
+      "RotationOffset": {
+        "Yaw": 180
+      },
+      "PositionOffset": {
+        "Z": -0.6
+      }
+    }
+  ]
+}

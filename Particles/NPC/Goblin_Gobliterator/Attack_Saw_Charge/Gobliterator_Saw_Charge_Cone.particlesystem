@@ -1,0 +1,42 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "Gobliterator_Saw_Charge_Front_Lines",
+      "PositionOffset": {
+        "Z": 5
+      },
+      "StartDelay": 0.3
+    },
+    {
+      "SpawnerId": "Gobliterator_Saw_Charge_Front_Glow",
+      "PositionOffset": {
+        "Z": 4.9
+      },
+      "StartDelay": 0.3
+    },
+    {
+      "SpawnerId": "Gobliterator_Saw_Charge_Side_Lines",
+      "PositionOffset": {
+        "Z": 4
+      },
+      "StartDelay": 0.3
+    },
+    {
+      "SpawnerId": "Gobliterator_Saw_Charge_Trail",
+      "PositionOffset": {
+        "Z": -1
+      },
+      "StartDelay": 0.3
+    },
+    {
+      "SpawnerId": "Gobliterator_Saw_Charge_Trail_Lines",
+      "PositionOffset": {
+        "Z": -1
+      },
+      "StartDelay": 0.3
+    }
+  ],
+  "CullDistance": 128,
+  "IsImportant": true,
+  "LifeSpan": 1
+}

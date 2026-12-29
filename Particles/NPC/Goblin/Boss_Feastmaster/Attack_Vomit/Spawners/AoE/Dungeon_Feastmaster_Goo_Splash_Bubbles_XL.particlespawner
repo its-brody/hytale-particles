@@ -1,0 +1,108 @@
+{
+ "$Comment": "Bubbles layer of the xl goo pool left by the Feastmaster vomit, sized to match its damage area.",
+ "RenderMode": "Erosion",
+ "ParticleRotationInfluence": "Billboard",
+ "ParticleLifeSpan": {
+  "Min": 1,
+  "Max": 1.5
+ },
+ "ParticleRotateWithSpawner": true,
+ "TrailSpawnerPositionMultiplier": 1,
+ "TrailSpawnerRotationMultiplier": 1,
+ "Particle": {
+  "Texture": "Particles/Textures/Shapes/Bubble_ErosionGS.png",
+  "ScaleRatioConstraint": "OneToOne",
+  "UVOption": "RandomFlipUV",
+  "Animation": {
+   "0": {
+    "Opacity": 0,
+    "Color": "#818800",
+    "Scale": {
+     "X": {
+      "Min": 0,
+      "Max": 0
+     }
+    }
+   },
+   "5": {
+    "Opacity": 0
+   },
+   "20": {
+    "Opacity": 1
+   },
+   "40": {
+    "Opacity": 1,
+    "Scale": {
+     "X": {
+      "Min": 1,
+      "Max": 1
+     }
+    }
+   },
+   "60": {
+    "Opacity": 1
+   },
+   "100": {
+    "Opacity": 0,
+    "Color": "#787845",
+    "Scale": {
+     "X": {
+      "Min": 1.5,
+      "Max": 1.7
+     }
+    }
+   }
+  },
+  "SoftParticles": "Disable",
+  "InitialAnimationFrame": {
+   "Opacity": 1,
+   "Scale": {
+    "X": {
+     "Min": 0.4,
+     "Max": 0.6
+    }
+   }
+  },
+  "CameraNearFadeStartDistance": 2,
+  "CameraNearFadeEndDistance": 3
+ },
+ "Shape": "Sphere",
+ "TotalParticles": {
+  "Min": 30,
+  "Max": 30
+ },
+ "SpawnRate": {
+  "Min": 3,
+  "Max": 3
+ },
+ "LinearFiltering": true,
+ "MaxConcurrentParticles": 30,
+ "InitialVelocity": {
+  "Speed": {
+   "Min": 40,
+   "Max": 40
+  },
+  "Yaw": {
+   "Min": -180,
+   "Max": 180
+  },
+  "Pitch": {
+   "Min": -50,
+   "Max": -15
+  }
+ },
+ "ParticleCollision": {
+  "BlockType": "Solid",
+  "Action": "Linger"
+ },
+ "CameraOffset": -0.4,
+ "UVMotion": {
+  "Texture": "Particles/Textures/UVMotion/FlowMapSmoke.png",
+  "AddRandomUVOffset": true,
+  "Strength": 4,
+  "Scale": 1,
+  "StrengthCurveType": "DecreaseQuartIn",
+  "SpeedX": -0.2,
+  "SpeedY": -1
+ }
+}

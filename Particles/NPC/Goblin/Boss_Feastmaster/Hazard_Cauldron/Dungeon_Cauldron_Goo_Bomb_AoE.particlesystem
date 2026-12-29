@@ -1,0 +1,33 @@
+{
+  "$Comment": "Creates a puddle of bubbling goo on the ground for a few seconds.",
+  "Spawners": [
+    {
+      "SpawnerId": "Dungeon_Cauldron_Goo_Bomb_AoE_Sludge",
+      "PositionOffset": {
+        "Y": 1
+      }
+    },
+    {
+      "SpawnerId": "Dungeon_Cauldron_Goo_Bomb_AoE_Sludge2",
+      "PositionOffset": {
+        "Y": 1
+      }
+    },
+    {
+      "SpawnerId": "Dungeon_Cauldron_Goo_Bomb_AoE_Bubbles",
+      "StartDelay": 0.3,
+      "PositionOffset": {
+        "Y": 1
+      }
+    },
+    {
+      "SpawnerId": "Dungeon_Cauldron_Goo_Bomb_AoE_Ring",
+      "PositionOffset": {
+        "Y": -0.4
+      }
+    }
+  ],
+  "CullDistance": 64,
+  "IsImportant": true,
+  "LifeSpan": 10
+}

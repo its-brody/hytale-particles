@@ -1,0 +1,13 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "Gobliterator_Rocket_Indicator_Target",
+      "PositionOffset": {
+        "Y": 0.02
+      }
+    }
+  ],
+  "IsImportant": true,
+  "CullDistance": 128,
+  "LifeSpan": 0.1
+}

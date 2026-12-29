@@ -1,0 +1,171 @@
+{
+  "RenderMode": "BlendLinear",
+  "ParticleRotationInfluence": "Billboard",
+  "MaxConcurrentParticles": 6,
+  "ParticleLifeSpan": {
+    "Min": 9,
+    "Max": 10
+  },
+  "SpawnRate": {
+    "Min": 1,
+    "Max": 1
+  },
+  "Particle": {
+    "Texture": "Particles/Textures/Smoke/Smoke_Cartoon.png",
+    "ScaleRatioConstraint": "None",
+    "SoftParticles": "Enable",
+    "Animation": {
+      "0": {
+        "Opacity": 0,
+        "Color": "#151e07",
+        "Scale": {
+          "X": {
+            "Min": 0.02,
+            "Max": 0.02
+          },
+          "Y": {
+            "Min": 0.1,
+            "Max": 0.1
+          }
+        }
+      },
+      "30": {
+        "Opacity": 0.8,
+        "Scale": {
+          "X": {
+            "Min": 0.25,
+            "Max": 0.25
+          },
+          "Y": {
+            "Min": 0.3,
+            "Max": 0.3
+          }
+        }
+      },
+      "40": {
+        "Opacity": 1
+      },
+      "60": {
+        "Opacity": 1,
+        "Scale": {
+          "X": {
+            "Min": 0.5,
+            "Max": 0.5
+          },
+          "Y": {
+            "Min": 0.7,
+            "Max": 0.7
+          }
+        }
+      },
+      "100": {
+        "Opacity": 0,
+        "Color": "#10120c",
+        "Scale": {
+          "X": {
+            "Min": 1,
+            "Max": 1
+          },
+          "Y": {
+            "Min": 1,
+            "Max": 1
+          }
+        }
+      }
+    },
+    "InitialAnimationFrame": {
+      "Scale": {
+        "X": {
+          "Min": 10,
+          "Max": 10
+        },
+        "Y": {
+          "Min": 15,
+          "Max": 15
+        }
+      },
+      "Opacity": 1,
+      "FrameIndex": {
+        "Min": 0,
+        "Max": 3
+      },
+      "Rotation": {
+        "Y": {
+          "Min": -10,
+          "Max": 10
+        },
+        "X": {
+          "Min": -10,
+          "Max": 10
+        },
+        "Z": {
+          "Min": 15,
+          "Max": 20
+        }
+      }
+    },
+    "UVOption": "RandomFlipUV",
+    "FrameSize": {
+      "Width": 64,
+      "Height": 64
+    }
+  },
+  "Shape": "Cube",
+  "Attractors": [
+    {
+      "DampingMultiplier": {
+        "X": 0.99,
+        "Y": 0.99,
+        "Z": 0.99
+      },
+      "LinearAcceleration": {
+        "Y": 0.7,
+        "X": 0.08,
+        "Z": -0.25
+      }
+    },
+    {
+      "Position": {
+        "Y": 80
+      },
+      "Radius": 55,
+      "DampingMultiplier": {
+        "Y": 0.9,
+        "X": 1,
+        "Z": 1
+      }
+    }
+  ],
+  "InitialVelocity": {
+    "Pitch": {
+      "Min": 85,
+      "Max": 95
+    },
+    "Speed": {
+      "Min": 0.8,
+      "Max": 0.9
+    },
+    "Yaw": {
+      "Min": -5,
+      "Max": 5
+    }
+  },
+  "TrailSpawnerPositionMultiplier": 1,
+  "TrailSpawnerRotationMultiplier": 0,
+  "ParticleRotateWithSpawner": false,
+  "LightInfluence": 0.33,
+  "SpawnBurst": true,
+  "WaveDelay": {
+    "Min": 2,
+    "Max": 2
+  },
+  "UVMotion": {
+    "Texture": "Particles/Textures/UVMotion/FlowMapSmoke.png",
+    "SpeedY": 0.15,
+    "SpeedX": 0.02,
+    "Strength": 6,
+    "Scale": 1,
+    "AddRandomUVOffset": true,
+    "StrengthCurveType": "IncreaseQuartIn"
+  }
+}

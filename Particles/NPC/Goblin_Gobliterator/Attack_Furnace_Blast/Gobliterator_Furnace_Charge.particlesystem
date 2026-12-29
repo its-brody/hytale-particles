@@ -1,0 +1,72 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "Gobliterator_Charging_Electricity",
+      "PositionOffset": {
+        "Y": 2
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Furnace_Charge_Vacuum",
+      "PositionOffset": {
+        "Y": -1.2
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Furnace_Charge_Glow",
+      "PositionOffset": {
+        "Y": 0.5
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Furnace_Charge_Glow2",
+      "PositionOffset": {
+        "Y": 0.5
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Furnace_Charge_Flames",
+      "PositionOffset": {
+        "Y": 0.6
+      },
+      "RotationOffset": {
+        "Pitch": -20
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Furnace_Charge_Flames",
+      "PositionOffset": {
+        "Y": 0.8,
+        "Z": -0.08
+      },
+      "RotationOffset": {
+        "Yaw": 90,
+        "Pitch": -20
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Furnace_Charge_Flames",
+      "PositionOffset": {
+        "Y": 0.8,
+        "Z": -0.08
+      },
+      "RotationOffset": {
+        "Yaw": -90,
+        "Pitch": -20
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Furnace_Charge_Flames",
+      "PositionOffset": {
+        "Y": 0.7
+      },
+      "RotationOffset": {
+        "Yaw": 180,
+        "Pitch": -15
+      }
+    }
+  ],
+  "LifeSpan": 1.2,
+  "CullDistance": 128,
+  "IsImportant": true
+}

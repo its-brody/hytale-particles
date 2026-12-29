@@ -1,0 +1,90 @@
+{
+  "RenderMode": "Erosion",
+  "ParticleRotationInfluence": "None",
+  "LinearFiltering": true,
+  "LightInfluence": 0.6,
+  "ParticleRotateWithSpawner": true,
+  "TrailSpawnerPositionMultiplier": 1,
+  "TrailSpawnerRotationMultiplier": 1,
+  "ParticleLifeSpan": {
+    "Min": 0.6,
+    "Max": 0.8
+  },
+  "SpawnRate": {
+    "Min": 5,
+    "Max": 6
+  },
+  "Particle": {
+    "Texture": "Particles/Textures/Rnd/Water_Splash_Small2.png",
+    "ScaleRatioConstraint": "OneToOne",
+    "UVOption": "RandomFlipU",
+    "Animation": {
+      "0": {
+        "Opacity": 1,
+        "Scale": {
+          "X": {
+            "Min": 0.2,
+            "Max": 0.2
+          }
+        },
+        "Rotation": {
+          "Z": {
+            "Min": 0,
+            "Max": 0
+          }
+        },
+        "Color": "#2766c4"
+      },
+      "15": {
+        "Opacity": 1
+      },
+      "50": {
+        "Opacity": 1
+      },
+      "80": {
+        "Color": "#3b76cc"
+      },
+      "100": {
+        "Opacity": 0,
+        "Color": "#7281cc",
+        "Scale": {
+          "X": {
+            "Min": 1,
+            "Max": 1
+          }
+        }
+      }
+    },
+    "InitialAnimationFrame": {
+      "Rotation": {
+        "Z": {
+          "Min": 0,
+          "Max": 360
+        },
+        "X": {
+          "Min": 90,
+          "Max": 90
+        }
+      },
+      "Opacity": 1,
+      "Scale": {
+        "X": {
+          "Min": 1,
+          "Max": 1.1
+        }
+      }
+    }
+  },
+  "MaxConcurrentParticles": 6,
+  "Shape": "Cube",
+  "Attractors": [
+    {
+      "LinearAcceleration": {
+        "X": 0,
+        "Y": -1,
+        "Z": 0
+      }
+    }
+  ],
+  "CameraOffset": -0.3
+}

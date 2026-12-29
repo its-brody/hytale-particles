@@ -1,0 +1,99 @@
+{
+  "$Comment": "Creates small lines that emit from the Feastmasters mouth to add a bit of animation.",
+  "RenderMode": "Erosion",
+  "ParticleRotationInfluence": "BillboardVelocity",
+  "ParticleLifeSpan": {
+    "Min": 0.15,
+    "Max": 0.15
+  },
+  "ParticleRotateWithSpawner": true,
+  "TrailSpawnerPositionMultiplier": 1,
+  "TrailSpawnerRotationMultiplier": 1,
+  "Particle": {
+    "Texture": "Particles/Textures/Basic/Ray.png",
+    "ScaleRatioConstraint": "None",
+    "Animation": {
+      "0": {
+        "Opacity": 0,
+        "Color": "#cdd12c",
+        "Scale": {
+          "X": {
+            "Min": 0,
+            "Max": 0
+          },
+          "Y": {
+            "Min": 1,
+            "Max": 1
+          }
+        }
+      },
+      "20": {
+        "Color": "#ffe400"
+      },
+      "50": {
+        "Opacity": 1
+      },
+      "100": {
+        "Opacity": 0,
+        "Color": "#5e6b40",
+        "Scale": {
+          "X": {
+            "Min": 1,
+            "Max": 1
+          },
+          "Y": {
+            "Min": 1,
+            "Max": 1
+          }
+        }
+      }
+    },
+    "SoftParticles": "Enable",
+    "InitialAnimationFrame": {
+      "Opacity": 1,
+      "Scale": {
+        "X": {
+          "Min": 0.4,
+          "Max": 0.4
+        },
+        "Y": {
+          "Min": 0.8,
+          "Max": 0.8
+        }
+      }
+    },
+    "CameraNearFadeStartDistance": 1,
+    "CameraNearFadeEndDistance": 2
+  },
+  "Shape": "Sphere",
+  "TotalParticles": {
+    "Min": 24,
+    "Max": 24
+  },
+  "SpawnRate": {
+    "Min": 6,
+    "Max": 10
+  },
+  "LinearFiltering": true,
+  "MaxConcurrentParticles": 24,
+  "InitialVelocity": {
+    "Speed": {
+      "Min": 25,
+      "Max": 30
+    },
+    "Yaw": {
+      "Min": -22.5,
+      "Max": 22.5
+    },
+    "Pitch": {
+      "Min": -35,
+      "Max": 35
+    }
+  },
+  "SpawnBurst": true,
+  "WaveDelay": {
+    "Min": 0.05,
+    "Max": 0.05
+  },
+  "LifeSpan": 0.11
+}

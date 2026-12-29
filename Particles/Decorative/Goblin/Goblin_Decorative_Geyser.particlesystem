@@ -1,0 +1,47 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "Water_Beam_Poison",
+      "PositionOffset": {
+        "X": 0,
+        "Y": 1,
+        "Z": 0
+      }
+    },
+    {
+      "SpawnerId": "Water_Beam_Waves_Poison",
+      "PositionOffset": {
+        "X": 0,
+        "Y": 1,
+        "Z": 0
+      }
+    },
+    {
+      "SpawnerId": "Water_Beam_Splash_Poison",
+      "PositionOffset": {
+        "X": 0,
+        "Y": 1,
+        "Z": 0
+      }
+    },
+    {
+      "SpawnerId": "Water_Beam_Splash_Top_Poison",
+      "PositionOffset": {
+        "X": 0,
+        "Y": 7,
+        "Z": 0
+      }
+    },
+    {
+      "SpawnerId": "Water_Beam_Splash_Side_Poison",
+      "PositionOffset": {
+        "X": 0,
+        "Y": 7,
+        "Z": 0
+      },
+      "FixedRotation": true
+    }
+  ],
+  "BoundingRadius": 50,
+  "CullDistance": 400
+}

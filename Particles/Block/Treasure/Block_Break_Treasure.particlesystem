@@ -1,0 +1,19 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "Treasure_Coins"
+    },
+    {
+      "SpawnerId": "Block_Break_Metal_Flash"
+    },
+    {
+      "SpawnerId": "Block_Break_Metal_Sparks"
+    },
+    {
+      "SpawnerId": "Treasure_Coin_Far"
+    },
+    {
+      "SpawnerId": "Treasure_Sparks"
+    }
+  ]
+}

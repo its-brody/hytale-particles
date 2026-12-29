@@ -1,0 +1,125 @@
+{
+  "RenderMode": "Erosion",
+  "ParticleRotationInfluence": "BillboardVelocity",
+  "LinearFiltering": true,
+  "ParticleRotateWithSpawner": true,
+  "TrailSpawnerPositionMultiplier": 1,
+  "TrailSpawnerRotationMultiplier": 1,
+  "MaxConcurrentParticles": 50,
+  "ParticleLifeSpan": {
+    "Min": 1,
+    "Max": 3
+  },
+  "Particle": {
+    "Texture": "Particles/Textures/Basic/Glow_Direction.png",
+    "ScaleRatioConstraint": "OneToOne",
+    "UVOption": "None",
+    "Animation": {
+      "0": {
+        "FrameIndex": {
+          "Min": 0,
+          "Max": 0
+        },
+        "Opacity": 1,
+        "Color": "#ffe400",
+        "Scale": {
+          "X": {
+            "Min": 0.5,
+            "Max": 1.0
+          }
+        },
+        "Rotation": {
+          "Z": {
+            "Min": 0.0,
+            "Max": 0.0
+          }
+        }
+      },
+      "20": {},
+      "30": {
+        "Color": "#ff8600"
+      },
+      "60": {
+        "Scale": {
+          "X": {
+            "Min": 1.0,
+            "Max": 1.0
+          }
+        },
+        "Color": "#ee29f4"
+      },
+      "100": {
+        "Opacity": 0,
+        "Color": "#942cab"
+      }
+    },
+    "InitialAnimationFrame": {
+      "Opacity": 1,
+      "FrameIndex": {
+        "Min": 0,
+        "Max": 0
+      },
+      "Scale": {
+        "X": {
+          "Min": 0.1,
+          "Max": 0.1
+        }
+      }
+    },
+    "SoftParticles": "Disable"
+  },
+  "SpawnRate": {
+    "Min": 20.0,
+    "Max": 50.0
+  },
+  "EmitOffset": {
+    "Y": {
+      "Max": 2
+    },
+    "X": {
+      "Max": 1
+    },
+    "Z": {
+      "Max": 2
+    }
+  },
+  "TotalParticles": {
+    "Min": 50,
+    "Max": 50
+  },
+  "SpawnBurst": true,
+  "InitialVelocity": {
+    "Speed": {
+      "Min": 1,
+      "Max": 2
+    },
+    "Pitch": {
+      "Min": -10.0,
+      "Max": 10.0
+    },
+    "Yaw": {
+      "Min": -30.0,
+      "Max": 30.0
+    }
+  },
+  "Attractors": [
+    {
+      "DampingMultiplier": {
+        "X": 0.8,
+        "Y": 0.85,
+        "Z": 0.8
+      },
+      "LinearAcceleration": {
+        "Y": -5
+      },
+      "LinearImpulse": {
+        "Y": 2
+      },
+      "RadialAxis": {
+        "Y": 1
+      },
+      "RadialTangentImpulse": -0.7
+    }
+  ],
+  "UseEmitDirection": true
+}

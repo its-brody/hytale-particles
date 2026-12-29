@@ -1,0 +1,34 @@
+{
+  "$Comment": "Creates a rift style portal.",
+  "Spawners": [
+    {
+      "SpawnerId": "Dungeon_Goblin_Void_Rift_Vortex1",
+      "PositionOffset": {
+        "Z": -0.4
+      }
+    },
+    {
+      "SpawnerId": "Dungeon_Goblin_Void_Rift_Vortex2"
+    },
+    {
+      "SpawnerId": "Dungeon_Goblin_Void_Rift_Vortex3"
+    },
+    {
+      "SpawnerId": "Dungeon_Goblin_Void_Rift_Vortex4"
+    },
+    {
+      "SpawnerId": "Dungeon_Goblin_Void_Rift_Lightning",
+      "PositionOffset": {
+        "Z": -0.1
+      }
+    },
+    {
+      "SpawnerId": "Dungeon_Goblin_Void_Rift_Wind_Short"
+    },
+    {
+      "SpawnerId": "Dungeon_Goblin_Void_Rift_Wind_Short2"
+    }
+  ],
+  "IsImportant": true,
+  "CullDistance": 32
+}

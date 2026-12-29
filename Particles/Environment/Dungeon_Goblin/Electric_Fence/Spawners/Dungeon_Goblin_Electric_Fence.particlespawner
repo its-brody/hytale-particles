@@ -1,0 +1,103 @@
+{
+  "RenderMode": "Erosion",
+  "MaxConcurrentParticles": 15,
+  "ParticleLifeSpan": {
+    "Min": 0.44,
+    "Max": 0.66
+  },
+  "SpawnRate": {
+    "Min": 5,
+    "Max": 10
+  },
+  "Particle": {
+    "Texture": "Particles/Textures/Rnd/Beam2.png",
+    "ScaleRatioConstraint": "None",
+    "SoftParticles": "Enable",
+    "Animation": {
+      "0": {
+        "Color": "#ffebab",
+        "Scale": {
+          "X": {
+            "Min": 1,
+            "Max": 1
+          },
+          "Y": {
+            "Min": 1,
+            "Max": 1
+          }
+        },
+        "Opacity": 1
+      },
+      "25": {
+        "Opacity": 0.9375
+      },
+      "30": {
+        "Color": "#ffe494",
+        "Opacity": 0
+      },
+      "31": {
+        "Opacity": 0.472
+      },
+      "50": {
+        "Color": "#ffe28c",
+        "Opacity": 0
+      },
+      "75": {
+        "Opacity": 0
+      },
+      "70": {
+        "Color": "#fff090",
+        "Opacity": 0.36
+      },
+      "71": {
+        "Opacity": 0.26
+      },
+      "80": {
+        "Color": "#ffe69a",
+        "Opacity": 0.308
+      },
+      "100": {
+        "Color": "#f7d773",
+        "Scale": {
+          "X": {
+            "Min": 1,
+            "Max": 1
+          },
+          "Y": {
+            "Min": 1.2,
+            "Max": 1.2
+          }
+        },
+        "Opacity": 0
+      }
+    },
+    "InitialAnimationFrame": {
+      "Scale": {
+        "X": {
+          "Min": 2,
+          "Max": 2
+        },
+        "Y": {
+          "Min": 0.2,
+          "Max": 0.25
+        }
+      },
+      "Opacity": 0.5
+    },
+    "UVOption": "RandomFlipUV"
+  },
+  "IsLowRes": false,
+  "Shape": "Sphere",
+  "ParticleRotateWithSpawner": true,
+  "TrailSpawnerPositionMultiplier": 0,
+  "TrailSpawnerRotationMultiplier": 0,
+  "UVMotion": {
+    "Texture": "Particles/Textures/UVMotion/FlowMap3.png",
+    "Scale": 0.72,
+    "Strength": 9.4,
+    "SpeedX": 0.65,
+    "SpeedY": 0.72,
+    "AddRandomUVOffset": true
+  },
+  "ParticleRotationInfluence": "None"
+}

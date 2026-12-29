@@ -1,0 +1,84 @@
+{
+  "$Comment": "Spawns trails of void aurora in the sky with randomized paths.",
+  "RenderMode": "BlendLinear",
+  "ParticleRotationInfluence": "BillboardVelocity",
+  "LinearFiltering": true,
+  "ParticleLifeSpan": {
+    "Min": 14,
+    "Max": 14
+  },
+  "SpawnRate": {
+    "Min": 24,
+    "Max": 24
+  },
+  "Particle": {
+    "Texture": "Particles/Textures/Weather/Void_Aurora.png",
+    "ScaleRatioConstraint": "None",
+    "SoftParticles": "Disable",
+    "Animation": {
+      "0": {
+        "Opacity": 0,
+        "Color": "#d4acff"
+      },
+      "40": {
+        "Opacity": 0.3
+      },
+      "60": {
+        "Opacity": 0.2
+      },
+      "100": {
+        "Opacity": 0,
+        "Color": "#8647ff"
+      }
+    },
+    "InitialAnimationFrame": {
+      "Scale": {
+        "X": {
+          "Min": 10,
+          "Max": 20
+        },
+        "Y": {
+          "Min": 20,
+          "Max": 30
+        }
+      },
+      "Opacity": 1,
+      "Rotation": {
+        "Y": {
+          "Min": 10,
+          "Max": 10
+        }
+      }
+    },
+    "UseSpriteBlending": true,
+    "UVOption": "RandomFlipU"
+  },
+  "IsLowRes": false,
+  "UVMotion": {
+    "Texture": "Particles/Textures/UVMotion/FlowMapSwirl.png",
+    "SpeedY": -0.06,
+    "Strength": 3,
+    "Scale": 1,
+    "AddRandomUVOffset": true,
+    "StrengthCurveType": "Constant",
+    "SpeedX": 0.2
+  },
+  "InitialVelocity": {
+    "Speed": {
+      "Min": 0.1,
+      "Max": 0.1
+    },
+    "Pitch": {
+      "Min": -90,
+      "Max": -90
+    }
+  },
+  "MaxConcurrentParticles": 160,
+  "TrailSpawnerPositionMultiplier": 1,
+  "TrailSpawnerRotationMultiplier": 1,
+  "LifeSpan": 6.67,
+  "TotalParticles": {
+    "Min": 160,
+    "Max": 160
+  }
+}

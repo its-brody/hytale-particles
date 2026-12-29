@@ -1,0 +1,51 @@
+{
+  "IsImportant": false,
+  "Spawners": [
+    {
+      "SpawnerId": "Feastmaster_Clap_Impact",
+      "RotationOffset": {
+        "Pitch": 0,
+        "Yaw": 80
+      }
+    },
+    {
+      "SpawnerId": "Feastmaster_Clap_Impact",
+      "RotationOffset": {
+        "Yaw": 100
+      }
+    },
+    {
+      "SpawnerId": "Feastmaster_Clap_Sparks",
+      "RotationOffset": {
+        "Yaw": 0
+      }
+    },
+    {
+      "SpawnerId": "Feastmaster_Clap_Sparks",
+      "RotationOffset": {
+        "Yaw": 180
+      },
+      "PositionOffset": {
+        "X": -0.1
+      }
+    },
+    {
+      "SpawnerId": "Feastmaster_Clap_Distortion",
+      "RotationOffset": {
+        "Yaw": 80
+      },
+      "PositionOffset": {
+        "Z": -0.5
+      }
+    },
+    {
+      "SpawnerId": "Feastmaster_Clap_Distortion",
+      "RotationOffset": {
+        "Yaw": 100
+      },
+      "PositionOffset": {
+        "Z": -0.5
+      }
+    }
+  ]
+}

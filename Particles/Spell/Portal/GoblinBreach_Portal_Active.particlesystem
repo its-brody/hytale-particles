@@ -1,0 +1,35 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "GoblinBreach_Portal_Core"
+    },
+    {
+      "SpawnerId": "GoblinBreach_Portal_Core3"
+    },
+    {
+      "SpawnerId": "GoblinBreach_Portal_Core5"
+    },
+    {
+      "SpawnerId": "GoblinBreach_Portal_Scrap"
+    },
+    {
+      "SpawnerId": "GoblinBreach_Portal_Lightning"
+    },
+    {
+      "SpawnerId": "GoblinBreach_Portal_Core4"
+    },
+    {
+      "SpawnerId": "GoblinBreach_Portal_Core7"
+    },
+    {
+      "SpawnerId": "GoblinBreach_Portal_Core8",
+      "PositionOffset": {
+        "Y": 0.15
+      }
+    },
+    {
+      "SpawnerId": "GoblinBreach_Field_Lines2"
+    }
+  ],
+  "CullDistance": 100
+}

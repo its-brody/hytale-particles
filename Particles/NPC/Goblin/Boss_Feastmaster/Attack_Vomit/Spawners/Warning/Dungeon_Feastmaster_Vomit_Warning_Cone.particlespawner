@@ -1,0 +1,71 @@
+{
+  "$Comment": "Outline of the Feastmaster vomit telegraph: shows the full cone area for the whole charge.",
+  "RenderMode": "BlendAdd",
+  "ParticleRotationInfluence": "None",
+  "ParticleLifeSpan": {
+    "Min": 1.5,
+    "Max": 1.5
+  },
+  "ParticleRotateWithSpawner": true,
+  "TrailSpawnerPositionMultiplier": 0,
+  "TrailSpawnerRotationMultiplier": 0,
+  "Particle": {
+    "Texture": "Particles/Textures/Indicators/Warning_Cone45_Base.png",
+    "ScaleRatioConstraint": "OneToOne",
+    "UVOption": "None",
+    "Animation": {
+      "0": {
+        "Opacity": 0,
+        "Color": "#636800"
+      },
+      "8": {
+        "Opacity": 1
+      },
+      "92": {
+        "Opacity": 1
+      },
+      "100": {
+        "Opacity": 0,
+        "Color": "#636800"
+      }
+    },
+    "SoftParticles": "Disable",
+    "InitialAnimationFrame": {
+      "Opacity": 0.55,
+      "Rotation": {
+        "X": {
+          "Min": 90,
+          "Max": 90
+        },
+        "Z": {
+          "Min": 135,
+          "Max": 135
+        }
+      },
+      "Scale": {
+        "X": {
+          "Min": 2.6,
+          "Max": 2.6
+        },
+        "Y": {
+          "Min": 2.6,
+          "Max": 2.6
+        }
+      }
+    }
+  },
+  "Shape": "Sphere",
+  "TotalParticles": {
+    "Min": 1,
+    "Max": 1
+  },
+  "SpawnRate": {
+    "Min": 100,
+    "Max": 100
+  },
+  "LinearFiltering": true,
+  "MaxConcurrentParticles": 1,
+  "IntersectionHighlight": {
+    "HighlightThreshold": 0.356
+  }
+}

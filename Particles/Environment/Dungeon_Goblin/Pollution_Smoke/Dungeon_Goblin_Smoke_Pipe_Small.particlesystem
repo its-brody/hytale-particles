@@ -1,0 +1,11 @@
+{
+  "$Comment": "Creates a small rising pillar of smoke using very few particles.",
+  "Spawners": [
+    {
+      "SpawnerId": "Dungeon_Goblin_Smoke_Pipe_Small",
+      "FixedRotation": true
+    }
+  ],
+  "CullDistance": 256,
+  "IsImportant": true
+}

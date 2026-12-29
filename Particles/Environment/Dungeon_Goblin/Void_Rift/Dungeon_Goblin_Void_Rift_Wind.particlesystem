@@ -1,0 +1,13 @@
+{
+  "$Comment": "Creates wind that swirls into the void rift.",
+  "Spawners": [
+    {
+      "SpawnerId": "Dungeon_Goblin_Void_Rift_Wind"
+    },
+    {
+      "SpawnerId": "Dungeon_Goblin_Void_Rift_Wind2"
+    }
+  ],
+  "IsImportant": true,
+  "CullDistance": 32
+}

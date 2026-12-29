@@ -1,0 +1,46 @@
+{
+  "$Comment": "Creates a set of indicators to show the trajectory of an explosive barrel fired from the Goblin Launcher.",
+  "Spawners": [
+    {
+      "SpawnerId": "Goblin_Launcher_Indicator_Target",
+      "PositionOffset": {
+        "Y": 0.02
+      }
+    },
+    {
+      "SpawnerId": "Goblin_Launcher_Indicator_Rings",
+      "PositionOffset": {
+        "Y": 0.04
+      }
+    },
+    {
+      "SpawnerId": "Goblin_Launcher_Indicator_Trajectory",
+      "PositionOffset": {
+        "Y": -3,
+        "Z": 7.5,
+        "X": 0.5
+      }
+    },
+    {
+      "SpawnerId": "Goblin_Launcher_Indicator_Trajectory",
+      "PositionOffset": {
+        "Y": -3,
+        "Z": 7.5,
+        "X": -0.5
+      }
+    },
+    {
+      "SpawnerId": "Goblin_Launcher_Indicator_Crosshair",
+      "PositionOffset": {
+        "Y": 4,
+        "Z": 23.8
+      },
+      "RotationOffset": {
+        "Pitch": 12
+      }
+    }
+  ],
+  "IsImportant": true,
+  "CullDistance": 35,
+  "LifeSpan": 2
+}

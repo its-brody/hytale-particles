@@ -1,0 +1,71 @@
+{
+  "RenderMode": "BlendLinear",
+  "ParticleRotationInfluence": "None",
+  "ParticleRotateWithSpawner": true,
+  "SpawnRate": {
+    "Min": 1,
+    "Max": 1
+  },
+  "Particle": {
+    "Texture": "Particles/Textures/Weather/Aurora.png",
+    "ScaleRatioConstraint": "None",
+    "Animation": {
+      "0": {
+        "Opacity": 0,
+        "Color": "#a8ff00"
+      },
+      "4": {
+        "Opacity": 0.5
+      },
+      "8": {
+        "Opacity": 0.2
+      },
+      "50": {},
+      "100": {
+        "Opacity": 0,
+        "Color": "#777d00"
+      }
+    },
+    "InitialAnimationFrame": {
+      "Scale": {
+        "X": {
+          "Min": 10,
+          "Max": 10
+        },
+        "Y": {
+          "Min": 15,
+          "Max": 15
+        }
+      },
+      "Opacity": 1,
+      "Rotation": {
+        "Min": 80,
+        "Max": 80
+      }
+    },
+    "UVOption": "RandomFlipU"
+  },
+  "TrailSpawnerRotationMultiplier": 0,
+  "TrailSpawnerPositionMultiplier": 0,
+  "UVMotion": {
+    "Texture": "Particles/Textures/UVMotion/FlowMap3.png",
+    "Strength": 25,
+    "Scale": 6,
+    "StrengthCurveType": "Constant",
+    "SpeedX": 0.01,
+    "SpeedY": 0.03,
+    "AddRandomUVOffset": true
+  },
+  "Shape": "Sphere",
+  "SpawnBurst": true,
+  "LinearFiltering": true,
+  "TotalParticles": {
+    "Min": 1,
+    "Max": 1
+  },
+  "MaxConcurrentParticles": 1,
+  "ParticleLifeSpan": {
+    "Min": 7,
+    "Max": 7
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "$Comment": "Copy of Candle_Fire with its own id, so the locked purple flames expire when the coffer unlocks instead of being reused with a stale tint.",
+  "Spawners": [
+    {
+      "SpawnerId": "Candle_Fire_Center",
+      "FixedRotation": true,
+      "PositionOffset": {
+        "Y": 0.07
+      }
+    },
+    {
+      "SpawnerId": "Candle_Fire_White",
+      "FixedRotation": true,
+      "PositionOffset": {
+        "Y": 0.05
+      }
+    },
+    {
+      "SpawnerId": "Candle_Fire_Start",
+      "PositionOffset": {
+        "Y": 0.05
+      }
+    }
+  ],
+  "CullDistance": 100
+}

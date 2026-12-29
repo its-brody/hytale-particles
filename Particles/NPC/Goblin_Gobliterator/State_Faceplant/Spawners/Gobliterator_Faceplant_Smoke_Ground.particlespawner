@@ -1,0 +1,118 @@
+{
+  "RenderMode": "BlendLinear",
+  "ParticleRotationInfluence": "None",
+  "ParticleLifeSpan": {
+    "Min": 1,
+    "Max": 1.5
+  },
+  "ParticleRotateWithSpawner": true,
+  "TrailSpawnerPositionMultiplier": 1,
+  "TrailSpawnerRotationMultiplier": 1,
+  "Particle": {
+    "Texture": "Particles/Textures/Rnd/Smoke_Floor_Big.png",
+    "Animation": {
+      "0": {
+        "Opacity": 0,
+        "Color": "#3a3432",
+        "Scale": {
+          "X": {
+            "Min": 0.25,
+            "Max": 0.25
+          }
+        }
+      },
+      "10": {
+        "Opacity": 0.5
+      },
+      "30": {
+        "Scale": {
+          "X": {
+            "Max": 1,
+            "Min": 1
+          }
+        },
+        "Opacity": 1
+      },
+      "100": {
+        "Opacity": 0,
+        "Color": "#221e1d"
+      }
+    },
+    "InitialAnimationFrame": {
+      "Scale": {
+        "X": {
+          "Min": 1.6,
+          "Max": 2.5
+        }
+      },
+      "Opacity": 0.15,
+      "Rotation": {
+        "X": {
+          "Min": 90,
+          "Max": 90
+        },
+        "Y": {
+          "Min": 0,
+          "Max": 360
+        }
+      }
+    },
+    "ScaleRatioConstraint": "OneToOne",
+    "UVOption": "None",
+    "SoftParticles": "Disable"
+  },
+  "Shape": "Sphere",
+  "TotalParticles": {
+    "Min": 20,
+    "Max": 20
+  },
+  "SpawnRate": {
+    "Min": 50,
+    "Max": 50
+  },
+  "UVMotion": {
+    "Texture": "Particles/Textures/UVMotion/FlowMapSwirl.png",
+    "SpeedX": 0.01,
+    "SpeedY": 0.02,
+    "Strength": 2,
+    "Scale": 1,
+    "AddRandomUVOffset": true
+  },
+  "LinearFiltering": true,
+  "MaxConcurrentParticles": 20,
+  "EmitOffset": {
+    "X": {
+      "Min": 1,
+      "Max": 1
+    },
+    "Z": {
+      "Min": 1,
+      "Max": 1
+    }
+  },
+  "UseEmitDirection": false,
+  "InitialVelocity": {
+    "Yaw": {
+      "Min": 0,
+      "Max": 360
+    },
+    "Pitch": {
+      "Min": 0,
+      "Max": 0
+    },
+    "Speed": {
+      "Min": 16,
+      "Max": 22
+    }
+  },
+  "Attractors": [
+    {
+      "DampingMultiplier": {
+        "X": 0.8,
+        "Y": 0.8,
+        "Z": 0.8
+      }
+    }
+  ],
+  "SpawnBurst": true
+}

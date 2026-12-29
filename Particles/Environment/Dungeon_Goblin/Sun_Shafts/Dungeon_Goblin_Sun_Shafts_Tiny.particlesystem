@@ -1,0 +1,14 @@
+{
+  "$Comment": "Produces sun shafts focused over a tiny area.",
+  "Spawners": [
+    {
+      "SpawnerId": "Dungeon_Goblin_Sun_Shafts_Tiny",
+      "PositionOffset": {
+        "Y": -20,
+        "X": 2
+      }
+    }
+  ],
+  "CullDistance": 80,
+  "IsImportant": true
+}

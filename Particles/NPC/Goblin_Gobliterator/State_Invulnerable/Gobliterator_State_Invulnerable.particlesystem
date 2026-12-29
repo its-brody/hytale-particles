@@ -1,0 +1,15 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "Gobliterator_Invulnerable_Shield_Yellow"
+    },
+    {
+      "SpawnerId": "Gobliterator_Invulnerable_Shield_Orange"
+    },
+    {
+      "SpawnerId": "Gobliterator_Invulnerable_Shield_Motes"
+    }
+  ],
+  "CullDistance": 128,
+  "IsImportant": true
+}

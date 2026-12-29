@@ -1,0 +1,18 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "Bear_Voidtaken_Cone_Indicator_In",
+      "PositionOffset": {
+        "Y": 0.27
+      }
+    },
+    {
+      "SpawnerId": "Bear_Voidtaken_Cone_Indicator_Out",
+      "PositionOffset": {
+        "Y": 0.25
+      }
+    }
+  ],
+  "CullDistance": 100.0,
+  "IsImportant": false
+}

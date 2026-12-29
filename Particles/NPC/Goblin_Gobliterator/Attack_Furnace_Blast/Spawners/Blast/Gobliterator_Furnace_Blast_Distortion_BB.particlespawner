@@ -1,0 +1,66 @@
+{
+  "Particle": {
+    "Texture": "Particles/Textures/Normals/Spread_Normal.png",
+    "ScaleRatioConstraint": "OneToOne",
+    "Animation": {
+      "0": {
+        "Scale": {
+          "X": {
+            "Min": 0,
+            "Max": 0
+          }
+        },
+        "Opacity": 1
+      },
+      "60": {
+        "Opacity": 1
+      },
+      "100": {
+        "Opacity": 0,
+        "Scale": {
+          "X": {
+            "Min": 2,
+            "Max": 2
+          }
+        }
+      }
+    },
+    "InitialAnimationFrame": {
+      "Opacity": 0.5,
+      "Color": "#ffffff",
+      "Scale": {
+        "X": {
+          "Min": 5,
+          "Max": 5
+        }
+      },
+      "Rotation": {
+        "X": {
+          "Min": 90,
+          "Max": 90
+        }
+      }
+    },
+    "SoftParticles": "Disable"
+  },
+  "SpawnRate": {
+    "Min": 50,
+    "Max": 50
+  },
+  "MaxConcurrentParticles": 5,
+  "TotalParticles": {
+    "Min": 5,
+    "Max": 5
+  },
+  "ParticleLifeSpan": {
+    "Min": 1,
+    "Max": 1
+  },
+  "RenderMode": "Distortion",
+  "ParticleRotationInfluence": "BillboardY",
+  "UseEmitDirection": true,
+  "ParticleRotateWithSpawner": true,
+  "TrailSpawnerPositionMultiplier": 1,
+  "TrailSpawnerRotationMultiplier": 1,
+  "SpawnBurst": true
+}

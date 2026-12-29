@@ -1,0 +1,126 @@
+{
+  "$Comment": "Creates much brighter green rays of light that emit from the orb. Only visible from a distance, will fade if you get near.",
+  "RenderMode": "BlendLinear",
+  "ParticleRotationInfluence": "BillboardVelocity",
+  "LinearFiltering": true,
+  "ParticleLifeSpan": {
+    "Min": 4,
+    "Max": 4
+  },
+  "ParticleRotateWithSpawner": true,
+  "SpawnRate": {
+    "Min": 32,
+    "Max": 32
+  },
+  "Particle": {
+    "Texture": "Particles/Textures/Basic/Gradient_Reflected.png",
+    "ScaleRatioConstraint": "None",
+    "SoftParticles": "Enable",
+    "Animation": {
+      "0": {
+        "Opacity": 0,
+        "Color": "#76ba72",
+        "Scale": {
+          "X": {
+            "Min": 0.8,
+            "Max": 0.8
+          },
+          "Y": {
+            "Min": 0.9,
+            "Max": 0.9
+          }
+        },
+        "Rotation": {
+          "Y": {
+            "Min": 0,
+            "Max": 0
+          }
+        }
+      },
+      "40": {
+        "Opacity": 0.9,
+        "Color": "#419e3a",
+        "Scale": {
+          "X": {
+            "Min": 1,
+            "Max": 1
+          },
+          "Y": {
+            "Min": 1,
+            "Max": 1
+          }
+        }
+      },
+      "60": {
+        "Opacity": 1,
+        "Color": "#078000",
+        "Scale": {
+          "X": {
+            "Min": 1.1,
+            "Max": 1.1
+          },
+          "Y": {
+            "Min": 1.1,
+            "Max": 1.1
+          }
+        }
+      },
+      "100": {
+        "Opacity": 0,
+        "Color": "#00bc05",
+        "Scale": {
+          "X": {
+            "Min": 1,
+            "Max": 1
+          },
+          "Y": {
+            "Min": 1,
+            "Max": 1
+          }
+        },
+        "Rotation": {
+          "Y": {
+            "Min": 30,
+            "Max": 60
+          }
+        }
+      }
+    },
+    "InitialAnimationFrame": {
+      "Scale": {
+        "X": {
+          "Min": 1.2,
+          "Max": 2.1
+        },
+        "Y": {
+          "Min": 6.3,
+          "Max": 17.6
+        }
+      },
+      "Opacity": 0.08,
+      "Rotation": {
+        "X": {
+          "Min": 90,
+          "Max": 90
+        }
+      }
+    },
+    "UseSpriteBlending": true,
+    "UVOption": "FlipUV",
+    "CameraNearFadeStartDistance": 9,
+    "CameraNearFadeEndDistance": 16,
+    "SoftParticlesFadeFactor": 0.75
+  },
+  "IsLowRes": false,
+  "UseEmitDirection": true,
+  "MaxConcurrentParticles": 64,
+  "TrailSpawnerPositionMultiplier": 0,
+  "TrailSpawnerRotationMultiplier": 0,
+  "InitialVelocity": {
+    "Speed": {
+      "Min": 0.8,
+      "Max": 1.2
+    }
+  },
+  "CameraOffset": 0.5
+}

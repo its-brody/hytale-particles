@@ -1,0 +1,43 @@
+{
+  "$Comment": "Creates a two-part animated damage indicator. Scale is controlled via the interaction to sync with hit selector. Recommended scale is selector MaxRadius plus half of selector Width plus 0.05.",
+  "Spawners": [
+    {
+      "SpawnerId": "Gobliterator_Self_Destruct_Indicator",
+      "PositionOffset": {
+        "Y": 0.02
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Self_Destruct_Indicator_Fill",
+      "PositionOffset": {
+        "Y": 0.015
+      },
+      "StartDelay": 0
+    },
+    {
+      "SpawnerId": "Gobliterator_Self_Destruct_Indicator_Edge",
+      "PositionOffset": {
+        "Y": 0.015
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Self_Destruct_Indicator_Edge",
+      "PositionOffset": {
+        "Y": 0.015
+      },
+      "RotationOffset": {
+        "Yaw": 180
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Self_Destruct_Indicator_Imminent",
+      "PositionOffset": {
+        "Y": 0.02
+      },
+      "StartDelay": 3.85
+    }
+  ],
+  "LifeSpan": 5.5,
+  "CullDistance": 128,
+  "IsImportant": true
+}

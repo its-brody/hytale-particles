@@ -1,0 +1,195 @@
+{
+  "RenderMode": "BlendLinear",
+  "EmitOffset": {
+    "X": {
+      "Min": 0.5,
+      "Max": 0.7
+    },
+    "Y": {
+      "Min": 0.5,
+      "Max": 0.7
+    },
+    "Z": {
+      "Min": 0.5,
+      "Max": 0.7
+    }
+  },
+  "ParticleRotationInfluence": "Billboard",
+  "LinearFiltering": true,
+  "LightInfluence": 0.5,
+  "ParticleRotateWithSpawner": false,
+  "TrailSpawnerPositionMultiplier": 1,
+  "TrailSpawnerRotationMultiplier": 1,
+  "MaxConcurrentParticles": 20,
+  "WaveDelay": {
+    "Min": 0.16666666666666666,
+    "Max": 0.8333333333333334
+  },
+  "ParticleLifeSpan": {
+    "Min": 2,
+    "Max": 2
+  },
+  "SpawnRate": {
+    "Min": 1,
+    "Max": 2
+  },
+  "TotalParticles": {
+    "Min": -1,
+    "Max": -1
+  },
+  "InitialVelocity": {
+    "Speed": {
+      "Min": 0.05,
+      "Max": 0.1
+    }
+  },
+  "Particle": {
+    "Texture": "Particles/Textures/Shapes/Effect_Poison_Bubble.png",
+    "FrameSize": {
+      "Width": 32,
+      "Height": 32
+    },
+    "ScaleRatioConstraint": "OneToOne",
+    "UVOption": "RandomFlipU",
+    "Animation": {
+      "0": {
+        "FrameIndex": {
+          "Min": 1,
+          "Max": 1
+        },
+        "Opacity": 0,
+        "Color": "#07208e",
+        "Scale": {
+          "X": {
+            "Min": 1,
+            "Max": 1
+          },
+          "Y": {
+            "Min": 1,
+            "Max": 1
+          }
+        },
+        "Rotation": {
+          "X": {
+            "Min": 0,
+            "Max": 0
+          },
+          "Y": {
+            "Min": 0,
+            "Max": 0
+          },
+          "Z": {
+            "Min": 0,
+            "Max": 0
+          }
+        }
+      },
+      "30": {
+        "Opacity": 1,
+        "Color": "#ffe345"
+      },
+      "82": {
+        "FrameIndex": {
+          "Min": 1,
+          "Max": 1
+        }
+      },
+      "84": {
+        "FrameIndex": {
+          "Min": 2,
+          "Max": 2
+        }
+      },
+      "86": {
+        "FrameIndex": {
+          "Min": 3,
+          "Max": 3
+        }
+      },
+      "88": {
+        "FrameIndex": {
+          "Min": 4,
+          "Max": 4
+        }
+      },
+      "90": {
+        "FrameIndex": {
+          "Min": 5,
+          "Max": 5
+        },
+        "Opacity": 1
+      },
+      "100": {
+        "Opacity": 0,
+        "Rotation": {
+          "X": {
+            "Min": 0,
+            "Max": 0
+          },
+          "Y": {
+            "Min": 0,
+            "Max": 0
+          },
+          "Z": {
+            "Min": 0,
+            "Max": 0
+          }
+        },
+        "FrameIndex": {
+          "Min": 5,
+          "Max": 5
+        }
+      }
+    },
+    "InitialAnimationFrame": {
+      "Scale": {
+        "X": {
+          "Min": 0.1,
+          "Max": 0.3
+        },
+        "Y": {
+          "Min": 0.1,
+          "Max": 0.3
+        }
+      },
+      "Opacity": 1,
+      "Color": "#07208e",
+      "FrameIndex": {
+        "Min": 0,
+        "Max": 0
+      },
+      "Rotation": {
+        "Z": {
+          "Max": 360
+        }
+      }
+    }
+  },
+  "Attractors": [
+    {
+      "DampingMultiplier": {
+        "X": 1,
+        "Z": 1,
+        "Y": 0.9
+      },
+      "LinearImpulse": {
+        "Y": 0.7
+      },
+      "LinearAcceleration": {
+        "Y": -0.7
+      },
+      "RadialAxis": {
+        "Y": 1
+      },
+      "RadialImpulse": -0.1
+    }
+  ],
+  "UseEmitDirection": true,
+  "UVMotion": {
+    "Texture": "Particles/Textures/UVMotion/FlowMapThorus.png",
+    "Scale": 2.28,
+    "Strength": 0.6,
+    "SpeedY": 0.4,
+    "SpeedX": 0.4
+  }
+}

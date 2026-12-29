@@ -1,0 +1,100 @@
+{
+  "$Comment": "Creates a massive ground distortion shockwave that rapidly expands outwards from the explosion.",
+  "RenderMode": "Distortion",
+  "LinearFiltering": true,
+  "LightInfluence": 0,
+  "ParticleRotateWithSpawner": true,
+  "TrailSpawnerPositionMultiplier": 1,
+  "TrailSpawnerRotationMultiplier": 1,
+  "MaxConcurrentParticles": 2,
+  "ParticleLifeSpan": {
+    "Min": 1,
+    "Max": 1
+  },
+  "TotalParticles": {
+    "Min": 2,
+    "Max": 2
+  },
+  "Particle": {
+    "Texture": "Particles/Textures/Normals/Spread_Normal.png",
+    "ScaleRatioConstraint": "OneToOne",
+    "UVOption": "None",
+    "Animation": {
+      "0": {
+        "FrameIndex": {
+          "Min": 0,
+          "Max": 0
+        },
+        "Opacity": 1.0,
+        "Color": "#ffff2d",
+        "Scale": {
+          "X": {
+            "Min": 0.0,
+            "Max": 0.0
+          }
+        }
+      },
+      "30": {
+        "Color": "#b75f26"
+      },
+      "50": {
+        "Opacity": 0.336,
+        "Color": "#d3d3d3"
+      },
+      "75": {
+        "Opacity": 0.23,
+        "Scale": {
+          "X": {
+            "Min": 7.0,
+            "Max": 7.0
+          },
+          "Y": {
+            "Min": 7,
+            "Max": 7
+          }
+        },
+        "Color": "#7d7d7d"
+      },
+      "100": {
+        "Opacity": 0,
+        "Color": "#5c5c5c"
+      }
+    },
+    "InitialAnimationFrame": {
+      "FrameIndex": {
+        "Min": 0,
+        "Max": 0
+      },
+      "Scale": {
+        "X": {
+          "Max": 5,
+          "Min": 5
+        }
+      },
+      "Rotation": {
+        "Z": {
+          "Min": -180,
+          "Max": 180
+        },
+        "X": {
+          "Min": 90.0,
+          "Max": 90.0
+        }
+      },
+      "Color": "#b6b6b3",
+      "Opacity": 1
+    },
+    "SoftParticles": "Enable"
+  },
+  "SpawnBurst": true,
+  "SpawnRate": {
+    "Min": 4.0,
+    "Max": 4.0
+  },
+  "CameraOffset": -1.0,
+  "UVMotion": {
+    "Texture": "Particles/Textures/UVMotion/FlowMap.png",
+    "Scale": 1.04,
+    "Strength": 1.8
+  }
+}

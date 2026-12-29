@@ -1,0 +1,105 @@
+{
+  "$Comment": "Creates a small field of green motes around the checkpoint statue that rise into the air.",
+  "RenderMode": "BlendAdd",
+  "ParticleRotationInfluence": "BillboardVelocity",
+  "ParticleLifeSpan": {
+    "Min": 3,
+    "Max": 5
+  },
+  "TrailSpawnerPositionMultiplier": 0,
+  "TrailSpawnerRotationMultiplier": 0,
+  "SpawnRate": {
+    "Min": 4,
+    "Max": 6
+  },
+  "Particle": {
+    "Texture": "Particles/Textures/Basic/Glow_Direction2.png",
+    "Animation": {
+      "0": {
+        "Opacity": 0,
+        "Color": "#00ff97"
+      },
+      "10": {
+        "Opacity": 1,
+        "Color": "#00ff69"
+      },
+      "50": {
+        "Color": "#00ff97"
+      },
+      "80": {
+        "Opacity": 1,
+        "Color": "#00ff69"
+      },
+      "100": {
+        "Opacity": 0,
+        "Color": "#00ff97"
+      }
+    },
+    "InitialAnimationFrame": {
+      "Scale": {
+        "X": {
+          "Min": 0.08,
+          "Max": 0.16
+        },
+        "Y": {
+          "Min": 0.08,
+          "Max": 0.16
+        }
+      },
+      "Opacity": 1
+    },
+    "ScaleRatioConstraint": "None",
+    "CameraNearFadeStartDistance": 0.5,
+    "CameraNearFadeEndDistance": 1,
+    "UVOption": "FlipV"
+  },
+  "Shape": "Sphere",
+  "MaxConcurrentParticles": 32,
+  "InitialVelocity": {
+    "Speed": {
+      "Min": 0.01,
+      "Max": 0.1
+    },
+    "Yaw": {
+      "Min": 0,
+      "Max": 360
+    },
+    "Pitch": {
+      "Min": -90,
+      "Max": 90
+    }
+  },
+  "LinearFiltering": true,
+  "EmitOffset": {
+    "X": {
+      "Min": 1,
+      "Max": 1.5
+    },
+    "Z": {
+      "Max": 1.5,
+      "Min": 1
+    },
+    "Y": {
+      "Min": 0,
+      "Max": 3
+    }
+  },
+  "Attractors": [
+    {
+      "DampingMultiplier": {
+        "X": 0.99,
+        "Y": 0.99,
+        "Z": 0.99
+      },
+      "RadialAcceleration": -0.5,
+      "RadialTangentImpulse": 1,
+      "RadialAxis": {
+        "Y": 1
+      },
+      "LinearAcceleration": {
+        "Y": 1
+      }
+    }
+  ],
+  "ParticleRotateWithSpawner": true
+}

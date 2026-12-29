@@ -1,0 +1,27 @@
+{
+  "BoundingRadius": 10,
+  "IsImportant": true,
+  "Spawners": [
+    {
+      "SpawnerId": "Death_Cloud_Dark",
+      "FixedRotation": true
+    },
+    {
+      "SpawnerId": "Death_Main_Dark",
+      "FixedRotation": true
+    },
+    {
+      "SpawnerId": "Death_Shockwave_Bones",
+      "PositionOffset": {
+        "X": 0
+      }
+    },
+    {
+      "SpawnerId": "Death_Shockwave2_Bones"
+    },
+    {
+      "SpawnerId": "Death_Bones",
+      "FixedRotation": true
+    }
+  ]
+}

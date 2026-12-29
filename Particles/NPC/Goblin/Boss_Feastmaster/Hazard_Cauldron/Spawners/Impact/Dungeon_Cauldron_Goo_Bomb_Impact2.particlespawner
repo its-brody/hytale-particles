@@ -1,0 +1,132 @@
+{
+  "RenderMode": "Erosion",
+  "ParticleRotationInfluence": "Billboard",
+  "ParticleLifeSpan": {
+    "Min": 0.5,
+    "Max": 0.6
+  },
+  "ParticleRotateWithSpawner": true,
+  "TrailSpawnerPositionMultiplier": 1,
+  "TrailSpawnerRotationMultiplier": 1,
+  "Particle": {
+    "Texture": "Particles/Textures/Rnd/Water_Splash_AlphaRandom.png",
+    "ScaleRatioConstraint": "OneToOne",
+    "UVOption": "RandomFlipUV",
+    "Animation": {
+      "0": {
+        "Opacity": 0,
+        "Color": "#98a014",
+        "Scale": {
+          "X": {
+            "Min": 1,
+            "Max": 1
+          }
+        },
+        "FrameIndex": {
+          "Min": 0,
+          "Max": 0
+        }
+      },
+      "33": {
+        "Opacity": 1,
+        "Color": "#36430e",
+        "FrameIndex": {
+          "Min": 1,
+          "Max": 1
+        }
+      },
+      "60": {
+        "FrameIndex": {
+          "Min": 2,
+          "Max": 2
+        }
+      },
+      "100": {
+        "Opacity": 0,
+        "Color": "#989859",
+        "FrameIndex": {
+          "Min": 3,
+          "Max": 3
+        },
+        "Scale": {
+          "X": {
+            "Min": 0.2,
+            "Max": 0.2
+          }
+        }
+      }
+    },
+    "SoftParticles": "Enable",
+    "InitialAnimationFrame": {
+      "Opacity": 1,
+      "Scale": {
+        "X": {
+          "Min": 0.8,
+          "Max": 1
+        }
+      },
+      "Rotation": {
+        "Z": {
+          "Min": 0,
+          "Max": 360
+        }
+      },
+      "FrameIndex": {
+        "Min": 0,
+        "Max": 0
+      }
+    },
+    "CameraNearFadeStartDistance": 2,
+    "CameraNearFadeEndDistance": 3,
+    "FrameSize": {
+      "Width": 64,
+      "Height": 64
+    }
+  },
+  "Shape": "Sphere",
+  "TotalParticles": {
+    "Min": 20,
+    "Max": 20
+  },
+  "SpawnRate": {
+    "Min": 100,
+    "Max": 100
+  },
+  "LinearFiltering": true,
+  "MaxConcurrentParticles": 20,
+  "UVMotion": {
+    "Texture": "Particles/Textures/UVMotion/FlowMap.png",
+    "AddRandomUVOffset": true,
+    "Strength": 2,
+    "Scale": 1,
+    "StrengthCurveType": "IncreaseQuartIn",
+    "SpeedX": -0.2,
+    "SpeedY": -0.5
+  },
+  "InitialVelocity": {
+    "Speed": {
+      "Min": 10,
+      "Max": 16
+    },
+    "Yaw": {
+      "Min": 0,
+      "Max": 360
+    },
+    "Pitch": {
+      "Min": 50,
+      "Max": 90
+    }
+  },
+  "Attractors": [
+    {
+      "LinearAcceleration": {
+        "Y": -30
+      },
+      "DampingMultiplier": {
+        "X": 0.9,
+        "Z": 0.9,
+        "Y": 0.95
+      }
+    }
+  ]
+}

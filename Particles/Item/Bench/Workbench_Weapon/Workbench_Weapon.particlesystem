@@ -1,0 +1,19 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "Fireplace_Sparks_Up",
+      "PositionOffset": {
+        "X": 0.5,
+        "Y": 0.2
+      }
+    },
+    {
+      "SpawnerId": "Fireplace_Distortion",
+      "PositionOffset": {
+        "X": 0.5,
+        "Y": 0.2
+      }
+    }
+  ],
+  "IsImportant": false
+}

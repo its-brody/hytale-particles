@@ -1,0 +1,23 @@
+{
+  "IsImportant": false,
+  "Spawners": [
+    {
+      "SpawnerId": "DustCloud_Cartoon",
+      "PositionOffset": {
+        "Y": 1.1
+      }
+    },
+    {
+      "SpawnerId": "Craft_Lines",
+      "PositionOffset": {
+        "Y": 1.2
+      }
+    },
+    {
+      "SpawnerId": "Star_Cartoon",
+      "PositionOffset": {
+        "Y": 1.2
+      }
+    }
+  ]
+}

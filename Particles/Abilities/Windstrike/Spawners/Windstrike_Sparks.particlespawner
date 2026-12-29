@@ -1,0 +1,106 @@
+{
+  "RenderMode": "Erosion",
+  "ParticleRotationInfluence": "Billboard",
+  "MaxConcurrentParticles": 200,
+  "ParticleLifeSpan": {
+    "Min": 0.5,
+    "Max": 0.8
+  },
+  "ParticleRotateWithSpawner": false,
+  "TrailSpawnerPositionMultiplier": 1,
+  "TrailSpawnerRotationMultiplier": 1,
+  "SpawnRate": {
+    "Min": 50,
+    "Max": 100
+  },
+  "Particle": {
+    "Texture": "Particles/Textures/Rnd/Feather.png",
+    "ScaleRatioConstraint": "OneToOne",
+    "UVOption": "RandomFlipU",
+    "Animation": {
+      "0": {
+        "Opacity": 0.0,
+        "Scale": {
+          "X": {
+            "Min": 1,
+            "Max": 1
+          }
+        },
+        "Color": "#ffffff"
+      },
+      "20": {
+        "Opacity": 0.965,
+        "Color": "#d0f8ff"
+      },
+      "80": {
+        "Scale": {
+          "X": {
+            "Min": 6,
+            "Max": 4
+          }
+        }
+      },
+      "100": {
+        "Color": "#aad3fd",
+        "Scale": {
+          "X": {
+            "Min": 0.1,
+            "Max": 0.1
+          }
+        },
+        "Opacity": 0.0,
+        "Rotation": {
+          "Z": {
+            "Max": 90,
+            "Min": 30
+          }
+        }
+      }
+    },
+    "InitialAnimationFrame": {
+      "Scale": {
+        "X": {
+          "Min": 0.005,
+          "Max": 0.08
+        }
+      },
+      "Opacity": 0.632,
+      "Rotation": {
+        "X": {
+          "Max": 180.0
+        },
+        "Y": {
+          "Max": 180.0
+        },
+        "Z": {
+          "Max": 180.0
+        }
+      }
+    }
+  },
+  "LinearFiltering": true,
+  "Attractors": [
+    {
+      "DampingMultiplier": {
+        "X": 0.9,
+        "Y": 0.9,
+        "Z": 0.9
+      }
+    }
+  ],
+  "UseEmitDirection": true,
+  "InitialVelocity": {
+    "Speed": {
+      "Min": 0.3,
+      "Max": 1
+    }
+  },
+  "EmitOffset": {
+    "Y": {
+      "Max": 0.7
+    },
+    "X": {
+      "Max": 0.05
+    }
+  }
+}

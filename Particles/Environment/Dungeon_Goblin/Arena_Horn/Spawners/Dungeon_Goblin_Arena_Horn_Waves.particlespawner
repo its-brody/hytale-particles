@@ -1,0 +1,98 @@
+{
+  "RenderMode": "BlendAdd",
+  "ParticleRotateWithSpawner": true,
+  "TrailSpawnerPositionMultiplier": 1,
+  "TrailSpawnerRotationMultiplier": 1,
+  "ParticleLifeSpan": {
+    "Min": 0.6,
+    "Max": 0.6
+  },
+  "Particle": {
+    "Texture": "Particles/Textures/Basic/Ball6.png",
+    "ScaleRatioConstraint": "OneToOne",
+    "UVOption": "None",
+    "Animation": {
+      "0": {
+        "FrameIndex": {
+          "Min": 0,
+          "Max": 0
+        },
+        "Opacity": 1,
+        "Scale": {
+          "X": {
+            "Min": 0,
+            "Max": 0
+          }
+        },
+        "Rotation": {
+          "Z": {
+            "Min": 0,
+            "Max": 0
+          }
+        }
+      },
+      "80": {
+        "Opacity": 1
+      },
+      "100": {
+        "Opacity": 0,
+        "Scale": {
+          "X": {
+            "Min": 1,
+            "Max": 1
+          }
+        },
+        "Rotation": {
+          "Z": {
+            "Min": -15,
+            "Max": -15
+          }
+        }
+      }
+    },
+    "InitialAnimationFrame": {
+      "FrameIndex": {
+        "Min": 0,
+        "Max": 0
+      },
+      "Scale": {
+        "X": {
+          "Min": 15,
+          "Max": 15
+        }
+      },
+      "Opacity": 0.015,
+      "Rotation": {
+        "Z": {
+          "Min": 0,
+          "Max": 360
+        }
+      }
+    },
+    "SoftParticles": "Enable",
+    "SoftParticlesFadeFactor": 0.25
+  },
+  "SpawnRate": {
+    "Min": 10,
+    "Max": 10
+  },
+  "ParticleRotationInfluence": "None",
+  "CameraOffset": -0.1,
+  "InitialVelocity": {
+    "Speed": {
+      "Min": -20,
+      "Max": -20
+    }
+  },
+  "MaxConcurrentParticles": 60,
+  "SpawnBurst": true,
+  "WaveDelay": {
+    "Min": 0.1,
+    "Max": 0.1
+  },
+  "UVMotion": {
+    "Texture": "Particles/Textures/UVMotion/FlowMapExplosion.png",
+    "Scale": 1,
+    "Strength": 15
+  }
+}

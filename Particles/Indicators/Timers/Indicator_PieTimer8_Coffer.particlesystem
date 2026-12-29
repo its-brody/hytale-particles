@@ -1,0 +1,10 @@
+{
+  "$Comment": "Coffer event timer: the 8-slice pie over 123 seconds, matching the 120s encounter that starts 3 seconds after the Active block is placed.",
+  "Spawners": [
+    {
+      "SpawnerId": "Indicator_PieTimer8_Coffer"
+    }
+  ],
+  "CullDistance": 128,
+  "IsImportant": true
+}

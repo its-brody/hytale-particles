@@ -1,0 +1,39 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "Drill_Smoke_Side",
+      "PositionOffset": {
+        "Z": -0.5,
+        "Y": 0.3,
+        "X": -0.2
+      },
+      "StartDelay": 0.05
+    },
+    {
+      "SpawnerId": "Drill_Sparks_Linger",
+      "PositionOffset": {
+        "Z": -0.5
+      }
+    },
+    {
+      "SpawnerId": "Drill_Swoosh",
+      "RotationOffset": {
+        "Pitch": 90
+      },
+      "PositionOffset": {
+        "Z": 0.3,
+        "Y": 0.1
+      }
+    },
+    {
+      "SpawnerId": "Drill_Distortion",
+      "PositionOffset": {
+        "Z": -0.5,
+        "Y": 0.3
+      }
+    }
+  ],
+  "BoundingRadius": 100.0,
+  "CullDistance": 100.0,
+  "IsImportant": false
+}

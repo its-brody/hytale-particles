@@ -1,0 +1,129 @@
+{
+  "RenderMode": "BlendAdd",
+  "ParticleRotationInfluence": "Velocity",
+  "ParticleLifeSpan": {
+    "Min": 15,
+    "Max": 15
+  },
+  "ParticleRotateWithSpawner": true,
+  "TrailSpawnerPositionMultiplier": 1,
+  "TrailSpawnerRotationMultiplier": 1,
+  "Particle": {
+    "Texture": "Particles/Textures/Basic/Gradient_Reflected.png",
+    "ScaleRatioConstraint": "None",
+    "UVOption": "None",
+    "Animation": {
+      "0": {
+        "Opacity": 0,
+        "Color": "#dd9d00",
+        "Scale": {
+          "X": {
+            "Min": 1,
+            "Max": 1
+          },
+          "Y": {
+            "Min": 0,
+            "Max": 0
+          }
+        }
+      },
+      "5": {
+        "Opacity": 1,
+        "Scale": {
+          "X": {
+            "Min": 1,
+            "Max": 1
+          },
+          "Y": {
+            "Min": 1,
+            "Max": 1
+          }
+        }
+      },
+      "95": {
+        "Opacity": 1,
+        "Scale": {
+          "X": {
+            "Min": 1,
+            "Max": 1
+          },
+          "Y": {
+            "Max": 1,
+            "Min": 1
+          }
+        }
+      },
+      "100": {
+        "Opacity": 0,
+        "Color": "#d93f00",
+        "Scale": {
+          "X": {
+            "Min": 1,
+            "Max": 1
+          },
+          "Y": {
+            "Min": 0,
+            "Max": 0
+          }
+        }
+      }
+    },
+    "SoftParticles": "Enable",
+    "InitialAnimationFrame": {
+      "Opacity": 0.1,
+      "Scale": {
+        "X": {
+          "Min": 3,
+          "Max": 3
+        },
+        "Y": {
+          "Min": 2,
+          "Max": 7
+        }
+      }
+    },
+    "SoftParticlesFadeFactor": 1.5,
+    "CameraFarFadeStartDistance": 10,
+    "CameraFarFadeEndDistance": 14
+  },
+  "Shape": "Sphere",
+  "SpawnRate": {
+    "Min": 50,
+    "Max": 50
+  },
+  "MaxConcurrentParticles": 50,
+  "InitialVelocity": {
+    "Speed": {
+      "Min": 0.01,
+      "Max": 0.01
+    }
+  },
+  "UVMotion": {
+    "Texture": "Particles/Textures/UVMotion/FlowMapSmoke.png",
+    "SpeedX": 0,
+    "SpeedY": 0.3,
+    "Scale": 2,
+    "Strength": 4
+  },
+  "EmitOffset": {
+    "X": {
+      "Min": 3,
+      "Max": 3
+    },
+    "Z": {
+      "Min": 3,
+      "Max": 3
+    }
+  },
+  "UseEmitDirection": true,
+  "IsLowRes": true,
+  "SpawnBurst": true,
+  "TotalParticles": {
+    "Min": 50,
+    "Max": 50
+  },
+  "IntersectionHighlight": {
+    "HighlightThreshold": 0.85,
+    "HighlightColor": "#ff8600"
+  }
+}

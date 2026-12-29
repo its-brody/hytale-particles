@@ -1,0 +1,109 @@
+{
+  "RenderMode": "Erosion",
+  "ParticleRotationInfluence": "BillboardVelocity",
+  "ParticleLifeSpan": {
+    "Min": 0.75,
+    "Max": 0.75
+  },
+  "ParticleRotateWithSpawner": true,
+  "TrailSpawnerPositionMultiplier": 1,
+  "TrailSpawnerRotationMultiplier": 1,
+  "Particle": {
+    "Texture": "Particles/Textures/Fire/Fire_Small.png",
+    "ScaleRatioConstraint": "OneToOne",
+    "UVOption": "RandomFlipU",
+    "Animation": {
+      "0": {
+        "Opacity": 1,
+        "Color": "#ffebae",
+        "Scale": {
+          "X": {
+            "Min": 0,
+            "Max": 0
+          }
+        }
+      },
+      "15": {},
+      "30": {},
+      "45": {},
+      "60": {
+        "Opacity": 0.6
+      },
+      "85": {},
+      "100": {
+        "Opacity": 0,
+        "Scale": {
+          "X": {
+            "Min": 1,
+            "Max": 1
+          }
+        },
+        "Color": "#ff9b00"
+      }
+    },
+    "SoftParticles": "Disable",
+    "InitialAnimationFrame": {
+      "Opacity": 0.6,
+      "Scale": {
+        "X": {
+          "Min": 9,
+          "Max": 11
+        }
+      },
+      "FrameIndex": {
+        "Min": 0,
+        "Max": 3
+      },
+      "Rotation": {
+        "X": {
+          "Min": -10,
+          "Max": 10
+        }
+      }
+    },
+    "FrameSize": {
+      "Width": 32,
+      "Height": 32
+    }
+  },
+  "Shape": "Sphere",
+  "TotalParticles": {
+    "Min": 50,
+    "Max": 50
+  },
+  "SpawnRate": {
+    "Min": 300,
+    "Max": 300
+  },
+  "MaxConcurrentParticles": 50,
+  "InitialVelocity": {
+    "Speed": {
+      "Min": 48,
+      "Max": 72
+    },
+    "Yaw": {
+      "Min": -45,
+      "Max": 45
+    },
+    "Pitch": {
+      "Min": -10,
+      "Max": 12
+    }
+  },
+  "Attractors": [
+    {
+      "DampingMultiplier": {
+        "X": 0.8,
+        "Y": 1,
+        "Z": 0.8
+      },
+      "LinearAcceleration": {
+        "Y": 5
+      }
+    }
+  ],
+  "ParticleCollision": {
+    "BlockType": "None",
+    "Action": "Linger"
+  }
+}

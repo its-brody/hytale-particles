@@ -1,0 +1,11 @@
+{
+  "RenderMode": "BlendAdd", "ParticleRotationInfluence": "None", "LightInfluence": 0, "ParticleRotateWithSpawner": false,
+  "ParticleLifeSpan": { "Min": 0.95, "Max": 0.95 }, "SpawnRate": { "Min": 25, "Max": 25 },
+  "Particle": {
+    "Texture": "Particles/Textures/Hunt/Indicator_Circle.png", "ScaleRatioConstraint": "None",
+    "Animation": { "0": { "Opacity": 0, "Color": "#fba0f7", "Scale": { "X": { "Min": 0, "Max": 0 }, "Y": { "Min": 0, "Max": 0 } } }, "20": {}, "50": { "Opacity": 0.5, "Scale": { "X": { "Min": 1, "Max": 1 }, "Y": { "Min": 1, "Max": 1 } } }, "55": { "Opacity": 1 }, "100": { "Color": "#9056a7", "Opacity": 0 } },
+    "SoftParticles": "Require", "InitialAnimationFrame": { "Rotation": { "X": { "Min": 90, "Max": 90 } }, "Scale": { "X": { "Min": 0.73, "Max": 0.73 }, "Y": { "Min": 0.73, "Max": 0.73 } } }
+  },
+  "SpawnBurst": true, "UseEmitDirection": false, "TrailSpawnerPositionMultiplier": 1, "TrailSpawnerRotationMultiplier": 1,
+  "Attractors": [ {} ], "Shape": "Sphere", "TotalParticles": { "Min": 1, "Max": 1 }, "MaxConcurrentParticles": 1
+}

@@ -1,0 +1,20 @@
+{
+  "$Comment": "Spawns rising yellow rings and a circular glow border to indicate that the goblin launcher is ready to be loaded.",
+  "Spawners": [
+    {
+      "SpawnerId": "Goblin_Launcher_Glow_Yellow",
+      "PositionOffset": {
+        "Y": -0.5
+      }
+    },
+    {
+      "SpawnerId": "Goblin_Launcher_Glow_Yellow_Ring",
+      "PositionOffset": {
+        "Y": -0.5
+      }
+    }
+  ],
+  "IsImportant": true,
+  "CullDistance": 128,
+  "LifeSpan": 5
+}

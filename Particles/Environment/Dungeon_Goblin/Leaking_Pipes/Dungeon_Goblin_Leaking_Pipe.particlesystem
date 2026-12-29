@@ -1,0 +1,10 @@
+{
+  "$Comment": "Creates small water droplets that fall to the ground.",
+  "Spawners": [
+    {
+      "SpawnerId": "Dungeon_Goblin_Leaking_Pipe"
+    }
+  ],
+  "CullDistance": 64,
+  "IsImportant": true
+}

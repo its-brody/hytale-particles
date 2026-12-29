@@ -1,0 +1,747 @@
+{
+  "$Comment": "Spawns many lava ember spawners at specific offsets. After a delay, explosions travel from the center outwards along a pre-determined path.",
+  "Spawners": [
+    {
+      "SpawnerId": "Gobliterator_Arena_Break_Indicator",
+      "FixedRotation": true,
+      "PositionOffset": {
+        "Y": 0.01,
+        "X": 0.5,
+        "Z": 0.5
+      },
+      "RotationOffset": {
+        "Yaw": 180
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Arena_Break_Lava_Embers",
+      "PositionOffset": {
+        "X": -4.5,
+        "Z": 5.5
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Arena_Break_Lava_Embers",
+      "PositionOffset": {
+        "X": -12,
+        "Z": -7
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Arena_Break_Lava_Embers",
+      "PositionOffset": {
+        "X": -6,
+        "Z": -14.5
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Arena_Break_Lava_Embers",
+      "PositionOffset": {
+        "X": 1,
+        "Z": 7
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Arena_Break_Lava_Embers",
+      "PositionOffset": {
+        "X": 7,
+        "Z": 5
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Arena_Break_Lava_Embers",
+      "PositionOffset": {
+        "X": 7
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Arena_Break_Lava_Embers",
+      "PositionOffset": {
+        "X": 2,
+        "Z": -7
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Arena_Break_Lava_Embers",
+      "PositionOffset": {
+        "X": 6,
+        "Z": -12.5
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Arena_Break_Lava_Embers",
+      "PositionOffset": {
+        "X": 16.5,
+        "Z": -0.5
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Arena_Break_Lava_Embers",
+      "PositionOffset": {
+        "X": 8,
+        "Z": 8
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Arena_Break_Lava_Embers",
+      "PositionOffset": {
+        "X": 15,
+        "Z": 10.5
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Arena_Break_Lava_Embers",
+      "PositionOffset": {
+        "X": -2,
+        "Z": 17.5
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Arena_Break_Lava_Embers",
+      "PositionOffset": {
+        "X": -14,
+        "Z": 7
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Arena_Break_Lava_Embers",
+      "PositionOffset": {
+        "X": -5.5,
+        "Z": -5.5
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Arena_Break_Lava_Embers",
+      "PositionOffset": {
+        "X": 4.5,
+        "Z": 15
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Arena_Break_Lava_Embers_Edge"
+    },
+    {
+      "SpawnerId": "Gobliterator_Arena_Break_Explosion",
+      "PositionOffset": {
+        "X": -8,
+        "Z": -17
+      },
+      "StartDelay": 5.911
+    },
+    {
+      "SpawnerId": "Gobliterator_Arena_Break_Explosion",
+      "PositionOffset": {
+        "X": 9,
+        "Z": -16
+      },
+      "StartDelay": 5.898
+    },
+    {
+      "SpawnerId": "Gobliterator_Arena_Break_Explosion",
+      "PositionOffset": {
+        "Z": -15
+      },
+      "StartDelay": 5.797
+    },
+    {
+      "SpawnerId": "Gobliterator_Arena_Break_Explosion",
+      "PositionOffset": {
+        "X": -6,
+        "Z": -12
+      },
+      "StartDelay": 5.75
+    },
+    {
+      "SpawnerId": "Gobliterator_Arena_Break_Explosion",
+      "PositionOffset": {
+        "X": -16,
+        "Z": -11
+      },
+      "StartDelay": 5.93
+    },
+    {
+      "SpawnerId": "Gobliterator_Arena_Break_Explosion",
+      "PositionOffset": {
+        "X": 16,
+        "Z": -9
+      },
+      "StartDelay": 5.898
+    },
+    {
+      "SpawnerId": "Gobliterator_Arena_Break_Explosion",
+      "PositionOffset": {
+        "X": -8,
+        "Z": -8
+      },
+      "StartDelay": 5.686
+    },
+    {
+      "SpawnerId": "Gobliterator_Arena_Break_Explosion",
+      "PositionOffset": {
+        "X": 9,
+        "Z": -8
+      },
+      "StartDelay": 5.708
+    },
+    {
+      "SpawnerId": "Gobliterator_Arena_Break_Explosion",
+      "PositionOffset": {
+        "X": -2,
+        "Z": -6
+      },
+      "StartDelay": 5.537
+    },
+    {
+      "SpawnerId": "Gobliterator_Arena_Break_Explosion",
+      "PositionOffset": {
+        "X": 5,
+        "Z": -4
+      },
+      "StartDelay": 5.539
+    },
+    {
+      "SpawnerId": "Gobliterator_Arena_Break_Explosion",
+      "PositionOffset": {
+        "X": -11,
+        "Z": -3
+      },
+      "StartDelay": 5.689
+    },
+    {
+      "SpawnerId": "Gobliterator_Arena_Break_Explosion",
+      "PositionOffset": {
+        "X": 13,
+        "Z": -3
+      },
+      "StartDelay": 5.747
+    },
+    {
+      "SpawnerId": "Gobliterator_Arena_Break_Explosion",
+      "PositionOffset": {
+        "X": -6,
+        "Z": -1
+      },
+      "StartDelay": 5.53
+    },
+    {
+      "SpawnerId": "Gobliterator_Arena_Break_Explosion",
+      "PositionOffset": {
+        "X": 5,
+        "Z": 3
+      },
+      "StartDelay": 5.522
+    },
+    {
+      "SpawnerId": "Gobliterator_Arena_Break_Explosion",
+      "PositionOffset": {
+        "X": -19,
+        "Z": 4
+      },
+      "StartDelay": 5.93
+    },
+    {
+      "SpawnerId": "Gobliterator_Arena_Break_Explosion",
+      "PositionOffset": {
+        "X": 17,
+        "Z": 4
+      },
+      "StartDelay": 5.871
+    },
+    {
+      "SpawnerId": "Gobliterator_Arena_Break_Explosion",
+      "PositionOffset": {
+        "X": -1,
+        "Z": 5
+      },
+      "StartDelay": 5.5
+    },
+    {
+      "SpawnerId": "Gobliterator_Arena_Break_Explosion",
+      "PositionOffset": {
+        "X": -9,
+        "Z": 7
+      },
+      "StartDelay": 5.689
+    },
+    {
+      "SpawnerId": "Gobliterator_Arena_Break_Explosion",
+      "PositionOffset": {
+        "X": 10,
+        "Z": 7
+      },
+      "StartDelay": 5.713
+    },
+    {
+      "SpawnerId": "Gobliterator_Arena_Break_Explosion",
+      "PositionOffset": {
+        "X": 14,
+        "Z": 8
+      },
+      "StartDelay": 5.831
+    },
+    {
+      "SpawnerId": "Gobliterator_Arena_Break_Explosion",
+      "PositionOffset": {
+        "X": -2,
+        "Z": 10
+      },
+      "StartDelay": 5.653
+    },
+    {
+      "SpawnerId": "Gobliterator_Arena_Break_Explosion",
+      "PositionOffset": {
+        "X": -15,
+        "Z": 11
+      },
+      "StartDelay": 5.905
+    },
+    {
+      "SpawnerId": "Gobliterator_Arena_Break_Explosion",
+      "PositionOffset": {
+        "X": 7,
+        "Z": 12
+      },
+      "StartDelay": 5.764
+    },
+    {
+      "SpawnerId": "Gobliterator_Arena_Break_Explosion",
+      "PositionOffset": {
+        "X": -5,
+        "Z": 14
+      },
+      "StartDelay": 5.793
+    },
+    {
+      "SpawnerId": "Gobliterator_Arena_Break_Explosion",
+      "PositionOffset": {
+        "X": -8,
+        "Z": 17
+      },
+      "StartDelay": 5.911
+    },
+    {
+      "SpawnerId": "Gobliterator_Arena_Break_Explosion",
+      "PositionOffset": {
+        "X": 1,
+        "Z": 17
+      },
+      "StartDelay": 5.858
+    },
+    {
+      "SpawnerId": "Gobliterator_Arena_Break_Explosion",
+      "PositionOffset": {
+        "Z": 20,
+        "X": -1
+      },
+      "StartDelay": 5.948
+    },
+    {
+      "SpawnerId": "Gobliterator_Arena_Break_Explosion",
+      "PositionOffset": {
+        "Z": -23
+      },
+      "StartDelay": 6.037
+    },
+    {
+      "SpawnerId": "Gobliterator_Arena_Break_Explosion",
+      "PositionOffset": {
+        "X": 14,
+        "Z": -19
+      },
+      "StartDelay": 6.055
+    },
+    {
+      "SpawnerId": "Gobliterator_Arena_Break_Explosion",
+      "PositionOffset": {
+        "X": 20,
+        "Z": -12
+      },
+      "StartDelay": 6.047
+    },
+    {
+      "SpawnerId": "Gobliterator_Arena_Break_Explosion",
+      "PositionOffset": {
+        "X": 24,
+        "Z": -2
+      },
+      "StartDelay": 6.07
+    },
+    {
+      "SpawnerId": "Gobliterator_Arena_Break_Explosion",
+      "PositionOffset": {
+        "X": 21,
+        "Z": 11
+      },
+      "StartDelay": 6.058
+    },
+    {
+      "SpawnerId": "Gobliterator_Arena_Break_Explosion",
+      "PositionOffset": {
+        "X": 13,
+        "Z": 20
+      },
+      "StartDelay": 6.063
+    },
+    {
+      "SpawnerId": "Gobliterator_Arena_Break_Explosion",
+      "PositionOffset": {
+        "X": 4,
+        "Z": 23
+      },
+      "StartDelay": 6.047
+    },
+    {
+      "SpawnerId": "Gobliterator_Arena_Break_Explosion",
+      "PositionOffset": {
+        "X": -10,
+        "Z": 22
+      },
+      "StartDelay": 6.072
+    },
+    {
+      "SpawnerId": "Gobliterator_Arena_Break_Explosion",
+      "PositionOffset": {
+        "X": -20,
+        "Z": 13
+      },
+      "StartDelay": 6.063
+    },
+    {
+      "SpawnerId": "Gobliterator_Arena_Break_Explosion",
+      "PositionOffset": {
+        "X": -23,
+        "Z": 2
+      },
+      "StartDelay": 6.04
+    },
+    {
+      "SpawnerId": "Gobliterator_Arena_Break_Explosion",
+      "PositionOffset": {
+        "X": -21,
+        "Z": -12
+      },
+      "StartDelay": 6.073
+    },
+    {
+      "SpawnerId": "Gobliterator_Arena_Break_Explosion",
+      "PositionOffset": {
+        "X": -12,
+        "Z": -21
+      },
+      "StartDelay": 6.073
+    },
+    {
+      "SpawnerId": "Gobliterator_Arena_Break_Explosion_Flash",
+      "PositionOffset": {
+        "X": -8,
+        "Z": -17
+      },
+      "StartDelay": 5.911
+    },
+    {
+      "SpawnerId": "Gobliterator_Arena_Break_Explosion_Flash",
+      "PositionOffset": {
+        "X": 9,
+        "Z": -16
+      },
+      "StartDelay": 5.898
+    },
+    {
+      "SpawnerId": "Gobliterator_Arena_Break_Explosion_Flash",
+      "PositionOffset": {
+        "Z": -15
+      },
+      "StartDelay": 5.797
+    },
+    {
+      "SpawnerId": "Gobliterator_Arena_Break_Explosion_Flash",
+      "PositionOffset": {
+        "X": -6,
+        "Z": -12
+      },
+      "StartDelay": 5.75
+    },
+    {
+      "SpawnerId": "Gobliterator_Arena_Break_Explosion_Flash",
+      "PositionOffset": {
+        "X": -16,
+        "Z": -11
+      },
+      "StartDelay": 5.93
+    },
+    {
+      "SpawnerId": "Gobliterator_Arena_Break_Explosion_Flash",
+      "PositionOffset": {
+        "X": 16,
+        "Z": -9
+      },
+      "StartDelay": 5.898
+    },
+    {
+      "SpawnerId": "Gobliterator_Arena_Break_Explosion_Flash",
+      "PositionOffset": {
+        "X": -8,
+        "Z": -8
+      },
+      "StartDelay": 5.686
+    },
+    {
+      "SpawnerId": "Gobliterator_Arena_Break_Explosion_Flash",
+      "PositionOffset": {
+        "X": 9,
+        "Z": -8
+      },
+      "StartDelay": 5.708
+    },
+    {
+      "SpawnerId": "Gobliterator_Arena_Break_Explosion_Flash",
+      "PositionOffset": {
+        "X": -2,
+        "Z": -6
+      },
+      "StartDelay": 5.537
+    },
+    {
+      "SpawnerId": "Gobliterator_Arena_Break_Explosion_Flash",
+      "PositionOffset": {
+        "X": 5,
+        "Z": -4
+      },
+      "StartDelay": 5.539
+    },
+    {
+      "SpawnerId": "Gobliterator_Arena_Break_Explosion_Flash",
+      "PositionOffset": {
+        "X": -11,
+        "Z": -3
+      },
+      "StartDelay": 5.689
+    },
+    {
+      "SpawnerId": "Gobliterator_Arena_Break_Explosion_Flash",
+      "PositionOffset": {
+        "X": 13,
+        "Z": -3
+      },
+      "StartDelay": 5.747
+    },
+    {
+      "SpawnerId": "Gobliterator_Arena_Break_Explosion_Flash",
+      "PositionOffset": {
+        "X": -6,
+        "Z": -1
+      },
+      "StartDelay": 5.53
+    },
+    {
+      "SpawnerId": "Gobliterator_Arena_Break_Explosion_Flash",
+      "PositionOffset": {
+        "X": 5,
+        "Z": 3
+      },
+      "StartDelay": 5.522
+    },
+    {
+      "SpawnerId": "Gobliterator_Arena_Break_Explosion_Flash",
+      "PositionOffset": {
+        "X": -19,
+        "Z": 4
+      },
+      "StartDelay": 5.93
+    },
+    {
+      "SpawnerId": "Gobliterator_Arena_Break_Explosion_Flash",
+      "PositionOffset": {
+        "X": 17,
+        "Z": 4
+      },
+      "StartDelay": 5.871
+    },
+    {
+      "SpawnerId": "Gobliterator_Arena_Break_Explosion_Flash",
+      "PositionOffset": {
+        "X": -1,
+        "Z": 5
+      },
+      "StartDelay": 5.5
+    },
+    {
+      "SpawnerId": "Gobliterator_Arena_Break_Explosion_Flash",
+      "PositionOffset": {
+        "X": -9,
+        "Z": 7
+      },
+      "StartDelay": 5.689
+    },
+    {
+      "SpawnerId": "Gobliterator_Arena_Break_Explosion_Flash",
+      "PositionOffset": {
+        "X": 10,
+        "Z": 7
+      },
+      "StartDelay": 5.713
+    },
+    {
+      "SpawnerId": "Gobliterator_Arena_Break_Explosion_Flash",
+      "PositionOffset": {
+        "X": 14,
+        "Z": 8
+      },
+      "StartDelay": 5.831
+    },
+    {
+      "SpawnerId": "Gobliterator_Arena_Break_Explosion_Flash",
+      "PositionOffset": {
+        "X": -2,
+        "Z": 10
+      },
+      "StartDelay": 5.653
+    },
+    {
+      "SpawnerId": "Gobliterator_Arena_Break_Explosion_Flash",
+      "PositionOffset": {
+        "X": -15,
+        "Z": 11
+      },
+      "StartDelay": 5.905
+    },
+    {
+      "SpawnerId": "Gobliterator_Arena_Break_Explosion_Flash",
+      "PositionOffset": {
+        "X": 7,
+        "Z": 12
+      },
+      "StartDelay": 5.764
+    },
+    {
+      "SpawnerId": "Gobliterator_Arena_Break_Explosion_Flash",
+      "PositionOffset": {
+        "X": -5,
+        "Z": 14
+      },
+      "StartDelay": 5.793
+    },
+    {
+      "SpawnerId": "Gobliterator_Arena_Break_Explosion_Flash",
+      "PositionOffset": {
+        "X": -8,
+        "Z": 17
+      },
+      "StartDelay": 5.911
+    },
+    {
+      "SpawnerId": "Gobliterator_Arena_Break_Explosion_Flash",
+      "PositionOffset": {
+        "X": 1,
+        "Z": 17
+      },
+      "StartDelay": 5.858
+    },
+    {
+      "SpawnerId": "Gobliterator_Arena_Break_Explosion_Flash",
+      "PositionOffset": {
+        "Z": 20,
+        "X": -1
+      },
+      "StartDelay": 5.948
+    },
+    {
+      "SpawnerId": "Gobliterator_Arena_Break_Explosion_Flash",
+      "PositionOffset": {
+        "Z": -23
+      },
+      "StartDelay": 6.037
+    },
+    {
+      "SpawnerId": "Gobliterator_Arena_Break_Explosion_Flash",
+      "PositionOffset": {
+        "X": 14,
+        "Z": -19
+      },
+      "StartDelay": 6.055
+    },
+    {
+      "SpawnerId": "Gobliterator_Arena_Break_Explosion_Flash",
+      "PositionOffset": {
+        "X": 20,
+        "Z": -12
+      },
+      "StartDelay": 6.047
+    },
+    {
+      "SpawnerId": "Gobliterator_Arena_Break_Explosion_Flash",
+      "PositionOffset": {
+        "X": 24,
+        "Z": -2
+      },
+      "StartDelay": 6.07
+    },
+    {
+      "SpawnerId": "Gobliterator_Arena_Break_Explosion_Flash",
+      "PositionOffset": {
+        "X": 21,
+        "Z": 11
+      },
+      "StartDelay": 6.058
+    },
+    {
+      "SpawnerId": "Gobliterator_Arena_Break_Explosion_Flash",
+      "PositionOffset": {
+        "X": 13,
+        "Z": 20
+      },
+      "StartDelay": 6.063
+    },
+    {
+      "SpawnerId": "Gobliterator_Arena_Break_Explosion_Flash",
+      "PositionOffset": {
+        "X": 4,
+        "Z": 23
+      },
+      "StartDelay": 6.047
+    },
+    {
+      "SpawnerId": "Gobliterator_Arena_Break_Explosion_Flash",
+      "PositionOffset": {
+        "X": -10,
+        "Z": 22
+      },
+      "StartDelay": 6.072
+    },
+    {
+      "SpawnerId": "Gobliterator_Arena_Break_Explosion_Flash",
+      "PositionOffset": {
+        "X": -20,
+        "Z": 13
+      },
+      "StartDelay": 6.063
+    },
+    {
+      "SpawnerId": "Gobliterator_Arena_Break_Explosion_Flash",
+      "PositionOffset": {
+        "X": -23,
+        "Z": 2
+      },
+      "StartDelay": 6.04
+    },
+    {
+      "SpawnerId": "Gobliterator_Arena_Break_Explosion_Flash",
+      "PositionOffset": {
+        "X": -21,
+        "Z": -12
+      },
+      "StartDelay": 6.073
+    },
+    {
+      "SpawnerId": "Gobliterator_Arena_Break_Explosion_Flash",
+      "PositionOffset": {
+        "X": -12,
+        "Z": -21
+      },
+      "StartDelay": 6.073
+    }
+  ],
+  "LifeSpan": 6.5,
+  "IsImportant": true,
+  "CullDistance": 128
+}

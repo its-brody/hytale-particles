@@ -1,0 +1,20 @@
+{
+  "$Comment": "Spawns rising green rings and a circular glow border to indicate that the goblin launcher is loaded and ready to fire.",
+  "Spawners": [
+    {
+      "SpawnerId": "Goblin_Launcher_Charge_Electricity",
+      "PositionOffset": {
+        "Z": 0.5
+      }
+    },
+    {
+      "SpawnerId": "Goblin_Launcher_Loaded_Exhaust",
+      "RotationOffset": {
+        "Pitch": 45,
+        "Yaw": 75
+      }
+    }
+  ],
+  "IsImportant": true,
+  "CullDistance": 128
+}

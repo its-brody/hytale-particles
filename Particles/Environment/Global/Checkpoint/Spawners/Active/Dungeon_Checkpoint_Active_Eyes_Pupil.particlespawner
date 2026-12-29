@@ -1,0 +1,101 @@
+{
+  "$Comment": "Creates glowing green eyes on the checkpoint.",
+  "RenderMode": "Erosion",
+  "ParticleRotationInfluence": "None",
+  "ParticleLifeSpan": {
+    "Min": 2,
+    "Max": 2
+  },
+  "TrailSpawnerPositionMultiplier": 0,
+  "TrailSpawnerRotationMultiplier": 0,
+  "SpawnRate": {
+    "Min": 1,
+    "Max": 1
+  },
+  "Particle": {
+    "Texture": "Particles/Textures/Basic/Ball.png",
+    "Animation": {
+      "0": {
+        "Opacity": 0,
+        "Color": "#dfffca",
+        "Scale": {
+          "X": {
+            "Min": 1,
+            "Max": 1
+          },
+          "Y": {
+            "Min": 0,
+            "Max": 0
+          }
+        }
+      },
+      "10": {
+        "Opacity": 1,
+        "Color": "#dfffca"
+      },
+      "50": {
+        "Color": "#dfffca",
+        "Scale": {
+          "X": {
+            "Min": 1,
+            "Max": 1
+          },
+          "Y": {
+            "Min": 1,
+            "Max": 1
+          }
+        }
+      },
+      "90": {
+        "Opacity": 1,
+        "Color": "#dfffca"
+      },
+      "100": {
+        "Opacity": 0,
+        "Color": "#dfffca",
+        "Scale": {
+          "X": {
+            "Min": 1,
+            "Max": 1
+          },
+          "Y": {
+            "Min": 0,
+            "Max": 0
+          }
+        }
+      }
+    },
+    "InitialAnimationFrame": {
+      "Scale": {
+        "X": {
+          "Min": 0.09,
+          "Max": 0.09
+        },
+        "Y": {
+          "Min": 0.05,
+          "Max": 0.05
+        }
+      },
+      "Opacity": 1,
+      "Rotation": {
+        "Y": {
+          "Min": 90,
+          "Max": 90
+        }
+      }
+    },
+    "ScaleRatioConstraint": "None",
+    "UVOption": "None",
+    "SoftParticles": "Disable"
+  },
+  "Shape": "Sphere",
+  "MaxConcurrentParticles": 16,
+  "LinearFiltering": true,
+  "ParticleRotateWithSpawner": true,
+  "SpawnBurst": true,
+  "WaveDelay": {
+    "Min": 0.25,
+    "Max": 0.25
+  },
+  "CameraOffset": -0.01
+}

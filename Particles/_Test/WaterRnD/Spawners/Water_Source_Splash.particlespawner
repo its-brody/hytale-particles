@@ -1,0 +1,212 @@
+{
+  "RenderMode": "Erosion",
+  "ParticleRotationInfluence": "Velocity",
+  "LinearFiltering": false,
+  "ParticleRotateWithSpawner": true,
+  "TrailSpawnerPositionMultiplier": 1,
+  "TrailSpawnerRotationMultiplier": 1,
+  "ParticleLifeSpan": {
+    "Min": 0.5,
+    "Max": 0.6
+  },
+  "SpawnRate": {
+    "Min": 5,
+    "Max": 5
+  },
+  "Particle": {
+    "Texture": "Particles/Textures/Rnd/Water_Splash_AlphaRandom3.png",
+    "FrameSize": {
+      "Width": 64,
+      "Height": 64
+    },
+    "ScaleRatioConstraint": "None",
+    "UVOption": "None",
+    "Animation": {
+      "0": {
+        "Opacity": 0.8,
+        "Rotation": {
+          "Z": {
+            "Max": 0.0,
+            "Min": 0.0
+          }
+        },
+        "Scale": {
+          "Y": {
+            "Min": 0.45,
+            "Max": 0.45
+          },
+          "X": {
+            "Min": 0.27,
+            "Max": 0.27
+          }
+        }
+      },
+      "2": {
+        "Scale": {
+          "Y": {
+            "Min": 0.57375,
+            "Max": 0.57375
+          },
+          "X": {
+            "Min": 0.49,
+            "Max": 0.49
+          }
+        }
+      },
+      "8": {
+        "Scale": {
+          "Y": {
+            "Min": 0.878571,
+            "Max": 0.878571
+          },
+          "X": {
+            "Min": 0.7,
+            "Max": 0.7
+          }
+        }
+      },
+      "13": {
+        "Opacity": 0.99
+      },
+      "17": {
+        "Scale": {
+          "Y": {
+            "Min": 1.24,
+            "Max": 1.24
+          },
+          "X": {
+            "Min": 0.7905,
+            "Max": 0.7905
+          }
+        }
+      },
+      "21": {
+        "Opacity": 0.95
+      },
+      "30": {
+        "Opacity": 0.88
+      },
+      "32": {
+        "Scale": {
+          "Y": {
+            "Min": 1.49,
+            "Max": 1.49
+          },
+          "X": {
+            "Min": 0.852951,
+            "Max": 0.852951
+          }
+        }
+      },
+      "38": {
+        "Opacity": 0.8
+      },
+      "48": {
+        "Opacity": 0.68
+      },
+      "49": {
+        "Scale": {
+          "Y": {
+            "Min": 1.65,
+            "Max": 1.65
+          },
+          "X": {
+            "Min": 0.87459,
+            "Max": 0.87459
+          }
+        }
+      },
+      "85": {
+        "Opacity": 0.17
+      },
+      "86": {
+        "Scale": {
+          "Y": {
+            "Min": 1.88,
+            "Max": 1.88
+          },
+          "X": {
+            "Min": 0.89623,
+            "Max": 0.89623
+          }
+        }
+      },
+      "100": {
+        "Opacity": 0,
+        "Rotation": {
+          "Z": {
+            "Min": -10.0,
+            "Max": 10.0
+          }
+        },
+        "Scale": {
+          "Y": {
+            "Min": 1.88,
+            "Max": 1.88
+          },
+          "X": {
+            "Min": 0.91,
+            "Max": 0.91
+          }
+        }
+      }
+    },
+    "InitialAnimationFrame": {
+      "Scale": {
+        "X": {
+          "Min": 0.3,
+          "Max": 0.45
+        },
+        "Y": {
+          "Min": 0.3,
+          "Max": 0.45
+        }
+      },
+      "Opacity": 1.0,
+      "FrameIndex": {
+        "Min": 0,
+        "Max": 3
+      },
+      "Rotation": {
+        "X": {
+          "Min": -35,
+          "Max": -35
+        }
+      }
+    }
+  },
+  "InitialVelocity": {
+    "Speed": {
+      "Min": 0.1,
+      "Max": 0.1
+    }
+  },
+  "SpawnBurst": true,
+  "TotalParticles": {
+    "Min": 5,
+    "Max": 5
+  },
+  "EmitOffset": {
+    "X": {
+      "Max": 0.5,
+      "Min": 0.45
+    },
+    "Y": {
+      "Max": 0
+    },
+    "Z": {
+      "Min": 0.45,
+      "Max": 0.5
+    }
+  },
+  "MaxConcurrentParticles": 5,
+  "CameraOffset": -0.1,
+  "UseEmitDirection": true,
+  "UVMotion": {
+    "Texture": "Particles/Textures/UVMotion/FlowMapVertical2.png",
+    "Scale": 1,
+    "StrengthCurveType": "IncreaseLinear",
+    "Strength": 12
+  },
+  "LightInfluence": 1
+}

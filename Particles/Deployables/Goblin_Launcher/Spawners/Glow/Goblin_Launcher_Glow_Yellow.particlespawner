@@ -1,0 +1,101 @@
+{
+  "$Comment": "Creates a circular yellow border to indicate that the goblin launcher is ready to be loaded.",
+  "RenderMode": "BlendAdd",
+  "ParticleRotationInfluence": "Velocity",
+  "ParticleLifeSpan": {
+    "Min": 1,
+    "Max": 1
+  },
+  "TrailSpawnerPositionMultiplier": 0,
+  "TrailSpawnerRotationMultiplier": 0,
+  "Particle": {
+    "Texture": "Particles/Textures/Weather/Aurora.png",
+    "ScaleRatioConstraint": "None",
+    "UVOption": "None",
+    "Animation": {
+      "0": {
+        "Opacity": 0,
+        "Color": "#ffa800"
+      },
+      "30": {
+        "Opacity": 1,
+        "Color": "#ffea00"
+      },
+      "70": {
+        "Opacity": 1,
+        "Color": "#ffa800"
+      },
+      "100": {
+        "Opacity": 0,
+        "Color": "#ffa800"
+      }
+    },
+    "SoftParticles": "Enable",
+    "InitialAnimationFrame": {
+      "Opacity": 0.3,
+      "Scale": {
+        "X": {
+          "Min": 0.5,
+          "Max": 0.5
+        },
+        "Y": {
+          "Min": 0.4,
+          "Max": 0.4
+        }
+      },
+      "Rotation": {
+        "X": {
+          "Min": -15,
+          "Max": -15
+        }
+      }
+    },
+    "SoftParticlesFadeFactor": 1,
+    "CameraNearFadeStartDistance": 6,
+    "CameraNearFadeEndDistance": 8
+  },
+  "Shape": "Sphere",
+  "SpawnRate": {
+    "Min": 96,
+    "Max": 96
+  },
+  "MaxConcurrentParticles": 96,
+  "VelocityStretchMultiplier": 15,
+  "EmitOffset": {
+    "X": {
+      "Min": 3,
+      "Max": 3
+    },
+    "Z": {
+      "Min": 3,
+      "Max": 3
+    }
+  },
+  "ParticleRotateWithSpawner": true,
+  "Attractors": [
+    {
+      "Radius": 1,
+      "DampingMultiplier": {
+        "X": 0.9,
+        "Y": 0.9,
+        "Z": 0.9
+      }
+    }
+  ],
+  "UseEmitDirection": true,
+  "InitialVelocity": {
+    "Speed": {
+      "Min": 0.01,
+      "Max": 0.01
+    }
+  },
+  "UVMotion": {
+    "Texture": "Particles/Textures/UVMotion/FlowMapSmoke.png",
+    "Strength": 4,
+    "Scale": 3,
+    "SpeedY": 0.2,
+    "AddRandomUVOffset": true,
+    "SpeedX": 0.1
+  },
+  "LinearFiltering": true
+}

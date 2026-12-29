@@ -1,0 +1,13 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "Void_Fumes_Eyes",
+      "PositionOffset": {
+        "Z": 0.02
+      }
+    },
+    {
+      "SpawnerId": "Eye_Core"
+    }
+  ]
+}

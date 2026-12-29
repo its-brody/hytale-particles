@@ -1,0 +1,126 @@
+{
+  "RenderMode": "Erosion",
+  "EmitOffset": {
+    "Z": {
+      "Max": 0.5
+    },
+    "X": {
+      "Max": 0.5
+    },
+    "Y": {
+      "Max": 0.5
+    }
+  },
+  "ParticleRotationInfluence": "BillboardVelocity",
+  "LinearFiltering": true,
+  "LightInfluence": 0.0,
+  "ParticleRotateWithSpawner": false,
+  "MaxConcurrentParticles": 6,
+  "ParticleLifeSpan": {
+    "Min": 0.7,
+    "Max": 1
+  },
+  "SpawnRate": {
+    "Min": 5.0,
+    "Max": 10.0
+  },
+  "Particle": {
+    "Texture": "Particles/Textures/Basic/Glow.png",
+    "FrameSize": {
+      "Width": 32,
+      "Height": 32
+    },
+    "ScaleRatioConstraint": "None",
+    "Animation": {
+      "0": {
+        "FrameIndex": {
+          "Min": 0,
+          "Max": 0
+        },
+        "Color": "#ffe269",
+        "Scale": {
+          "X": {
+            "Min": 0.3,
+            "Max": 0.3
+          },
+          "Y": {
+            "Min": 0.3,
+            "Max": 0.3
+          }
+        },
+        "Opacity": 0
+      },
+      "40": {
+        "Opacity": 1,
+        "Scale": {
+          "X": {
+            "Min": 0.5,
+            "Max": 0.5
+          },
+          "Y": {
+            "Min": 0.5,
+            "Max": 0.5
+          }
+        }
+      },
+      "100": {
+        "Opacity": 0,
+        "Color": "#ff8738",
+        "Scale": {
+          "X": {
+            "Min": 1.0,
+            "Max": 1.0
+          },
+          "Y": {
+            "Max": 1.0,
+            "Min": 1.0
+          }
+        }
+      }
+    },
+    "InitialAnimationFrame": {
+      "Scale": {
+        "X": {
+          "Min": 0.03,
+          "Max": 0.04
+        },
+        "Y": {
+          "Min": 0.03,
+          "Max": 0.04
+        }
+      },
+      "Opacity": 1,
+      "FrameIndex": {
+        "Min": 0,
+        "Max": 0
+      }
+    },
+    "UVOption": "FlipU"
+  },
+  "Shape": "Cube",
+  "InitialVelocity": {
+    "Speed": {
+      "Max": 0.6,
+      "Min": 0.4
+    },
+    "Pitch": {
+      "Min": 90.0,
+      "Max": 90.0
+    }
+  },
+  "Attractors": [
+    {
+      "DampingMultiplier": {
+        "Y": 0.9,
+        "Z": 0.9,
+        "X": 0.9
+      }
+    }
+  ],
+  "VelocityStretchMultiplier": 100000.0,
+  "UVMotion": {
+    "Texture": "Particles/Textures/UVMotion/FlowMap3.png",
+    "Scale": 0.48,
+    "Strength": 7.6
+  }
+}

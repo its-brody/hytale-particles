@@ -1,0 +1,120 @@
+{
+  "Particle": {
+    "Texture": "Particles/Textures/Basic/Flash_Spritesheet2.png",
+    "Animation": {
+      "0": {
+        "Scale": {
+          "X": {
+            "Min": 0.0,
+            "Max": 0.0
+          },
+          "Y": {
+            "Min": 0.0,
+            "Max": 0.0
+          }
+        },
+        "Opacity": 1.0,
+        "Color": "#e3fbff"
+      },
+      "5": {
+        "Opacity": 1.0
+      },
+      "13": {
+        "Scale": {
+          "X": {
+            "Min": 1.5,
+            "Max": 1.5
+          },
+          "Y": {
+            "Min": 1.0,
+            "Max": 1.0
+          }
+        }
+      },
+      "20": {},
+      "50": {
+        "Color": "#77edff"
+      },
+      "80": {
+        "Color": "#1d7cff"
+      },
+      "100": {
+        "Color": "#1d7cff",
+        "Opacity": 0.0
+      }
+    },
+    "InitialAnimationFrame": {
+      "Scale": {
+        "X": {
+          "Min": 0.2,
+          "Max": 0.3
+        },
+        "Y": {
+          "Min": 0.5,
+          "Max": 0.6
+        }
+      },
+      "Opacity": 1,
+      "Color": "#ce8a6a",
+      "Rotation": {
+        "X": {
+          "Min": -40,
+          "Max": -20
+        }
+      },
+      "FrameIndex": {
+        "Max": 3
+      }
+    },
+    "FrameSize": {
+      "Width": 128,
+      "Height": 128
+    },
+    "ScaleRatioConstraint": "None"
+  },
+  "SpawnRate": {
+    "Min": 20,
+    "Max": 20
+  },
+  "SpawnBurst": true,
+  "MaxConcurrentParticles": 20,
+  "TotalParticles": {
+    "Min": 20,
+    "Max": 20
+  },
+  "ParticleLifeSpan": {
+    "Min": 0.5,
+    "Max": 0.5
+  },
+  "RenderMode": "Erosion",
+  "ParticleRotationInfluence": "Velocity",
+  "UseEmitDirection": true,
+  "InitialVelocity": {
+    "Speed": {
+      "Min": 2,
+      "Max": 4
+    }
+  },
+  "CameraOffset": -0.24,
+  "ParticleRotateWithSpawner": true,
+  "Attractors": [
+    {
+      "DampingMultiplier": {
+        "X": 0.5,
+        "Y": 0.5,
+        "Z": 0.5
+      },
+      "RadialTangentAcceleration": 16
+    }
+  ],
+  "EmitOffset": {
+    "Z": {
+      "Max": 0.2,
+      "Min": 0.2
+    },
+    "X": {
+      "Max": 0.2,
+      "Min": 0.2
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "Dungeon_Goblin_Void_Dissolve_Sparks",
+      "LifeSpan": {
+        "Min": 6,
+        "Max": 6
+      }
+    },
+    {
+      "SpawnerId": "Dungeon_Goblin_Void_Dissolve_Distortion",
+      "LifeSpan": {
+        "Min": 6,
+        "Max": 6
+      }
+    }
+  ],
+  "IsImportant": true,
+  "CullDistance": 128,
+  "LifeSpan": 9
+}

@@ -1,0 +1,75 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "Ability_Rune_Center"
+    },
+    {
+      "SpawnerId": "Bench_Ability_Glow",
+      "PositionOffset": {
+        "Y": 0.2
+      }
+    },
+    {
+      "SpawnerId": "Ability_Rune_Arc",
+      "PositionOffset": {
+        "Y": 0.3
+      },
+      "StartDelay": 0.2
+    },
+    {
+      "SpawnerId": "Ability_Rune_Small",
+      "StartDelay": 0.5,
+      "PositionOffset": {
+        "Y": 0.4,
+        "X": -0.31
+      }
+    },
+    {
+      "SpawnerId": "Ability_Rune_Small",
+      "StartDelay": 0.8,
+      "PositionOffset": {
+        "Y": 0.4,
+        "X": 0.31
+      }
+    },
+    {
+      "SpawnerId": "Ability_Rune_Small",
+      "StartDelay": 0.7,
+      "PositionOffset": {
+        "Y": 0.5
+      }
+    },
+    {
+      "SpawnerId": "Ability_Rune_Line",
+      "PositionOffset": {
+        "Y": 0.38
+      },
+      "StartDelay": 0.6
+    },
+    {
+      "SpawnerId": "Ability_Rune_Line",
+      "PositionOffset": {
+        "X": -0.23,
+        "Y": 0.31
+      },
+      "RotationOffset": {
+        "Roll": 45
+      },
+      "StartDelay": 0.2
+    },
+    {
+      "SpawnerId": "Ability_Rune_Line",
+      "PositionOffset": {
+        "X": 0.23,
+        "Y": 0.31
+      },
+      "RotationOffset": {
+        "Roll": -45
+      },
+      "StartDelay": 0.8
+    },
+    {
+      "SpawnerId": "Bench_Ability_Sparks"
+    }
+  ]
+}

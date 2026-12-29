@@ -1,0 +1,110 @@
+{
+  "RenderMode": "Erosion",
+  "LinearFiltering": false,
+  "LightInfluence": 0.0,
+  "ParticleRotateWithSpawner": true,
+  "TrailSpawnerPositionMultiplier": 1,
+  "TrailSpawnerRotationMultiplier": 1,
+  "MaxConcurrentParticles": 30,
+  "ParticleLifeSpan": {
+    "Min": 1,
+    "Max": 1
+  },
+  "SpawnRate": {
+    "Min": 30,
+    "Max": 30
+  },
+  "Particle": {
+    "Texture": "Particles/Textures/Fire/Fire_Small.png",
+    "ScaleRatioConstraint": "OneToOne",
+    "Animation": {
+      "0": {
+        "Scale": {
+          "X": {
+            "Min": 0,
+            "Max": 0
+          }
+        },
+        "Opacity": 0.0,
+        "Color": "#ff9400"
+      },
+      "20": {
+        "Opacity": 0,
+        "Color": "#ff9400"
+      },
+      "30": {
+        "Opacity": 1
+      },
+      "50": {},
+      "80": {},
+      "100": {
+        "Opacity": 0.0,
+        "Color": "#ff7200",
+        "Scale": {
+          "X": {
+            "Min": 1,
+            "Max": 1
+          }
+        }
+      }
+    },
+    "InitialAnimationFrame": {
+      "Opacity": 1,
+      "Color": "#ffffff",
+      "Scale": {
+        "X": {
+          "Min": 1.75,
+          "Max": 2.25
+        }
+      },
+      "Rotation": {
+        "X": {
+          "Min": 90,
+          "Max": 90
+        }
+      },
+      "FrameIndex": {
+        "Min": 0,
+        "Max": 3
+      }
+    },
+    "SoftParticles": "Disable",
+    "FrameSize": {
+      "Width": 32,
+      "Height": 32
+    }
+  },
+  "EmitOffset": {
+    "X": {
+      "Max": 2.75,
+      "Min": 2.75
+    },
+    "Z": {
+      "Max": 2.75,
+      "Min": 2.75
+    }
+  },
+  "InitialVelocity": {
+    "Pitch": {
+      "Max": -90,
+      "Min": -90
+    },
+    "Speed": {
+      "Min": 99,
+      "Max": 99
+    }
+  },
+  "ParticleCollision": {
+    "BlockType": "All",
+    "Action": "Linger"
+  },
+  "ParticleRotationInfluence": "Billboard",
+  "UVMotion": {
+    "Texture": "Particles/Textures/UVMotion/FlowMapSmoke.png",
+    "Scale": 1,
+    "Strength": 2,
+    "SpeedX": 0.1,
+    "SpeedY": 0.3,
+    "AddRandomUVOffset": true
+  }
+}

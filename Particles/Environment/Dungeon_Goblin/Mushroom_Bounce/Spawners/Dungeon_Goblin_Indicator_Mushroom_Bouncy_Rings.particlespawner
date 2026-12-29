@@ -1,0 +1,102 @@
+{
+  "$Comment": "Creates evenly spaced rising rings that slowly expand before fading.",
+  "RenderMode": "BlendAdd",
+  "ParticleRotationInfluence": "None",
+  "MaxConcurrentParticles": 15,
+  "ParticleLifeSpan": {
+    "Min": 1.66,
+    "Max": 1.66
+  },
+  "SpawnRate": {
+    "Min": 1,
+    "Max": 1
+  },
+  "Particle": {
+    "Texture": "Particles/Textures/Basic/Ring2.png",
+    "ScaleRatioConstraint": "OneToOne",
+    "SoftParticles": "Enable",
+    "Animation": {
+      "0": {
+        "Opacity": 0,
+        "Scale": {
+          "X": {
+            "Min": 0,
+            "Max": 0
+          }
+        },
+        "Color": "#d1bd53"
+      },
+      "30": {
+        "Opacity": 1,
+        "Scale": {
+          "X": {
+            "Min": 1,
+            "Max": 1
+          }
+        },
+        "Color": "#d86700"
+      },
+      "50": {
+        "Opacity": 1,
+        "Color": "#d1bd53"
+      },
+      "80": {
+        "Opacity": 1,
+        "Color": "#d86700"
+      },
+      "100": {
+        "Opacity": 0,
+        "Scale": {
+          "X": {
+            "Min": 1.3,
+            "Max": 1.3
+          }
+        },
+        "Color": "#d86700"
+      }
+    },
+    "InitialAnimationFrame": {
+      "Scale": {
+        "X": {
+          "Min": 0.6,
+          "Max": 0.6
+        }
+      },
+      "Opacity": 1,
+      "Rotation": {
+        "X": {
+          "Min": 90,
+          "Max": 90
+        }
+      }
+    },
+    "UVOption": "None"
+  },
+  "Shape": "Sphere",
+  "TrailSpawnerPositionMultiplier": 1,
+  "TrailSpawnerRotationMultiplier": 1,
+  "ParticleRotateWithSpawner": true,
+  "InitialVelocity": {
+    "Speed": {
+      "Min": 1,
+      "Max": 1
+    },
+    "Pitch": {
+      "Min": 90,
+      "Max": 90
+    }
+  },
+  "WaveDelay": {
+    "Min": 0.5,
+    "Max": 0.5
+  },
+  "SpawnBurst": true,
+  "UVMotion": {
+    "Texture": "Particles/Textures/UVMotion/FlowMap.png",
+    "SpeedX": 0.1,
+    "SpeedY": 0.4,
+    "Strength": 2,
+    "Scale": 1,
+    "AddRandomUVOffset": true
+  }
+}

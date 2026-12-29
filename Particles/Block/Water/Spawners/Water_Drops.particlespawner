@@ -1,0 +1,122 @@
+{
+  "RenderMode": "BlendAdd",
+  "ParticleRotationInfluence": "BillboardVelocity",
+  "LinearFiltering": false,
+  "ParticleRotateWithSpawner": false,
+  "TrailSpawnerPositionMultiplier": 1,
+  "TrailSpawnerRotationMultiplier": 1,
+  "MaxConcurrentParticles": 8,
+  "ParticleLifeSpan": {
+    "Min": 0.4,
+    "Max": 1
+  },
+  "SpawnRate": {
+    "Min": 1,
+    "Max": 4
+  },
+  "InitialVelocity": {
+    "Yaw": {
+      "Min": 0,
+      "Max": 360
+    },
+    "Pitch": {
+      "Min": 0,
+      "Max": 30
+    }
+  },
+  "Attractors": [
+    {
+      "LinearAcceleration": {
+        "X": 0,
+        "Y": -2,
+        "Z": 0
+      },
+      "DampingMultiplier": {
+        "X": 0.7,
+        "Y": 0.9,
+        "Z": 0.7
+      }
+    }
+  ],
+  "Particle": {
+    "Texture": "Particles/Textures/Rnd/Drops3.png",
+    "ScaleRatioConstraint": "OneToOne",
+    "Animation": {
+      "0": {
+        "Scale": {
+          "X": {
+            "Min": 0,
+            "Max": 0
+          }
+        },
+        "Rotation": {
+          "Z": {
+            "Min": 0,
+            "Max": 0
+          }
+        },
+        "Opacity": 0,
+        "Color": "#40deff"
+      },
+      "7": {
+        "Opacity": 1,
+        "Scale": {
+          "X": {
+            "Min": 1,
+            "Max": 1
+          }
+        }
+      },
+      "89": {
+        "Opacity": 1
+      },
+      "100": {
+        "Opacity": 0,
+        "Color": "#5d9dff"
+      }
+    },
+    "InitialAnimationFrame": {
+      "Rotation": {
+        "Z": {
+          "Min": 0,
+          "Max": 360
+        }
+      },
+      "Scale": {
+        "X": {
+          "Min": 0.02,
+          "Max": 0.05
+        }
+      },
+      "Opacity": 0.54,
+      "FrameIndex": {
+        "Min": 0,
+        "Max": 3
+      },
+      "Color": "#20b8ff"
+    },
+    "SoftParticles": "Disable",
+    "FrameSize": {
+      "Width": 64,
+      "Height": 64
+    }
+  },
+  "EmitOffset": {
+    "X": {
+      "Min": 0.2,
+      "Max": 0.23
+    },
+    "Y": {
+      "Min": 0.2,
+      "Max": 0.23
+    },
+    "Z": {
+      "Min": 0.2,
+      "Max": 0.23
+    }
+  },
+  "UseEmitDirection": true,
+  "VelocityStretchMultiplier": 5000,
+  "LightInfluence": 0.1,
+  "Shape": "Cube"
+}

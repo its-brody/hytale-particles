@@ -1,0 +1,16 @@
+{
+  "$Comment": "Creates a large repeating sound shockwave.",
+  "Spawners": [
+    {
+      "SpawnerId": "Dungeon_Goblin_Arena_Horn_Distortion",
+      "FixedRotation": true
+    },
+    {
+      "SpawnerId": "Dungeon_Goblin_Arena_Horn_Waves",
+      "FixedRotation": true
+    }
+  ],
+  "IsImportant": true,
+  "CullDistance": 128,
+  "LifeSpan": 2.8
+}

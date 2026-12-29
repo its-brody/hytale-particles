@@ -1,0 +1,161 @@
+{
+  "$Comment": "Creates rising bubbles from inside the cauldron.",
+  "RenderMode": "Erosion",
+  "ParticleRotationInfluence": "Billboard",
+  "MaxConcurrentParticles": 50,
+  "ParticleLifeSpan": {
+    "Min": 2,
+    "Max": 5
+  },
+  "SpawnRate": {
+    "Min": 40,
+    "Max": 60
+  },
+  "Particle": {
+    "Texture": "Particles/Textures/Shapes/Bubble_ErosionGS.png",
+    "ScaleRatioConstraint": "OneToOne",
+    "SoftParticles": "Disable",
+    "Animation": {
+      "0": {
+        "Opacity": 1,
+        "Color": "#749542",
+        "Scale": {
+          "X": {
+            "Min": 0,
+            "Max": 0
+          }
+        },
+        "Rotation": {
+          "X": {
+            "Min": 0,
+            "Max": 0
+          },
+          "Y": {
+            "Min": 0,
+            "Max": 0
+          },
+          "Z": {
+            "Min": 0,
+            "Max": 0
+          }
+        }
+      },
+      "30": {
+        "Opacity": 1,
+        "Color": "#8cae42",
+        "Scale": {
+          "X": {
+            "Min": 0.6,
+            "Max": 0.6
+          }
+        }
+      },
+      "50": {
+        "Opacity": 1,
+        "Color": "#8f9f4a"
+      },
+      "70": {
+        "Opacity": 1,
+        "Color": "#869631"
+      },
+      "80": {
+        "Opacity": 1,
+        "Color": "#908b26"
+      },
+      "100": {
+        "Opacity": 0,
+        "Color": "#83713a",
+        "Scale": {
+          "X": {
+            "Min": 1,
+            "Max": 1
+          }
+        },
+        "Rotation": {
+          "X": {
+            "Min": 30,
+            "Max": 270
+          },
+          "Y": {
+            "Min": 30,
+            "Max": 270
+          },
+          "Z": {
+            "Min": 30,
+            "Max": 270
+          }
+        }
+      }
+    },
+    "InitialAnimationFrame": {
+      "Scale": {
+        "X": {
+          "Min": 0.06,
+          "Max": 0.2
+        }
+      },
+      "Opacity": 1,
+      "Rotation": {
+        "X": {
+          "Min": 0,
+          "Max": 360
+        },
+        "Y": {
+          "Min": 0,
+          "Max": 360
+        },
+        "Z": {
+          "Min": 0,
+          "Max": 360
+        }
+      }
+    },
+    "UVOption": "RandomFlipUV"
+  },
+  "Shape": "Cube",
+  "EmitOffset": {
+    "X": {
+      "Min": 0,
+      "Max": 2.5
+    },
+    "Z": {
+      "Min": 0,
+      "Max": 2.5
+    }
+  },
+  "Attractors": [
+    {
+      "Radius": 3,
+      "LinearAcceleration": {
+        "Y": 0.2
+      }
+    },
+    {
+      "DampingMultiplier": {
+        "X": 0.94,
+        "Y": 0.96,
+        "Z": 0.94
+      },
+      "RadialTangentAcceleration": 0.1,
+      "RadialAcceleration": 0.3
+    }
+  ],
+  "InitialVelocity": {
+    "Pitch": {
+      "Min": 85,
+      "Max": 95
+    },
+    "Speed": {
+      "Min": 0.7,
+      "Max": 3.4
+    },
+    "Yaw": {
+      "Min": -5,
+      "Max": 5
+    }
+  },
+  "TrailSpawnerPositionMultiplier": 1,
+  "TrailSpawnerRotationMultiplier": 0,
+  "ParticleRotateWithSpawner": false,
+  "LightInfluence": 0.33
+}

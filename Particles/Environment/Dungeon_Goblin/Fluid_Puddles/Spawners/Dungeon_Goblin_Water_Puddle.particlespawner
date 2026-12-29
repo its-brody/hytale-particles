@@ -1,0 +1,68 @@
+{
+  "Particle": {
+    "Texture": "Particles/Textures/Circles/Circle_Fading.png",
+    "Animation": {
+      "0": {
+        "Opacity": 0
+      },
+      "1": {
+        "Opacity": 1
+      },
+      "99": {
+        "Opacity": 1
+      },
+      "100": {
+        "Opacity": 0
+      }
+    },
+    "SoftParticles": "Disable",
+    "InitialAnimationFrame": {
+      "Rotation": {
+        "X": {
+          "Min": 90,
+          "Max": 90
+        },
+        "Z": {
+          "Min": 0,
+          "Max": 360
+        }
+      },
+      "Opacity": 1,
+      "Color": "#5b97ff",
+      "Scale": {
+        "X": {
+          "Min": 0.9,
+          "Max": 1.2
+        }
+      }
+    },
+    "ScaleRatioConstraint": "OneToOne",
+    "UVOption": "None"
+  },
+  "MaxConcurrentParticles": 1,
+  "SpawnRate": {
+    "Min": 1,
+    "Max": 1
+  },
+  "ParticleLifeSpan": {
+    "Min": 120,
+    "Max": 120
+  },
+  "ParticleRotationInfluence": "None",
+  "ParticleRotateWithSpawner": true,
+  "TrailSpawnerPositionMultiplier": 0,
+  "TrailSpawnerRotationMultiplier": 0,
+  "RenderMode": "BlendLinear",
+  "LinearFiltering": true,
+  "CameraOffset": -0.1,
+  "LightInfluence": 0.4,
+  "SpawnBurst": true,
+  "UVMotion": {
+    "Texture": "Particles/Textures/UVMotion/FlowMap.png",
+    "Scale": 1,
+    "Strength": 3,
+    "AddRandomUVOffset": true,
+    "SpeedX": 0.002,
+    "SpeedY": 0.002
+  }
+}

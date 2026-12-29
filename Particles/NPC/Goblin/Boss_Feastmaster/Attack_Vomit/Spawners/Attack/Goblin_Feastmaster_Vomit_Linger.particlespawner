@@ -1,0 +1,131 @@
+{
+  "$Comment": "Creates a toxic, almost eldritch lingering effect in the air during the vomit cone.",
+  "RenderMode": "Erosion",
+  "ParticleRotationInfluence": "BillboardVelocity",
+  "ParticleLifeSpan": {
+    "Min": 1.1,
+    "Max": 1.6
+  },
+  "ParticleRotateWithSpawner": true,
+  "TrailSpawnerPositionMultiplier": 1,
+  "TrailSpawnerRotationMultiplier": 1,
+  "Particle": {
+    "Texture": "Particles/Textures/Rnd/Water_Splash2.png",
+    "ScaleRatioConstraint": "None",
+    "Animation": {
+      "0": {
+        "Opacity": 0.5,
+        "Color": "#495200",
+        "Scale": {
+          "X": {
+            "Min": 1,
+            "Max": 1
+          },
+          "Y": {
+            "Min": 0,
+            "Max": 0
+          }
+        }
+      },
+      "20": {
+        "Opacity": 1,
+        "Scale": {
+          "Y": {
+            "Min": 1,
+            "Max": 1
+          },
+          "X": {
+            "Min": 1,
+            "Max": 1
+          }
+        }
+      },
+      "40": {
+        "Color": "#161700"
+      },
+      "100": {
+        "Opacity": 0,
+        "Color": "#2a2f00",
+        "Scale": {
+          "X": {
+            "Min": 0.25,
+            "Max": 1
+          },
+          "Y": {
+            "Min": 0.25,
+            "Max": 1
+          }
+        }
+      }
+    },
+    "SoftParticles": "Enable",
+    "InitialAnimationFrame": {
+      "Opacity": 0.75,
+      "Scale": {
+        "X": {
+          "Min": 0.5,
+          "Max": 1.25
+        },
+        "Y": {
+          "Min": 3,
+          "Max": 4
+        }
+      },
+      "FrameIndex": {
+        "Min": 0,
+        "Max": 3
+      }
+    },
+    "SoftParticlesFadeFactor": 0.75,
+    "CameraNearFadeStartDistance": 2,
+    "CameraNearFadeEndDistance": 3,
+    "FrameSize": {
+      "Width": 64,
+      "Height": 64
+    },
+    "UVOption": "RandomFlipUV"
+  },
+  "Shape": "Sphere",
+  "TotalParticles": {
+    "Min": 80,
+    "Max": 80
+  },
+  "SpawnRate": {
+    "Min": 300,
+    "Max": 300
+  },
+  "LinearFiltering": true,
+  "MaxConcurrentParticles": 80,
+  "UVMotion": {
+    "Texture": "Particles/Textures/UVMotion/FlowMapThorus.png",
+    "AddRandomUVOffset": true,
+    "Strength": 10,
+    "Scale": 1,
+    "StrengthCurveType": "IncreaseQuartIn",
+    "SpeedX": -0.2,
+    "SpeedY": -0.2
+  },
+  "InitialVelocity": {
+    "Speed": {
+      "Min": 100,
+      "Max": 400
+    },
+    "Yaw": {
+      "Min": -22.5,
+      "Max": 22.5
+    },
+    "Pitch": {
+      "Min": -20,
+      "Max": -5
+    }
+  },
+  "Attractors": [
+    {
+      "DampingMultiplier": {
+        "X": 0.3,
+        "Y": 0.3,
+        "Z": 0.3
+      }
+    }
+  ]
+}

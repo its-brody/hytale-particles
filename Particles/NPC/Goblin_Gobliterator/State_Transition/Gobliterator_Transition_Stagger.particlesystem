@@ -1,0 +1,44 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "Gobliterator_Transition_Sparks",
+      "PositionOffset": {
+        "Y": 0.95,
+        "X": -1.2,
+        "Z": -0.4
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Transition_Sparks",
+      "PositionOffset": {
+        "Y": 0.95,
+        "X": 1.2,
+        "Z": -0.4
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Transition_Stagger_Distortion",
+      "PositionOffset": {
+        "Y": -1.5
+      },
+      "FixedRotation": true
+    },
+    {
+      "SpawnerId": "Gobliterator_Transition_Stagger_Shockwave",
+      "PositionOffset": {
+        "Y": -1.5
+      },
+      "FixedRotation": true
+    },
+    {
+      "SpawnerId": "Gobliterator_Transition_Stagger_Distortion_BB",
+      "FixedRotation": true
+    },
+    {
+      "SpawnerId": "Gobliterator_Transition_Stagger_Shockwave_BB",
+      "FixedRotation": true
+    }
+  ],
+  "IsImportant": true,
+  "CullDistance": 128
+}

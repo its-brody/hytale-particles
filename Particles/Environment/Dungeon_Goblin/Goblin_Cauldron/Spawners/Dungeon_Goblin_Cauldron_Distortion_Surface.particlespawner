@@ -1,0 +1,108 @@
+{
+  "$Comment": "Creates intense heat distortion on the surface of the water.",
+  "RenderMode": "Distortion",
+  "ParticleRotationInfluence": "None",
+  "MaxConcurrentParticles": 10,
+  "ParticleLifeSpan": {
+    "Min": 0.44,
+    "Max": 0.75
+  },
+  "SpawnRate": {
+    "Min": 3,
+    "Max": 6
+  },
+  "Particle": {
+    "Texture": "Particles/Textures/Basic/Ball6.png",
+    "ScaleRatioConstraint": "None",
+    "SoftParticles": "Enable",
+    "Animation": {
+      "0": {
+        "Opacity": 1,
+        "Scale": {
+          "X": {
+            "Min": 0,
+            "Max": 0
+          },
+          "Y": {
+            "Min": 0,
+            "Max": 0
+          }
+        }
+      },
+      "70": {
+        "Opacity": 1
+      },
+      "100": {
+        "Opacity": 0,
+        "Scale": {
+          "X": {
+            "Min": 1,
+            "Max": 1
+          },
+          "Y": {
+            "Min": 1,
+            "Max": 1
+          }
+        }
+      }
+    },
+    "InitialAnimationFrame": {
+      "Scale": {
+        "X": {
+          "Min": 0.5,
+          "Max": 1.5
+        },
+        "Y": {
+          "Min": 0.5,
+          "Max": 1.5
+        }
+      },
+      "Opacity": 1,
+      "Color": "#ffffff",
+      "Rotation": {
+        "X": {
+          "Min": 80,
+          "Max": 100
+        }
+      }
+    },
+    "UVOption": "RandomFlipUV"
+  },
+  "Shape": "Cube",
+  "EmitOffset": {
+    "X": {
+      "Min": 0.5,
+      "Max": 1.5
+    },
+    "Z": {
+      "Min": 0.5,
+      "Max": 1.5
+    }
+  },
+  "Attractors": [
+    {
+      "DampingMultiplier": {
+        "X": 0.94,
+        "Y": 0.94,
+        "Z": 0.94
+      },
+      "RadialTangentAcceleration": 0.1
+    }
+  ],
+  "TrailSpawnerPositionMultiplier": 1,
+  "TrailSpawnerRotationMultiplier": 0,
+  "ParticleRotateWithSpawner": false,
+  "UVMotion": {
+    "Texture": "Particles/Textures/UVMotion/FlowMapSmoke.png",
+    "SpeedX": 0.1,
+    "SpeedY": 0.4,
+    "Strength": 11,
+    "AddRandomUVOffset": true,
+    "Scale": 2
+  },
+  "SpawnBurst": true,
+  "WaveDelay": {
+    "Min": 0.25,
+    "Max": 0.25
+  }
+}

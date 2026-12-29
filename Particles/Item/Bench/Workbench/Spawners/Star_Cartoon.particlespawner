@@ -1,0 +1,140 @@
+{
+  "RenderMode": "Erosion",
+  "EmitOffset": {
+    "X": {
+      "Min": 0.2,
+      "Max": 0.3
+    },
+    "Y": {
+      "Min": 0,
+      "Max": 0.1
+    },
+    "Z": {
+      "Max": 0.2,
+      "Min": 0.1
+    }
+  },
+  "ParticleRotationInfluence": "Billboard",
+  "LinearFiltering": false,
+  "ParticleRotateWithSpawner": false,
+  "TrailSpawnerPositionMultiplier": 0.1,
+  "TrailSpawnerRotationMultiplier": 0.1,
+  "MaxConcurrentParticles": 30,
+  "ParticleLifeSpan": {
+    "Min": 0.5,
+    "Max": 0.5
+  },
+  "SpawnRate": {
+    "Min": 1,
+    "Max": 1
+  },
+  "TotalParticles": {
+    "Min": -1,
+    "Max": -1
+  },
+  "InitialVelocity": {
+    "Speed": {
+      "Min": 0.5,
+      "Max": 1
+    }
+  },
+  "Attractors": [
+    {
+      "DampingMultiplier": {
+        "X": 0.95,
+        "Y": 0.95,
+        "Z": 0.95
+      },
+      "LinearAcceleration": {
+        "Y": -7
+      },
+      "LinearImpulse": {
+        "Y": 2
+      }
+    }
+  ],
+  "Particle": {
+    "Texture": "Particles/Textures/Shapes/Star_Stylized.png",
+    "ScaleRatioConstraint": "OneToOne",
+    "UVOption": "RandomFlipU",
+    "Animation": {
+      "0": {
+        "Opacity": 0,
+        "Scale": {
+          "X": {
+            "Min": 1,
+            "Max": 1
+          }
+        },
+        "Rotation": {
+          "X": {
+            "Min": 0,
+            "Max": 0
+          },
+          "Y": {
+            "Min": 0,
+            "Max": 0
+          },
+          "Z": {
+            "Min": 0,
+            "Max": 0
+          }
+        }
+      },
+      "20": {
+        "Opacity": 1
+      },
+      "50": {
+        "Opacity": 1,
+        "Scale": {
+          "X": {
+            "Min": 1.2,
+            "Max": 1.2
+          }
+        }
+      },
+      "100": {
+        "Opacity": 1,
+        "Scale": {
+          "X": {
+            "Min": 0.01,
+            "Max": 0.01
+          }
+        },
+        "Rotation": {
+          "Z": {
+            "Min": 120,
+            "Max": 240
+          }
+        }
+      }
+    },
+    "InitialAnimationFrame": {
+      "Scale": {
+        "X": {
+          "Min": 0.05,
+          "Max": 0.15
+        }
+      },
+      "Opacity": 1,
+      "Rotation": {
+        "Z": {
+          "Max": 360
+        },
+        "Y": {
+          "Max": 360
+        },
+        "X": {
+          "Max": 360
+        }
+      },
+      "Color": "#ffbc00"
+    }
+  },
+  "UseEmitDirection": true,
+  "SpawnBurst": true,
+  "WaveDelay": {
+    "Min": 0.2,
+    "Max": 0.5
+  }
+}

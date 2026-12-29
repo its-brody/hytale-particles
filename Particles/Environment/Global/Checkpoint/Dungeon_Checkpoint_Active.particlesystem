@@ -1,0 +1,242 @@
+{
+  "$Comment": "Plays when a checkpoint is active. Creates rising green motes, glowing statue eyes, and a floating orb of energy.",
+  "Spawners": [
+    {
+      "SpawnerId": "Dungeon_Checkpoint_Active_Motes",
+      "PositionOffset": {
+        "Y": 1
+      }
+    },
+    {
+      "SpawnerId": "Dungeon_Checkpoint_Active_Eyes_Glow",
+      "PositionOffset": {
+        "Y": 2.65,
+        "X": -0.16,
+        "Z": -0.15
+      },
+      "RotationOffset": {
+        "Roll": -15
+      }
+    },
+    {
+      "SpawnerId": "Dungeon_Checkpoint_Active_Eyes_Glow",
+      "PositionOffset": {
+        "Y": 2.65,
+        "X": -0.16,
+        "Z": 0.15
+      },
+      "RotationOffset": {
+        "Roll": -15
+      }
+    },
+    {
+      "SpawnerId": "Dungeon_Checkpoint_Active_Eyes_Pupil",
+      "PositionOffset": {
+        "Y": 2.65,
+        "X": -0.17,
+        "Z": -0.15
+      },
+      "RotationOffset": {
+        "Roll": -15
+      }
+    },
+    {
+      "SpawnerId": "Dungeon_Checkpoint_Active_Eyes_Pupil",
+      "PositionOffset": {
+        "Y": 2.65,
+        "X": -0.17,
+        "Z": 0.15
+      },
+      "RotationOffset": {
+        "Roll": -15
+      }
+    },
+    {
+      "SpawnerId": "Dungeon_Checkpoint_Active_Orb_Core",
+      "PositionOffset": {
+        "Y": 1.75,
+        "X": -1
+      },
+      "Attractors": [
+        {
+          "Radius": 0.25,
+          "Position": {
+            "Y": 0.25
+          },
+          "LinearAcceleration": {
+            "Y": -0.98
+          }
+        },
+        {
+          "Radius": 0.25,
+          "Position": {
+            "Y": -0.25
+          },
+          "LinearAcceleration": {
+            "Y": 0.98
+          }
+        }
+      ],
+      "InitialVelocity": {
+        "Speed": {
+          "Min": 0.486,
+          "Max": 0.486
+        },
+        "Pitch": {
+          "Min": 90,
+          "Max": 90
+        }
+      }
+    },
+    {
+      "SpawnerId": "Dungeon_Checkpoint_Active_Orb_Rays",
+      "PositionOffset": {
+        "Y": 1.75,
+        "X": -1
+      },
+      "Attractors": [
+        {
+          "Radius": 0.25,
+          "Position": {
+            "Y": 0.25
+          },
+          "LinearAcceleration": {
+            "Y": -0.98
+          }
+        },
+        {
+          "Radius": 0.25,
+          "Position": {
+            "Y": -0.25
+          },
+          "LinearAcceleration": {
+            "Y": 0.98
+          }
+        }
+      ],
+      "InitialVelocity": {
+        "Speed": {
+          "Min": 0.486,
+          "Max": 0.486
+        },
+        "Pitch": {
+          "Min": 90,
+          "Max": 90
+        }
+      }
+    },
+    {
+      "SpawnerId": "Dungeon_Checkpoint_Active_Orb_Rays2",
+      "PositionOffset": {
+        "Y": 1.75,
+        "X": -1
+      },
+      "InitialVelocity": {
+        "Speed": {
+          "Min": 0.486,
+          "Max": 0.486
+        },
+        "Pitch": {
+          "Min": 90,
+          "Max": 90
+        }
+      },
+      "Attractors": [
+        {
+          "Radius": 0.25,
+          "Position": {
+            "Y": 0.25
+          },
+          "LinearAcceleration": {
+            "Y": -0.98
+          }
+        },
+        {
+          "Radius": 0.25,
+          "Position": {
+            "Y": -0.25
+          },
+          "LinearAcceleration": {
+            "Y": 0.98
+          }
+        }
+      ]
+    },
+    {
+      "SpawnerId": "Dungeon_Checkpoint_Active_Orb_Motes",
+      "PositionOffset": {
+        "Y": 1.75,
+        "X": -1
+      },
+      "Attractors": [
+        {
+          "Radius": 0.25,
+          "Position": {
+            "Y": 0.25
+          },
+          "LinearAcceleration": {
+            "Y": -0.98
+          }
+        },
+        {
+          "Radius": 0.25,
+          "Position": {
+            "Y": -0.25
+          },
+          "LinearAcceleration": {
+            "Y": 0.98
+          }
+        }
+      ],
+      "InitialVelocity": {
+        "Speed": {
+          "Min": 0.486,
+          "Max": 0.486
+        },
+        "Pitch": {
+          "Min": 90,
+          "Max": 90
+        }
+      }
+    },
+    {
+      "SpawnerId": "Dungeon_Checkpoint_Active_Orb_Motes2",
+      "PositionOffset": {
+        "Y": 1.75,
+        "X": -1
+      },
+      "Attractors": [
+        {
+          "Radius": 0.25,
+          "Position": {
+            "Y": 0.25
+          },
+          "LinearAcceleration": {
+            "Y": -0.98
+          }
+        },
+        {
+          "Radius": 0.25,
+          "Position": {
+            "Y": -0.25
+          },
+          "LinearAcceleration": {
+            "Y": 0.98
+          }
+        }
+      ],
+      "InitialVelocity": {
+        "Speed": {
+          "Min": 0.486,
+          "Max": 0.486
+        },
+        "Pitch": {
+          "Min": 90,
+          "Max": 90
+        }
+      }
+    }
+  ],
+  "CullDistance": 64,
+  "IsImportant": true
+}

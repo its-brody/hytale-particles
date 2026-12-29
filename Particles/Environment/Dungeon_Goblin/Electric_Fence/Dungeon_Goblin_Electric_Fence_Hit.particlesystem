@@ -1,0 +1,16 @@
+{
+  "$Comment": "Creates sparks and electricity when a player touches the electric fence.",
+  "Spawners": [
+    {
+      "SpawnerId": "Dungeon_Goblin_Electric_Fence_Shock"
+    },
+    {
+      "SpawnerId": "Dungeon_Goblin_Electric_Fence_Sparks"
+    },
+    {
+      "SpawnerId": "Dungeon_Goblin_Electric_Fence_Smoke"
+    }
+  ],
+  "IsImportant": true,
+  "CullDistance": 40
+}

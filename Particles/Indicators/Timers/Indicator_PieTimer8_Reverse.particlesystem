@@ -1,0 +1,10 @@
+{
+  "$Comment": "This particle system creates a pie timer with 8 segments that ticks down to empty. Edit particle lifespan inside the spawner to adjust duration.",
+  "Spawners": [
+    {
+      "SpawnerId": "Indicator_PieTimer8_Reverse"
+    }
+  ],
+  "CullDistance": 128,
+  "IsImportant": true
+}

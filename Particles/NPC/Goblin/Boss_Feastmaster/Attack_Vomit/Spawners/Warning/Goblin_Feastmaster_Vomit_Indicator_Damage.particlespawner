@@ -1,0 +1,113 @@
+{
+  "RenderMode": "BlendAdd",
+  "ParticleRotationInfluence": "None",
+  "ParticleLifeSpan": {
+    "Min": 4.5,
+    "Max": 4.5
+  },
+  "ParticleRotateWithSpawner": true,
+  "TrailSpawnerPositionMultiplier": 1,
+  "TrailSpawnerRotationMultiplier": 1,
+  "Particle": {
+    "Texture": "Particles/Textures/Indicators/Warning_Cone45_Base.png",
+    "ScaleRatioConstraint": "OneToOne",
+    "UVOption": "None",
+    "Animation": {
+      "0": {
+        "Color": "#ff8600",
+        "Opacity": 0
+      },
+      "10": {
+        "Opacity": 0
+      },
+      "12": {
+        "Opacity": 1
+      },
+      "20": {
+        "Opacity": 0
+      },
+      "22": {
+        "Opacity": 1
+      },
+      "30": {
+        "Opacity": 0
+      },
+      "32": {
+        "Opacity": 1
+      },
+      "40": {
+        "Opacity": 0
+      },
+      "42": {
+        "Opacity": 1
+      },
+      "50": {
+        "Opacity": 0
+      },
+      "52": {
+        "Opacity": 1
+      },
+      "60": {
+        "Opacity": 0
+      },
+      "62": {
+        "Opacity": 1
+      },
+      "70": {
+        "Opacity": 0
+      },
+      "72": {
+        "Opacity": 1
+      },
+      "80": {
+        "Opacity": 0
+      },
+      "82": {
+        "Opacity": 1
+      },
+      "90": {
+        "Opacity": 0
+      },
+      "92": {
+        "Opacity": 1
+      },
+      "100": {
+        "Color": "#ff8600",
+        "Opacity": 0
+      }
+    },
+    "SoftParticles": "Disable",
+    "InitialAnimationFrame": {
+      "Opacity": 1,
+      "Rotation": {
+        "X": {
+          "Min": 90,
+          "Max": 90
+        },
+        "Y": {
+          "Min": -135,
+          "Max": -135
+        }
+      },
+      "Scale": {
+        "X": {
+          "Min": 4.8,
+          "Max": 4.8
+        }
+      }
+    }
+  },
+  "Shape": "Sphere",
+  "TotalParticles": {
+    "Min": 1,
+    "Max": 1
+  },
+  "SpawnRate": {
+    "Min": 1,
+    "Max": 1
+  },
+  "MaxConcurrentParticles": 1,
+  "LinearFiltering": true,
+  "SpawnBurst": true,
+  "CameraOffset": -1
+}

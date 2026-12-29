@@ -1,0 +1,71 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "Water_Source_Circle_Small",
+      "StartDelay": 0.5,
+      "PositionOffset": {
+        "X": 0,
+        "Y": 0.016,
+        "Z": 0
+      }
+    },
+    {
+      "SpawnerId": "Water_Source_Splash_Small",
+      "FixedRotation": false,
+      "StartDelay": 0.5
+    },
+    {
+      "SpawnerId": "Water_Source_Splash",
+      "PositionOffset": {
+        "Y": 0.15
+      },
+      "StartDelay": 0
+    },
+    {
+      "SpawnerId": "Water_Source_Drops",
+      "StartDelay": 0.1
+    },
+    {
+      "SpawnerId": "Water_Source_Circle",
+      "StartDelay": 0.45,
+      "PositionOffset": {
+        "X": 0,
+        "Y": 0.015,
+        "Z": 0
+      }
+    },
+    {
+      "SpawnerId": "Water_Source_Circle_Big",
+      "PositionOffset": {
+        "X": 0,
+        "Y": -0.01,
+        "Z": 0
+      }
+    },
+    {
+      "SpawnerId": "Water_Source_Circle_Refraction",
+      "PositionOffset": {
+        "X": 0,
+        "Y": 0.02,
+        "Z": 0
+      }
+    },
+    {
+      "SpawnerId": "Water_Source_Circle_Additive",
+      "PositionOffset": {
+        "X": 0,
+        "Y": 0.01,
+        "Z": 0
+      }
+    },
+    {
+      "SpawnerId": "Water_Source_Drops_Foam",
+      "StartDelay": 0.5
+    },
+    {
+      "SpawnerId": "Water_Source_Drops_Foam2",
+      "StartDelay": 0.1
+    }
+  ],
+  "IsImportant": true
+}

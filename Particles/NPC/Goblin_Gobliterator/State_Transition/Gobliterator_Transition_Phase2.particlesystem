@@ -1,0 +1,78 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "Gobliterator_Transition_Sparks",
+      "PositionOffset": {
+        "Y": 0.95,
+        "X": -1.2,
+        "Z": -0.4
+      },
+      "RotationOffset": {
+        "Yaw": 90
+      },
+      "StartDelay": 0.7
+    },
+    {
+      "SpawnerId": "Gobliterator_Transition_Sparks",
+      "PositionOffset": {
+        "Y": 0.95,
+        "Z": -0.4,
+        "X": 1.2
+      },
+      "RotationOffset": {
+        "Yaw": -90
+      },
+      "StartDelay": 0.7
+    },
+    {
+      "SpawnerId": "Gobliterator_Transition_Electricity",
+      "PositionOffset": {
+        "Y": 1,
+        "X": -1.2,
+        "Z": -0.4
+      },
+      "RotationOffset": {
+        "Yaw": 90
+      },
+      "StartDelay": 1.2
+    },
+    {
+      "SpawnerId": "Gobliterator_Transition_Electricity",
+      "PositionOffset": {
+        "Y": 1,
+        "Z": -0.4,
+        "X": 1.2
+      },
+      "RotationOffset": {
+        "Yaw": -90
+      },
+      "StartDelay": 1.2
+    },
+    {
+      "SpawnerId": "Gobliterator_Transition_Sparks_Mild",
+      "PositionOffset": {
+        "Y": 0.95,
+        "X": -1.2,
+        "Z": -0.4
+      },
+      "RotationOffset": {
+        "Yaw": 90
+      },
+      "StartDelay": 2
+    },
+    {
+      "SpawnerId": "Gobliterator_Transition_Sparks_Mild",
+      "PositionOffset": {
+        "Y": 0.95,
+        "Z": -0.4,
+        "X": 1.2
+      },
+      "RotationOffset": {
+        "Yaw": -90
+      },
+      "StartDelay": 3
+    }
+  ],
+  "IsImportant": true,
+  "CullDistance": 128
+}

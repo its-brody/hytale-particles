@@ -1,0 +1,116 @@
+{
+  "$Comment": "Creates small chunks of debris that float above the water surface.",
+  "RenderMode": "BlendLinear",
+  "ParticleRotationInfluence": "None",
+  "MaxConcurrentParticles": 20,
+  "ParticleLifeSpan": {
+    "Min": 12,
+    "Max": 20
+  },
+  "SpawnRate": {
+    "Min": 2,
+    "Max": 3
+  },
+  "Particle": {
+    "Texture": "Particles/Textures/Rnd/Debris.png",
+    "ScaleRatioConstraint": "OneToOne",
+    "SoftParticles": "Enable",
+    "Animation": {
+      "0": {
+        "Opacity": 0,
+        "Color": "#749542",
+        "Scale": {
+          "X": {
+            "Min": 0.5,
+            "Max": 0.5
+          }
+        }
+      },
+      "30": {
+        "Opacity": 1,
+        "Color": "#8cae42",
+        "Scale": {
+          "X": {
+            "Min": 0.7,
+            "Max": 0.7
+          }
+        }
+      },
+      "50": {
+        "Opacity": 1,
+        "Color": "#8f9f4a"
+      },
+      "70": {
+        "Opacity": 1,
+        "Color": "#869631"
+      },
+      "80": {
+        "Opacity": 1,
+        "Color": "#83713a"
+      },
+      "100": {
+        "Opacity": 0,
+        "Color": "#a7914d",
+        "Scale": {
+          "X": {
+            "Min": 1,
+            "Max": 1
+          }
+        }
+      }
+    },
+    "InitialAnimationFrame": {
+      "Scale": {
+        "X": {
+          "Min": 1,
+          "Max": 1.5
+        }
+      },
+      "Opacity": 1,
+      "Rotation": {
+        "X": {
+          "Min": 90,
+          "Max": 90
+        },
+        "Y": {
+          "Min": 0,
+          "Max": 360
+        }
+      }
+    },
+    "UVOption": "RandomFlipUV"
+  },
+  "Shape": "Cube",
+  "EmitOffset": {
+    "X": {
+      "Min": 1,
+      "Max": 6
+    },
+    "Z": {
+      "Min": 1,
+      "Max": 6
+    }
+  },
+  "Attractors": [
+    {
+      "DampingMultiplier": {
+        "X": 0.94,
+        "Y": 0.94,
+        "Z": 0.94
+      },
+      "RadialTangentAcceleration": 0.1
+    }
+  ],
+  "TrailSpawnerPositionMultiplier": 1,
+  "TrailSpawnerRotationMultiplier": 0,
+  "ParticleRotateWithSpawner": false,
+  "LightInfluence": 0.33,
+  "UVMotion": {
+    "Texture": "Particles/Textures/UVMotion/FlowMapSplash.png",
+    "SpeedX": 0.03,
+    "SpeedY": 0.03,
+    "Strength": 2,
+    "AddRandomUVOffset": true,
+    "Scale": 0.5
+  }
+}

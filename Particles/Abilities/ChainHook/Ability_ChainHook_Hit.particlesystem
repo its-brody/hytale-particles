@@ -1,0 +1,27 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "Ability_ChainHook_Chain_Hit",
+      "RotationOffset": {
+        "Roll": 33
+      }
+    },
+    {
+      "SpawnerId": "Ability_ChainHook_Chain_Hit",
+      "RotationOffset": {
+        "Roll": -14
+      }
+    },
+    {
+      "SpawnerId": "Ability_ChainHook_Sparks_Hit"
+    },
+    {
+      "SpawnerId": "Ability_ChainHook_Hit_Spark_Line"
+    },
+    {
+      "SpawnerId": "Ability_ChainHook_Hit_Sparks_Big"
+    }
+  ],
+  "CullDistance": 100.0,
+  "IsImportant": false
+}

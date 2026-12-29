@@ -1,0 +1,50 @@
+{
+  "Particle": {
+    "Texture": "Particles/Textures/Basic/Ball5.png",
+    "Animation": {
+      "0": {
+        "Opacity": 0
+      },
+      "2": {
+        "Opacity": 1
+      },
+      "90": {
+        "Opacity": 1
+      },
+      "100": {
+        "Opacity": 0
+      }
+    },
+    "InitialAnimationFrame": {
+      "Scale": {
+        "X": {
+          "Min": 1.85,
+          "Max": 1.85
+        }
+      },
+      "Rotation": {
+        "X": {
+          "Min": 90,
+          "Max": 90
+        }
+      },
+      "Opacity": 0.988,
+      "Color": "#b1564f"
+    }
+  },
+  "SpawnRate": {
+    "Min": 22,
+    "Max": 22
+  },
+  "SpawnBurst": true,
+  "MaxConcurrentParticles": 1,
+  "TotalParticles": {
+    "Min": 1,
+    "Max": 1
+  },
+  "ParticleLifeSpan": {
+    "Min": 3,
+    "Max": 3
+  },
+  "RenderMode": "BlendLinear"
+}

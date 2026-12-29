@@ -1,0 +1,19 @@
+{
+  "$Comment": "Creates two continuous beams of electricity.",
+  "Spawners": [
+    {
+      "SpawnerId": "Dungeon_Goblin_Electric_Fence",
+      "PositionOffset": {
+        "Y": 0.25
+      }
+    },
+    {
+      "SpawnerId": "Dungeon_Goblin_Electric_Fence",
+      "PositionOffset": {
+        "Y": 0.75
+      }
+    }
+  ],
+  "IsImportant": true,
+  "CullDistance": 40
+}

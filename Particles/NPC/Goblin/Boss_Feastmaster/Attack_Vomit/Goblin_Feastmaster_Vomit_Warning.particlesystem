@@ -1,0 +1,22 @@
+{
+  "$Comment": "Creates a 45 degree indicator cone to warn players of an incoming attack.",
+  "Spawners": [
+    {
+      "SpawnerId": "Goblin_Feastmaster_Vomit_Indicator",
+      "PositionOffset": {
+        "Z": -0.5,
+        "Y": 0.1
+      }
+    },
+    {
+      "SpawnerId": "Goblin_Feastmaster_Vomit_Indicator_Fill",
+      "PositionOffset": {
+        "Z": -0.5,
+        "Y": 0.1
+      }
+    }
+  ],
+  "CullDistance": 64,
+  "IsImportant": true,
+  "LifeSpan": 3
+}

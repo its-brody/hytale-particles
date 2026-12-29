@@ -1,0 +1,12 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "Goblin_Feastmaster_Food_Good"
+    },
+    {
+      "SpawnerId": "Goblin_Feastmaster_Food_Good_Glow"
+    }
+  ],
+  "CullDistance": 64,
+  "IsImportant": true
+}

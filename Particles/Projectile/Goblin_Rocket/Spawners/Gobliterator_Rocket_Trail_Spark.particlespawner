@@ -1,0 +1,85 @@
+{
+  "RenderMode": "Erosion",
+  "ParticleRotationInfluence": "BillboardVelocity",
+  "LinearFiltering": false,
+  "LightInfluence": 0.0,
+  "ParticleLifeSpan": {
+    "Min": 0.4,
+    "Max": 0.6
+  },
+  "SpawnRate": {
+    "Min": 15,
+    "Max": 15
+  },
+  "Particle": {
+    "Texture": "Particles/Textures/Basic/Glow_Direction.png",
+    "Animation": {
+      "0": {
+        "Color": "#fdffc2",
+        "Opacity": 1,
+        "Scale": {
+          "X": {
+            "Min": 0.2,
+            "Max": 0.2
+          },
+          "Y": {
+            "Min": 0.8,
+            "Max": 0.8
+          }
+        }
+      },
+      "20": {
+        "Opacity": 1
+      },
+      "80": {
+        "Color": "#ffff52"
+      },
+      "100": {
+        "Opacity": 0,
+        "Color": "#ffb82f"
+      }
+    },
+    "SoftParticles": "Require",
+    "ScaleRatioConstraint": "None",
+    "InitialAnimationFrame": {
+      "Rotation": {
+        "Y": {
+          "Min": 90,
+          "Max": 90
+        }
+      },
+      "Scale": {
+        "X": {
+          "Min": 0.6,
+          "Max": 0.8
+        },
+        "Y": {
+          "Min": 0.6,
+          "Max": 0.8
+        }
+      }
+    }
+  },
+  "UVMotion": {
+    "Texture": "Particles/Textures/UVMotion/FlowMapSmoke.png",
+    "Scale": 0.44,
+    "Strength": 0.8,
+    "SpeedY": 0.64,
+    "StrengthCurveType": "IncreaseLinear"
+  },
+  "Shape": "Sphere",
+  "UseEmitDirection": true,
+  "TrailSpawnerRotationMultiplier": 1,
+  "TrailSpawnerPositionMultiplier": 1,
+  "InitialVelocity": {
+    "Speed": {
+      "Min": 0.5,
+      "Max": 2
+    }
+  },
+  "Attractors": [
+    {
+      "RadialImpulse": 2
+    }
+  ]
+}

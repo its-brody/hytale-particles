@@ -1,0 +1,91 @@
+{
+  "$Comment": "Spawns void lightning in the sky.",
+  "RenderMode": "Erosion",
+  "EmitOffset": {
+    "X": {
+      "Min": 128,
+      "Max": 384
+    },
+    "Z": {
+      "Min": 128,
+      "Max": 384
+    }
+  },
+  "ParticleRotationInfluence": "BillboardY",
+  "ParticleLifeSpan": {
+    "Min": 0.4,
+    "Max": 0.6
+  },
+  "ParticleRotateWithSpawner": false,
+  "TrailSpawnerPositionMultiplier": 1,
+  "TrailSpawnerRotationMultiplier": 1,
+  "SpawnRate": {
+    "Min": 2,
+    "Max": 6
+  },
+  "Particle": {
+    "Texture": "Particles/Textures/Weather/Void_Lightning.png",
+    "FrameSize": {
+      "Width": 64,
+      "Height": 128
+    },
+    "UVOption": "RandomFlipU",
+    "Animation": {
+      "0": {
+        "Opacity": 0,
+        "Color": "#9d63ff"
+      },
+      "5": {
+        "Color": "#9d63ff",
+        "Opacity": 0
+      },
+      "30": {
+        "Color": "#9d63ff",
+        "Opacity": 1
+      },
+      "60": {
+        "Opacity": 0.5,
+        "Color": "#1e0040"
+      },
+      "85": {
+        "Opacity": 0,
+        "Color": "#0e001e"
+      },
+      "100": {
+        "Opacity": 0,
+        "Color": "#000000"
+      }
+    },
+    "InitialAnimationFrame": {
+      "Scale": {
+        "X": {
+          "Min": 30,
+          "Max": 40
+        },
+        "Y": {
+          "Min": 40,
+          "Max": 80
+        }
+      },
+      "FrameIndex": {
+        "Min": 0,
+        "Max": 3
+      },
+      "Opacity": 0.136
+    },
+    "ScaleRatioConstraint": "None",
+    "SoftParticles": "Disable"
+  },
+  "UseEmitDirection": true,
+  "Shape": "Sphere",
+  "SpawnBurst": true,
+  "WaveDelay": {
+    "Min": 2,
+    "Max": 3.5
+  },
+  "ParticleCollision": {
+    "BlockType": "Solid"
+  },
+  "CameraOffset": -10,
+  "MaxConcurrentParticles": 6
+}

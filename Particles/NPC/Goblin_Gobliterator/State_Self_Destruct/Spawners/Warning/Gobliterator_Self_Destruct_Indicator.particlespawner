@@ -1,0 +1,115 @@
+{
+  "$Comment": "The main expanding damage indicator. Part 1 of 2.",
+  "RenderMode": "BlendAdd",
+  "ParticleRotationInfluence": "None",
+  "ParticleLifeSpan": {
+    "Min": 5.5,
+    "Max": 5.5
+  },
+  "ParticleRotateWithSpawner": true,
+  "TrailSpawnerPositionMultiplier": 0,
+  "TrailSpawnerRotationMultiplier": 0,
+  "Particle": {
+    "Texture": "Particles/Textures/Basic/Ball.png",
+    "ScaleRatioConstraint": "OneToOne",
+    "UVOption": "None",
+    "Animation": {
+      "0": {
+        "Opacity": 0,
+        "Color": "#ff0000",
+        "Scale": {
+          "X": {
+            "Min": 0,
+            "Max": 0
+          }
+        }
+      },
+      "7": {
+        "Opacity": 1
+      },
+      "15": {
+        "Opacity": 0.25
+      },
+      "22": {
+        "Opacity": 1
+      },
+      "29": {
+        "Opacity": 0.25
+      },
+      "36": {
+        "Opacity": 1
+      },
+      "44": {
+        "Opacity": 0.25
+      },
+      "51": {
+        "Opacity": 1
+      },
+      "58": {
+        "Opacity": 0.25,
+        "Scale": {
+          "X": {
+            "Min": 1,
+            "Max": 1
+          }
+        }
+      },
+      "65": {
+        "Opacity": 1
+      },
+      "73": {
+        "Opacity": 0.25
+      },
+      "80": {
+        "Opacity": 1
+      },
+      "87": {
+        "Opacity": 0.25
+      },
+      "91": {
+        "Opacity": 0,
+        "Color": "#ff0000"
+      },
+      "93": {
+        "Opacity": 0,
+        "Color": "#ff8600"
+      },
+      "94": {
+        "Opacity": 1,
+        "Color": "#ff8600"
+      },
+      "100": {
+        "Opacity": 0,
+        "Color": "#ff8600"
+      }
+    },
+    "SoftParticles": "Disable",
+    "InitialAnimationFrame": {
+      "Opacity": 0.5,
+      "Rotation": {
+        "X": {
+          "Min": 90,
+          "Max": 90
+        }
+      },
+      "Scale": {
+        "X": {
+          "Min": 1,
+          "Max": 1
+        }
+      }
+    }
+  },
+  "Shape": "Sphere",
+  "TotalParticles": {
+    "Min": 1,
+    "Max": 1
+  },
+  "SpawnRate": {
+    "Min": 1,
+    "Max": 1
+  },
+  "MaxConcurrentParticles": 1,
+  "SpawnBurst": true,
+  "LinearFiltering": true
+}

@@ -1,0 +1,21 @@
+{
+  "SpawnRate": {
+    "Min": 1,
+    "Max": 2
+  },
+  "ParticleLifeSpan": {
+    "Min": 1,
+    "Max": 2
+  },
+  "Particle": {
+    "Texture": "Particles/Textures/Weather/Rain.png",
+    "FrameSize": {
+      "Width": 32,
+      "Height": 32
+    },
+    "Animation": {
+      "0": {},
+      "100": {}
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "Ability_ChainHook_Trail_Fire",
+      "PositionOffset": {
+        "X": 0.4
+      },
+      "StartDelay": 0.01
+    },
+    {
+      "SpawnerId": "Ability_ChainHook_Trail_Fire",
+      "PositionOffset": {
+        "X": -0.4
+      },
+      "StartDelay": 0.01
+    },
+    {
+      "SpawnerId": "Ability_ChainHook_Sparks",
+      "PositionOffset": {
+        "X": 0.4
+      },
+      "StartDelay": 0.01
+    },
+    {
+      "SpawnerId": "Ability_ChainHook_Sparks",
+      "PositionOffset": {
+        "X": -0.4
+      },
+      "StartDelay": 0.01
+    }
+  ],
+  "CullDistance": 100.0,
+  "IsImportant": false
+}

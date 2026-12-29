@@ -1,0 +1,45 @@
+{
+  "RenderMode": "BlendAdd",
+  "ParticleRotationInfluence": "Billboard",
+  "MaxConcurrentParticles": 4,
+  "ParticleLifeSpan": {
+    "Min": 2.0,
+    "Max": 2.0
+  },
+  "SpawnRate": {
+    "Min": 2.0,
+    "Max": 2.0
+  },
+  "LinearFiltering": false,
+  "Particle": {
+    "ScaleRatioConstraint": "OneToOne",
+    "Animation": {
+      "0": {
+        "Opacity": 0.0,
+        "Color": "#3685ff"
+      },
+      "50": {
+        "Opacity": 1.0
+      },
+      "100": {
+        "Opacity": 0.0
+      }
+    },
+    "InitialAnimationFrame": {
+      "Scale": {
+        "X": {
+          "Min": 0.06,
+          "Max": 0.08
+        }
+      },
+      "Opacity": 0.364
+    },
+    "Texture": "Particles/Textures/Shapes/Octagon.png"
+  },
+  "SpawnBurst": true,
+  "ParticleRotateWithSpawner": true,
+  "WaveDelay": {
+    "Min": 1.0,
+    "Max": 1.0
+  }
+}

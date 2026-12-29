@@ -1,0 +1,28 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "Vapor_Water",
+      "PositionOffset": {
+        "X": 0.65,
+        "Y": 1.5,
+        "Z": 0.1
+      }
+    },
+    {
+      "SpawnerId": "Fireplace_Distortion",
+      "PositionOffset": {
+        "X": 0.6,
+        "Y": 1
+      }
+    },
+    {
+      "SpawnerId": "Water_Bubble_Stream_Alpha",
+      "PositionOffset": {
+        "Y": 1.2,
+        "Z": -0.4,
+        "X": 0.3
+      }
+    }
+  ],
+  "IsImportant": false
+}

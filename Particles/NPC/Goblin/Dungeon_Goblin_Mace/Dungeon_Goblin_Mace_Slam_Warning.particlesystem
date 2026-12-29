@@ -1,0 +1,13 @@
+{
+  "$Comment": "Slam indicator: a single shrinking red disc.",
+  "Spawners": [
+    {
+      "SpawnerId": "Dungeon_Goblin_Mace_Slam_Warning_Circle",
+      "PositionOffset": {
+        "Y": 0.02
+      }
+    }
+  ],
+  "CullDistance": 128,
+  "IsImportant": true
+}

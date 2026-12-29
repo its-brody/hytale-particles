@@ -1,0 +1,62 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "Iceball_Frostground",
+      "PositionOffset": {
+        "Z": 0,
+        "Y": -0.1
+      }
+    },
+    {
+      "SpawnerId": "Ability_Ice_Explosion_Shards",
+      "PositionOffset": {
+        "Y": 0.8,
+        "Z": 0
+      }
+    },
+    {
+      "SpawnerId": "Ability_Ice_Explosion_Shards_Small",
+      "PositionOffset": {
+        "Y": 0.2,
+        "Z": 0
+      }
+    },
+    {
+      "SpawnerId": "Iceball_Ice_Fragments",
+      "PositionOffset": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0
+      }
+    },
+    {
+      "SpawnerId": "Ability_Ice_Impact_Mist",
+      "PositionOffset": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0
+      }
+    },
+    {
+      "SpawnerId": "Ability_ChargedShot_Impact_Particles",
+      "PositionOffset": {
+        "Y": 1
+      }
+    },
+    {
+      "SpawnerId": "Ability_Ice_Impact_Shockwave_Big",
+      "PositionOffset": {
+        "X": 0,
+        "Z": 0
+      }
+    },
+    {
+      "SpawnerId": "Ability_Ice_Impact_Shockwave2_Big"
+    },
+    {
+      "SpawnerId": "Ability_Ice_Impact_Hit_Big"
+    }
+  ],
+  "LifeSpan": 1.6666666666666667,
+  "IsImportant": false
+}

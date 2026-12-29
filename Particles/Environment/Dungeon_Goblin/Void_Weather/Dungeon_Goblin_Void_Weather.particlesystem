@@ -1,0 +1,109 @@
+{
+  "$Comment": "Creates the cinematic skybox for the void finale weather.",
+  "Spawners": [
+    {
+      "SpawnerId": "Dungeon_Goblin_Void_Weather_Beams",
+      "PositionOffset": {
+        "Y": 340
+      },
+      "FixedRotation": true
+    },
+    {
+      "SpawnerId": "Dungeon_Goblin_Void_Weather_Aurora",
+      "FixedRotation": true,
+      "PositionOffset": {
+        "Y": 300
+      },
+      "SpawnRate": {
+        "Min": 1,
+        "Max": 2
+      },
+      "InitialVelocity": {
+        "Yaw": {
+          "Min": 0,
+          "Max": 360
+        },
+        "Speed": {
+          "Min": 16,
+          "Max": 24
+        }
+      },
+      "Attractors": [
+        {
+          "RadialAcceleration": -15,
+          "RadialTangentImpulse": 5
+        },
+        {
+          "RadialAcceleration": -15,
+          "RadialTangentImpulse": -8,
+          "RadialTangentAcceleration": 200
+        },
+        {
+          "RadialAcceleration": -15,
+          "RadialTangentImpulse": 12,
+          "Radius": 130
+        },
+        {
+          "RadialAcceleration": -15,
+          "RadialTangentImpulse": -22,
+          "Radius": 70,
+          "LinearImpulse": {
+            "X": 0
+          }
+        }
+      ],
+      "EmitOffset": {
+        "X": {
+          "Min": 200,
+          "Max": 400
+        },
+        "Z": {
+          "Min": 200,
+          "Max": 400
+        }
+      },
+      "MaxConcurrent": 4,
+      "TotalSpawners": -1
+    },
+    {
+      "SpawnerId": "Dungeon_Goblin_Void_Weather_Shooting_Stars",
+      "PositionOffset": {
+        "Y": 300
+      },
+      "FixedRotation": true
+    },
+    {
+      "SpawnerId": "Dungeon_Goblin_Void_Weather_Skybox_Purple",
+      "FixedRotation": true
+    },
+    {
+      "SpawnerId": "Dungeon_Goblin_Void_Weather_Skybox_Black",
+      "FixedRotation": true
+    },
+    {
+      "SpawnerId": "Dungeon_Goblin_Void_Weather_Skybox_Flash",
+      "FixedRotation": true
+    },
+    {
+      "SpawnerId": "Dungeon_Goblin_Void_Weather_Lightning",
+      "PositionOffset": {
+        "Y": 240
+      }
+    },
+    {
+      "SpawnerId": "Dungeon_Goblin_Void_Weather_Lightning2",
+      "PositionOffset": {
+        "Y": -20
+      }
+    },
+    {
+      "SpawnerId": "Dungeon_Goblin_Void_Weather_Vortex_Bottom",
+      "PositionOffset": {
+        "Y": -400
+      },
+      "FixedRotation": true
+    }
+  ],
+  "IsImportant": true,
+  "CullDistance": 4
+}

@@ -1,0 +1,67 @@
+{
+  "RenderMode": "BlendLinear",
+  "ParticleRotationInfluence": "None",
+  "MaxConcurrentParticles": 20,
+  "ParticleLifeSpan": {
+    "Min": 4,
+    "Max": 4
+  },
+  "SpawnRate": {
+    "Min": 1,
+    "Max": 1
+  },
+  "Particle": {
+    "Texture": "Particles/Textures/Basic/Ray.png",
+    "SoftParticles": "Disable",
+    "Animation": {
+      "0": {
+        "Opacity": 0
+      },
+      "1": {
+        "Opacity": 1
+      },
+      "80": {
+        "Opacity": 1
+      },
+      "100": {
+        "Opacity": 0
+      }
+    },
+    "InitialAnimationFrame": {
+      "Scale": {
+        "X": {
+          "Min": 1,
+          "Max": 1
+        }
+      },
+      "Opacity": 1,
+      "Rotation": {
+        "X": {
+          "Min": 90,
+          "Max": 90
+        },
+        "Y": {
+          "Min": -2,
+          "Max": 2
+        }
+      },
+      "Color": "#241909"
+    },
+    "UVOption": "RandomFlipUV"
+  },
+  "IsLowRes": false,
+  "Shape": "Sphere",
+  "TrailSpawnerPositionMultiplier": 1,
+  "TrailSpawnerRotationMultiplier": 1,
+  "UVMotion": {
+    "Texture": "Particles/Textures/UVMotion/FlowMapTest.png",
+    "Scale": 1,
+    "Strength": 4
+  },
+  "WaveDelay": {
+    "Min": 0.04,
+    "Max": 0.04
+  },
+  "SpawnBurst": true,
+  "ParticleRotateWithSpawner": true
+}

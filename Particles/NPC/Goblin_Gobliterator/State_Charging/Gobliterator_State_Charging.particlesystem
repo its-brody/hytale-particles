@@ -1,0 +1,9 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "Gobliterator_Charging_Electricity"
+    }
+  ],
+  "IsImportant": true,
+  "CullDistance": 128
+}

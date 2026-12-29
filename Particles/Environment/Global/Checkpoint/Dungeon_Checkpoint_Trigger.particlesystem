@@ -1,0 +1,241 @@
+{
+  "$Comment": "Plays when checkpoint activation is triggered. Creates a complex sequence of effects to show activation and an 8 second AoE heal.",
+  "Spawners": [
+    {
+      "SpawnerId": "Dungeon_Checkpoint_Trigger_Beam",
+      "PositionOffset": {
+        "Y": 24
+      }
+    },
+    {
+      "SpawnerId": "Dungeon_Checkpoint_Trigger_Beam2",
+      "PositionOffset": {
+        "Y": 24
+      }
+    },
+    {
+      "SpawnerId": "Dungeon_Checkpoint_Trigger_Beam_Impact",
+      "StartDelay": 0.9
+    },
+    {
+      "SpawnerId": "Dungeon_Checkpoint_Trigger_Glow"
+    },
+    {
+      "SpawnerId": "Dungeon_Checkpoint_Trigger_Healing"
+    },
+    {
+      "SpawnerId": "Dungeon_Checkpoint_Trigger_Healing_Spiral",
+      "PositionOffset": {
+        "Y": 0.02
+      }
+    },
+    {
+      "SpawnerId": "Dungeon_Checkpoint_Active_Motes",
+      "PositionOffset": {
+        "Y": 1
+      }
+    },
+    {
+      "SpawnerId": "Dungeon_Checkpoint_Trigger_Motes_Spiral"
+    },
+    {
+      "SpawnerId": "Dungeon_Checkpoint_Active_Eyes_Glow",
+      "PositionOffset": {
+        "Y": 2.65,
+        "X": -0.16,
+        "Z": -0.15
+      },
+      "StartDelay": 0.5,
+      "RotationOffset": {
+        "Roll": -15
+      }
+    },
+    {
+      "SpawnerId": "Dungeon_Checkpoint_Active_Eyes_Glow",
+      "PositionOffset": {
+        "Y": 2.65,
+        "X": -0.16,
+        "Z": 0.15
+      },
+      "RotationOffset": {
+        "Roll": -15
+      },
+      "StartDelay": 0.5
+    },
+    {
+      "SpawnerId": "Dungeon_Checkpoint_Active_Eyes_Pupil",
+      "PositionOffset": {
+        "Y": 2.65,
+        "X": -0.17,
+        "Z": -0.15
+      },
+      "RotationOffset": {
+        "Roll": -15
+      },
+      "StartDelay": 0.5
+    },
+    {
+      "SpawnerId": "Dungeon_Checkpoint_Active_Eyes_Pupil",
+      "PositionOffset": {
+        "Y": 2.65,
+        "X": -0.17,
+        "Z": 0.15
+      },
+      "RotationOffset": {
+        "Roll": -15
+      },
+      "StartDelay": 0.5
+    },
+    {
+      "SpawnerId": "Dungeon_Checkpoint_Trigger_Border_Glow"
+    },
+    {
+      "SpawnerId": "Dungeon_Checkpoint_Active_Orb_Core",
+      "PositionOffset": {
+        "Y": 8.5,
+        "X": -1
+      },
+      "Attractors": [
+        {
+          "Position": {
+            "Y": 0.25
+          },
+          "DampingMultiplier": {
+            "X": 0.98,
+            "Y": 0.98,
+            "Z": 0.98
+          }
+        }
+      ],
+      "InitialVelocity": {
+        "Speed": {
+          "Min": 1.6,
+          "Max": 1.6
+        },
+        "Pitch": {
+          "Min": -90,
+          "Max": -90
+        }
+      }
+    },
+    {
+      "SpawnerId": "Dungeon_Checkpoint_Active_Orb_Rays",
+      "PositionOffset": {
+        "Y": 8.5,
+        "X": -1
+      },
+      "Attractors": [
+        {
+          "Position": {
+            "Y": 0.25
+          },
+          "DampingMultiplier": {
+            "X": 0.98,
+            "Y": 0.98,
+            "Z": 0.98
+          }
+        }
+      ],
+      "InitialVelocity": {
+        "Speed": {
+          "Min": 1.6,
+          "Max": 1.6
+        },
+        "Pitch": {
+          "Min": -90,
+          "Max": -90
+        }
+      }
+    },
+    {
+      "SpawnerId": "Dungeon_Checkpoint_Active_Orb_Rays2",
+      "PositionOffset": {
+        "Y": 8.5,
+        "X": -1
+      },
+      "InitialVelocity": {
+        "Speed": {
+          "Min": 1.6,
+          "Max": 1.6
+        },
+        "Pitch": {
+          "Min": -90,
+          "Max": -90
+        }
+      },
+      "Attractors": [
+        {
+          "Position": {
+            "Y": 0.25
+          },
+          "DampingMultiplier": {
+            "X": 0.98,
+            "Y": 0.98,
+            "Z": 0.98
+          }
+        }
+      ]
+    },
+    {
+      "SpawnerId": "Dungeon_Checkpoint_Active_Orb_Motes",
+      "PositionOffset": {
+        "Y": 8.5,
+        "X": -1
+      },
+      "Attractors": [
+        {
+          "Position": {
+            "Y": 0.25
+          },
+          "DampingMultiplier": {
+            "X": 0.98,
+            "Y": 0.98,
+            "Z": 0.98
+          }
+        }
+      ],
+      "InitialVelocity": {
+        "Speed": {
+          "Min": 1.6,
+          "Max": 1.6
+        },
+        "Pitch": {
+          "Min": -90,
+          "Max": -90
+        }
+      }
+    },
+    {
+      "SpawnerId": "Dungeon_Checkpoint_Active_Orb_Motes2",
+      "PositionOffset": {
+        "Y": 8.5,
+        "X": -1
+      },
+      "Attractors": [
+        {
+          "Position": {
+            "Y": 0.25
+          },
+          "DampingMultiplier": {
+            "X": 0.98,
+            "Y": 0.98,
+            "Z": 0.98
+          }
+        }
+      ],
+      "InitialVelocity": {
+        "Speed": {
+          "Min": 1.6,
+          "Max": 1.6
+        },
+        "Pitch": {
+          "Min": -90,
+          "Max": -90
+        }
+      }
+    }
+  ],
+  "CullDistance": 64,
+  "IsImportant": true,
+  "LifeSpan": 8
+}

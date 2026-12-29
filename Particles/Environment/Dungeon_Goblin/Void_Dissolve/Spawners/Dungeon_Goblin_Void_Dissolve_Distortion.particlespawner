@@ -1,0 +1,86 @@
+{
+  "RenderMode": "Distortion",
+  "ParticleRotationInfluence": "Billboard",
+  "LinearFiltering": true,
+  "ParticleRotateWithSpawner": true,
+  "TrailSpawnerPositionMultiplier": 1,
+  "TrailSpawnerRotationMultiplier": 1,
+  "SpawnRate": {
+    "Min": 16,
+    "Max": 16
+  },
+  "Particle": {
+    "Texture": "Particles/Textures/Normals/Lines_Normal.png",
+    "ScaleRatioConstraint": "OneToOne",
+    "SoftParticles": "Disable",
+    "Animation": {
+      "0": {
+        "Opacity": 1,
+        "Scale": {
+          "X": {
+            "Min": 0.4,
+            "Max": 0.4
+          }
+        }
+      },
+      "100": {
+        "Opacity": 0,
+        "Scale": {
+          "X": {
+            "Min": 1,
+            "Max": 1
+          },
+          "Y": {
+            "Min": 1,
+            "Max": 1.1
+          }
+        }
+      }
+    },
+    "InitialAnimationFrame": {
+      "Scale": {
+        "X": {
+          "Min": 3,
+          "Max": 4
+        }
+      },
+      "Opacity": 1,
+      "Color": "#ffffff"
+    },
+    "UVOption": "RandomFlipUV"
+  },
+  "InitialVelocity": {
+    "Pitch": {
+      "Min": 75,
+      "Max": 90
+    },
+    "Speed": {
+      "Min": 0.5,
+      "Max": 1
+    },
+    "Yaw": {
+      "Min": 0,
+      "Max": 360
+    }
+  },
+  "EmitOffset": {
+    "X": {
+      "Min": 0,
+      "Max": 1
+    },
+    "Z": {
+      "Min": 0,
+      "Max": 1
+    },
+    "Y": {
+      "Max": 1,
+      "Min": 0
+    }
+  },
+  "MaxConcurrentParticles": 64,
+  "Shape": "Cube",
+  "ParticleLifeSpan": {
+    "Min": 3,
+    "Max": 4
+  }
+}

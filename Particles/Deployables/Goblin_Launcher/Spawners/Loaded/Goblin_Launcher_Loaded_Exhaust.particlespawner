@@ -1,0 +1,117 @@
+{
+  "RenderMode": "BlendLinear",
+  "ParticleRotationInfluence": "Billboard",
+  "ParticleLifeSpan": {
+    "Min": 0.9,
+    "Max": 1
+  },
+  "TrailSpawnerPositionMultiplier": 0,
+  "TrailSpawnerRotationMultiplier": 0,
+  "Particle": {
+    "Texture": "Particles/Textures/Smoke/Smoke_Cartoon.png",
+    "ScaleRatioConstraint": "OneToOne",
+    "UVOption": "RandomFlipUV",
+    "Animation": {
+      "0": {
+        "Opacity": 1,
+        "Color": "#3a3a3a",
+        "Scale": {
+          "X": {
+            "Min": 1,
+            "Max": 1
+          }
+        }
+      },
+      "40": {
+        "Opacity": 1
+      },
+      "100": {
+        "Opacity": 0,
+        "Color": "#252525",
+        "Scale": {
+          "X": {
+            "Min": 1.5,
+            "Max": 1.5
+          }
+        }
+      }
+    },
+    "SoftParticles": "Enable",
+    "InitialAnimationFrame": {
+      "Opacity": 1,
+      "Scale": {
+        "X": {
+          "Min": 0.5,
+          "Max": 0.6
+        }
+      },
+      "FrameIndex": {
+        "Min": 0,
+        "Max": 3
+      },
+      "Rotation": {
+        "X": {
+          "Min": 0,
+          "Max": 360
+        },
+        "Y": {
+          "Min": 90,
+          "Max": 90
+        },
+        "Z": {
+          "Min": 90,
+          "Max": 90
+        }
+      }
+    },
+    "FrameSize": {
+      "Width": 64,
+      "Height": 64
+    },
+    "SoftParticlesFadeFactor": 1.5
+  },
+  "Shape": "Cube",
+  "SpawnRate": {
+    "Min": 8,
+    "Max": 10
+  },
+  "MaxConcurrentParticles": 10,
+  "UVMotion": {
+    "Texture": "Particles/Textures/UVMotion/FlowMap3.png",
+    "SpeedX": 0.15,
+    "SpeedY": 0.6,
+    "AddRandomUVOffset": true,
+    "Strength": 4,
+    "Scale": 1
+  },
+  "VelocityStretchMultiplier": 15,
+  "EmitOffset": {
+    "Y": {
+      "Min": 0.05,
+      "Max": 0.05
+    },
+    "X": {
+      "Min": 0.05,
+      "Max": 0.05
+    }
+  },
+  "ParticleRotateWithSpawner": true,
+  "InitialVelocity": {
+    "Speed": {
+      "Min": 0.6,
+      "Max": 0.6
+    }
+  },
+  "Attractors": [
+    {
+      "LinearAcceleration": {
+        "Y": 8
+      },
+      "DampingMultiplier": {
+        "X": 0.94,
+        "Z": 0.94,
+        "Y": 1
+      }
+    }
+  ]
+}

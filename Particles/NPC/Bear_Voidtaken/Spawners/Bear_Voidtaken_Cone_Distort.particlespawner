@@ -1,0 +1,119 @@
+{
+  "RenderMode": "Distortion",
+  "ParticleRotationInfluence": "Billboard",
+  "LinearFiltering": false,
+  "LightInfluence": 0.0,
+  "ParticleRotateWithSpawner": false,
+  "ParticleLifeSpan": {
+    "Min": 1,
+    "Max": 3
+  },
+  "SpawnRate": {
+    "Min": 25,
+    "Max": 25
+  },
+  "Particle": {
+    "Texture": "Particles/Textures/Fire/Fire_Test_GS.png",
+    "Animation": {
+      "0": {
+        "Opacity": 0,
+        "Color": "#ffddfd"
+      },
+      "20": {
+        "Opacity": 1
+      },
+      "100": {
+        "Color": "#b467d2",
+        "Opacity": 0,
+        "Rotation": {
+          "Z": {
+            "Min": -45,
+            "Max": 45
+          }
+        }
+      }
+    },
+    "InitialAnimationFrame": {
+      "FrameIndex": {
+        "Min": 0,
+        "Max": 3
+      },
+      "Scale": {
+        "X": {
+          "Min": 1,
+          "Max": 3
+        },
+        "Y": {
+          "Min": 1,
+          "Max": 3
+        }
+      },
+      "Rotation": {
+        "Z": {
+          "Min": -360,
+          "Max": 360
+        },
+        "Y": {
+          "Max": 360,
+          "Min": -360
+        },
+        "X": {
+          "Max": 360,
+          "Min": -360
+        }
+      }
+    },
+    "FrameSize": {
+      "Width": 32,
+      "Height": 32
+    },
+    "SoftParticles": "Require"
+  },
+  "SpawnBurst": true,
+  "InitialVelocity": {
+    "Speed": {
+      "Min": 2,
+      "Max": 45
+    },
+    "Yaw": {
+      "Min": -45,
+      "Max": 45
+    },
+    "Pitch": {
+      "Max": 25
+    }
+  },
+  "UseEmitDirection": false,
+  "TrailSpawnerPositionMultiplier": 1,
+  "TrailSpawnerRotationMultiplier": 1,
+  "UVMotion": {
+    "Texture": "Particles/Textures/UVMotion/FlowMapSmoke.png",
+    "Scale": 0.44,
+    "Strength": 0.8,
+    "SpeedY": 0.64,
+    "StrengthCurveType": "IncreaseLinear"
+  },
+  "EmitOffset": {
+    "Z": {
+      "Max": 0.5
+    }
+  },
+  "Attractors": [
+    {
+      "DampingMultiplier": {
+        "X": 0.6,
+        "Y": 0.6,
+        "Z": 0.6
+      },
+      "LinearAcceleration": {
+        "Y": 2
+      }
+    }
+  ],
+  "Shape": "Sphere",
+  "TotalParticles": {
+    "Min": 150,
+    "Max": 150
+  },
+  "MaxConcurrentParticles": 150
+}

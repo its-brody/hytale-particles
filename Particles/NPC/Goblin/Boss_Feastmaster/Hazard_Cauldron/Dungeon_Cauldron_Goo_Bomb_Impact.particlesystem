@@ -1,0 +1,25 @@
+{
+  "$Comment": "Creates a goo impact explosion.",
+  "Spawners": [
+    {
+      "SpawnerId": "Dungeon_Cauldron_Goo_Bomb_Impact",
+      "PositionOffset": {
+        "Y": 0.02
+      }
+    },
+    {
+      "SpawnerId": "Dungeon_Cauldron_Goo_Bomb_Impact2",
+      "PositionOffset": {
+        "Y": 0.02
+      }
+    },
+    {
+      "SpawnerId": "Dungeon_Cauldron_Goo_Bomb_Impact3",
+      "PositionOffset": {
+        "Y": 0.02
+      }
+    }
+  ],
+  "CullDistance": 64,
+  "LifeSpan": 1
+}

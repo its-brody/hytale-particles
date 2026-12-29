@@ -1,0 +1,37 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "Goblin_Switch_Lightning",
+      "PositionOffset": {
+        "Y": -1
+      }
+    },
+    {
+      "SpawnerId": "Generator_Lightning"
+    },
+    {
+      "SpawnerId": "Generator_Pulse"
+    },
+    {
+      "SpawnerId": "Generator_Shockwave_Distortion",
+      "RotationOffset": {
+        "Pitch": 90
+      },
+      "PositionOffset": {
+        "Y": -1
+      }
+    },
+    {
+      "SpawnerId": "Generator_Shockwave"
+    },
+    {
+      "SpawnerId": "Generator_Sparks_Linger"
+    },
+    {
+      "SpawnerId": "Generator_Sparks",
+      "PositionOffset": {
+        "Y": -0.4
+      }
+    }
+  ]
+}

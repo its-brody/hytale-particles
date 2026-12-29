@@ -1,0 +1,31 @@
+{
+  "$Comment": "Creates an overlay that makes a pool of water look stagnant and icky.",
+  "Spawners": [
+    {
+      "SpawnerId": "Dungeon_Goblin_Polluted_Water_Bubbles",
+      "PositionOffset": {
+        "Y": -0.5
+      }
+    },
+    {
+      "SpawnerId": "Dungeon_Goblin_Polluted_Water_Debris",
+      "PositionOffset": {
+        "Y": -0.49
+      }
+    },
+    {
+      "SpawnerId": "Dungeon_Goblin_Polluted_Water_Ick",
+      "PositionOffset": {
+        "Y": -0.49
+      }
+    },
+    {
+      "SpawnerId": "Dungeon_Goblin_Polluted_Water_Smog",
+      "PositionOffset": {
+        "Y": 0.01
+      }
+    }
+  ],
+  "CullDistance": 64,
+  "IsImportant": true
+}

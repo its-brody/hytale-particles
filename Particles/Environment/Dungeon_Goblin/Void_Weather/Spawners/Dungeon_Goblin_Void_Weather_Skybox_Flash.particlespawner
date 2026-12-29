@@ -1,0 +1,117 @@
+{
+  "$Comment": "Spawns rippled void clouds that slowly spin in a circle. These ones briefly flash to simulate lightning.",
+  "RenderMode": "BlendAdd",
+  "ParticleRotationInfluence": "BillboardVelocity",
+  "ParticleLifeSpan": {
+    "Min": 6,
+    "Max": 10
+  },
+  "ParticleRotateWithSpawner": false,
+  "TrailSpawnerPositionMultiplier": 0,
+  "TrailSpawnerRotationMultiplier": 1,
+  "SpawnRate": {
+    "Min": 2,
+    "Max": 3
+  },
+  "Particle": {
+    "Texture": "Particles/Textures/Rnd/Portal_Hedera6.png",
+    "UVOption": "RandomFlipUV",
+    "Animation": {
+      "0": {
+        "Opacity": 0,
+        "Color": "#000000"
+      },
+      "20": {
+        "Opacity": 1,
+        "Color": "#000000"
+      },
+      "50": {
+        "Color": "#000000"
+      },
+      "51": {
+        "Color": "#f196ff"
+      },
+      "58": {
+        "Color": "#000000"
+      },
+      "80": {
+        "Opacity": 1,
+        "Color": "#000000"
+      },
+      "100": {
+        "Opacity": 0,
+        "Color": "#000000"
+      }
+    },
+    "InitialAnimationFrame": {
+      "Scale": {
+        "X": {
+          "Min": 20,
+          "Max": 45
+        },
+        "Y": {
+          "Min": 20,
+          "Max": 45
+        }
+      },
+      "Opacity": 1,
+      "Rotation": {
+        "Z": {
+          "Min": -20,
+          "Max": 20
+        },
+        "X": {
+          "Min": 90,
+          "Max": 90
+        }
+      }
+    },
+    "ScaleRatioConstraint": "None"
+  },
+  "UseEmitDirection": true,
+  "Shape": "Sphere",
+  "MaxConcurrentParticles": 30,
+  "InitialVelocity": {
+    "Speed": {
+      "Min": 0.01,
+      "Max": 0.01
+    }
+  },
+  "EmitOffset": {
+    "X": {
+      "Min": 280,
+      "Max": 280
+    },
+    "Z": {
+      "Min": 280,
+      "Max": 280
+    },
+    "Y": {
+      "Min": 280,
+      "Max": 280
+    }
+  },
+  "UVMotion": {
+    "Texture": "Particles/Textures/UVMotion/FlowMapSmoke.png",
+    "AddRandomUVOffset": true,
+    "SpeedX": 0.06,
+    "SpeedY": 0.06,
+    "Strength": 8,
+    "Scale": 2
+  },
+  "LinearFiltering": true,
+  "IsLowRes": true,
+  "Attractors": [
+    {
+      "Position": {
+        "Y": 192
+      },
+      "RadialTangentAcceleration": 3,
+      "RadialAxis": {
+        "Y": 1
+      },
+      "RadialTangentImpulse": 2
+    }
+  ],
+  "CameraOffset": -1
+}

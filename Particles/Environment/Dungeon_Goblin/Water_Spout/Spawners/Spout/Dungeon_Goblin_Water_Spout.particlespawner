@@ -1,0 +1,145 @@
+{
+  "$Comment": "Spawns the main water spout beam layer.",
+  "RenderMode": "Erosion",
+  "ParticleRotationInfluence": "BillboardVelocity",
+  "LinearFiltering": true,
+  "LightInfluence": 0.6,
+  "ParticleRotateWithSpawner": true,
+  "TrailSpawnerPositionMultiplier": 1,
+  "TrailSpawnerRotationMultiplier": 1,
+  "ParticleLifeSpan": {
+    "Min": 1.6,
+    "Max": 1.8
+  },
+  "SpawnRate": {
+    "Min": 5,
+    "Max": 5
+  },
+  "Attractors": [
+    {
+      "Position": {
+        "X": 0,
+        "Y": -3,
+        "Z": 0
+      },
+      "Radius": 1,
+      "LinearAcceleration": {
+        "X": 0,
+        "Y": -15,
+        "Z": 0
+      }
+    }
+  ],
+  "Particle": {
+    "Texture": "Particles/Textures/Splash/WaterBeam.png",
+    "FrameSize": {
+      "Width": 64,
+      "Height": 64
+    },
+    "ScaleRatioConstraint": "None",
+    "UVOption": "None",
+    "Animation": {
+      "0": {
+        "FrameIndex": {
+          "Min": 0,
+          "Max": 0
+        },
+        "Opacity": 0,
+        "Scale": {
+          "X": {
+            "Min": 0.1,
+            "Max": 0.1
+          },
+          "Y": {
+            "Min": 0.1,
+            "Max": 0.1
+          }
+        },
+        "Color": "#3264d4"
+      },
+      "30": {
+        "Opacity": 1
+      },
+      "50": {
+        "Scale": {
+          "X": {
+            "Min": 0.6,
+            "Max": 0.6
+          },
+          "Y": {
+            "Min": 2,
+            "Max": 2
+          }
+        },
+        "Opacity": 0.9,
+        "Color": "#3264d4"
+      },
+      "70": {
+        "Scale": {
+          "X": {
+            "Min": 0.7,
+            "Max": 0.7
+          },
+          "Y": {
+            "Min": 2,
+            "Max": 2
+          }
+        },
+        "Color": "#254a9d"
+      },
+      "90": {
+        "Color": "#7e8cac"
+      },
+      "100": {
+        "Scale": {
+          "X": {
+            "Min": 1.5,
+            "Max": 1.5
+          },
+          "Y": {
+            "Min": 0.1,
+            "Max": 0.1
+          }
+        },
+        "Opacity": 0,
+        "Color": "#69748f"
+      }
+    },
+    "InitialAnimationFrame": {
+      "Scale": {
+        "X": {
+          "Min": 1,
+          "Max": 1
+        },
+        "Y": {
+          "Min": 1,
+          "Max": 1
+        }
+      },
+      "Opacity": 1,
+      "FrameIndex": {
+        "Min": 0,
+        "Max": 0
+      }
+    }
+  },
+  "MaxConcurrentParticles": 9,
+  "Shape": "Cube",
+  "InitialVelocity": {
+    "Speed": {
+      "Min": -3,
+      "Max": -3.5
+    },
+    "Pitch": {
+      "Min": 90,
+      "Max": 90
+    }
+  },
+  "UVMotion": {
+    "Texture": "Particles/Textures/UVMotion/FlowMap.png",
+    "SpeedY": -1,
+    "Scale": 0.8,
+    "Strength": 1.4
+  },
+  "CameraOffset": 0.1
+}

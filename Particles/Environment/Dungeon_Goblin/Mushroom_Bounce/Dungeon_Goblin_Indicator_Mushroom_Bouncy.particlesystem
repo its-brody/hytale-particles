@@ -1,0 +1,25 @@
+{
+  "$Comment": "Creates an indicator to show that a mushroom is bouncy!",
+  "Spawners": [
+    {
+      "SpawnerId": "Dungeon_Goblin_Indicator_Mushroom_Bouncy_Beam",
+      "PositionOffset": {
+        "Y": -0.5
+      }
+    },
+    {
+      "SpawnerId": "Dungeon_Goblin_Indicator_Mushroom_Bouncy_Rise",
+      "PositionOffset": {
+        "Y": -0.5
+      }
+    },
+    {
+      "SpawnerId": "Dungeon_Goblin_Indicator_Mushroom_Bouncy_Rings",
+      "PositionOffset": {
+        "Y": -0.5
+      }
+    }
+  ],
+  "CullDistance": 40,
+  "IsImportant": true
+}

@@ -1,0 +1,96 @@
+{
+  "RenderMode": "Erosion",
+  "ParticleRotationInfluence": "Billboard",
+  "ParticleLifeSpan": {
+    "Min": 0.33,
+    "Max": 0.66
+  },
+  "SpawnRate": {
+    "Min": 3,
+    "Max": 5
+  },
+  "Particle": {
+    "Texture": "Particles/Textures/Rnd/LightningArch.png",
+    "ScaleRatioConstraint": "OneToOne",
+    "SoftParticles": "Enable",
+    "Animation": {
+      "0": {
+        "Color": "#ffebab",
+        "Opacity": 1
+      },
+      "25": {
+        "Opacity": 0.9375
+      },
+      "30": {
+        "Color": "#ffe494",
+        "Opacity": 0
+      },
+      "31": {},
+      "50": {
+        "Color": "#ffe28c",
+        "Opacity": 0.75
+      },
+      "70": {
+        "Color": "#fff090",
+        "Opacity": 0
+      },
+      "71": {},
+      "75": {
+        "Opacity": 0.4375
+      },
+      "80": {
+        "Color": "#ffe69a"
+      },
+      "100": {
+        "Color": "#f7d773",
+        "Opacity": 0
+      }
+    },
+    "InitialAnimationFrame": {
+      "Scale": {
+        "X": {
+          "Min": 0.5,
+          "Max": 0.9
+        }
+      },
+      "Opacity": 1,
+      "FrameIndex": {
+        "Min": 0,
+        "Max": 5
+      },
+      "Rotation": {
+        "Z": {
+          "Min": 50,
+          "Max": 130
+        }
+      }
+    },
+    "UVOption": "RandomFlipUV",
+    "FrameSize": {
+      "Width": 64,
+      "Height": 128
+    }
+  },
+  "IsLowRes": false,
+  "Shape": "Sphere",
+  "ParticleRotateWithSpawner": true,
+  "TrailSpawnerPositionMultiplier": 0,
+  "TrailSpawnerRotationMultiplier": 0,
+  "UVMotion": {
+    "Texture": "Particles/Textures/UVMotion/FlowMapSmoke.png",
+    "Scale": 1.4,
+    "Strength": 4,
+    "SpeedX": 0.2,
+    "SpeedY": 1
+  },
+  "TotalParticles": {
+    "Min": 15,
+    "Max": 15
+  },
+  "MaxConcurrentParticles": 21,
+  "SpawnBurst": true,
+  "WaveDelay": {
+    "Min": 0.2,
+    "Max": 0.5
+  }
+}

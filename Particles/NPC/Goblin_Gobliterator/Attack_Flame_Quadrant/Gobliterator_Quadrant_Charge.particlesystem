@@ -1,0 +1,79 @@
+{
+  "IsImportant": true,
+  "LifeSpan": 4.5,
+  "CullDistance": 128,
+  "Spawners": [
+    {
+      "SpawnerId": "Gobliterator_Quadrant_Charge_Glow",
+      "PositionOffset": {
+        "Y": 1.5,
+        "Z": -1
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Quadrant_Charge_Glow_Cover",
+      "PositionOffset": {
+        "Y": 1.5,
+        "Z": -1.2
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Quadrant_Charge_Vacuum_Energy",
+      "PositionOffset": {
+        "Y": 1.5,
+        "Z": -17
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Quadrant_Charge_Vacuum_Air",
+      "PositionOffset": {
+        "Z": -17,
+        "Y": 1.5
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Quadrant_Charge_Electricity",
+      "PositionOffset": {
+        "Y": 2
+      }
+    },
+    {
+      "PositionOffset": {
+        "Y": 1.5
+      },
+      "SpawnerId": "Gobliterator_Quadrant_Charge_Furnace_Glow"
+    },
+    {
+      "SpawnerId": "Gobliterator_Quadrant_Charge_Furnace_Flames",
+      "PositionOffset": {
+        "Y": 1.8,
+        "Z": -0.08
+      },
+      "RotationOffset": {
+        "Yaw": 90,
+        "Pitch": -20
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Quadrant_Charge_Furnace_Flames",
+      "PositionOffset": {
+        "Y": 1.8,
+        "Z": -0.08
+      },
+      "RotationOffset": {
+        "Yaw": -90,
+        "Pitch": -20
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Quadrant_Charge_Furnace_Flames",
+      "PositionOffset": {
+        "Y": 1.6
+      },
+      "RotationOffset": {
+        "Yaw": 180,
+        "Pitch": -15
+      }
+    }
+  ]
+}

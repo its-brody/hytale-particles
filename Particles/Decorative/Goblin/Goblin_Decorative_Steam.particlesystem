@@ -1,0 +1,8 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "Goblin_Smoke"
+    }
+  ],
+  "CullDistance": 300
+}

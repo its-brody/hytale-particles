@@ -1,0 +1,141 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "Gobliterator_Furnace_Blast_Flames",
+      "PositionOffset": {
+        "Y": 1.25
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Furnace_Blast_Sparks",
+      "PositionOffset": {
+        "Y": 2
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Furnace_Blast_Flames_Glow",
+      "PositionOffset": {
+        "Y": 1.25
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Furnace_Blast_Distortion",
+      "PositionOffset": {
+        "Y": 0.01
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Furnace_Blast_Distortion_BB",
+      "PositionOffset": {
+        "Y": 0.01
+      },
+      "RotationOffset": {
+        "Pitch": 90
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Furnace_Blast_Smoke_Ground",
+      "PositionOffset": {
+        "Y": 0.01
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Furnace_Blast_Smoke_Shockwave",
+      "PositionOffset": {
+        "Y": 0.01
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Furnace_Blast_Smoke_Ring",
+      "PositionOffset": {
+        "Y": 1.25
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Furnace_Blast_Core_Distortion",
+      "PositionOffset": {
+        "Y": 1.5
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Furnace_Blast_Core_Flames",
+      "PositionOffset": {
+        "Y": 1.5
+      },
+      "RotationOffset": {
+        "Pitch": -20
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Furnace_Blast_Core_Flames",
+      "PositionOffset": {
+        "Y": 1.5
+      },
+      "RotationOffset": {
+        "Pitch": -20,
+        "Yaw": 90
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Furnace_Blast_Core_Flames",
+      "PositionOffset": {
+        "Y": 1.5
+      },
+      "RotationOffset": {
+        "Pitch": -20,
+        "Yaw": -90
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Furnace_Blast_Core_Flames",
+      "PositionOffset": {
+        "Y": 1.5
+      },
+      "RotationOffset": {
+        "Pitch": -20,
+        "Yaw": 180
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Furnace_Blast_Core_Glow",
+      "PositionOffset": {
+        "Y": 1.5
+      },
+      "RotationOffset": {
+        "Pitch": -20
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Furnace_Blast_Core_Glow",
+      "PositionOffset": {
+        "Y": 1.5
+      },
+      "RotationOffset": {
+        "Pitch": -20,
+        "Yaw": 90
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Furnace_Blast_Core_Glow",
+      "PositionOffset": {
+        "Y": 1.5
+      },
+      "RotationOffset": {
+        "Pitch": -20,
+        "Yaw": -90
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Furnace_Blast_Core_Glow",
+      "PositionOffset": {
+        "Y": 1.5
+      },
+      "RotationOffset": {
+        "Pitch": -20,
+        "Yaw": 180
+      }
+    }
+  ],
+  "LifeSpan": 1,
+  "BoundingRadius": 128
+}

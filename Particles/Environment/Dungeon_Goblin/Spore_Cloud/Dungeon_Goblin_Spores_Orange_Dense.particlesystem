@@ -1,0 +1,18 @@
+{
+  "$Comment": "Creates a dense cloud of orange and yellow mushroom spores with occasional glowing spores.",
+  "Spawners": [
+    {
+      "SpawnerId": "Dungeon_Goblin_Spores_Orange_Dense"
+    },
+    {
+      "SpawnerId": "Dungeon_Goblin_Spores_Orange_Dense2"
+    },
+    {
+      "SpawnerId": "Dungeon_Goblin_Spores_Yellow_Dense"
+    },
+    {
+      "SpawnerId": "Dungeon_Goblin_Spores_Yellow_Dense2"
+    }
+  ],
+  "CullDistance": 40
+}

@@ -1,0 +1,140 @@
+{
+  "CullDistance": 128,
+  "IsImportant": true,
+  "Spawners": [
+    {
+      "SpawnerId": "Gobliterator_Barrel_Explosion_Main",
+      "PositionOffset": {
+        "Y": 3
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Barrel_Explosion_Small",
+      "PositionOffset": {
+        "Y": 1.5
+      },
+      "TotalSpawners": 10,
+      "SpawnRate": {
+        "Min": 18,
+        "Max": 18
+      },
+      "MaxConcurrent": 10,
+      "EmitOffset": {
+        "X": {
+          "Min": 0,
+          "Max": 3.5
+        },
+        "Z": {
+          "Min": 0,
+          "Max": 3.5
+        },
+        "Y": {
+          "Min": 0,
+          "Max": 2
+        }
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Barrel_Explosion_Shockwave_Ground",
+      "PositionOffset": {
+        "Y": 0.02
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Barrel_Explosion_Glow",
+      "PositionOffset": {
+        "Y": 0.02
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Barrel_Explosion_Lines",
+      "PositionOffset": {
+        "Y": -1
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Barrel_Explosion_Sparks",
+      "PositionOffset": {
+        "Y": -2.5
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Barrel_Explosion_Throw_Scrap",
+      "PositionOffset": {
+        "Y": 0.1
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Barrel_Explosion_Electricity_Linger",
+      "PositionOffset": {
+        "Y": 0.75
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Barrel_Explosion_Cracks_Linger",
+      "PositionOffset": {
+        "Y": 0.02
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Barrel_Shockwave_Ring",
+      "PositionOffset": {
+        "Y": 0.02
+      },
+      "StartDelay": 0.1
+    },
+    {
+      "SpawnerId": "Gobliterator_Barrel_Shockwave_Debris",
+      "PositionOffset": {
+        "Y": 0.1
+      },
+      "StartDelay": 0.1
+    },
+    {
+      "SpawnerId": "Gobliterator_Barrel_Shockwave_Debris2",
+      "PositionOffset": {
+        "Y": 0.1
+      },
+      "StartDelay": 0.1
+    },
+    {
+      "SpawnerId": "Gobliterator_Barrel_Shockwave_Electricity",
+      "PositionOffset": {
+        "Y": 0.1
+      },
+      "StartDelay": 0.1
+    },
+    {
+      "SpawnerId": "Gobliterator_Barrel_Shockwave_Burst",
+      "PositionOffset": {
+        "Y": 0.02
+      },
+      "StartDelay": 0.1
+    },
+    {
+      "SpawnerId": "Gobliterator_Barrel_Shockwave_Dust",
+      "PositionOffset": {
+        "Y": 0.02
+      },
+      "StartDelay": 0.1
+    },
+    {
+      "SpawnerId": "Gobliterator_Barrel_Shockwave_Distortion",
+      "PositionOffset": {
+        "Y": 0.02
+      },
+      "StartDelay": 0.1
+    },
+    {
+      "SpawnerId": "Gobliterator_Barrel_Shockwave_Distortion_BB",
+      "RotationOffset": {
+        "Pitch": 90
+      },
+      "PositionOffset": {
+        "Y": 0.02
+      },
+      "StartDelay": 0.1
+    }
+  ],
+  "LifeSpan": 8.3
+}

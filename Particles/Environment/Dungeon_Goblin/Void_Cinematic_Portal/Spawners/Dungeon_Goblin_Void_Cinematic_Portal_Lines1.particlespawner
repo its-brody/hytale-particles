@@ -1,0 +1,215 @@
+{
+  "$Comment": "Adds purple lines that spiral their way towards the center of the void rift.",
+  "RenderMode": "Erosion",
+  "ParticleRotationInfluence": "Velocity",
+  "LinearFiltering": true,
+  "ParticleLifeSpan": {
+    "Min": 2,
+    "Max": 3
+  },
+  "ParticleRotateWithSpawner": true,
+  "TrailSpawnerPositionMultiplier": 1,
+  "TrailSpawnerRotationMultiplier": 1,
+  "SpawnRate": {
+    "Min": 6,
+    "Max": 12
+  },
+  "Particle": {
+    "Texture": "Particles/Textures/Basic/Spark_Direction.png",
+    "ScaleRatioConstraint": "OneToOne",
+    "SoftParticles": "Disable",
+    "Animation": {
+      "0": {
+        "Opacity": 1,
+        "Color": "#5600ab",
+        "Scale": {
+          "X": {
+            "Min": 0,
+            "Max": 0
+          },
+          "Y": {
+            "Min": 0,
+            "Max": 0
+          }
+        }
+      },
+      "15": {
+        "Opacity": 1,
+        "Color": "#5600ab",
+        "Scale": {
+          "X": {
+            "Min": 0.4,
+            "Max": 0.4
+          },
+          "Y": {
+            "Min": 0.4,
+            "Max": 0.4
+          }
+        }
+      },
+      "30": {
+        "Opacity": 1,
+        "Color": "#5600ab",
+        "Scale": {
+          "X": {
+            "Min": 0.72,
+            "Max": 0.72
+          },
+          "Y": {
+            "Min": 0.72,
+            "Max": 0.72
+          }
+        }
+      },
+      "40": {
+        "Opacity": 1,
+        "Color": "#5600ab",
+        "Scale": {
+          "X": {
+            "Min": 0.9,
+            "Max": 0.9
+          },
+          "Y": {
+            "Min": 0.9,
+            "Max": 0.9
+          }
+        }
+      },
+      "50": {
+        "Opacity": 1,
+        "Color": "#5600ab",
+        "Scale": {
+          "X": {
+            "Min": 1,
+            "Max": 1
+          },
+          "Y": {
+            "Min": 1,
+            "Max": 1
+          }
+        }
+      },
+      "60": {
+        "Opacity": 1,
+        "Color": "#5600ab",
+        "Scale": {
+          "X": {
+            "Min": 0.9,
+            "Max": 0.9
+          },
+          "Y": {
+            "Min": 0.9,
+            "Max": 0.9
+          }
+        }
+      },
+      "70": {
+        "Opacity": 1,
+        "Color": "#482c65",
+        "Scale": {
+          "X": {
+            "Min": 0.72,
+            "Max": 0.72
+          },
+          "Y": {
+            "Min": 0.72,
+            "Max": 0.72
+          }
+        }
+      },
+      "85": {
+        "Opacity": 1,
+        "Color": "#281e32",
+        "Scale": {
+          "X": {
+            "Min": 0.4,
+            "Max": 0.4
+          },
+          "Y": {
+            "Min": 0.4,
+            "Max": 0.4
+          }
+        }
+      },
+      "96": {
+        "Opacity": 1
+      },
+      "97": {
+        "Opacity": 0
+      },
+      "100": {
+        "Opacity": 0,
+        "Color": "#26004b",
+        "Scale": {
+          "X": {
+            "Min": 0,
+            "Max": 0
+          },
+          "Y": {
+            "Min": 0,
+            "Max": 0
+          }
+        }
+      }
+    },
+    "InitialAnimationFrame": {
+      "Scale": {
+        "X": {
+          "Min": 3,
+          "Max": 6
+        },
+        "Y": {
+          "Min": 3,
+          "Max": 6
+        }
+      },
+      "Opacity": 1,
+      "Rotation": {
+        "X": {
+          "Min": 90,
+          "Max": 90
+        }
+      }
+    },
+    "UVOption": "RandomFlipUV"
+  },
+  "InitialVelocity": {
+    "Speed": {
+      "Min": 5,
+      "Max": 5
+    }
+  },
+  "EmitOffset": {
+    "X": {
+      "Min": 40,
+      "Max": 150
+    },
+    "Z": {
+      "Min": 0,
+      "Max": 0
+    },
+    "Y": {
+      "Min": 40,
+      "Max": 150
+    }
+  },
+  "Attractors": [
+    {
+      "RadialImpulse": -35,
+      "RadialTangentImpulse": 45,
+      "RadialAxis": {
+        "Z": 1
+      },
+      "RadialAcceleration": -15
+    },
+    {
+      "Radius": 20,
+      "DampingMultiplier": {
+        "X": 0.94,
+        "Y": 0.94,
+        "Z": 0.94
+      }
+    }
+  ],
+  "MaxConcurrentParticles": 56
+}

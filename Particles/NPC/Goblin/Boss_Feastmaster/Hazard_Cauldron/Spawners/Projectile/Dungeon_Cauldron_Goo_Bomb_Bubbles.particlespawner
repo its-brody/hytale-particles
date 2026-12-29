@@ -1,0 +1,103 @@
+{
+  "$Comment": "Bubbles! Creates a trail of bubbles in the air behind the projectile.",
+  "RenderMode": "Erosion",
+  "ParticleRotationInfluence": "Billboard",
+  "ParticleLifeSpan": {
+    "Min": 0.6,
+    "Max": 0.9
+  },
+  "TrailSpawnerPositionMultiplier": 0.8,
+  "TrailSpawnerRotationMultiplier": 0.8,
+  "Particle": {
+    "Texture": "Particles/Textures/Shapes/Bubble_ErosionGS.png",
+    "ScaleRatioConstraint": "OneToOne",
+    "UVOption": "RandomFlipUV",
+    "Animation": {
+      "0": {
+        "Opacity": 1,
+        "Color": "#b4be00"
+      },
+      "5": {
+        "Opacity": 1
+      },
+      "20": {
+        "Opacity": 1
+      },
+      "40": {
+        "Opacity": 1
+      },
+      "60": {
+        "Opacity": 1
+      },
+      "100": {
+        "Opacity": 0,
+        "Color": "#787845",
+        "Scale": {
+          "X": {
+            "Min": 1.5,
+            "Max": 1.7
+          }
+        }
+      }
+    },
+    "SoftParticles": "Disable",
+    "InitialAnimationFrame": {
+      "Opacity": 1,
+      "Scale": {
+        "X": {
+          "Min": 0.15,
+          "Max": 0.25
+        }
+      }
+    },
+    "CameraNearFadeStartDistance": 2,
+    "CameraNearFadeEndDistance": 3
+  },
+  "Shape": "Cube",
+  "SpawnRate": {
+    "Min": 16,
+    "Max": 16
+  },
+  "LinearFiltering": true,
+  "MaxConcurrentParticles": 16,
+  "InitialVelocity": {
+    "Speed": {
+      "Min": 0.2,
+      "Max": 0.6
+    },
+    "Yaw": {
+      "Min": -180,
+      "Max": 180
+    },
+    "Pitch": {
+      "Min": -30,
+      "Max": 60
+    }
+  },
+  "CameraOffset": -0.4,
+  "UVMotion": {
+    "Texture": "Particles/Textures/UVMotion/FlowMapSmoke.png",
+    "AddRandomUVOffset": true,
+    "Strength": 4,
+    "Scale": 1,
+    "StrengthCurveType": "DecreaseQuartIn",
+    "SpeedX": -0.2,
+    "SpeedY": -1
+  },
+  "EmitOffset": {
+    "X": {
+      "Min": -0.35,
+      "Max": 0.35
+    },
+    "Y": {
+      "Min": -0.35,
+      "Max": 0.35
+    },
+    "Z": {
+      "Min": -0.35,
+      "Max": 0.35
+    }
+  },
+  "ParticleRotateWithSpawner": false,
+  "LifeSpan": 3
+}

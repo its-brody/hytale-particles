@@ -1,0 +1,100 @@
+{
+  "RenderMode": "BlendLinear",
+  "ParticleRotationInfluence": "None",
+  "LinearFiltering": true,
+  "LightInfluence": 0,
+  "ParticleRotateWithSpawner": true,
+  "TrailSpawnerPositionMultiplier": 1,
+  "TrailSpawnerRotationMultiplier": 1,
+  "MaxConcurrentParticles": 3,
+  "ParticleLifeSpan": {
+    "Min": 1.7,
+    "Max": 2
+  },
+  "SpawnRate": {
+    "Min": 1,
+    "Max": 2
+  },
+  "$Comment": "Rotating outer ring for the circle portal",
+  "Particle": {
+    "Texture": "Particles/Textures/Circles/Signature_Spin_GS2.png",
+    "ScaleRatioConstraint": "OneToOne",
+    "UVOption": "None",
+    "Animation": {
+      "0": {
+        "FrameIndex": {
+          "Min": 0,
+          "Max": 0
+        },
+        "Scale": {
+          "X": {
+            "Min": 1,
+            "Max": 1
+          }
+        },
+        "Rotation": {
+          "X": {
+            "Min": 0,
+            "Max": 0
+          },
+          "Y": {
+            "Min": 0,
+            "Max": 0
+          },
+          "Z": {
+            "Min": 0,
+            "Max": 0
+          }
+        },
+        "Opacity": 0
+      },
+      "50": {
+        "Opacity": 1
+      },
+      "100": {
+        "Opacity": 0,
+        "Rotation": {
+          "Z": {
+            "Min": -360,
+            "Max": -360
+          }
+        }
+      }
+    },
+    "SoftParticles": "Disable",
+    "InitialAnimationFrame": {
+      "Rotation": {
+        "X": {
+          "Min": 80,
+          "Max": 100
+        },
+        "Z": {
+          "Min": 180.0,
+          "Max": 180.0
+        },
+        "Y": {
+          "Min": -10,
+          "Max": 10
+        }
+      },
+      "Scale": {
+        "X": {
+          "Min": 1.5,
+          "Max": 2
+        }
+      },
+      "Opacity": 0.152,
+      "FrameIndex": {
+        "Min": 0,
+        "Max": 0
+      },
+      "Color": "#ffffff"
+    }
+  },
+  "SpawnBurst": false,
+  "UVMotion": {
+    "Texture": "Particles/Textures/UVMotion/FlowMap3.png",
+    "Scale": 0.6,
+    "Strength": 4.4
+  }
+}

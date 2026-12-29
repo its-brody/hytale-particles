@@ -1,0 +1,9 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "Ability_ChargedShot_Mist",
+      "StartDelay": 0.0
+    }
+  ],
+  "BoundingRadius": 4
+}

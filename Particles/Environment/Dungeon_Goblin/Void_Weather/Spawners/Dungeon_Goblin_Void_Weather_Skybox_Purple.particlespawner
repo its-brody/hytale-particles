@@ -1,0 +1,107 @@
+{
+  "$Comment": "Spawns rippled void clouds that slowly spin in a circle. Makes up the purple bulk of the skybox.",
+  "RenderMode": "BlendLinear",
+  "ParticleRotationInfluence": "BillboardVelocity",
+  "ParticleLifeSpan": {
+    "Min": 6,
+    "Max": 10
+  },
+  "ParticleRotateWithSpawner": false,
+  "TrailSpawnerPositionMultiplier": 0,
+  "TrailSpawnerRotationMultiplier": 1,
+  "SpawnRate": {
+    "Min": 9,
+    "Max": 9
+  },
+  "Particle": {
+    "Texture": "Particles/Textures/Rnd/Portal_Hedera6.png",
+    "UVOption": "RandomFlipUV",
+    "Animation": {
+      "0": {
+        "Opacity": 0,
+        "Color": "#200935"
+      },
+      "20": {
+        "Opacity": 1,
+        "Color": "#190a36"
+      },
+      "80": {
+        "Opacity": 1,
+        "Color": "#4a2065"
+      },
+      "100": {
+        "Opacity": 0,
+        "Color": "#03000c"
+      }
+    },
+    "InitialAnimationFrame": {
+      "Scale": {
+        "X": {
+          "Min": 50,
+          "Max": 60
+        },
+        "Y": {
+          "Min": 50,
+          "Max": 60
+        }
+      },
+      "Opacity": 0.4,
+      "Rotation": {
+        "Z": {
+          "Min": -20,
+          "Max": 20
+        },
+        "X": {
+          "Min": 90,
+          "Max": 90
+        }
+      }
+    },
+    "ScaleRatioConstraint": "None"
+  },
+  "UseEmitDirection": true,
+  "Shape": "Sphere",
+  "MaxConcurrentParticles": 90,
+  "InitialVelocity": {
+    "Speed": {
+      "Min": 0.01,
+      "Max": 0.01
+    }
+  },
+  "EmitOffset": {
+    "X": {
+      "Min": 256,
+      "Max": 256
+    },
+    "Z": {
+      "Min": 256,
+      "Max": 256
+    },
+    "Y": {
+      "Min": 256,
+      "Max": 256
+    }
+  },
+  "UVMotion": {
+    "Texture": "Particles/Textures/UVMotion/FlowMapSmoke.png",
+    "AddRandomUVOffset": true,
+    "SpeedX": 0.06,
+    "SpeedY": 0.06,
+    "Strength": 8,
+    "Scale": 3
+  },
+  "LinearFiltering": true,
+  "IsLowRes": true,
+  "Attractors": [
+    {
+      "Position": {
+        "Y": 192
+      },
+      "RadialTangentAcceleration": 3,
+      "RadialAxis": {
+        "Y": 1
+      },
+      "RadialTangentImpulse": 2
+    }
+  ]
+}

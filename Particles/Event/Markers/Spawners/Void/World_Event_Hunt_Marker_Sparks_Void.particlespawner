@@ -1,0 +1,135 @@
+{
+  "RenderMode": "Erosion",
+  "ParticleRotationInfluence": "Velocity",
+  "MaxConcurrentParticles": 50,
+  "ParticleLifeSpan": {
+    "Min": 3,
+    "Max": 3
+  },
+  "SpawnRate": {
+    "Min": 10,
+    "Max": 10
+  },
+  "Particle": {
+    "Texture": "Particles/Textures/Basic/Spark_Direction.png",
+    "ScaleRatioConstraint": "OneToOne",
+    "SoftParticles": "Enable",
+    "Animation": {
+      "0": {
+        "Opacity": 0,
+        "Scale": {
+          "X": {
+            "Min": 1,
+            "Max": 1
+          }
+        },
+        "Color": "#ff0095"
+      },
+      "20": {
+        "Color": "#ff00ec"
+      },
+      "30": {
+        "Opacity": 1,
+        "Scale": {
+          "X": {
+            "Min": 1.5,
+            "Max": 1.5
+          }
+        }
+      },
+      "50": {
+        "Scale": {
+          "X": {
+            "Min": 2,
+            "Max": 2
+          },
+          "Y": {
+            "Min": 2,
+            "Max": 2
+          }
+        },
+        "Color": "#86009d"
+      },
+      "80": {
+        "Opacity": 1,
+        "Color": "#5e0083",
+        "Scale": {
+          "X": {
+            "Min": 1.5,
+            "Max": 1.5
+          }
+        }
+      },
+      "100": {
+        "Opacity": 0,
+        "Scale": {
+          "X": {
+            "Min": 1,
+            "Max": 1
+          }
+        },
+        "Color": "#320045"
+      }
+    },
+    "InitialAnimationFrame": {
+      "Scale": {
+        "X": {
+          "Min": 3,
+          "Max": 5
+        }
+      },
+      "Opacity": 0.5,
+      "Rotation": {
+        "X": {
+          "Min": 90,
+          "Max": 90
+        }
+      }
+    },
+    "UVOption": "None"
+  },
+  "Shape": "Sphere",
+  "ParticleCollision": {
+    "BlockType": "None"
+  },
+  "ParticleRotateWithSpawner": true,
+  "InitialVelocity": {
+    "Speed": {
+      "Min": 25,
+      "Max": 25
+    },
+    "Pitch": {
+      "Min": 90,
+      "Max": 90
+    }
+  },
+  "UVMotion": {
+    "Texture": "Particles/Textures/UVMotion/FlowMap.png",
+    "SpeedX": 0.1,
+    "SpeedY": 0.4,
+    "Strength": 2,
+    "Scale": 1,
+    "AddRandomUVOffset": true
+  },
+  "Attractors": [
+    {
+      "RadialTangentImpulse": 25,
+      "LinearAcceleration": {
+        "Y": 5
+      },
+      "RadialAxis": {
+        "Y": 1
+      }
+    }
+  ],
+  "EmitOffset": {
+    "X": {
+      "Min": 5,
+      "Max": 5
+    },
+    "Z": {
+      "Min": 5,
+      "Max": 5
+    }
+  }
+}

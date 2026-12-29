@@ -1,0 +1,105 @@
+{
+  "RenderMode": "BlendLinear",
+  "ParticleRotationInfluence": "None",
+  "LinearFiltering": true,
+  "LightInfluence": 0.6,
+  "ParticleRotateWithSpawner": true,
+  "TrailSpawnerPositionMultiplier": 1,
+  "TrailSpawnerRotationMultiplier": 1,
+  "ParticleLifeSpan": {
+    "Min": 0.6,
+    "Max": 0.8
+  },
+  "SpawnRate": {
+    "Min": 3,
+    "Max": 4
+  },
+  "Particle": {
+    "Texture": "Particles/Textures/Rnd/wind.png",
+    "ScaleRatioConstraint": "OneToOne",
+    "UVOption": "RandomFlipU",
+    "Animation": {
+      "0": {
+        "Opacity": 1,
+        "Scale": {
+          "X": {
+            "Min": 0.2,
+            "Max": 0.2
+          }
+        },
+        "Rotation": {
+          "Z": {
+            "Min": 0,
+            "Max": 0
+          }
+        },
+        "Color": "#2766c4",
+        "FrameIndex": {
+          "Min": 0,
+          "Max": 0
+        }
+      },
+      "15": {
+        "Opacity": 1
+      },
+      "50": {
+        "Opacity": 1,
+        "FrameIndex": {
+          "Min": 1,
+          "Max": 1
+        }
+      },
+      "80": {
+        "Color": "#3b76cc",
+        "FrameIndex": {
+          "Min": 2,
+          "Max": 2
+        }
+      },
+      "100": {
+        "Opacity": 0,
+        "Color": "#7281cc",
+        "Scale": {
+          "X": {
+            "Min": 1,
+            "Max": 1
+          }
+        },
+        "FrameIndex": {
+          "Min": 3,
+          "Max": 3
+        }
+      }
+    },
+    "InitialAnimationFrame": {
+      "Rotation": {
+        "Z": {
+          "Min": 0,
+          "Max": 360
+        },
+        "X": {
+          "Min": 90,
+          "Max": 90
+        }
+      },
+      "Opacity": 1,
+      "Scale": {
+        "X": {
+          "Min": 2.8,
+          "Max": 3.2
+        }
+      },
+      "FrameIndex": {
+        "Min": 0,
+        "Max": 0
+      }
+    },
+    "FrameSize": {
+      "Width": 64,
+      "Height": 64
+    },
+    "UseSpriteBlending": true
+  },
+  "MaxConcurrentParticles": 8,
+  "Shape": "Cube"
+}

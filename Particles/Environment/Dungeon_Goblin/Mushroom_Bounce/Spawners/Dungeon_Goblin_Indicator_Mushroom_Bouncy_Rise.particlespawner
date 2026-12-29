@@ -1,0 +1,92 @@
+{
+  "$Comment": "Creates rising motes of light.",
+  "RenderMode": "BlendAdd",
+  "ParticleRotationInfluence": "Billboard",
+  "MaxConcurrentParticles": 10,
+  "ParticleLifeSpan": {
+    "Min": 2,
+    "Max": 2
+  },
+  "SpawnRate": {
+    "Min": 3,
+    "Max": 3
+  },
+  "Particle": {
+    "Texture": "Particles/Textures/Basic/Glow_Direction2.png",
+    "ScaleRatioConstraint": "OneToOne",
+    "SoftParticles": "Enable",
+    "Animation": {
+      "0": {
+        "Opacity": 0,
+        "Scale": {
+          "X": {
+            "Min": 0,
+            "Max": 0
+          }
+        },
+        "Color": "#cfff72"
+      },
+      "30": {
+        "Opacity": 1,
+        "Scale": {
+          "X": {
+            "Min": 1,
+            "Max": 1
+          }
+        },
+        "Color": "#ffe972"
+      },
+      "50": {
+        "Opacity": 1,
+        "Color": "#cfff72"
+      },
+      "80": {
+        "Opacity": 1
+      },
+      "100": {
+        "Opacity": 0,
+        "Scale": {
+          "X": {
+            "Min": 0.5,
+            "Max": 0.5
+          }
+        },
+        "Color": "#ffe972"
+      }
+    },
+    "InitialAnimationFrame": {
+      "Scale": {
+        "X": {
+          "Min": 0.11,
+          "Max": 0.22
+        }
+      },
+      "Opacity": 1
+    },
+    "UVOption": "None"
+  },
+  "Shape": "Cube",
+  "TrailSpawnerPositionMultiplier": 1,
+  "TrailSpawnerRotationMultiplier": 1,
+  "ParticleRotateWithSpawner": true,
+  "EmitOffset": {
+    "X": {
+      "Min": 0.2,
+      "Max": 1
+    },
+    "Z": {
+      "Min": 0.2,
+      "Max": 1
+    }
+  },
+  "InitialVelocity": {
+    "Speed": {
+      "Min": 1,
+      "Max": 1
+    },
+    "Pitch": {
+      "Min": 90,
+      "Max": 90
+    }
+  }
+}

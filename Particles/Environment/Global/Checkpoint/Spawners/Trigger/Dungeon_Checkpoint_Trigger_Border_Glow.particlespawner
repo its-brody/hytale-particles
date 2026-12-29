@@ -1,0 +1,110 @@
+{
+  "$Comment": "Forms a glowing green border around the checkpoint healing radius.",
+  "RenderMode": "BlendAdd",
+  "ParticleRotationInfluence": "Velocity",
+  "ParticleLifeSpan": {
+    "Min": 2,
+    "Max": 2
+  },
+  "TrailSpawnerPositionMultiplier": 0,
+  "TrailSpawnerRotationMultiplier": 0,
+  "Particle": {
+    "Texture": "Particles/Textures/Basic/LightBeam2.png",
+    "ScaleRatioConstraint": "None",
+    "UVOption": "None",
+    "Animation": {
+      "0": {
+        "Opacity": 0,
+        "Color": "#00993e"
+      },
+      "5": {
+        "Color": "#00993e"
+      },
+      "50": {
+        "Opacity": 1,
+        "Color": "#009967"
+      },
+      "95": {
+        "Color": "#00993e"
+      },
+      "100": {
+        "Opacity": 0,
+        "Color": "#00993e"
+      }
+    },
+    "SoftParticles": "Enable",
+    "InitialAnimationFrame": {
+      "Opacity": 0.2,
+      "Scale": {
+        "X": {
+          "Min": 0.6,
+          "Max": 0.6
+        },
+        "Y": {
+          "Min": 1,
+          "Max": 1
+        }
+      },
+      "Rotation": {
+        "X": {
+          "Min": -15,
+          "Max": -15
+        },
+        "Z": {
+          "Max": 90,
+          "Min": 90
+        }
+      }
+    },
+    "SoftParticlesFadeFactor": 1,
+    "CameraNearFadeStartDistance": 3,
+    "CameraNearFadeEndDistance": 4
+  },
+  "Shape": "Sphere",
+  "SpawnRate": {
+    "Min": 128,
+    "Max": 128
+  },
+  "MaxConcurrentParticles": 256,
+  "VelocityStretchMultiplier": 15,
+  "EmitOffset": {
+    "X": {
+      "Min": 9,
+      "Max": 9
+    },
+    "Z": {
+      "Min": 9,
+      "Max": 9
+    }
+  },
+  "ParticleRotateWithSpawner": true,
+  "Attractors": [
+    {
+      "Radius": 1,
+      "DampingMultiplier": {
+        "X": 0.9,
+        "Y": 0.9,
+        "Z": 0.9
+      }
+    }
+  ],
+  "UseEmitDirection": true,
+  "InitialVelocity": {
+    "Speed": {
+      "Min": 0.01,
+      "Max": 0.01
+    }
+  },
+  "UVMotion": {
+    "Texture": "Particles/Textures/UVMotion/FlowMapSmoke.png",
+    "Strength": 4,
+    "Scale": 3,
+    "SpeedY": 0.2,
+    "AddRandomUVOffset": true,
+    "SpeedX": 0.1
+  },
+  "LinearFiltering": true,
+  "IntersectionHighlight": {
+    "HighlightColor": "#0e6b00"
+  }
+}

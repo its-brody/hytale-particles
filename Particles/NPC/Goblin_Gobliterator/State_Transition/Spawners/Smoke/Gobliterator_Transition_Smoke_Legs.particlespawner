@@ -1,0 +1,118 @@
+{
+  "$Comment": "Creates smoke around the legs of the boss when their legs fall off.",
+  "RenderMode": "BlendLinear",
+  "ParticleRotationInfluence": "Billboard",
+  "MaxConcurrentParticles": 64,
+  "ParticleLifeSpan": {
+    "Min": 2,
+    "Max": 3
+  },
+  "SpawnRate": {
+    "Min": 64,
+    "Max": 64
+  },
+  "Particle": {
+    "Texture": "Particles/Textures/Smoke/Smoke_Cartoon.png",
+    "ScaleRatioConstraint": "OneToOne",
+    "SoftParticles": "Enable",
+    "Animation": {
+      "0": {
+        "Opacity": 0,
+        "Color": "#494949",
+        "Scale": {
+          "X": {
+            "Min": 0.8,
+            "Max": 0.8
+          }
+        }
+      },
+      "20": {
+        "Opacity": 1
+      },
+      "80": {
+        "Opacity": 1
+      },
+      "100": {
+        "Opacity": 0,
+        "Color": "#262626",
+        "Scale": {
+          "X": {
+            "Min": 1,
+            "Max": 1
+          }
+        }
+      }
+    },
+    "InitialAnimationFrame": {
+      "Scale": {
+        "X": {
+          "Min": 0.8,
+          "Max": 1.2
+        }
+      },
+      "Opacity": 0.8,
+      "Rotation": {
+        "Z": {
+          "Min": 0,
+          "Max": 360
+        }
+      },
+      "FrameIndex": {
+        "Min": 0,
+        "Max": 3
+      }
+    },
+    "UVOption": "RandomFlipUV",
+    "CameraNearFadeStartDistance": 3,
+    "CameraNearFadeEndDistance": 5,
+    "SoftParticlesFadeFactor": 0.5,
+    "FrameSize": {
+      "Width": 64,
+      "Height": 64
+    }
+  },
+  "Shape": "Sphere",
+  "TrailSpawnerPositionMultiplier": 1,
+  "TrailSpawnerRotationMultiplier": 1,
+  "ParticleRotateWithSpawner": true,
+  "UVMotion": {
+    "Texture": "Particles/Textures/UVMotion/FlowMapSmoke.png",
+    "SpeedX": 0.03,
+    "SpeedY": 0.25,
+    "Strength": 4,
+    "Scale": 2.2,
+    "AddRandomUVOffset": true
+  },
+  "LinearFiltering": true,
+  "TotalParticles": {
+    "Min": 64,
+    "Max": 64
+  },
+  "InitialVelocity": {
+    "Speed": {
+      "Min": 6,
+      "Max": 6
+    },
+    "Pitch": {
+      "Min": -75,
+      "Max": -60
+    },
+    "Yaw": {
+      "Min": 0,
+      "Max": 360
+    }
+  },
+  "Attractors": [
+    {
+      "Position": {
+        "Y": -3
+      },
+      "DampingMultiplier": {
+        "X": 0.9,
+        "Y": 0.7,
+        "Z": 0.9
+      }
+    }
+  ],
+  "SpawnBurst": true
+}

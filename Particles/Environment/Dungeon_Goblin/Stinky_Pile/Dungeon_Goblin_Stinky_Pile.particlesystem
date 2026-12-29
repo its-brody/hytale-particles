@@ -1,0 +1,18 @@
+{
+  "$Comment": "Creates stink particles and flies.",
+  "Spawners": [
+    {
+      "SpawnerId": "Dungeon_Goblin_Stinky_Pile_Flies",
+      "PositionOffset": {
+        "Y": 1.5
+      }
+    },
+    {
+      "SpawnerId": "Dungeon_Goblin_Stinky_Pile_Stink",
+      "PositionOffset": {
+        "Y": 1.5
+      }
+    }
+  ],
+  "CullDistance": 32
+}

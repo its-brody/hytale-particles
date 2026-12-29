@@ -1,0 +1,120 @@
+{
+  "RenderMode": "Erosion",
+  "ParticleRotationInfluence": "Velocity",
+  "MaxConcurrentParticles": 50,
+  "ParticleLifeSpan": {
+    "Min": 8.3,
+    "Max": 8.3
+  },
+  "SpawnRate": {
+    "Min": 50,
+    "Max": 50
+  },
+  "Particle": {
+    "Texture": "Particles/Textures/Rnd/LightningArch.png",
+    "ScaleRatioConstraint": "None",
+    "SoftParticles": "Disable",
+    "Animation": {
+      "0": {
+        "Color": "#ffebab",
+        "Scale": {
+          "X": {
+            "Min": 1,
+            "Max": 1
+          },
+          "Y": {
+            "Min": 1,
+            "Max": 1
+          }
+        },
+        "Opacity": 1
+      },
+      "25": {
+        "Opacity": 0.9375
+      },
+      "30": {
+        "Color": "#ffe494"
+      },
+      "50": {
+        "Opacity": 0.75
+      },
+      "70": {},
+      "75": {
+        "Opacity": 0.4375
+      },
+      "80": {},
+      "100": {
+        "Color": "#d3713e",
+        "Scale": {
+          "X": {
+            "Min": 1,
+            "Max": 1
+          },
+          "Y": {
+            "Min": 1.25,
+            "Max": 2.25
+          }
+        },
+        "Opacity": 0
+      }
+    },
+    "InitialAnimationFrame": {
+      "Scale": {
+        "X": {
+          "Min": 1,
+          "Max": 2.5
+        },
+        "Y": {
+          "Min": 0.25,
+          "Max": 0.45
+        }
+      },
+      "Opacity": 1,
+      "Rotation": {
+        "X": {
+          "Min": -20,
+          "Max": -40
+        }
+      }
+    },
+    "UVOption": "RandomFlipU",
+    "FrameSize": {
+      "Width": 128,
+      "Height": 128
+    }
+  },
+  "IsLowRes": false,
+  "Shape": "Sphere",
+  "TotalParticles": {
+    "Min": 50,
+    "Max": 50
+  },
+  "ParticleRotateWithSpawner": true,
+  "TrailSpawnerPositionMultiplier": 1,
+  "TrailSpawnerRotationMultiplier": 1,
+  "EmitOffset": {
+    "X": {
+      "Min": 0.1,
+      "Max": 0.1
+    },
+    "Z": {
+      "Min": 0.1,
+      "Max": 0.1
+    }
+  },
+  "UVMotion": {
+    "Texture": "Particles/Textures/UVMotion/FlowMapSmoke.png",
+    "Scale": 1.4,
+    "Strength": 4,
+    "SpeedX": 0.2,
+    "SpeedY": 1
+  },
+  "InitialVelocity": {
+    "Speed": {
+      "Min": 6,
+      "Max": 6.1
+    }
+  },
+  "UseEmitDirection": true,
+  "SpawnBurst": true
+}

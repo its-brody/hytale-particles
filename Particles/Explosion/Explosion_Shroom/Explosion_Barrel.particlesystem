@@ -1,0 +1,140 @@
+{
+  "BoundingRadius": 100.0,
+  "CullDistance": 100.0,
+  "IsImportant": false,
+  "Spawners": [
+    {
+      "SpawnerId": "Explosion_Shroom_Debris"
+    },
+    {
+      "SpawnerId": "Explosion_Shroom_Shockwave_Ground"
+    },
+    {
+      "SpawnerId": "Explosion_Big_Shockwave"
+    },
+    {
+      "SpawnerId": "Explosion_Shroom_Shockwave3"
+    },
+    {
+      "SpawnerId": "Explosion_Shroom_Cloud"
+    },
+    {
+      "SpawnerId": "Explosion_Shroom_Shockwave",
+      "StartDelay": 0
+    },
+    {
+      "SpawnerId": "Explosion_Barrel_Smoke",
+      "InitialVelocity": {
+        "Speed": {
+          "Max": 2,
+          "Min": 2
+        }
+      },
+      "StartDelay": 0.1
+    },
+    {
+      "SpawnerId": "Explosion_Barrel_Main2",
+      "PositionOffset": {
+        "Y": 2
+      }
+    },
+    {
+      "SpawnerId": "Explosion_Barrel_Fire"
+    },
+    {
+      "SpawnerId": "Explosion_Barrel_Flyoff",
+      "Attractors": [
+        {
+          "LinearImpulse": {
+            "Y": 13,
+            "X": 8
+          },
+          "LinearAcceleration": {
+            "Y": -22
+          }
+        }
+      ]
+    },
+    {
+      "SpawnerId": "Explosion_Barrel_Flyoff",
+      "Attractors": [
+        {
+          "LinearImpulse": {
+            "Y": 4
+          },
+          "LinearAcceleration": {
+            "Y": -22
+          }
+        }
+      ],
+      "MaxConcurrent": 3,
+      "TotalSpawners": 3,
+      "SpawnRate": {
+        "Min": 33,
+        "Max": 33
+      },
+      "InitialVelocity": {
+        "Speed": {
+          "Min": 6,
+          "Max": 12
+        },
+        "Yaw": {
+          "Min": 0,
+          "Max": 360
+        },
+        "Pitch": {
+          "Max": 360
+        }
+      }
+    },
+    {
+      "SpawnerId": "Explosion_Barrel_Flyoff",
+      "Attractors": [
+        {
+          "LinearImpulse": {
+            "Y": 6,
+            "X": -2,
+            "Z": 6
+          },
+          "LinearAcceleration": {
+            "Y": -22
+          }
+        }
+      ]
+    },
+    {
+      "SpawnerId": "Explosion_Barrel_Glow"
+    },
+    {
+      "SpawnerId": "Explosion_Barrel_Sparks_Linger"
+    },
+    {
+      "SpawnerId": "Explosion_Barrel_Wood"
+    },
+    {
+      "SpawnerId": "Explosion_Barrel_Sparks_Small",
+      "TotalSpawners": 7,
+      "MaxConcurrent": 7,
+      "SpawnRate": {
+        "Min": 15,
+        "Max": 15
+      },
+      "EmitOffset": {
+        "X": {
+          "Max": 5
+        },
+        "Y": {
+          "Max": 5
+        },
+        "Z": {
+          "Max": 5
+        }
+      },
+      "StartDelay": 0.6
+    },
+    {
+      "SpawnerId": "Explosion_Barrel_Distortion"
+    }
+  ],
+  "LifeSpan": 4
+}

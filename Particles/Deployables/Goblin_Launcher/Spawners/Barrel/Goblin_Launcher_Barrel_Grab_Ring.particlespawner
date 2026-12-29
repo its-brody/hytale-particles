@@ -1,0 +1,89 @@
+{
+  "$Comment": "Creates rising orange rings to indicate that an explosive barrel is ready to be picked up.",
+  "RenderMode": "BlendAdd",
+  "ParticleRotationInfluence": "None",
+  "MaxConcurrentParticles": 20,
+  "ParticleLifeSpan": {
+    "Min": 1.2,
+    "Max": 1.2
+  },
+  "SpawnRate": {
+    "Min": 5,
+    "Max": 5
+  },
+  "Particle": {
+    "Texture": "Particles/Textures/Rnd/Totem_Slow_Circle1.png",
+    "ScaleRatioConstraint": "OneToOne",
+    "SoftParticles": "Enable",
+    "Animation": {
+      "0": {
+        "Opacity": 0,
+        "Scale": {
+          "X": {
+            "Min": 1,
+            "Max": 1
+          }
+        },
+        "Color": "#ff3c00"
+      },
+      "30": {
+        "Opacity": 1
+      },
+      "50": {
+        "Opacity": 1
+      },
+      "80": {},
+      "100": {
+        "Opacity": 0,
+        "Color": "#ff7900",
+        "Scale": {
+          "X": {
+            "Min": 1.1,
+            "Max": 1.1
+          }
+        }
+      }
+    },
+    "InitialAnimationFrame": {
+      "Scale": {
+        "X": {
+          "Min": 0.07,
+          "Max": 0.07
+        }
+      },
+      "Opacity": 1,
+      "Rotation": {
+        "X": {
+          "Min": 90,
+          "Max": 90
+        }
+      }
+    },
+    "UVOption": "None",
+    "CameraNearFadeStartDistance": 1.5,
+    "CameraNearFadeEndDistance": 3
+  },
+  "Shape": "Sphere",
+  "TrailSpawnerPositionMultiplier": 0,
+  "TrailSpawnerRotationMultiplier": 0,
+  "ParticleCollision": {
+    "BlockType": "None"
+  },
+  "ParticleRotateWithSpawner": true,
+  "InitialVelocity": {
+    "Speed": {
+      "Min": 0.5,
+      "Max": 0.5
+    },
+    "Pitch": {
+      "Min": 90,
+      "Max": 90
+    }
+  },
+  "WaveDelay": {
+    "Min": 0.3,
+    "Max": 0.3
+  },
+  "SpawnBurst": true,
+  "LinearFiltering": true
+}

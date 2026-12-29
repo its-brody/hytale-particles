@@ -1,0 +1,10 @@
+{
+  "$Comment": "Creates an energy barrier. Only becomes visible when a player collides with the force barrier trigger volume.",
+  "Spawners": [
+    {
+      "SpawnerId": "Dungeon_Goblin_Energy_Barrier_Reveal"
+    }
+  ],
+  "IsImportant": true,
+  "CullDistance": 64
+}

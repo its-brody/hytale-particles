@@ -1,0 +1,100 @@
+{
+  "RenderMode": "Erosion",
+  "ParticleRotationInfluence": "Billboard",
+  "LinearFiltering": true,
+  "ParticleRotateWithSpawner": false,
+  "TrailSpawnerPositionMultiplier": 1,
+  "TrailSpawnerRotationMultiplier": 1,
+  "MaxConcurrentParticles": 96,
+  "ParticleLifeSpan": {
+    "Min": 0.5,
+    "Max": 1
+  },
+  "SpawnRate": {
+    "Min": 128,
+    "Max": 128
+  },
+  "Particle": {
+    "Texture": "Particles/Textures/Basic/Spark2.png",
+    "ScaleRatioConstraint": "OneToOne",
+    "Animation": {
+      "0": {
+        "Scale": {
+          "X": {
+            "Min": 1,
+            "Max": 1
+          }
+        },
+        "Rotation": {
+          "X": {
+            "Min": 0,
+            "Max": 0
+          },
+          "Y": {
+            "Min": 0,
+            "Max": 0
+          },
+          "Z": {
+            "Min": 0,
+            "Max": 0
+          }
+        },
+        "Opacity": 1,
+        "Color": "#fcffba"
+      },
+      "100": {
+        "Opacity": 0.14,
+        "Scale": {
+          "X": {
+            "Min": 0.5,
+            "Max": 0.33
+          }
+        },
+        "Color": "#8d680e"
+      }
+    },
+    "InitialAnimationFrame": {
+      "Rotation": {
+        "X": {
+          "Min": 0,
+          "Max": 360
+        },
+        "Y": {
+          "Min": 0,
+          "Max": 360
+        },
+        "Z": {
+          "Min": 0,
+          "Max": 360
+        }
+      },
+      "Scale": {
+        "X": {
+          "Min": 0.2,
+          "Max": 0.3
+        }
+      },
+      "Opacity": 0.7,
+      "Color": "#fcffba"
+    }
+  },
+  "SpawnBurst": false,
+  "EmitOffset": {
+    "X": {
+      "Min": 0,
+      "Max": 12
+    },
+    "Z": {
+      "Min": 0,
+      "Max": 12
+    }
+  },
+  "Attractors": [
+    {
+      "LinearAcceleration": {
+        "Y": 0.5
+      }
+    }
+  ],
+  "Shape": "Cube"
+}

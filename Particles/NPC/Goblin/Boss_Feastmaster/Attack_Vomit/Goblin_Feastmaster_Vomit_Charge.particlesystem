@@ -1,0 +1,14 @@
+{
+  "$Comment": "Plays an air sucking effect for the Feastmaster vomit ability.",
+  "Spawners": [
+    {
+      "SpawnerId": "Goblin_Feastmaster_Vomit_Charge_Vacuum_Air",
+      "PositionOffset": {
+        "Z": -8
+      }
+    }
+  ],
+  "CullDistance": 64,
+  "IsImportant": true,
+  "LifeSpan": 3
+}

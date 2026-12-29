@@ -1,0 +1,62 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "Feastmaster_Slam_Crater",
+      "PositionOffset": {
+        "Y": 0.02
+      }
+    },
+    {
+      "SpawnerId": "Feastmaster_Slam_Crater2",
+      "PositionOffset": {
+        "Y": 0
+      }
+    },
+    {
+      "SpawnerId": "Feastmaster_Slam_Spikes"
+    },
+    {
+      "SpawnerId": "Feastmaster_Slam_Debris"
+    },
+    {
+      "SpawnerId": "Feastmaster_Slam_Distortion"
+    },
+    {
+      "SpawnerId": "Feastmaster_Slam_Shockwave2"
+    },
+    {
+      "SpawnerId": "Feastmaster_Slam_Shockwave"
+    },
+    {
+      "SpawnerId": "Feastmaster_Slam_Distortion3"
+    },
+    {
+      "SpawnerId": "Feastmaster_Slam_Spikes2",
+      "StartDelay": 0.1
+    },
+    {
+      "SpawnerId": "Feastmaster_Slam_Spikes3",
+      "StartDelay": 0.2
+    },
+    {
+      "SpawnerId": "Feastmaster_Slam_Spikes4",
+      "StartDelay": 0.2
+    },
+    {
+      "SpawnerId": "Feastmaster_Slam_Dust",
+      "PositionOffset": {
+        "Y": 0.5
+      }
+    },
+    {
+      "SpawnerId": "Feastmaster_Slam_Shockwave_Ground",
+      "PositionOffset": {
+        "Y": 0.1
+      }
+    },
+    {
+      "SpawnerId": "Feastmaster_Slam_Shockwave_Distortion"
+    }
+  ],
+  "IsImportant": true
+}

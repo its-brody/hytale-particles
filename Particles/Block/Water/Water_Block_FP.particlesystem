@@ -1,0 +1,10 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "Bubbles_Inside_FP",
+      "PositionOffset": {
+        "Y": -0.1
+      }
+    }
+  ]
+}

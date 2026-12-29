@@ -1,0 +1,201 @@
+{
+  "$Comment": "This particle system creates a pie timer with 8 segments that ticks down to empty. Edit particle lifespan here to adjust duration.",
+  "Particle": {
+    "Texture": "Particles/Textures/Indicators/Timer_Pie8_Erosion.png",
+    "FrameSize": {
+      "Width": 128,
+      "Height": 128
+    },
+    "Animation": {
+      "0": {
+        "FrameIndex": {
+          "Min": 8,
+          "Max": 8
+        },
+        "Opacity": 1,
+        "Color": "#ff9900"
+      },
+      "5": {
+        "Color": "#ff5140"
+      },
+      "10": {
+        "FrameIndex": {
+          "Min": 7,
+          "Max": 7
+        },
+        "Color": "#ff9900"
+      },
+      "15": {
+        "Color": "#ff5140"
+      },
+      "20": {
+        "FrameIndex": {
+          "Min": 6,
+          "Max": 6
+        },
+        "Color": "#ff9900"
+      },
+      "25": {
+        "Color": "#ff5140"
+      },
+      "30": {
+        "FrameIndex": {
+          "Min": 5,
+          "Max": 5
+        },
+        "Color": "#ff9900"
+      },
+      "35": {
+        "Color": "#ff5140"
+      },
+      "40": {
+        "FrameIndex": {
+          "Min": 4,
+          "Max": 4
+        },
+        "Color": "#ff9900"
+      },
+      "45": {
+        "Color": "#ff5140"
+      },
+      "50": {
+        "FrameIndex": {
+          "Min": 3,
+          "Max": 3
+        },
+        "Color": "#ff9900"
+      },
+      "55": {
+        "Color": "#ff5140"
+      },
+      "58": {
+        "Color": "#ff9900"
+      },
+      "60": {
+        "FrameIndex": {
+          "Min": 2,
+          "Max": 2
+        }
+      },
+      "61": {
+        "Color": "#ff5140"
+      },
+      "64": {
+        "Color": "#ff9900"
+      },
+      "65": {},
+      "67": {
+        "Color": "#ff5140"
+      },
+      "70": {
+        "FrameIndex": {
+          "Min": 1,
+          "Max": 1
+        },
+        "Color": "#ff9900"
+      },
+      "73": {
+        "Color": "#ff5140"
+      },
+      "75": {},
+      "76": {
+        "Color": "#ff9900"
+      },
+      "79": {
+        "Color": "#ff5140"
+      },
+      "80": {
+        "FrameIndex": {
+          "Min": 0,
+          "Max": 0
+        }
+      },
+      "82": {
+        "Color": "#ff9900"
+      },
+      "83": {
+        "Color": "#ff2200"
+      },
+      "84": {
+        "Color": "#ff9900"
+      },
+      "85": {
+        "Color": "#ff2200"
+      },
+      "86": {
+        "Color": "#ff9900"
+      },
+      "87": {
+        "Color": "#ff2200"
+      },
+      "88": {
+        "Color": "#ff9900"
+      },
+      "89": {
+        "Color": "#ff2200"
+      },
+      "90": {
+        "Color": "#ff9900"
+      },
+      "91": {
+        "Color": "#ff2200"
+      },
+      "92": {
+        "Color": "#ff9900"
+      },
+      "93": {
+        "Color": "#ff2200"
+      },
+      "94": {
+        "Color": "#ff9900"
+      },
+      "95": {
+        "Color": "#ff2200"
+      },
+      "96": {
+        "Color": "#ff9900"
+      },
+      "97": {
+        "Color": "#ff2200"
+      },
+      "98": {
+        "Color": "#ff9900"
+      },
+      "99": {
+        "Color": "#ff2200"
+      },
+      "100": {
+        "Opacity": 1,
+        "Color": "#ff9900"
+      }
+    },
+    "InitialAnimationFrame": {
+      "Scale": {
+        "Y": {
+          "Min": 0.25,
+          "Max": 0.25
+        },
+        "X": {
+          "Min": 0.25,
+          "Max": 0.25
+        }
+      }
+    }
+  },
+  "ParticleRotationInfluence": "Billboard",
+  "RenderMode": "Erosion",
+  "MaxConcurrentParticles": 1,
+  "TotalParticles": {
+    "Min": 1,
+    "Max": 1
+  },
+  "SpawnRate": {
+    "Min": 1,
+    "Max": 1
+  },
+  "ParticleLifeSpan": {
+    "Min": 20,
+    "Max": 20
+  },
+  "SpawnBurst": true
+}

@@ -1,0 +1,113 @@
+{
+  "$Comment": "Summons a beam from the sky that flows into the checkpoint.",
+  "RenderMode": "BlendAdd",
+  "ParticleRotationInfluence": "BillboardVelocity",
+  "MaxConcurrentParticles": 12,
+  "ParticleLifeSpan": {
+    "Min": 1.2,
+    "Max": 1.2
+  },
+  "SpawnRate": {
+    "Min": 1.0,
+    "Max": 1.0
+  },
+  "Particle": {
+    "Texture": "Particles/Textures/Weather/Aurora.png",
+    "ScaleRatioConstraint": "None",
+    "Animation": {
+      "0": {
+        "Opacity": 0.0,
+        "Color": "#00fff8",
+        "Scale": {
+          "Y": {
+            "Min": 4,
+            "Max": 6
+          },
+          "X": {
+            "Min": 0.4,
+            "Max": 0.4
+          }
+        }
+      },
+      "20": {
+        "Opacity": 1.0,
+        "Scale": {
+          "X": {
+            "Min": 0.4,
+            "Max": 0.4
+          },
+          "Y": {
+            "Min": 4.0,
+            "Max": 6.0
+          }
+        }
+      },
+      "80": {
+        "Opacity": 1.0,
+        "Scale": {
+          "X": {
+            "Min": 0.5,
+            "Max": 0.5
+          },
+          "Y": {
+            "Min": 4,
+            "Max": 6
+          }
+        }
+      },
+      "100": {
+        "Opacity": 0.0,
+        "Color": "#00ffbc",
+        "Scale": {
+          "X": {
+            "Min": 0.6,
+            "Max": 0.6
+          },
+          "Y": {
+            "Min": 1,
+            "Max": 1
+          }
+        }
+      }
+    },
+    "InitialAnimationFrame": {
+      "Scale": {
+        "X": {
+          "Min": 1.0,
+          "Max": 1.0
+        },
+        "Y": {
+          "Min": 1.0,
+          "Max": 1.0
+        }
+      },
+      "Opacity": 0.25
+    }
+  },
+  "LinearFiltering": true,
+  "UVMotion": {
+    "Texture": "Particles/Textures/UVMotion/FlowMapSwirl.png",
+    "Scale": 1.0,
+    "SpeedX": 0.0,
+    "StrengthCurveType": "IncreaseQuartOut",
+    "Strength": 12,
+    "AddRandomUVOffset": false
+  },
+  "ParticleRotateWithSpawner": true,
+  "InitialVelocity": {
+    "Speed": {
+      "Min": 20,
+      "Max": 20
+    },
+    "Pitch": {
+      "Min": -90,
+      "Max": -90
+    }
+  },
+  "WaveDelay": {
+    "Min": 0.2,
+    "Max": 0.2
+  },
+  "SpawnBurst": true,
+  "CameraOffset": -0.4
+}

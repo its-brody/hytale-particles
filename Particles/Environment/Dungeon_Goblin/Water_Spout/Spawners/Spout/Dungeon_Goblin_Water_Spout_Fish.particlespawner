@@ -1,0 +1,119 @@
+{
+  "$Comment": "Spawns falling fish inside the water spout.",
+  "RenderMode": "Erosion",
+  "ParticleRotationInfluence": "Billboard",
+  "LinearFiltering": false,
+  "LightInfluence": 0.6,
+  "ParticleRotateWithSpawner": true,
+  "TrailSpawnerPositionMultiplier": 1,
+  "TrailSpawnerRotationMultiplier": 1,
+  "ParticleLifeSpan": {
+    "Min": 2.2,
+    "Max": 2.5
+  },
+  "SpawnRate": {
+    "Min": 3,
+    "Max": 6
+  },
+  "Particle": {
+    "Texture": "Particles/Textures/Shapes/Fish.png",
+    "ScaleRatioConstraint": "OneToOne",
+    "UVOption": "RandomFlipUV",
+    "Animation": {
+      "0": {
+        "FrameIndex": {
+          "Min": 0,
+          "Max": 0
+        },
+        "Opacity": 0,
+        "Scale": {
+          "X": {
+            "Min": 0.1,
+            "Max": 0.1
+          }
+        },
+        "Color": "#215ddd",
+        "Rotation": {
+          "Z": {
+            "Min": 0,
+            "Max": 0
+          }
+        }
+      },
+      "20": {
+        "Opacity": 1,
+        "Scale": {
+          "X": {
+            "Min": 0.75,
+            "Max": 0.75
+          }
+        }
+      },
+      "50": {
+        "Scale": {
+          "X": {
+            "Min": 1,
+            "Max": 1
+          }
+        },
+        "Opacity": 1,
+        "Color": "#3770e5"
+      },
+      "100": {
+        "Opacity": 0,
+        "Color": "#747ee5",
+        "Rotation": {
+          "Z": {
+            "Min": -720,
+            "Max": 720
+          }
+        }
+      }
+    },
+    "InitialAnimationFrame": {
+      "Scale": {
+        "X": {
+          "Min": 0.33,
+          "Max": 0.6
+        }
+      },
+      "Opacity": 1,
+      "Rotation": {
+        "Z": {
+          "Min": 0,
+          "Max": 360
+        }
+      }
+    }
+  },
+  "MaxConcurrentParticles": 15,
+  "Shape": "Cube",
+  "InitialVelocity": {
+    "Speed": {
+      "Min": -3,
+      "Max": -4
+    },
+    "Pitch": {
+      "Min": 90,
+      "Max": 90
+    }
+  },
+  "EmitOffset": {
+    "Z": {
+      "Min": 0,
+      "Max": 0.4
+    },
+    "X": {
+      "Min": 0,
+      "Max": 0.4
+    }
+  },
+  "Attractors": [
+    {
+      "LinearAcceleration": {
+        "Y": -3
+      }
+    }
+  ],
+  "CameraOffset": -0.15
+}

@@ -1,0 +1,92 @@
+{
+  "RenderMode": "Distortion",
+  "ParticleRotationInfluence": "None",
+  "LinearFiltering": false,
+  "LightInfluence": 0,
+  "ParticleRotateWithSpawner": true,
+  "MaxConcurrentParticles": 5,
+  "ParticleLifeSpan": {
+    "Min": 0.2,
+    "Max": 0.2
+  },
+  "Particle": {
+    "Texture": "Particles/Textures/Normals/Lines_Normal.png",
+    "ScaleRatioConstraint": "None",
+    "UVOption": "None",
+    "Animation": {
+      "0": {
+        "FrameIndex": {
+          "Min": 0,
+          "Max": 0
+        },
+        "Opacity": 1.0,
+        "Scale": {
+          "X": {
+            "Min": 0.0,
+            "Max": 0.0
+          }
+        },
+        "Rotation": {
+          "Z": {
+            "Min": 0.0,
+            "Max": 0.0
+          }
+        }
+      },
+      "30": {
+        "Scale": {
+          "X": {
+            "Min": 4.0,
+            "Max": 4.0
+          }
+        }
+      },
+      "50": {
+        "Opacity": 1.0
+      },
+      "80": {
+        "Opacity": 1.0
+      },
+      "100": {
+        "Opacity": 1.0,
+        "Scale": {
+          "X": {
+            "Max": 2,
+            "Min": 2
+          },
+          "Y": {
+            "Min": 2.0,
+            "Max": 2.0
+          }
+        }
+      }
+    },
+    "InitialAnimationFrame": {
+      "FrameIndex": {
+        "Min": 0,
+        "Max": 0
+      },
+      "Scale": {
+        "X": {
+          "Min": 0.02,
+          "Max": 0.02
+        },
+        "Y": {
+          "Min": 0.8,
+          "Max": 0.8
+        }
+      },
+      "Opacity": 1.0
+    },
+    "SoftParticles": "Enable"
+  },
+  "SpawnBurst": true,
+  "SpawnRate": {
+    "Min": 2.0,
+    "Max": 2.0
+  },
+  "TotalParticles": {
+    "Min": 5,
+    "Max": 5
+  }
+}

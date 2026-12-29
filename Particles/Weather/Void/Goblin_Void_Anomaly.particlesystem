@@ -1,0 +1,18 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "Void_Fumes_Ground",
+      "PositionOffset": {
+        "Y": 1
+      }
+    },
+    {
+      "SpawnerId": "Magic_Sparks_Heavy",
+      "FixedRotation": true
+    },
+    {
+      "SpawnerId": "Magic_Sparks_Fast",
+      "FixedRotation": true
+    }
+  ]
+}

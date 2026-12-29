@@ -1,0 +1,94 @@
+{
+  "RenderMode": "Erosion",
+  "ParticleRotationInfluence": "None",
+  "LinearFiltering": false,
+  "MaxConcurrentParticles": 3,
+  "ParticleLifeSpan": {
+    "Min": 2,
+    "Max": 3
+  },
+  "ParticleRotateWithSpawner": false,
+  "TrailSpawnerPositionMultiplier": 1,
+  "TrailSpawnerRotationMultiplier": 1,
+  "SpawnRate": {
+    "Min": 1,
+    "Max": 1
+  },
+  "ParticleCollision": {
+    "BlockType": "None",
+    "Action": "Linger"
+  },
+  "Particle": {
+    "Texture": "Particles/Textures/Weather/Sunbeam.png",
+    "ScaleRatioConstraint": "None",
+    "SoftParticles": "Disable",
+    "Animation": {
+      "0": {
+        "Opacity": 0,
+        "Color": "#00a9ec"
+      },
+      "30": {
+        "Opacity": 1,
+        "Scale": {
+          "X": {
+            "Min": 1,
+            "Max": 1
+          },
+          "Y": {
+            "Min": 1,
+            "Max": 1
+          }
+        },
+        "Color": "#00a9ec"
+      },
+      "70": {
+        "Opacity": 1,
+        "Scale": {
+          "X": {
+            "Max": 1,
+            "Min": 1
+          },
+          "Y": {
+            "Min": 1,
+            "Max": 1
+          }
+        },
+        "Color": "#00a9ec"
+      },
+      "100": {
+        "Opacity": 0,
+        "Color": "#00a9ec"
+      }
+    },
+    "InitialAnimationFrame": {
+      "Scale": {
+        "X": {
+          "Min": 0.1,
+          "Max": 0.1
+        },
+        "Y": {
+          "Min": 16,
+          "Max": 16
+        }
+      },
+      "Opacity": 1,
+      "Rotation": {
+        "X": {
+          "Min": -20,
+          "Max": 20
+        },
+        "Y": {
+          "Min": -20,
+          "Max": 20
+        },
+        "Z": {
+          "Min": -20,
+          "Max": 20
+        }
+      }
+    }
+  },
+  "Shape": "Cube",
+  "UseEmitDirection": false,
+  "IsLowRes": true
+}

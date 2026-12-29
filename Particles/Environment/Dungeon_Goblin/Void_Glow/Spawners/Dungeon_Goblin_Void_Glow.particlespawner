@@ -1,0 +1,90 @@
+{
+  "RenderMode": "BlendAdd",
+  "ParticleRotationInfluence": "None",
+  "LinearFiltering": true,
+  "ParticleLifeSpan": {
+    "Min": 3,
+    "Max": 3
+  },
+  "ParticleRotateWithSpawner": true,
+  "TrailSpawnerPositionMultiplier": 1,
+  "TrailSpawnerRotationMultiplier": 1,
+  "SpawnRate": {
+    "Min": 1,
+    "Max": 1
+  },
+  "Particle": {
+    "Texture": "Particles/Textures/Basic/Ball2.png",
+    "ScaleRatioConstraint": "None",
+    "SoftParticles": "Enable",
+    "Animation": {
+      "0": {
+        "Opacity": 0,
+        "Color": "#d2a5ff",
+        "Scale": {
+          "X": {
+            "Min": 1,
+            "Max": 1
+          },
+          "Y": {
+            "Min": 1,
+            "Max": 1
+          }
+        }
+      },
+      "50": {
+        "Color": "#d2a5ff",
+        "Opacity": 1
+      },
+      "100": {
+        "Opacity": 0,
+        "Color": "#290051",
+        "Scale": {
+          "X": {
+            "Min": 0.8,
+            "Max": 0.8
+          },
+          "Y": {
+            "Min": 0.8,
+            "Max": 0.8
+          }
+        }
+      }
+    },
+    "InitialAnimationFrame": {
+      "Scale": {
+        "X": {
+          "Min": 2,
+          "Max": 2
+        },
+        "Y": {
+          "Min": 3,
+          "Max": 3
+        }
+      },
+      "Opacity": 1
+    },
+    "UVOption": "RandomFlipUV",
+    "SoftParticlesFadeFactor": 1.3,
+    "CameraNearFadeEndDistance": 20,
+    "CameraNearFadeStartDistance": 4
+  },
+  "MaxConcurrentParticles": 4,
+  "Shape": "Sphere",
+  "SpawnBurst": true,
+  "WaveDelay": {
+    "Min": 1.5,
+    "Max": 1.5
+  },
+  "InitialVelocity": {
+    "Speed": {
+      "Min": 0.5,
+      "Max": 0.5
+    },
+    "Pitch": {
+      "Min": 80,
+      "Max": 80
+    }
+  },
+  "CameraOffset": -0.1
+}

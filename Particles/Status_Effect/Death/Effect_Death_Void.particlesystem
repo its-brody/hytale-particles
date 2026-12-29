@@ -1,0 +1,39 @@
+{
+  "BoundingRadius": 10,
+  "IsImportant": false,
+  "Spawners": [
+    {
+      "SpawnerId": "Death_Cloud_Void",
+      "FixedRotation": true
+    },
+    {
+      "SpawnerId": "Death_Main_Void",
+      "FixedRotation": true
+    },
+    {
+      "SpawnerId": "Death_Shockwave_Void",
+      "PositionOffset": {
+        "X": 0
+      }
+    },
+    {
+      "SpawnerId": "Death_Shockwave2_Void"
+    },
+    {
+      "SpawnerId": "Death_Void_Spark",
+      "FixedRotation": true,
+      "PositionOffset": {
+        "Y": -0.4
+      }
+    },
+    {
+      "SpawnerId": "Death_Void_Fumes",
+      "RotationOffset": {
+        "Pitch": -90
+      },
+      "PositionOffset": {
+        "Y": -0.5
+      }
+    }
+  ]
+}

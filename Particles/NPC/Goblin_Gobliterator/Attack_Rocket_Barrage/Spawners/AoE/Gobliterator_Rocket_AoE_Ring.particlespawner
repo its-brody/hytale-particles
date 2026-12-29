@@ -1,0 +1,61 @@
+{
+  "RenderMode": "Erosion",
+  "ParticleRotationInfluence": "None",
+  "LinearFiltering": true,
+  "ParticleRotateWithSpawner": true,
+  "TrailSpawnerPositionMultiplier": 1,
+  "TrailSpawnerRotationMultiplier": 1,
+  "MaxConcurrentParticles": 2,
+  "ParticleLifeSpan": {
+    "Min": 2,
+    "Max": 2
+  },
+  "SpawnRate": {
+    "Min": 1,
+    "Max": 1
+  },
+  "Particle": {
+    "Texture": "Particles/Textures/Basic/Ring6.png",
+    "ScaleRatioConstraint": "OneToOne",
+    "SoftParticles": "Disable",
+    "Animation": {
+      "0": {
+        "Opacity": 0.0,
+        "Color": "#ffc200"
+      },
+      "20": {
+        "Opacity": 1,
+        "Color": "#ffae00"
+      },
+      "80": {
+        "Opacity": 1
+      },
+      "100": {
+        "Opacity": 0.0,
+        "Color": "#ffc200"
+      }
+    },
+    "InitialAnimationFrame": {
+      "Opacity": 0.7,
+      "Color": "#ffffff",
+      "Scale": {
+        "X": {
+          "Min": 0.4,
+          "Max": 0.4
+        }
+      },
+      "Rotation": {
+        "X": {
+          "Min": 90,
+          "Max": 90
+        }
+      }
+    }
+  },
+  "Shape": "Sphere",
+  "SpawnBurst": true,
+  "WaveDelay": {
+    "Min": 1,
+    "Max": 1
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "RenderMode": "Erosion",
+  "ParticleRotationInfluence": "Velocity",
+  "MaxConcurrentParticles": 42,
+  "ParticleLifeSpan": {
+    "Min": 0.5,
+    "Max": 2
+  },
+  "SpawnRate": {
+    "Min": 30,
+    "Max": 30
+  },
+  "Particle": {
+    "Texture": "Particles/Textures/Basic/Spark_Direction.png",
+    "ScaleRatioConstraint": "OneToOne",
+    "SoftParticles": "Disable",
+    "Animation": {
+      "0": {
+        "Opacity": 0,
+        "Color": "#ffebab",
+        "Scale": {
+          "X": {
+            "Min": 1,
+            "Max": 1
+          },
+          "Y": {
+            "Min": 1,
+            "Max": 1
+          }
+        }
+      },
+      "30": {
+        "Opacity": 1
+      },
+      "80": {
+        "Opacity": 1
+      },
+      "100": {
+        "Opacity": 0,
+        "Color": "#f7d773",
+        "Scale": {
+          "X": {
+            "Min": 0,
+            "Max": 0
+          },
+          "Y": {
+            "Min": 0,
+            "Max": 0
+          }
+        }
+      }
+    },
+    "InitialAnimationFrame": {
+      "Scale": {
+        "X": {
+          "Min": 0.5,
+          "Max": 1
+        },
+        "Y": {
+          "Min": 1,
+          "Max": 1
+        }
+      },
+      "Opacity": 0.25,
+      "Rotation": {
+        "X": {
+          "Min": 90,
+          "Max": 90
+        }
+      }
+    },
+    "UVOption": "RandomFlipUV"
+  },
+  "IsLowRes": false,
+  "Shape": "Sphere",
+  "TotalParticles": {
+    "Min": 42,
+    "Max": 42
+  },
+  "ParticleRotateWithSpawner": true,
+  "InitialVelocity": {
+    "Speed": {
+      "Min": 11,
+      "Max": 21
+    },
+    "Yaw": {
+      "Min": 0,
+      "Max": 360
+    },
+    "Pitch": {
+      "Min": 10,
+      "Max": 80
+    }
+  },
+  "VelocityStretchMultiplier": 4,
+  "TrailSpawnerPositionMultiplier": 1,
+  "TrailSpawnerRotationMultiplier": 1,
+  "Attractors": [
+    {
+      "RadialAcceleration": 3,
+      "RadialTangentAcceleration": 0,
+      "LinearAcceleration": {
+        "X": 0,
+        "Y": -40,
+        "Z": 0
+      },
+      "Position": {
+        "Y": -1
+      },
+      "DampingMultiplier": {
+        "X": 0.95,
+        "Y": 1,
+        "Z": 0.95
+      }
+    }
+  ],
+  "ParticleCollision": {
+    "Action": "Linger"
+  },
+  "SpawnBurst": true,
+  "WaveDelay": {
+    "Min": 1,
+    "Max": 1
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "$Comment": "Creates green healing icons within the checkpoint healing radius.",
+  "RenderMode": "Erosion",
+  "ParticleRotationInfluence": "BillboardVelocity",
+  "ParticleLifeSpan": {
+    "Min": 0.6,
+    "Max": 1
+  },
+  "TrailSpawnerPositionMultiplier": 0,
+  "TrailSpawnerRotationMultiplier": 0,
+  "SpawnRate": {
+    "Min": 32,
+    "Max": 4
+  },
+  "Particle": {
+    "Texture": "Particles/Textures/Shapes/Health_Regen_Plus.png",
+    "ScaleRatioConstraint": "OneToOne",
+    "Animation": {
+      "0": {
+        "FrameIndex": {
+          "Min": 0,
+          "Max": 0
+        },
+        "Scale": {
+          "X": {
+            "Min": 1,
+            "Max": 1
+          }
+        },
+        "Rotation": {
+          "X": {
+            "Min": 0,
+            "Max": 0
+          },
+          "Y": {
+            "Min": 0,
+            "Max": 0
+          },
+          "Z": {
+            "Min": 0,
+            "Max": 0
+          }
+        },
+        "Opacity": 0,
+        "Color": "#64cd58"
+      },
+      "10": {
+        "Opacity": 1
+      },
+      "50": {
+        "Opacity": 0.7
+      },
+      "80": {
+        "Opacity": 0.1,
+        "Scale": {
+          "X": {
+            "Min": 1.67,
+            "Max": 3
+          }
+        }
+      },
+      "100": {
+        "Opacity": 0,
+        "Color": "#86ff66",
+        "Scale": {
+          "X": {
+            "Min": 0,
+            "Max": 0
+          }
+        }
+      }
+    },
+    "InitialAnimationFrame": {
+      "Rotation": {
+        "X": {
+          "Min": 0,
+          "Max": 360
+        },
+        "Y": {
+          "Min": 0,
+          "Max": 0
+        },
+        "Z": {
+          "Min": 0,
+          "Max": 360
+        }
+      },
+      "Scale": {
+        "X": {
+          "Min": 0.1,
+          "Max": 0.3
+        }
+      },
+      "Opacity": 1,
+      "FrameIndex": {
+        "Min": 0,
+        "Max": 0
+      }
+    },
+    "CameraNearFadeStartDistance": 1,
+    "CameraNearFadeEndDistance": 2
+  },
+  "Shape": "Sphere",
+  "MaxConcurrentParticles": 32,
+  "InitialVelocity": {
+    "Speed": {
+      "Min": 0.1,
+      "Max": 0.2
+    },
+    "Yaw": {
+      "Min": 0,
+      "Max": 360
+    },
+    "Pitch": {
+      "Min": 60,
+      "Max": 80
+    }
+  },
+  "LinearFiltering": true,
+  "EmitOffset": {
+    "X": {
+      "Min": 0.5,
+      "Max": 9
+    },
+    "Z": {
+      "Max": 9,
+      "Min": 0.5
+    },
+    "Y": {
+      "Min": 0,
+      "Max": 0
+    }
+  },
+  "ParticleRotateWithSpawner": true,
+  "Attractors": [
+    {
+      "LinearAcceleration": {
+        "Y": 1
+      },
+      "RadialTangentImpulse": 0.1
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "$Comment": "Attach this particle system to any VFX spawner to more easily locate it. Creates bright blue beams of light in multiple directions.",
+  "Spawners": [
+    {
+      "SpawnerId": "Debug_Spawner_Locator",
+      "FixedRotation": true
+    },
+    {
+      "SpawnerId": "Debug_Spawner_Locator",
+      "RotationOffset": {
+        "Yaw": 90
+      },
+      "FixedRotation": true
+    },
+    {
+      "SpawnerId": "Debug_Spawner_Locator",
+      "RotationOffset": {
+        "Pitch": 90
+      },
+      "FixedRotation": true
+    }
+  ],
+  "CullDistance": 256,
+  "IsImportant": true
+}

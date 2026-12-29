@@ -1,0 +1,266 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "Dungeon_Goblin_Void_Soul_Figure_Core"
+    },
+    {
+      "SpawnerId": "Dungeon_Goblin_Void_Soul_Figure_Motes",
+      "InitialVelocity": {
+        "Speed": {
+          "Min": 6,
+          "Max": 6
+        },
+        "Pitch": {
+          "Min": 90,
+          "Max": 90
+        }
+      },
+      "Attractors": [
+        {
+          "RadialAxis": {
+            "Z": 1
+          },
+          "DampingMultiplier": {
+            "X": 0.93,
+            "Y": 0.7,
+            "Z": 1
+          },
+          "RadialAcceleration": -34,
+          "RadialTangentAcceleration": 11,
+          "Position": {
+            "Y": 33,
+            "Z": -128
+          }
+        },
+        {
+          "LinearAcceleration": {
+            "Z": -7
+          }
+        }
+      ]
+    },
+    {
+      "SpawnerId": "Dungeon_Goblin_Void_Soul_Figure_Motes2",
+      "InitialVelocity": {
+        "Speed": {
+          "Min": 6,
+          "Max": 6
+        },
+        "Pitch": {
+          "Min": 90,
+          "Max": 90
+        }
+      },
+      "Attractors": [
+        {
+          "RadialAxis": {
+            "Z": 1
+          },
+          "DampingMultiplier": {
+            "X": 0.93,
+            "Y": 0.7,
+            "Z": 1
+          },
+          "RadialAcceleration": -34,
+          "RadialTangentAcceleration": 11,
+          "Position": {
+            "Y": 33,
+            "Z": -128
+          }
+        },
+        {
+          "LinearAcceleration": {
+            "Z": -7
+          }
+        }
+      ]
+    },
+    {
+      "SpawnerId": "Dungeon_Goblin_Void_Soul_Figure_Lightning",
+      "InitialVelocity": {
+        "Speed": {
+          "Min": 6,
+          "Max": 6
+        },
+        "Pitch": {
+          "Min": 90,
+          "Max": 90
+        }
+      },
+      "Attractors": [
+        {
+          "RadialAxis": {
+            "Z": 1
+          },
+          "DampingMultiplier": {
+            "X": 0.93,
+            "Y": 0.7,
+            "Z": 1
+          },
+          "RadialAcceleration": -34,
+          "RadialTangentAcceleration": 11,
+          "Position": {
+            "Y": 33,
+            "Z": -128
+          }
+        },
+        {
+          "LinearAcceleration": {
+            "Z": -7
+          }
+        }
+      ]
+    },
+    {
+      "SpawnerId": "Dungeon_Goblin_Void_Soul_Figure_Shroud",
+      "InitialVelocity": {
+        "Speed": {
+          "Min": 6,
+          "Max": 6
+        },
+        "Pitch": {
+          "Min": 90,
+          "Max": 90
+        }
+      },
+      "Attractors": [
+        {
+          "RadialAxis": {
+            "Z": 1
+          },
+          "DampingMultiplier": {
+            "X": 0.93,
+            "Y": 0.7,
+            "Z": 1
+          },
+          "RadialAcceleration": -34,
+          "RadialTangentAcceleration": 11,
+          "Position": {
+            "Y": 33,
+            "Z": -128
+          }
+        },
+        {
+          "LinearAcceleration": {
+            "Z": -7
+          }
+        }
+      ]
+    },
+    {
+      "SpawnerId": "Dungeon_Goblin_Void_Soul_Figure_Flames",
+      "InitialVelocity": {
+        "Speed": {
+          "Min": 6,
+          "Max": 6
+        },
+        "Pitch": {
+          "Min": 90,
+          "Max": 90
+        }
+      },
+      "Attractors": [
+        {
+          "RadialAxis": {
+            "Z": 1
+          },
+          "DampingMultiplier": {
+            "X": 0.93,
+            "Y": 0.7,
+            "Z": 1
+          },
+          "RadialAcceleration": -34,
+          "RadialTangentAcceleration": 11,
+          "Position": {
+            "Y": 33,
+            "Z": -128
+          }
+        },
+        {
+          "LinearAcceleration": {
+            "Z": -7
+          }
+        }
+      ]
+    },
+    {
+      "SpawnerId": "Dungeon_Goblin_Void_Soul_Figure_Trail",
+      "InitialVelocity": {
+        "Speed": {
+          "Min": 6,
+          "Max": 6
+        },
+        "Pitch": {
+          "Min": 90,
+          "Max": 90
+        }
+      },
+      "Attractors": [
+        {
+          "RadialAxis": {
+            "Z": 1
+          },
+          "DampingMultiplier": {
+            "X": 0.93,
+            "Y": 0.7,
+            "Z": 1
+          },
+          "RadialAcceleration": -34,
+          "RadialTangentAcceleration": 11,
+          "Position": {
+            "Y": 33,
+            "Z": -128
+          }
+        },
+        {
+          "LinearAcceleration": {
+            "Z": -7
+          }
+        }
+      ]
+    },
+    {
+      "SpawnerId": "Dungeon_Goblin_Void_Soul_Portal_Enter_Sparks",
+      "PositionOffset": {
+        "Z": -92,
+        "Y": 32
+      },
+      "StartDelay": 5
+    },
+    {
+      "SpawnerId": "Dungeon_Goblin_Void_Soul_Portal_Enter_Shockwave",
+      "PositionOffset": {
+        "Z": -92,
+        "Y": 32
+      },
+      "StartDelay": 5
+    },
+    {
+      "SpawnerId": "Dungeon_Goblin_Void_Soul_Portal_Enter_Flash",
+      "PositionOffset": {
+        "Z": -92,
+        "Y": 32
+      },
+      "StartDelay": 5
+    },
+    {
+      "SpawnerId": "Dungeon_Goblin_Void_Soul_Portal_Enter_Flash2",
+      "PositionOffset": {
+        "Z": -92,
+        "Y": 32
+      },
+      "StartDelay": 5
+    },
+    {
+      "SpawnerId": "Dungeon_Goblin_Void_Soul_Portal_Enter_Lightning",
+      "PositionOffset": {
+        "Z": -92,
+        "Y": 32
+      },
+      "StartDelay": 5
+    }
+  ],
+  "IsImportant": true,
+  "CullDistance": 128,
+  "LifeSpan": 7
+}

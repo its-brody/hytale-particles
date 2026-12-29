@@ -1,0 +1,32 @@
+{
+  "IsImportant": true,
+  "CullDistance": 128,
+  "Spawners": [
+    {
+      "SpawnerId": "Gobliterator_Flamethrower_Charge_Glow",
+      "PositionOffset": {
+        "Y": 0.5,
+        "Z": -2
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Flamethrower_Charge_Electricity",
+      "PositionOffset": {
+        "Y": 1
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Flamethrower_Charge_Vacuum_Air",
+      "PositionOffset": {
+        "Z": -17
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Flamethrower_Charge_Vacuum_Energy",
+      "PositionOffset": {
+        "Z": -17
+      }
+    }
+  ],
+  "LifeSpan": 3
+}

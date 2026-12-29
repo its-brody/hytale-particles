@@ -1,0 +1,14 @@
+{
+  "$Comment": "Creates a distortion ring and brief sparks that fire outwards.",
+  "Spawners": [
+    {
+      "SpawnerId": "Goblin_Launcher_Launch_Boom"
+    },
+    {
+      "SpawnerId": "Goblin_Launcher_Launch_Distortion"
+    }
+  ],
+  "IsImportant": true,
+  "CullDistance": 128,
+  "LifeSpan": 1
+}

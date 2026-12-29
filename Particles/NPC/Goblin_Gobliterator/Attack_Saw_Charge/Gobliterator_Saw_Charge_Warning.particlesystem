@@ -1,0 +1,31 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "Gobliterator_Saw_Charge_Particles",
+      "PositionOffset": {
+        "Y": 1
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Saw_Charge_Mist",
+      "PositionOffset": {
+        "Y": 1
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Saw_Charge_Sparks",
+      "PositionOffset": {
+        "Y": 0.5
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Saw_Charge_Lines",
+      "PositionOffset": {
+        "Y": 1,
+        "X": 0
+      }
+    }
+  ],
+  "BoundingRadius": 10,
+  "LifeSpan": 128
+}

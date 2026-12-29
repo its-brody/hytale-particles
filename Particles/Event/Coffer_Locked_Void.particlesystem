@@ -1,0 +1,13 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "Coffer_Locked_Void",
+      "PositionOffset": {
+        "Z": 0.0,
+        "Y": 1.0
+      }
+    }
+  ],
+  "IsImportant": false,
+  "CullDistance": 3000.0
+}

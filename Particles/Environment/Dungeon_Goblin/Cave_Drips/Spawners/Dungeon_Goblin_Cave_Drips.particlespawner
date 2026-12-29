@@ -1,0 +1,163 @@
+{
+  "RenderMode": "BlendAdd",
+  "ParticleRotationInfluence": "BillboardVelocity",
+  "LinearFiltering": true,
+  "MaxConcurrentParticles": 1,
+  "ParticleLifeSpan": {
+    "Min": 8,
+    "Max": 8
+  },
+  "ParticleRotateWithSpawner": false,
+  "TrailSpawnerPositionMultiplier": 1,
+  "TrailSpawnerRotationMultiplier": 1,
+  "SpawnRate": {
+    "Min": 1,
+    "Max": 1
+  },
+  "InitialVelocity": {
+    "Speed": {
+      "Min": -0.01,
+      "Max": -0.01
+    },
+    "Pitch": {
+      "Min": 90,
+      "Max": 90
+    }
+  },
+  "Particle": {
+    "Texture": "Particles/Textures/Weather/Rain.png",
+    "ScaleRatioConstraint": "None",
+    "FrameSize": {
+      "Width": 32,
+      "Height": 32
+    },
+    "Animation": {
+      "0": {
+        "FrameIndex": {
+          "Min": 0,
+          "Max": 0
+        },
+        "Opacity": 1,
+        "Color": "#406290",
+        "Scale": {
+          "X": {
+            "Min": 1,
+            "Max": 1
+          },
+          "Y": {
+            "Min": 0,
+            "Max": 0
+          }
+        }
+      },
+      "20": {
+        "FrameIndex": {
+          "Min": 0,
+          "Max": 0
+        },
+        "Opacity": 1
+      },
+      "50": {
+        "Scale": {
+          "Y": {
+            "Min": 1,
+            "Max": 1
+          },
+          "X": {
+            "Min": 1,
+            "Max": 1
+          }
+        }
+      },
+      "80": {
+        "Opacity": 1
+      },
+      "100": {
+        "Color": "#406290",
+        "Opacity": 0
+      }
+    },
+    "InitialAnimationFrame": {
+      "Rotation": {
+        "Y": {
+          "Min": -90.0,
+          "Max": -90.0
+        }
+      },
+      "Opacity": 1,
+      "FrameIndex": {
+        "Min": 0,
+        "Max": 0
+      },
+      "Scale": {
+        "X": {
+          "Min": 0.8,
+          "Max": 1.5
+        },
+        "Y": {
+          "Min": 0.8,
+          "Max": 1.5
+        }
+      }
+    },
+    "CollisionAnimationFrame": {
+      "FrameIndex": {
+        "Min": 1,
+        "Max": 3
+      },
+      "Scale": {
+        "X": {
+          "Min": 0.8,
+          "Max": 0.8
+        },
+        "Y": {
+          "Min": 0.8,
+          "Max": 0.8
+        }
+      },
+      "Rotation": {
+        "X": {
+          "Min": 90.0,
+          "Max": 90.0
+        },
+        "Y": {
+          "Min": -180.0,
+          "Max": 180.0
+        }
+      },
+      "Opacity": 0.3
+    },
+    "UVOption": "None",
+    "SoftParticles": "Disable"
+  },
+  "ParticleCollision": {
+    "BlockType": "Solid",
+    "Action": "LastFrame",
+    "ParticleRotationInfluence": "None"
+  },
+  "Attractors": [
+    {
+      "Radius": 0.2,
+      "DampingMultiplier": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0
+      },
+      "LinearImpulse": {
+        "Y": 0.12
+      }
+    },
+    {
+      "LinearAcceleration": {
+        "Y": -10
+      }
+    }
+  ],
+  "LightInfluence": 0.5,
+  "TotalParticles": {
+    "Min": 1,
+    "Max": 1
+  },
+  "SpawnBurst": true,
+  "LifeSpan": 2
+}

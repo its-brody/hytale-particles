@@ -1,0 +1,18 @@
+{
+  "$Comment": "Trailing effects for the goo bomb projectile.",
+  "Spawners": [
+    {
+      "SpawnerId": "Dungeon_Cauldron_Goo_Bomb_Trail"
+    },
+    {
+      "SpawnerId": "Dungeon_Cauldron_Goo_Bomb_Cone"
+    },
+    {
+      "SpawnerId": "Dungeon_Cauldron_Goo_Bomb_Bubbles"
+    },
+    {
+      "SpawnerId": "Dungeon_Cauldron_Goo_Bomb_Distortion"
+    }
+  ],
+  "CullDistance": 64
+}

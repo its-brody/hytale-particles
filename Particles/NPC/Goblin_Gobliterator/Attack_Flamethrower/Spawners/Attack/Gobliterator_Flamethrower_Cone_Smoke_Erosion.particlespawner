@@ -1,0 +1,111 @@
+{
+  "RenderMode": "Erosion",
+  "ParticleRotationInfluence": "Billboard",
+  "ParticleLifeSpan": {
+    "Min": 0.9,
+    "Max": 1.2
+  },
+  "ParticleRotateWithSpawner": true,
+  "TrailSpawnerPositionMultiplier": 1,
+  "TrailSpawnerRotationMultiplier": 1,
+  "Particle": {
+    "Texture": "Particles/Textures/Smoke/Smoke_Smooth3.png",
+    "ScaleRatioConstraint": "None",
+    "UVOption": "RandomFlipUV",
+    "Animation": {
+      "0": {
+        "Opacity": 0,
+        "Color": "#424242",
+        "Scale": {
+          "X": {
+            "Min": 0.4,
+            "Max": 0.4
+          },
+          "Y": {
+            "Min": 0.4,
+            "Max": 0.4
+          }
+        }
+      },
+      "30": {
+        "Opacity": 1
+      },
+      "80": {},
+      "100": {
+        "Opacity": 0,
+        "Scale": {
+          "X": {
+            "Min": 1,
+            "Max": 1
+          },
+          "Y": {
+            "Min": 2,
+            "Max": 2
+          }
+        },
+        "Color": "#0c0c0c"
+      }
+    },
+    "SoftParticles": "Enable",
+    "InitialAnimationFrame": {
+      "Opacity": 0.68,
+      "Scale": {
+        "X": {
+          "Min": 2,
+          "Max": 2.5
+        },
+        "Y": {
+          "Min": 1.8,
+          "Max": 2.2
+        }
+      },
+      "FrameIndex": {
+        "Min": 0,
+        "Max": 3
+      }
+    },
+    "FrameSize": {
+      "Width": 64,
+      "Height": 64
+    }
+  },
+  "Shape": "Sphere",
+  "SpawnRate": {
+    "Min": 10,
+    "Max": 10
+  },
+  "LinearFiltering": false,
+  "MaxConcurrentParticles": 12,
+  "InitialVelocity": {
+    "Speed": {
+      "Min": 106,
+      "Max": 138
+    },
+    "Pitch": {
+      "Min": -3,
+      "Max": 3
+    },
+    "Yaw": {
+      "Min": -3,
+      "Max": 3
+    }
+  },
+  "Attractors": [
+    {
+      "DampingMultiplier": {
+        "X": 0.6,
+        "Y": 0.7,
+        "Z": 0.6
+      }
+    },
+    {
+      "Position": {
+        "Z": -30
+      },
+      "Radius": 20,
+      "LinearAcceleration": {
+        "Y": 25
+      }
+    }
+  ]
+}

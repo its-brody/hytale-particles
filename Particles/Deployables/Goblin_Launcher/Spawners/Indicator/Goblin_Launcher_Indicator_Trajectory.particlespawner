@@ -1,0 +1,75 @@
+{
+  "RenderMode": "Erosion",
+  "ParticleRotationInfluence": "None",
+  "ParticleLifeSpan": {
+    "Min": 2,
+    "Max": 2
+  },
+  "ParticleRotateWithSpawner": true,
+  "TrailSpawnerPositionMultiplier": 0,
+  "TrailSpawnerRotationMultiplier": 0,
+  "Particle": {
+    "Texture": "Particles/Textures/Basic/Ring6.png",
+    "ScaleRatioConstraint": "None",
+    "UVOption": "FlipU",
+    "Animation": {
+      "0": {
+        "Opacity": 0,
+        "Color": "#ff0000"
+      },
+      "35": {
+        "Opacity": 1
+      },
+      "65": {
+        "Opacity": 0.01
+      },
+      "100": {
+        "Opacity": 1,
+        "Color": "#ff0000"
+      }
+    },
+    "SoftParticles": "Disable",
+    "InitialAnimationFrame": {
+      "Opacity": 1,
+      "Scale": {
+        "X": {
+          "Min": 2,
+          "Max": 2
+        },
+        "Y": {
+          "Min": 2,
+          "Max": 2
+        }
+      },
+      "Rotation": {
+        "Y": {
+          "Min": 90,
+          "Max": 90
+        },
+        "Z": {
+          "Min": -137,
+          "Max": -137
+        }
+      },
+      "FrameIndex": {
+        "Min": 1,
+        "Max": 1
+      }
+    },
+    "FrameSize": {
+      "Width": 256,
+      "Height": 512
+    }
+  },
+  "Shape": "Sphere",
+  "SpawnRate": {
+    "Min": 1,
+    "Max": 1
+  },
+  "MaxConcurrentParticles": 1,
+  "TotalParticles": {
+    "Min": 1,
+    "Max": 1
+  },
+  "SpawnBurst": true
+}

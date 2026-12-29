@@ -1,0 +1,10 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "GoblinBreach_Lightning1",
+      "PositionOffset": {
+        "Z": 0.6
+      }
+    }
+  ]
+}

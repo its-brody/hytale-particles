@@ -1,0 +1,125 @@
+{
+  "RenderMode": "Erosion",
+  "ParticleRotationInfluence": "BillboardVelocity",
+  "LinearFiltering": false,
+  "LightInfluence": 0.0,
+  "ParticleRotateWithSpawner": false,
+  "MaxConcurrentParticles": 200,
+  "ParticleLifeSpan": {
+    "Min": 0.1,
+    "Max": 0.4
+  },
+  "Particle": {
+    "Texture": "Particles/Textures/Basic/Spark.png",
+    "ScaleRatioConstraint": "None",
+    "SoftParticles": "Require",
+    "Animation": {
+      "0": {
+        "FrameIndex": {
+          "Min": 0,
+          "Max": 3
+        },
+        "Scale": {
+          "X": {
+            "Min": 0.5,
+            "Max": 0.5
+          },
+          "Y": {
+            "Min": 0.5,
+            "Max": 0.5
+          }
+        },
+        "Opacity": 0.0,
+        "Color": "#ffffff"
+      },
+      "20": {
+        "Opacity": 1.0,
+        "Scale": {
+          "X": {
+            "Min": 1.0,
+            "Max": 1.0
+          },
+          "Y": {
+            "Min": 1.0,
+            "Max": 1.0
+          }
+        },
+        "Color": "#ffffff"
+      },
+      "50": {},
+      "70": {
+        "Scale": {
+          "X": {
+            "Min": 0.5,
+            "Max": 0.8
+          },
+          "Y": {
+            "Min": 1.2,
+            "Max": 1.5
+          }
+        }
+      },
+      "100": {
+        "Opacity": 0.0,
+        "Color": "#ffd653"
+      }
+    },
+    "InitialAnimationFrame": {
+      "Opacity": 0.892,
+      "Color": "#ffffff",
+      "FrameIndex": {
+        "Min": 0
+      },
+      "Scale": {
+        "X": {
+          "Min": 0.4,
+          "Max": 0.4
+        },
+        "Y": {
+          "Min": 0.1,
+          "Max": 0.4
+        }
+      }
+    },
+    "FrameSize": {
+      "Width": 32,
+      "Height": 32
+    }
+  },
+  "SpawnBurst": false,
+  "InitialVelocity": {
+    "Speed": {
+      "Min": 2,
+      "Max": 2
+    }
+  },
+  "EmitOffset": {
+    "X": {
+      "Max": 0.2
+    },
+    "Y": {
+      "Max": 2
+    },
+    "Z": {
+      "Max": 0.2
+    }
+  },
+  "SpawnRate": {
+    "Min": 700,
+    "Max": 700
+  },
+  "Attractors": [
+    {
+      "DampingMultiplier": {
+        "Y": 0.9,
+        "Z": 0.9,
+        "X": 0.9
+      },
+      "LinearImpulse": {
+        "Y": 1
+      }
+    }
+  ],
+  "TrailSpawnerPositionMultiplier": 1,
+  "TrailSpawnerRotationMultiplier": 1
+}

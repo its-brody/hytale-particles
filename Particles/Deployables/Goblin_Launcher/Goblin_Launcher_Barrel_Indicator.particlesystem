@@ -1,0 +1,13 @@
+{
+  "$Comment": "Spawns rising orange rings to indicate that an explosive barrel is ready for pickup.",
+  "Spawners": [
+    {
+      "SpawnerId": "Goblin_Launcher_Barrel_Grab_Ring",
+      "PositionOffset": {
+        "Y": -0.5
+      }
+    }
+  ],
+  "IsImportant": true,
+  "CullDistance": 128
+}

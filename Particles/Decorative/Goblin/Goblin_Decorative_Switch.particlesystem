@@ -1,0 +1,13 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "Goblin_Switch_Lightning",
+      "RotationOffset": {
+        "Roll": -90
+      },
+      "PositionOffset": {
+        "X": -0.3
+      }
+    }
+  ]
+}

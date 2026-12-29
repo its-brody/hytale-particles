@@ -1,0 +1,19 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "Lore_Note_Glow_Ground",
+      "PositionOffset": {
+        "Y": 0.1
+      },
+      "FixedRotation": true
+    },
+    {
+      "SpawnerId": "Lore_Note_Glow_Ray",
+      "PositionOffset": {
+        "Y": 0.6
+      }
+    }
+  ],
+  "BoundingRadius": 2,
+  "CullDistance": 18.0
+}

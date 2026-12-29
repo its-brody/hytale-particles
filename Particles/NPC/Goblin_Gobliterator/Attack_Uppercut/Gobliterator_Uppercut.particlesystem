@@ -1,0 +1,25 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "Gobliterator_Uppercut_Debris"
+    },
+    {
+      "SpawnerId": "Gobliterator_Uppercut_Glow"
+    },
+    {
+      "SpawnerId": "Gobliterator_Uppercut_Electricity",
+      "StartDelay": 1
+    },
+    {
+      "SpawnerId": "Gobliterator_Uppercut_Electricity",
+      "StartDelay": 1.5
+    },
+    {
+      "SpawnerId": "Gobliterator_Uppercut_Electricity",
+      "StartDelay": 2
+    }
+  ],
+  "LifeSpan": 2.75,
+  "CullDistance": 128,
+  "IsImportant": true
+}

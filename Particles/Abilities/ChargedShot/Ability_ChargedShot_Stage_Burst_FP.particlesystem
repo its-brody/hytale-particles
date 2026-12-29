@@ -1,0 +1,9 @@
+{
+  "BoundingRadius": 4,
+  "Spawners": [
+    {
+      "SpawnerId": "Ability_ChargedShot_Burst_FP",
+      "StartDelay": 0.0
+    }
+  ]
+}

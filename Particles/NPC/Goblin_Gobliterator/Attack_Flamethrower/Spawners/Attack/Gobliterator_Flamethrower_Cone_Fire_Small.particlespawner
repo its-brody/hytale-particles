@@ -1,0 +1,117 @@
+{
+  "RenderMode": "Erosion",
+  "ParticleRotationInfluence": "BillboardVelocity",
+  "ParticleLifeSpan": {
+    "Min": 0.3,
+    "Max": 0.4
+  },
+  "ParticleRotateWithSpawner": true,
+  "Particle": {
+    "Texture": "Particles/Textures/Fire/Fire_Small.png",
+    "ScaleRatioConstraint": "None",
+    "UVOption": "RandomFlipUV",
+    "Animation": {
+      "0": {
+        "Opacity": 0,
+        "Color": "#ffffff",
+        "Scale": {
+          "X": {
+            "Min": 0.2,
+            "Max": 0.2
+          },
+          "Y": {
+            "Min": 0.2,
+            "Max": 0.2
+          }
+        }
+      },
+      "15": {
+        "Opacity": 1,
+        "Scale": {
+          "X": {
+            "Min": 0.3,
+            "Max": 0.3
+          },
+          "Y": {
+            "Min": 0.3,
+            "Max": 0.3
+          }
+        }
+      },
+      "30": {
+        "Opacity": 1
+      },
+      "45": {
+        "Opacity": 1
+      },
+      "60": {
+        "Opacity": 1
+      },
+      "85": {
+        "Opacity": 0.5
+      },
+      "100": {
+        "Opacity": 0,
+        "Color": "#ffdd6f",
+        "Scale": {
+          "X": {
+            "Min": 1,
+            "Max": 1
+          },
+          "Y": {
+            "Min": 1,
+            "Max": 1
+          }
+        }
+      }
+    },
+    "SoftParticles": "Disable",
+    "InitialAnimationFrame": {
+      "Opacity": 0.6,
+      "Scale": {
+        "X": {
+          "Min": 0.6,
+          "Max": 0.6
+        },
+        "Y": {
+          "Min": 3,
+          "Max": 3
+        }
+      },
+      "FrameIndex": {
+        "Min": 0,
+        "Max": 3
+      },
+      "Rotation": {
+        "Y": {
+          "Min": 90,
+          "Max": 90
+        }
+      }
+    },
+    "FrameSize": {
+      "Width": 32,
+      "Height": 32
+    }
+  },
+  "Shape": "Sphere",
+  "SpawnRate": {
+    "Min": 20,
+    "Max": 30
+  },
+  "LinearFiltering": true,
+  "MaxConcurrentParticles": 12,
+  "InitialVelocity": {
+    "Speed": {
+      "Min": 8,
+      "Max": 16
+    }
+  },
+  "UVMotion": {
+    "Texture": "Particles/Textures/UVMotion/FlowMap4.png",
+    "SpeedX": 0.1,
+    "SpeedY": -3,
+    "Strength": 5,
+    "Scale": 1
+  }
+}

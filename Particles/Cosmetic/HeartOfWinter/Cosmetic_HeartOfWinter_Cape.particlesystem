@@ -1,0 +1,27 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "Cosmetic_Aurora"
+    },
+    {
+      "SpawnerId": "Cosmetic_AuroraSmall"
+    },
+    {
+      "SpawnerId": "Cosmetic_AuroraBack",
+      "PositionOffset": {
+        "X": 0,
+        "Y": 0,
+        "Z": -0.3
+      }
+    },
+    {
+      "SpawnerId": "Cosmetic_Aurora_Glitter",
+      "PositionOffset": {
+        "X": 0,
+        "Y": 0,
+        "Z": -0.15
+      }
+    }
+  ],
+  "CullDistance": 30
+}

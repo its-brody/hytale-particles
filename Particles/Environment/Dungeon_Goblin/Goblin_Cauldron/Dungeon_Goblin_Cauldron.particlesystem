@@ -1,0 +1,46 @@
+{
+  "$Comment": "Creates visual effects for a large cauldron, including heat distortion, rising steam and bubbles.",
+  "Spawners": [
+    {
+      "SpawnerId": "Dungeon_Goblin_Cauldron_Bubbles",
+      "FixedRotation": true
+    },
+    {
+      "SpawnerId": "Dungeon_Goblin_Cauldron_Bubbles_Boiling",
+      "FixedRotation": true,
+      "PositionOffset": {
+        "Y": -0.5
+      }
+    },
+    {
+      "SpawnerId": "Dungeon_Goblin_Cauldron_Steam",
+      "FixedRotation": true
+    },
+    {
+      "SpawnerId": "Dungeon_Goblin_Cauldron_Steam_Surface",
+      "FixedRotation": true
+    },
+    {
+      "SpawnerId": "Dungeon_Goblin_Cauldron_Steam_Roof",
+      "PositionOffset": {
+        "Y": 10
+      }
+    },
+    {
+      "SpawnerId": "Dungeon_Goblin_Cauldron_Distortion",
+      "FixedRotation": true
+    },
+    {
+      "SpawnerId": "Dungeon_Goblin_Cauldron_Distortion_Surface",
+      "FixedRotation": true
+    },
+    {
+      "SpawnerId": "Dungeon_Goblin_Cauldron_Distortion_Bottom",
+      "PositionOffset": {
+        "Y": -8
+      }
+    }
+  ],
+  "CullDistance": 64,
+  "IsImportant": true
+}

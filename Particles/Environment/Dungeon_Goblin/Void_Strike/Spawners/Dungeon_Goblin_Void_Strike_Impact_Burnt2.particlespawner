@@ -1,0 +1,65 @@
+{
+  "RenderMode": "BlendLinear",
+  "ParticleLifeSpan": {
+    "Min": 7,
+    "Max": 7
+  },
+  "SpawnRate": {
+    "Min": 2,
+    "Max": 2
+  },
+  "Particle": {
+    "Texture": "Particles/Textures/Explosion/GroundCrack.png",
+    "UVOption": "RandomFlipUV",
+    "Animation": {
+      "0": {
+        "Opacity": 0,
+        "Color": "#000000"
+      },
+      "30": {
+        "Opacity": 1
+      },
+      "80": {
+        "Color": "#000000",
+        "Opacity": 1
+      },
+      "100": {
+        "Opacity": 0,
+        "Color": "#000000"
+      }
+    },
+    "InitialAnimationFrame": {
+      "Scale": {
+        "X": {
+          "Min": 1.5,
+          "Max": 1.5
+        },
+        "Y": {
+          "Min": 1.5,
+          "Max": 1.5
+        }
+      },
+      "Opacity": 1,
+      "Rotation": {
+        "X": {
+          "Min": 90,
+          "Max": 90
+        },
+        "Y": {
+          "Min": 0,
+          "Max": 360
+        }
+      }
+    },
+    "ScaleRatioConstraint": "OneToOne",
+    "SoftParticles": "Disable"
+  },
+  "Shape": "Sphere",
+  "TotalParticles": {
+    "Min": 2,
+    "Max": 2
+  },
+  "IsLowRes": true,
+  "MaxConcurrentParticles": 2,
+  "SpawnBurst": true
+}

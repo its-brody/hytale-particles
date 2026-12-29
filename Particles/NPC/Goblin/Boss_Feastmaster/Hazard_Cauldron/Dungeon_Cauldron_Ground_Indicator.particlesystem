@@ -1,0 +1,13 @@
+{
+  "$Comment": "Warning indicator to show where a goo bomb will land.",
+  "Spawners": [
+    {
+      "SpawnerId": "Dungeon_Cauldron_Warning_Circle",
+      "PositionOffset": {
+        "Y": 0.2
+      }
+    }
+  ],
+  "IsImportant": true,
+  "CullDistance": 128
+}

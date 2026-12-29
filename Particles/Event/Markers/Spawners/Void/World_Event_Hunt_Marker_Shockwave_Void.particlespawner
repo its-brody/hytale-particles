@@ -1,0 +1,120 @@
+{
+  "RenderMode": "Erosion",
+  "MaxConcurrentParticles": 1,
+  "ParticleLifeSpan": {
+    "Min": 1.5,
+    "Max": 1.5
+  },
+  "SpawnRate": {
+    "Min": 1,
+    "Max": 1
+  },
+  "Particle": {
+    "Texture": "Particles/Textures/Basic/Ring2.png",
+    "ScaleRatioConstraint": "OneToOne",
+    "SoftParticles": "Enable",
+    "Animation": {
+      "0": {
+        "Opacity": 0,
+        "Color": "#4300ff",
+        "Scale": {
+          "X": {
+            "Min": 0,
+            "Max": 0
+          }
+        },
+        "Rotation": {
+          "Y": {
+            "Min": 0,
+            "Max": 0
+          }
+        }
+      },
+      "30": {
+        "Opacity": 1,
+        "Scale": {
+          "X": {
+            "Min": 0.4,
+            "Max": 0.4
+          },
+          "Y": {
+            "Min": 0.4,
+            "Max": 0.4
+          }
+        },
+        "Color": "#9100ff"
+      },
+      "50": {
+        "Color": "#5100ff"
+      },
+      "80": {
+        "Opacity": 1,
+        "Color": "#2d0066",
+        "Rotation": {
+          "Y": {
+            "Min": 30,
+            "Max": 60
+          }
+        }
+      },
+      "100": {
+        "Opacity": 0,
+        "Scale": {
+          "X": {
+            "Min": 1,
+            "Max": 1
+          }
+        },
+        "Color": "#10002b"
+      }
+    },
+    "InitialAnimationFrame": {
+      "Scale": {
+        "X": {
+          "Min": 80,
+          "Max": 80
+        }
+      },
+      "Opacity": 1,
+      "Rotation": {
+        "X": {
+          "Min": 90,
+          "Max": 90
+        },
+        "Y": {
+          "Min": 0,
+          "Max": 360
+        }
+      }
+    },
+    "UVOption": "None"
+  },
+  "Shape": "Cube",
+  "ParticleRotateWithSpawner": true,
+  "UVMotion": {
+    "Texture": "Particles/Textures/UVMotion/FlowMapSwirl.png",
+    "SpeedX": 0.1,
+    "SpeedY": 0.4,
+    "Strength": 5,
+    "Scale": 1,
+    "AddRandomUVOffset": true
+  },
+  "LifeSpan": 1,
+  "TotalParticles": {
+    "Min": 1,
+    "Max": 1
+  },
+  "ParticleRotationInfluence": "None",
+  "LinearFiltering": true,
+  "EmitOffset": {
+    "Y": {
+      "Min": 0,
+      "Max": 0.5
+    }
+  },
+  "SpawnBurst": true,
+  "WaveDelay": {
+    "Min": 0.15,
+    "Max": 0.15
+  }
+}

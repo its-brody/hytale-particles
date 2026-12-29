@@ -1,0 +1,15 @@
+{
+  "BoundingRadius": 4,
+  "Spawners": [
+    {
+      "SpawnerId": "Ability_ChargedShot_Burst",
+      "StartDelay": 0.0
+    },
+    {
+      "SpawnerId": "Ability_ChargedShot_Icicle_Mist"
+    },
+    {
+      "SpawnerId": "Ability_Ice_Implosion2"
+    }
+  ]
+}

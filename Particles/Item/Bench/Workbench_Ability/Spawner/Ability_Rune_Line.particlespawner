@@ -1,0 +1,48 @@
+{
+  "RenderMode": "BlendAdd",
+  "MaxConcurrentParticles": 4,
+  "ParticleLifeSpan": {
+    "Min": 2.0,
+    "Max": 2.0
+  },
+  "SpawnRate": {
+    "Min": 2.0,
+    "Max": 2.0
+  },
+  "LinearFiltering": false,
+  "Particle": {
+    "ScaleRatioConstraint": "None",
+    "Animation": {
+      "0": {
+        "Opacity": 0.0,
+        "Color": "#3685ff"
+      },
+      "50": {
+        "Opacity": 1.0
+      },
+      "100": {
+        "Opacity": 0.0
+      }
+    },
+    "InitialAnimationFrame": {
+      "Scale": {
+        "X": {
+          "Min": 0.12,
+          "Max": 0.12
+        },
+        "Y": {
+          "Min": 0.11,
+          "Max": 0.11
+        }
+      },
+      "Opacity": 0.732
+    },
+    "Texture": "Particles/Textures/Basic/Spark_Direction.png"
+  },
+  "SpawnBurst": true,
+  "ParticleRotateWithSpawner": true,
+  "WaveDelay": {
+    "Min": 1.0,
+    "Max": 1.0
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "$Comment": "A distortion sphere around the goo bomb.",
+  "RenderMode": "Distortion",
+  "ParticleRotationInfluence": "Billboard",
+  "ParticleLifeSpan": {
+    "Min": 0.5,
+    "Max": 0.7
+  },
+  "ParticleRotateWithSpawner": false,
+  "Shape": "Sphere",
+  "SpawnRate": {
+    "Min": 10,
+    "Max": 10
+  },
+  "MaxConcurrentParticles": 16,
+  "Particle": {
+    "Texture": "Particles/Textures/Normals/Spread_Normal.png",
+    "ScaleRatioConstraint": "OneToOne",
+    "UVOption": "RandomFlipUV",
+    "SoftParticles": "Disable",
+    "InitialAnimationFrame": {
+      "Opacity": 1,
+      "Scale": {
+        "X": {
+          "Min": 0.5,
+          "Max": 0.65
+        }
+      },
+      "Color": "#ffffff"
+    },
+    "Animation": {
+      "0": {
+        "Opacity": 1,
+        "Scale": {
+          "X": {
+            "Min": 0.6,
+            "Max": 0.6
+          }
+        }
+      },
+      "50": {
+        "Scale": {
+          "X": {
+            "Min": 1,
+            "Max": 1
+          }
+        }
+      },
+      "100": {
+        "Opacity": 0,
+        "Scale": {
+          "X": {
+            "Min": 0.6,
+            "Max": 0.6
+          }
+        }
+      }
+    },
+    "CameraNearFadeStartDistance": 2,
+    "CameraNearFadeEndDistance": 3
+  },
+  "LifeSpan": 3,
+  "TrailSpawnerPositionMultiplier": 0,
+  "TrailSpawnerRotationMultiplier": 0
+}

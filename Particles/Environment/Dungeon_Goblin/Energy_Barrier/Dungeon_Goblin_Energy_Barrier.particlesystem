@@ -1,0 +1,13 @@
+{
+  "$Comment": "Creates an energy barrier that is only visible when you get near.",
+  "Spawners": [
+    {
+      "SpawnerId": "Dungeon_Goblin_Energy_Barrier",
+      "PositionOffset": {
+        "Z": -1
+      }
+    }
+  ],
+  "IsImportant": true,
+  "CullDistance": 32
+}

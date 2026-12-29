@@ -1,0 +1,145 @@
+{
+  "RenderMode": "Erosion",
+  "ParticleRotationInfluence": "Velocity",
+  "LinearFiltering": false,
+  "LightInfluence": 0,
+  "ParticleRotateWithSpawner": true,
+  "TrailSpawnerPositionMultiplier": 0.0,
+  "TrailSpawnerRotationMultiplier": 0.0,
+  "MaxConcurrentParticles": 5,
+  "ParticleLifeSpan": {
+    "Min": 0.1,
+    "Max": 0.5
+  },
+  "SpawnRate": {
+    "Min": 30,
+    "Max": 30
+  },
+  "Particle": {
+    "Texture": "Particles/Textures/Basic/Flash_Spritesheet6.png",
+    "ScaleRatioConstraint": "None",
+    "Animation": {
+      "0": {
+        "Scale": {
+          "X": {
+            "Min": 0.1,
+            "Max": 0.1
+          },
+          "Y": {
+            "Min": 0.1,
+            "Max": 0.1
+          }
+        },
+        "Color": "#fffce7",
+        "Opacity": 1.0
+      },
+      "10": {
+        "Color": "#ffe79a",
+        "Opacity": 1.0,
+        "Scale": {
+          "X": {
+            "Min": 1,
+            "Max": 1
+          },
+          "Y": {
+            "Min": 6,
+            "Max": 6
+          }
+        }
+      },
+      "15": {
+        "Opacity": 1.0,
+        "Scale": {
+          "X": {
+            "Min": 2,
+            "Max": 2
+          },
+          "Y": {
+            "Min": 3,
+            "Max": 3
+          }
+        }
+      },
+      "40": {
+        "Scale": {
+          "X": {
+            "Min": 1.0,
+            "Max": 1.0
+          },
+          "Y": {
+            "Min": 1,
+            "Max": 1
+          }
+        },
+        "Color": "#ffe388",
+        "Opacity": 1.0
+      },
+      "80": {
+        "Opacity": 0.0
+      },
+      "100": {
+        "Opacity": 0.0,
+        "Scale": {
+          "X": {
+            "Min": 0.0,
+            "Max": 0.0
+          },
+          "Y": {
+            "Min": 0.0,
+            "Max": 0.0
+          }
+        }
+      }
+    },
+    "UVOption": "None",
+    "InitialAnimationFrame": {
+      "Scale": {
+        "X": {
+          "Min": 1,
+          "Max": 1
+        },
+        "Y": {
+          "Min": 0.2,
+          "Max": 0.2
+        }
+      },
+      "Opacity": 1.0,
+      "Color": "#ffffff",
+      "FrameIndex": {
+        "Min": 0,
+        "Max": 3
+      }
+    },
+    "FrameSize": {
+      "Width": 32,
+      "Height": 64
+    }
+  },
+  "SpawnBurst": false,
+  "TotalParticles": {
+    "Min": 5,
+    "Max": 5
+  },
+  "Shape": "Sphere",
+  "UseEmitDirection": true,
+  "InitialVelocity": {
+    "Speed": {
+      "Min": 0.1,
+      "Max": 0.1
+    }
+  },
+  "EmitOffset": {
+    "X": {
+      "Min": 1,
+      "Max": 1
+    },
+    "Y": {
+      "Max": 1,
+      "Min": 1
+    },
+    "Z": {
+      "Min": 1,
+      "Max": 1
+    }
+  }
+}

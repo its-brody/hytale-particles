@@ -1,0 +1,23 @@
+{
+  "$Comment": "Creates a pillar of fire and sparks that erupt from a pipe.",
+  "Spawners": [
+    {
+      "SpawnerId": "Dungeon_Goblin_Pipe_Flaming_Fire"
+    },
+    {
+      "SpawnerId": "Dungeon_Goblin_Pipe_Flaming_Lines"
+    },
+    {
+      "SpawnerId": "Dungeon_Goblin_Pipe_Flaming_Glow",
+      "PositionOffset": {
+        "Y": 4
+      }
+    },
+    {
+      "SpawnerId": "Dungeon_Goblin_Pipe_Flaming_Sparks"
+    }
+  ],
+  "IsImportant": true,
+  "CullDistance": 80,
+  "LifeSpan": 3
+}

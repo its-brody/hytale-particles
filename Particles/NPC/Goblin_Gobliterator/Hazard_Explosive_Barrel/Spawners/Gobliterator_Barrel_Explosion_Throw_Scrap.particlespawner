@@ -1,0 +1,136 @@
+{
+  "Particle": {
+    "Texture": "Particles/Textures/Shapes/ScrapParts.png",
+    "Animation": {
+      "0": {
+        "Opacity": 0,
+        "Scale": {
+          "X": {
+            "Min": 0.1,
+            "Max": 0.1
+          }
+        },
+        "Color": "#fee901"
+      },
+      "3": {
+        "Scale": {
+          "X": {
+            "Min": 1,
+            "Max": 1
+          }
+        },
+        "Opacity": 1
+      },
+      "20": {
+        "Color": "#ff5700"
+      },
+      "40": {
+        "Color": "#514e47"
+      },
+      "70": {},
+      "80": {
+        "Opacity": 1,
+        "Scale": {
+          "X": {
+            "Min": 1,
+            "Max": 1
+          }
+        }
+      },
+      "100": {
+        "Opacity": 0,
+        "Scale": {
+          "X": {
+            "Min": 0.25,
+            "Max": 0.25
+          }
+        },
+        "Color": "#514e47"
+      }
+    },
+    "InitialAnimationFrame": {
+      "Scale": {
+        "X": {
+          "Min": 0.75,
+          "Max": 1.5
+        }
+      },
+      "Opacity": 1,
+      "FrameIndex": {
+        "Max": 2
+      },
+      "Rotation": {
+        "Y": {
+          "Min": -90,
+          "Max": 90
+        },
+        "X": {
+          "Min": -90,
+          "Max": 90
+        }
+      }
+    },
+    "FrameSize": {
+      "Width": 32,
+      "Height": 32
+    },
+    "ScaleRatioConstraint": "OneToOne",
+    "UVOption": "None"
+  },
+  "SpawnRate": {
+    "Min": 300,
+    "Max": 300
+  },
+  "MaxConcurrentParticles": 30,
+  "TotalParticles": {
+    "Min": 30,
+    "Max": 30
+  },
+  "ParticleLifeSpan": {
+    "Min": 2,
+    "Max": 2.6
+  },
+  "RenderMode": "Erosion",
+  "ParticleRotationInfluence": "Velocity",
+  "InitialVelocity": {
+    "Speed": {
+      "Min": 6,
+      "Max": 14
+    },
+    "Pitch": {
+      "Min": 90,
+      "Max": 90
+    },
+    "Yaw": {
+      "Min": 0,
+      "Max": 0
+    }
+  },
+  "ParticleRotateWithSpawner": true,
+  "EmitOffset": {
+    "X": {
+      "Min": 1,
+      "Max": 1
+    },
+    "Z": {
+      "Min": 1,
+      "Max": 1
+    }
+  },
+  "TrailSpawnerPositionMultiplier": 1,
+  "TrailSpawnerRotationMultiplier": 1,
+  "Attractors": [
+    {
+      "LinearAcceleration": {
+        "Y": -32
+      },
+      "RadialImpulse": 4,
+      "RadialAcceleration": 3
+    }
+  ],
+  "ParticleCollision": {
+    "BlockType": "Solid",
+    "Action": "Linger",
+    "ParticleRotationInfluence": "BillboardVelocity"
+  }
+}

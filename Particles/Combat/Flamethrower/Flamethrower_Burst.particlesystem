@@ -1,0 +1,174 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "Flamethrower_Main",
+      "LifeSpan": {
+        "Min": 0.2,
+        "Max": 0.2
+      },
+      "RotationOffset": {
+        "Pitch": -90
+      },
+      "PositionOffset": {
+        "Y": -0.5,
+        "X": 0.3
+      }
+    },
+    {
+      "SpawnerId": "Flamethrower_Main",
+      "LifeSpan": {
+        "Min": 0.2,
+        "Max": 0.2
+      },
+      "RotationOffset": {
+        "Pitch": -90
+      },
+      "PositionOffset": {
+        "Y": -0.5,
+        "X": -0.3
+      }
+    },
+    {
+      "SpawnerId": "Flamethrower_Sparks_End",
+      "LifeSpan": {
+        "Min": 0.2,
+        "Max": 0.2
+      },
+      "RotationOffset": {
+        "Pitch": -90
+      },
+      "PositionOffset": {
+        "Y": 0.5,
+        "X": 0.3
+      }
+    },
+    {
+      "SpawnerId": "Flamethrower_Sparks_End",
+      "LifeSpan": {
+        "Min": 0.2,
+        "Max": 0.2
+      },
+      "RotationOffset": {
+        "Pitch": -90
+      },
+      "PositionOffset": {
+        "Y": 0.5,
+        "X": -0.3
+      }
+    },
+    {
+      "SpawnerId": "Flamethrower_Distortion",
+      "LifeSpan": {
+        "Min": 0.2,
+        "Max": 0.2
+      },
+      "RotationOffset": {
+        "Pitch": -90
+      },
+      "PositionOffset": {
+        "Y": -0.5,
+        "X": 0.3
+      }
+    },
+    {
+      "SpawnerId": "Flamethrower_Distortion",
+      "LifeSpan": {
+        "Min": 0.2,
+        "Max": 0.2
+      },
+      "RotationOffset": {
+        "Pitch": -90
+      },
+      "PositionOffset": {
+        "Y": -0.5,
+        "X": -0.3
+      }
+    },
+    {
+      "SpawnerId": "Flamethrower_EndSpread",
+      "LifeSpan": {
+        "Min": 0.2,
+        "Max": 0.2
+      },
+      "RotationOffset": {
+        "Pitch": -90
+      },
+      "PositionOffset": {
+        "Y": -0.5,
+        "X": 0.3
+      }
+    },
+    {
+      "SpawnerId": "Flamethrower_EndSpread",
+      "LifeSpan": {
+        "Min": 0.2,
+        "Max": 0.2
+      },
+      "RotationOffset": {
+        "Pitch": -90
+      },
+      "PositionOffset": {
+        "Y": -0.5,
+        "X": -0.3
+      }
+    },
+    {
+      "SpawnerId": "Flamethrower_EndSpread_FlyOff",
+      "LifeSpan": {
+        "Min": 0.2,
+        "Max": 0.2
+      },
+      "RotationOffset": {
+        "Pitch": -90
+      },
+      "PositionOffset": {
+        "Y": -0.5,
+        "X": 0.3
+      }
+    },
+    {
+      "SpawnerId": "Flamethrower_EndSpread_FlyOff",
+      "LifeSpan": {
+        "Min": 0.2,
+        "Max": 0.2
+      },
+      "RotationOffset": {
+        "Pitch": -90
+      },
+      "PositionOffset": {
+        "Y": -0.5,
+        "X": -0.3
+      }
+    },
+    {
+      "SpawnerId": "Scrap_Burst",
+      "PositionOffset": {
+        "Y": -0.5,
+        "X": 0.3
+      }
+    },
+    {
+      "SpawnerId": "Scrap_Burst",
+      "PositionOffset": {
+        "Y": -0.5,
+        "X": -0.3
+      }
+    },
+    {
+      "SpawnerId": "Rocket_Flash",
+      "PositionOffset": {
+        "Y": -0.5,
+        "X": 0.3
+      }
+    },
+    {
+      "SpawnerId": "Rocket_Flash",
+      "PositionOffset": {
+        "Y": -0.5,
+        "X": -0.3
+      }
+    }
+  ],
+  "CullDistance": 100.0,
+  "IsImportant": false
+}

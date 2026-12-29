@@ -1,0 +1,113 @@
+{
+  "$Comment": "Creates a brief mmo level-up style glow on the checkpoint when activated.",
+  "RenderMode": "BlendAdd",
+  "ParticleRotationInfluence": "Velocity",
+  "ParticleLifeSpan": {
+    "Min": 0.9,
+    "Max": 0.9
+  },
+  "TrailSpawnerPositionMultiplier": 0,
+  "TrailSpawnerRotationMultiplier": 0,
+  "Particle": {
+    "Texture": "Particles/Textures/Basic/Gradient_Reflected.png",
+    "ScaleRatioConstraint": "None",
+    "UVOption": "RandomFlipU",
+    "Animation": {
+      "0": {
+        "Opacity": 0,
+        "Color": "#fff87d",
+        "Scale": {
+          "X": {
+            "Min": 1,
+            "Max": 1
+          }
+        }
+      },
+      "10": {
+        "Opacity": 1
+      },
+      "30": {
+        "Opacity": 1
+      },
+      "100": {
+        "Opacity": 0,
+        "Color": "#fdffc1",
+        "Scale": {
+          "X": {
+            "Min": 1.5,
+            "Max": 1.5
+          }
+        }
+      }
+    },
+    "SoftParticles": "Enable",
+    "InitialAnimationFrame": {
+      "Opacity": 0.15,
+      "Scale": {
+        "X": {
+          "Min": 1,
+          "Max": 1
+        },
+        "Y": {
+          "Min": 5.5,
+          "Max": 5.5
+        }
+      },
+      "Rotation": {
+        "X": {
+          "Min": -15,
+          "Max": -15
+        }
+      }
+    }
+  },
+  "Shape": "Sphere",
+  "SpawnRate": {
+    "Min": 50,
+    "Max": 50
+  },
+  "MaxConcurrentParticles": 50,
+  "UVMotion": {
+    "Texture": "Particles/Textures/UVMotion/FlowMap3.png",
+    "SpeedX": 0.15,
+    "SpeedY": 0.6,
+    "AddRandomUVOffset": true,
+    "Strength": 4,
+    "Scale": 1
+  },
+  "VelocityStretchMultiplier": 15,
+  "EmitOffset": {
+    "X": {
+      "Min": 0.4,
+      "Max": 0.4
+    },
+    "Z": {
+      "Min": 0.4,
+      "Max": 0.4
+    }
+  },
+  "ParticleRotateWithSpawner": true,
+  "InitialVelocity": {
+    "Speed": {
+      "Min": 1,
+      "Max": 1
+    }
+  },
+  "Attractors": [
+    {
+      "Radius": 1,
+      "DampingMultiplier": {
+        "X": 0.9,
+        "Y": 0.9,
+        "Z": 0.9
+      }
+    }
+  ],
+  "UseEmitDirection": true,
+  "SpawnBurst": true,
+  "LinearFiltering": true,
+  "TotalParticles": {
+    "Min": 50,
+    "Max": 50
+  }
+}

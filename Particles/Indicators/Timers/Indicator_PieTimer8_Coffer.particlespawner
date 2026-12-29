@@ -1,0 +1,161 @@
+{
+  "Particle": {
+    "Texture": "Particles/Textures/Indicators/Timer_Pie8_Erosion.png",
+    "FrameSize": {
+      "Width": 128,
+      "Height": 128
+    },
+    "Animation": {
+      "0": {
+        "FrameIndex": {
+          "Min": 8,
+          "Max": 8
+        },
+        "Color": "#ff9900",
+        "Opacity": 1
+      },
+      "6": {
+        "Color": "#ff5140"
+      },
+      "11": {
+        "FrameIndex": {
+          "Min": 7,
+          "Max": 7
+        },
+        "Color": "#ff9900"
+      },
+      "17": {
+        "Color": "#ff5140"
+      },
+      "22": {
+        "FrameIndex": {
+          "Min": 6,
+          "Max": 6
+        },
+        "Color": "#ff9900"
+      },
+      "28": {
+        "Color": "#ff5140"
+      },
+      "33": {
+        "FrameIndex": {
+          "Min": 5,
+          "Max": 5
+        },
+        "Color": "#ff9900"
+      },
+      "39": {
+        "Color": "#ff5140"
+      },
+      "44": {
+        "FrameIndex": {
+          "Min": 4,
+          "Max": 4
+        },
+        "Color": "#ff9900"
+      },
+      "50": {
+        "Color": "#ff5140"
+      },
+      "56": {
+        "FrameIndex": {
+          "Min": 3,
+          "Max": 3
+        },
+        "Color": "#ff9900"
+      },
+      "61": {
+        "Color": "#ff5140"
+      },
+      "67": {
+        "FrameIndex": {
+          "Min": 2,
+          "Max": 2
+        },
+        "Color": "#ff9900"
+      },
+      "72": {
+        "Color": "#ff5140"
+      },
+      "78": {
+        "FrameIndex": {
+          "Min": 1,
+          "Max": 1
+        },
+        "Color": "#ff9900"
+      },
+      "83": {
+        "Color": "#ff5140"
+      },
+      "89": {
+        "FrameIndex": {
+          "Min": 0,
+          "Max": 0
+        },
+        "Color": "#ff2200",
+        "Opacity": 1
+      },
+      "90": {
+        "Color": "#ff9900"
+      },
+      "91": {
+        "Color": "#ff2200"
+      },
+      "92": {
+        "Color": "#ff9900"
+      },
+      "93": {
+        "Color": "#ff2200"
+      },
+      "94": {
+        "Color": "#ff9900"
+      },
+      "95": {
+        "Color": "#ff2200"
+      },
+      "96": {
+        "Color": "#ff9900"
+      },
+      "97": {
+        "Color": "#ff2200"
+      },
+      "98": {
+        "Color": "#ff9900"
+      },
+      "99": {
+        "Color": "#ff2200"
+      },
+      "100": {
+        "Color": "#ff9900"
+      }
+    },
+    "InitialAnimationFrame": {
+      "Scale": {
+        "Y": {
+          "Min": 0.25,
+          "Max": 0.25
+        },
+        "X": {
+          "Min": 0.25,
+          "Max": 0.25
+        }
+      }
+    }
+  },
+  "ParticleRotationInfluence": "Billboard",
+  "RenderMode": "Erosion",
+  "MaxConcurrentParticles": 1,
+  "TotalParticles": {
+    "Min": 1,
+    "Max": 1
+  },
+  "SpawnRate": {
+    "Min": 1,
+    "Max": 1
+  },
+  "ParticleLifeSpan": {
+    "Min": 135,
+    "Max": 135
+  },
+  "SpawnBurst": true
+}

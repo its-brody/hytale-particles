@@ -1,0 +1,15 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "Gobliterator_Spin_Sparks",
+      "PositionOffset": {
+        "X": 0,
+        "Z": 0
+      },
+      "StartDelay": 0.5
+    }
+  ],
+  "LifeSpan": 10,
+  "IsImportant": true,
+  "CullDistance": 128
+}

@@ -1,0 +1,119 @@
+{
+  "$Comment": "Creates rising steam from inside the cauldron.",
+  "RenderMode": "BlendLinear",
+  "ParticleRotationInfluence": "BillboardY",
+  "MaxConcurrentParticles": 12,
+  "ParticleLifeSpan": {
+    "Min": 2,
+    "Max": 5
+  },
+  "SpawnRate": {
+    "Min": 1,
+    "Max": 5
+  },
+  "Particle": {
+    "Texture": "Particles/Textures/Smoke/Smoke_Cartoon.png",
+    "ScaleRatioConstraint": "None",
+    "SoftParticles": "Enable",
+    "Animation": {
+      "0": {
+        "Opacity": 0,
+        "Scale": {
+          "X": {
+            "Min": 1,
+            "Max": 1
+          },
+          "Y": {
+            "Min": 0,
+            "Max": 0
+          }
+        },
+        "Color": "#474c41"
+      },
+      "70": {
+        "Opacity": 1
+      },
+      "100": {
+        "Opacity": 0,
+        "Scale": {
+          "X": {
+            "Min": 1.5,
+            "Max": 1.5
+          },
+          "Y": {
+            "Min": 1,
+            "Max": 1
+          }
+        },
+        "Color": "#353732"
+      }
+    },
+    "InitialAnimationFrame": {
+      "Scale": {
+        "X": {
+          "Min": 0.8,
+          "Max": 2
+        },
+        "Y": {
+          "Min": 3,
+          "Max": 6
+        }
+      },
+      "Opacity": 1,
+      "FrameIndex": {
+        "Min": 0,
+        "Max": 3
+      }
+    },
+    "UVOption": "RandomFlipUV",
+    "FrameSize": {
+      "Width": 64,
+      "Height": 64
+    }
+  },
+  "Shape": "Sphere",
+  "EmitOffset": {
+    "X": {
+      "Min": 0,
+      "Max": 2.5
+    },
+    "Z": {
+      "Min": 0,
+      "Max": 2.5
+    }
+  },
+  "Attractors": [
+    {
+      "DampingMultiplier": {
+        "X": 0.94,
+        "Y": 0.94,
+        "Z": 0.94
+      },
+      "RadialTangentAcceleration": 0.1,
+      "LinearAcceleration": {
+        "Y": 0.1
+      }
+    }
+  ],
+  "TrailSpawnerPositionMultiplier": 1,
+  "TrailSpawnerRotationMultiplier": 0,
+  "ParticleRotateWithSpawner": false,
+  "UVMotion": {
+    "Texture": "Particles/Textures/UVMotion/FlowMapSmoke.png",
+    "SpeedX": 0.1,
+    "SpeedY": 0.3,
+    "Strength": 4,
+    "AddRandomUVOffset": true,
+    "Scale": 1
+  },
+  "InitialVelocity": {
+    "Speed": {
+      "Min": 1.5,
+      "Max": 4
+    },
+    "Pitch": {
+      "Min": 90,
+      "Max": 90
+    }
+  }
+}

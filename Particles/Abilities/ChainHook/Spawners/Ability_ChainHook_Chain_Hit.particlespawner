@@ -1,0 +1,86 @@
+{
+  "RenderMode": "Erosion",
+  "ParticleRotationInfluence": "Velocity",
+  "LinearFiltering": false,
+  "LightInfluence": 0.0,
+  "ParticleRotateWithSpawner": true,
+  "MaxConcurrentParticles": 30,
+  "ParticleLifeSpan": {
+    "Min": 0.2,
+    "Max": 0.2
+  },
+  "SpawnRate": {
+    "Min": 150,
+    "Max": 150
+  },
+  "Particle": {
+    "Texture": "Particles/Textures/Shapes/Chain.png",
+    "ScaleRatioConstraint": "None",
+    "Animation": {
+      "0": {
+        "Opacity": 0.0
+      },
+      "2": {},
+      "20": {
+        "Opacity": 1.0
+      },
+      "50": {},
+      "70": {},
+      "100": {
+        "Opacity": 0.0
+      }
+    },
+    "InitialAnimationFrame": {
+      "Opacity": 0.892,
+      "Color": "#ffffff",
+      "Scale": {
+        "X": {
+          "Min": 0.4,
+          "Max": 0.4
+        },
+        "Y": {
+          "Min": 0.4,
+          "Max": 0.4
+        }
+      },
+      "Rotation": {
+        "Y": {
+          "Min": 90,
+          "Max": 90
+        }
+      }
+    }
+  },
+  "SpawnBurst": false,
+  "UseEmitDirection": true,
+  "InitialVelocity": {
+    "Speed": {
+      "Min": 0.1,
+      "Max": 0.1
+    }
+  },
+  "EmitOffset": {
+    "Z": {
+      "Min": 0.7,
+      "Max": 0.7
+    },
+    "X": {
+      "Min": 0.7,
+      "Max": 0.7
+    }
+  },
+  "Attractors": [
+    {
+      "DampingMultiplier": {
+        "X": 0.9,
+        "Y": 0.9,
+        "Z": 0.9
+      },
+      "RadialAxis": {
+        "Y": 1
+      },
+      "RadialAcceleration": -0.3,
+      "RadialTangentImpulse": 1
+    }
+  ]
+}

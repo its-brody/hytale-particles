@@ -1,0 +1,104 @@
+{
+  "RenderMode": "BlendAdd",
+  "ParticleRotationInfluence": "BillboardY",
+  "MaxConcurrentParticles": 4,
+  "ParticleLifeSpan": {
+    "Min": 2,
+    "Max": 3
+  },
+  "SpawnRate": {
+    "Min": 1.0,
+    "Max": 3
+  },
+  "Particle": {
+    "Texture": "Particles/Textures/Basic/LightLines.png",
+    "Animation": {
+      "0": {
+        "Opacity": 0,
+        "Scale": {
+          "X": {
+            "Min": 1,
+            "Max": 1
+          },
+          "Y": {
+            "Min": 1,
+            "Max": 1
+          }
+        },
+        "Color": "#73fff7"
+      },
+      "11": {
+        "Opacity": 0.58
+      },
+      "43": {
+        "Color": "#3892ff",
+        "Opacity": 1
+      },
+      "75": {
+        "Opacity": 0.58
+      },
+      "87": {
+        "Color": "#a138ff"
+      },
+      "100": {
+        "Opacity": 0.0,
+        "Scale": {
+          "Y": {
+            "Min": 0.3,
+            "Max": 0.3
+          },
+          "X": {
+            "Min": 0.8,
+            "Max": 0.8
+          }
+        }
+      }
+    },
+    "InitialAnimationFrame": {
+      "Scale": {
+        "X": {
+          "Min": 0.51,
+          "Max": 0.67
+        },
+        "Y": {
+          "Min": 0.51,
+          "Max": 0.67
+        }
+      },
+      "Opacity": 1,
+      "Color": "#01daff"
+    },
+    "SoftParticles": "Enable",
+    "SoftParticlesFadeFactor": 1.995,
+    "UVOption": "RandomFlipU",
+    "ScaleRatioConstraint": "None"
+  },
+  "LinearFiltering": true,
+  "UVMotion": {
+    "Texture": "Particles/Textures/UVMotion/FlowMap3.png",
+    "Scale": 1.2,
+    "Strength": 4.5,
+    "AddRandomUVOffset": true,
+    "SpeedX": 0.2,
+    "StrengthCurveType": "IncreaseQuartOut"
+  },
+  "ParticleRotateWithSpawner": true,
+  "SpawnBurst": false,
+  "InitialVelocity": {
+    "Speed": {
+      "Min": -0.2,
+      "Max": 0.2
+    },
+    "Yaw": {
+      "Min": 90,
+      "Max": 90
+    }
+  },
+  "UseEmitDirection": false,
+  "EmitOffset": {
+    "X": {
+      "Min": 0.1,
+      "Max": 0.16
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "Sparks_Workbench",
+      "PositionOffset": {
+        "Y": 1.6,
+        "Z": 0.05,
+        "X": 0.35
+      }
+    },
+    {
+      "SpawnerId": "Sparks_Workbench",
+      "PositionOffset": {
+        "X": 0.55,
+        "Y": 1.5,
+        "Z": 0.25
+      },
+      "StartDelay": 0.5,
+      "RotationOffset": {
+        "Yaw": -40
+      }
+    },
+    {
+      "SpawnerId": "Impact_Workbench",
+      "PositionOffset": {
+        "Y": 1.6,
+        "X": 0.35,
+        "Z": 0.05
+      },
+      "RotationOffset": {
+        "Yaw": -40
+      }
+    },
+    {
+      "SpawnerId": "Impact_Workbench",
+      "PositionOffset": {
+        "X": 0.55,
+        "Y": 1.5,
+        "Z": 0.25
+      },
+      "RotationOffset": {
+        "Yaw": -40
+      },
+      "StartDelay": 0.5
+    }
+  ],
+  "IsImportant": false
+}

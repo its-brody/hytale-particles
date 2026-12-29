@@ -1,0 +1,116 @@
+{
+  "$Comment": "Spawns toxic sludge in a cone shape on the ground. The particles start invisible and travel at a high rate of speed, becoming visible after colliding with the ground.",
+  "RenderMode": "Erosion",
+  "ParticleRotationInfluence": "None",
+  "ParticleLifeSpan": {
+    "Min": 3,
+    "Max": 6
+  },
+  "ParticleRotateWithSpawner": true,
+  "TrailSpawnerPositionMultiplier": 1,
+  "TrailSpawnerRotationMultiplier": 1,
+  "Particle": {
+    "Texture": "Particles/Textures/Rnd/Splash3.png",
+    "ScaleRatioConstraint": "OneToOne",
+    "UVOption": "RandomFlipUV",
+    "Animation": {
+      "0": {
+        "Opacity": 0,
+        "Color": "#464909",
+        "Scale": {
+          "X": {
+            "Min": 0,
+            "Max": 0
+          }
+        }
+      },
+      "5": {
+        "Opacity": 0
+      },
+      "20": {
+        "Opacity": 1,
+        "Scale": {
+          "X": {
+            "Min": 1,
+            "Max": 1
+          }
+        },
+        "Color": "#36430e"
+      },
+      "40": {
+        "Opacity": 1
+      },
+      "100": {
+        "Opacity": 0,
+        "Color": "#414126",
+        "Scale": {
+          "X": {
+            "Min": 1,
+            "Max": 1
+          }
+        }
+      }
+    },
+    "SoftParticles": "Disable",
+    "InitialAnimationFrame": {
+      "Opacity": 1,
+      "Scale": {
+        "X": {
+          "Min": 0.5,
+          "Max": 1
+        }
+      },
+      "Rotation": {
+        "X": {
+          "Min": 90,
+          "Max": 90
+        },
+        "Z": {
+          "Min": 0,
+          "Max": 360
+        }
+      }
+    },
+    "CameraNearFadeStartDistance": 2,
+    "CameraNearFadeEndDistance": 3
+  },
+  "Shape": "Sphere",
+  "TotalParticles": {
+    "Min": 125,
+    "Max": 125
+  },
+  "SpawnRate": {
+    "Min": 750,
+    "Max": 750
+  },
+  "LinearFiltering": true,
+  "MaxConcurrentParticles": 125,
+  "UVMotion": {
+    "Texture": "Particles/Textures/UVMotion/FlowMap.png",
+    "AddRandomUVOffset": true,
+    "Strength": 2,
+    "Scale": 1,
+    "StrengthCurveType": "DecreaseQuartIn",
+    "SpeedX": -0.2,
+    "SpeedY": -0.5
+  },
+  "InitialVelocity": {
+    "Speed": {
+      "Min": 100,
+      "Max": 100
+    },
+    "Yaw": {
+      "Min": -20,
+      "Max": 20
+    },
+    "Pitch": {
+      "Min": -55,
+      "Max": -15
+    }
+  },
+  "ParticleCollision": {
+    "BlockType": "Solid",
+    "Action": "Linger"
+  },
+  "CameraOffset": -0.5
+}

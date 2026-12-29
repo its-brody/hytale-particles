@@ -1,0 +1,103 @@
+{
+  "$Comment": "Creates green motes around the checkpoint statue that rapidly spiral and rise into the air.",
+  "RenderMode": "Erosion",
+  "ParticleRotationInfluence": "BillboardVelocity",
+  "ParticleLifeSpan": {
+    "Min": 0.6,
+    "Max": 1
+  },
+  "TrailSpawnerPositionMultiplier": 0,
+  "TrailSpawnerRotationMultiplier": 0,
+  "SpawnRate": {
+    "Min": 32,
+    "Max": 32
+  },
+  "Particle": {
+    "Texture": "Particles/Textures/Basic/Glow_Direction2.png",
+    "Animation": {
+      "0": {
+        "Opacity": 0,
+        "Color": "#57ff00"
+      },
+      "10": {
+        "Opacity": 1
+      },
+      "80": {
+        "Opacity": 1
+      },
+      "100": {
+        "Opacity": 0,
+        "Color": "#00ffe4"
+      }
+    },
+    "InitialAnimationFrame": {
+      "Scale": {
+        "X": {
+          "Min": 0.06,
+          "Max": 0.06
+        },
+        "Y": {
+          "Min": 0.06,
+          "Max": 0.12
+        }
+      },
+      "Opacity": 1
+    },
+    "ScaleRatioConstraint": "None",
+    "CameraNearFadeStartDistance": 0.5,
+    "CameraNearFadeEndDistance": 1,
+    "UVOption": "FlipV"
+  },
+  "Shape": "Sphere",
+  "MaxConcurrentParticles": 32,
+  "InitialVelocity": {
+    "Speed": {
+      "Min": 0.01,
+      "Max": 0.1
+    },
+    "Yaw": {
+      "Min": 0,
+      "Max": 360
+    },
+    "Pitch": {
+      "Min": -90,
+      "Max": 90
+    }
+  },
+  "LinearFiltering": true,
+  "EmitOffset": {
+    "X": {
+      "Min": 0.5,
+      "Max": 0.7
+    },
+    "Z": {
+      "Max": 0.7,
+      "Min": 0.5
+    },
+    "Y": {
+      "Min": 0,
+      "Max": 1
+    }
+  },
+  "Attractors": [
+    {
+      "RadialAcceleration": -0.5,
+      "RadialTangentImpulse": 5,
+      "RadialAxis": {
+        "Y": 1
+      },
+      "LinearAcceleration": {
+        "Y": 1
+      },
+      "LinearImpulse": {
+        "Y": 3
+      }
+    }
+  ],
+  "ParticleRotateWithSpawner": true,
+  "SpawnBurst": true,
+  "WaveDelay": {
+    "Min": 1,
+    "Max": 1
+  }
+}

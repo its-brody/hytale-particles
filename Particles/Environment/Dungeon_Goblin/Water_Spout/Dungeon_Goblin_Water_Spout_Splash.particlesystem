@@ -1,0 +1,21 @@
+{
+  "$Comment": "Creates a splashing water effect on the water surface below the water spout.",
+  "Spawners": [
+    {
+      "SpawnerId": "Dungeon_Goblin_Water_Spout_Splash_Surface",
+      "PositionOffset": {
+        "Y": 0.02
+      },
+      "StartDelay": 1
+    },
+    {
+      "SpawnerId": "Dungeon_Goblin_Water_Spout_Splash_Surface2",
+      "PositionOffset": {
+        "Y": 0.02
+      },
+      "StartDelay": 1
+    }
+  ],
+  "CullDistance": 64,
+  "IsImportant": true
+}

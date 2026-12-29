@@ -1,0 +1,54 @@
+{
+  "Spawners": [
+    {
+      "PositionOffset": {
+        "X": 0.4,
+        "Y": 1,
+        "Z": 0
+      },
+      "SpawnerId": "Fire_Center"
+    },
+    {
+      "SpawnerId": "Furnace_Sparks",
+      "PositionOffset": {
+        "X": 0.4,
+        "Y": 0.8
+      },
+      "RotationOffset": {
+        "Roll": -90,
+        "Pitch": -45
+      }
+    },
+    {
+      "SpawnerId": "Vapor_Water",
+      "PositionOffset": {
+        "X": 0.5,
+        "Y": 1.5,
+        "Z": 0.1
+      }
+    },
+    {
+      "SpawnerId": "Fireplace_Distortion",
+      "PositionOffset": {
+        "X": 0.4,
+        "Y": 1
+      }
+    },
+    {
+      "SpawnerId": "Water_Splash_Cooking",
+      "PositionOffset": {
+        "Y": 1.55,
+        "X": 0.4
+      }
+    },
+    {
+      "SpawnerId": "Workbench_Chop",
+      "PositionOffset": {
+        "Y": 1.1,
+        "X": -0.25
+      },
+      "StartDelay": 0.2
+    }
+  ],
+  "IsImportant": false
+}

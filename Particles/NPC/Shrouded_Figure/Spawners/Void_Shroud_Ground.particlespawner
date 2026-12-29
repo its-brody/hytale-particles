@@ -1,0 +1,108 @@
+{
+  "RenderMode": "BlendLinear",
+  "ParticleRotationInfluence": "None",
+  "LinearFiltering": true,
+  "LightInfluence": 0,
+  "ParticleRotateWithSpawner": false,
+  "TrailSpawnerPositionMultiplier": 1,
+  "TrailSpawnerRotationMultiplier": 1,
+  "MaxConcurrentParticles": 50,
+  "ParticleLifeSpan": {
+    "Min": 6.0,
+    "Max": 4
+  },
+  "SpawnRate": {
+    "Min": 3,
+    "Max": 6
+  },
+  "Particle": {
+    "Texture": "Particles/Textures/Smoke/Smoke_Dense.png",
+    "FrameSize": {
+      "Width": 64,
+      "Height": 64
+    },
+    "ScaleRatioConstraint": "OneToOne",
+    "SoftParticles": "Disable",
+    "UVOption": "RandomFlipU",
+    "Animation": {
+      "0": {
+        "Scale": {
+          "X": {
+            "Min": 1,
+            "Max": 1
+          }
+        },
+        "Opacity": 0,
+        "Color": "#8100ff"
+      },
+      "40": {
+        "Opacity": 1,
+        "Color": "#e24cff"
+      },
+      "100": {
+        "Opacity": 0,
+        "Scale": {
+          "X": {
+            "Min": 2.0,
+            "Max": 3
+          }
+        },
+        "Color": "#6e4794"
+      }
+    },
+    "InitialAnimationFrame": {
+      "Scale": {
+        "X": {
+          "Min": 0.7,
+          "Max": 0.7
+        }
+      },
+      "Opacity": 0.388,
+      "FrameIndex": {
+        "Min": 0
+      },
+      "Rotation": {
+        "X": {
+          "Min": 90.0,
+          "Max": 90.0
+        },
+        "Z": {
+          "Max": 360
+        }
+      }
+    }
+  },
+  "InitialVelocity": {
+    "Speed": {
+      "Min": 0.2,
+      "Max": 0.3
+    }
+  },
+  "UVMotion": {
+    "Texture": "Particles/Textures/UVMotion/FlowMap.png",
+    "Scale": 1.3,
+    "Strength": 4.4,
+    "SpeedY": -0.09,
+    "SpeedX": 0.07,
+    "StrengthCurveType": "IncreaseQuartOut"
+  },
+  "UseEmitDirection": true,
+  "SpawnBurst": false,
+  "Attractors": [
+    {
+      "DampingMultiplier": {
+        "X": 0.9,
+        "Y": 0.9,
+        "Z": 0.9
+      },
+      "LinearImpulse": {
+        "Y": -0.03
+      }
+    }
+  ],
+  "EmitOffset": {
+    "X": {
+      "Max": 0.4
+    }
+  }
+}

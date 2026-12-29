@@ -1,0 +1,16 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "Flies",
+      "PositionOffset": {
+        "Y": -0.5
+      },
+      "StartDelay": 5.0
+    },
+    {
+      "SpawnerId": "Stink_Lines",
+      "FixedRotation": true
+    }
+  ],
+  "CullDistance": 25.0
+}

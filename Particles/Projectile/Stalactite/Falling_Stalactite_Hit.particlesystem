@@ -1,0 +1,35 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "Stalactite_Hit_Cracks",
+      "PositionOffset": {
+        "Y": 0.02
+      }
+    },
+    {
+      "SpawnerId": "Stalactite_Hit_Debris"
+    },
+    {
+      "SpawnerId": "Stalactite_Hit_Spikes"
+    },
+    {
+      "SpawnerId": "Feastmaster_Slam_Dust",
+      "PositionOffset": {
+        "Y": 0.5
+      }
+    },
+    {
+      "SpawnerId": "Feastmaster_Slam_Distortion3"
+    },
+    {
+      "SpawnerId": "Feastmaster_Slam_Shockwave_Ground",
+      "PositionOffset": {
+        "Y": 0.1
+      }
+    },
+    {
+      "SpawnerId": "Feastmaster_Slam_Shockwave_Distortion"
+    }
+  ],
+  "IsImportant": true
+}

@@ -1,0 +1,82 @@
+{
+  "$Comment": "Creates small waves that emit from the Feastmasters mouth to add a bit of animation.",
+  "RenderMode": "Erosion",
+  "ParticleRotationInfluence": "BillboardVelocity",
+  "ParticleLifeSpan": {
+    "Min": 0.15,
+    "Max": 0.15
+  },
+  "ParticleRotateWithSpawner": true,
+  "TrailSpawnerPositionMultiplier": 1,
+  "TrailSpawnerRotationMultiplier": 1,
+  "Particle": {
+    "Texture": "Particles/Textures/Impacts/Trail_Mace_SignatureAlpha.png",
+    "ScaleRatioConstraint": "OneToOne",
+    "Animation": {
+      "0": {
+        "Opacity": 0,
+        "Color": "#cdd12c",
+        "Scale": {
+          "X": {
+            "Min": 0,
+            "Max": 0
+          }
+        }
+      },
+      "20": {
+        "Opacity": 1,
+        "Color": "#ffe400"
+      },
+      "100": {
+        "Opacity": 0,
+        "Color": "#5e6b40",
+        "Scale": {
+          "X": {
+            "Min": 1,
+            "Max": 1
+          }
+        }
+      }
+    },
+    "SoftParticles": "Enable",
+    "InitialAnimationFrame": {
+      "Opacity": 1,
+      "Scale": {
+        "X": {
+          "Min": 0.4,
+          "Max": 0.4
+        }
+      },
+      "Rotation": {
+        "Z": {
+          "Min": 150,
+          "Max": 150
+        }
+      }
+    },
+    "CameraNearFadeStartDistance": 1,
+    "CameraNearFadeEndDistance": 2
+  },
+  "Shape": "Sphere",
+  "TotalParticles": {
+    "Min": 3,
+    "Max": 3
+  },
+  "SpawnRate": {
+    "Min": 1,
+    "Max": 1
+  },
+  "LinearFiltering": true,
+  "MaxConcurrentParticles": 3,
+  "InitialVelocity": {
+    "Speed": {
+      "Min": 10,
+      "Max": 10
+    }
+  },
+  "SpawnBurst": true,
+  "WaveDelay": {
+    "Min": 0.05,
+    "Max": 0.05
+  }
+}

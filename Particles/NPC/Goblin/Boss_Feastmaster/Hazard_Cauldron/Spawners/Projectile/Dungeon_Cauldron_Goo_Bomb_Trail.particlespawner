@@ -1,0 +1,80 @@
+{
+  "$Comment": "The trail of the goo bomb. Creates a slime trail in the air that slightly follows the projectile.",
+  "RenderMode": "Erosion",
+  "ParticleRotationInfluence": "Billboard",
+  "ParticleLifeSpan": {
+    "Min": 0.8,
+    "Max": 1.0
+  },
+  "TrailSpawnerPositionMultiplier": 0.8,
+  "TrailSpawnerRotationMultiplier": 0.8,
+  "Particle": {
+    "Texture": "Particles/Textures/Rnd/Splash3.png",
+    "ScaleRatioConstraint": "OneToOne",
+    "UVOption": "RandomFlipUV",
+    "Animation": {
+      "0": {
+        "Opacity": 1,
+        "Color": "#88a924"
+      },
+      "100": {
+        "Opacity": 0,
+        "Color": "#414126"
+      }
+    },
+    "SoftParticles": "Disable",
+    "InitialAnimationFrame": {
+      "Opacity": 1,
+      "Scale": {
+        "X": {
+          "Min": 0.2,
+          "Max": 0.25
+        }
+      },
+      "Rotation": {
+        "X": {
+          "Min": 0,
+          "Max": 360
+        },
+        "Z": {
+          "Min": 0,
+          "Max": 360
+        }
+      }
+    },
+    "CameraNearFadeStartDistance": 2,
+    "CameraNearFadeEndDistance": 3
+  },
+  "Shape": "Cube",
+  "SpawnRate": {
+    "Min": 32,
+    "Max": 32
+  },
+  "LinearFiltering": true,
+  "MaxConcurrentParticles": 32,
+  "UVMotion": {
+    "Texture": "Particles/Textures/UVMotion/FlowMapSplash.png",
+    "AddRandomUVOffset": true,
+    "Strength": 6,
+    "Scale": 1,
+    "StrengthCurveType": "DecreaseQuartIn",
+    "SpeedX": -0.2,
+    "SpeedY": -1
+  },
+  "EmitOffset": {
+    "X": {
+      "Min": -0.05,
+      "Max": 0.05
+    },
+    "Y": {
+      "Min": -0.05,
+      "Max": 0.05
+    },
+    "Z": {
+      "Min": -0.05,
+      "Max": 0.05
+    }
+  },
+  "LifeSpan": 3,
+  "ParticleRotateWithSpawner": false
+}

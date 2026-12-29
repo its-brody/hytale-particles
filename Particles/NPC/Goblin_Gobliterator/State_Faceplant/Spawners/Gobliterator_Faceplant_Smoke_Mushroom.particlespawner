@@ -1,0 +1,166 @@
+{
+  "Particle": {
+    "Texture": "Particles/Textures/Rnd/Mushroom_Cloud.png",
+    "ScaleRatioConstraint": "None",
+    "Animation": {
+      "0": {
+        "Scale": {
+          "X": {
+            "Min": 0.33,
+            "Max": 0.33
+          },
+          "Y": {
+            "Min": 0.33,
+            "Max": 0.33
+          }
+        },
+        "Opacity": 1,
+        "Color": "#3a3432",
+        "FrameIndex": {
+          "Min": 0,
+          "Max": 0
+        }
+      },
+      "30": {
+        "FrameIndex": {
+          "Min": 1,
+          "Max": 1
+        }
+      },
+      "50": {
+        "FrameIndex": {
+          "Min": 2,
+          "Max": 2
+        }
+      },
+      "70": {
+        "FrameIndex": {
+          "Min": 3,
+          "Max": 3
+        }
+      },
+      "80": {
+        "FrameIndex": {
+          "Min": 4,
+          "Max": 4
+        }
+      },
+      "90": {
+        "FrameIndex": {
+          "Min": 5,
+          "Max": 5
+        }
+      },
+      "100": {
+        "Opacity": 0,
+        "Scale": {
+          "X": {
+            "Min": 2,
+            "Max": 2
+          },
+          "Y": {
+            "Min": 2,
+            "Max": 2
+          }
+        },
+        "Color": "#221e1d",
+        "FrameIndex": {
+          "Min": 6,
+          "Max": 6
+        }
+      }
+    },
+    "InitialAnimationFrame": {
+      "Opacity": 1,
+      "Color": "#ffffff",
+      "Scale": {
+        "X": {
+          "Min": 1,
+          "Max": 1
+        },
+        "Y": {
+          "Min": 1,
+          "Max": 1
+        }
+      },
+      "FrameIndex": {
+        "Min": 0,
+        "Max": 0
+      },
+      "Rotation": {
+        "X": {
+          "Min": -15,
+          "Max": -30
+        }
+      }
+    },
+    "SoftParticles": "Enable",
+    "FrameSize": {
+      "Width": 256,
+      "Height": 256
+    },
+    "UseSpriteBlending": true
+  },
+  "SpawnRate": {
+    "Min": 1,
+    "Max": 1
+  },
+  "MaxConcurrentParticles": 1,
+  "TotalParticles": {
+    "Min": 1,
+    "Max": 1
+  },
+  "ParticleLifeSpan": {
+    "Min": 1.5,
+    "Max": 1.5
+  },
+  "RenderMode": "BlendLinear",
+  "ParticleRotationInfluence": "Billboard",
+  "InitialVelocity": {
+    "Speed": {
+      "Min": 4,
+      "Max": 4
+    },
+    "Pitch": {
+      "Min": 90,
+      "Max": 90
+    }
+  },
+  "ParticleRotateWithSpawner": true,
+  "TrailSpawnerPositionMultiplier": 1,
+  "TrailSpawnerRotationMultiplier": 1,
+  "SpawnBurst": true,
+  "UVMotion": {
+    "Texture": "Particles/Textures/UVMotion/FlowMap3.png",
+    "AddRandomUVOffset": true,
+    "SpeedX": 0.1,
+    "SpeedY": 1,
+    "Strength": 2,
+    "Scale": 1,
+    "StrengthCurveType": "Constant"
+  },
+  "Attractors": [
+    {
+      "DampingMultiplier": {
+        "X": 0.8,
+        "Y": 0.8,
+        "Z": 0.8
+      },
+      "LinearAcceleration": {
+        "Y": 1
+      }
+    },
+    {
+      "RadialAcceleration": 6,
+      "RadialAxis": {
+        "Y": 1
+      }
+    },
+    {
+      "RadialAcceleration": 3,
+      "Position": {
+        "Y": 5
+      }
+    }
+  ]
+}

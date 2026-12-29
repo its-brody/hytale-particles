@@ -1,0 +1,21 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "Dungeon_Goblin_Void_Glow_Vortex",
+      "PositionOffset": {
+        "Y": 1
+      },
+      "StartDelay": 0
+    },
+    {
+      "SpawnerId": "Dungeon_Goblin_Void_Glow_Background",
+      "PositionOffset": {
+        "Y": 3,
+        "Z": -8,
+        "X": 1.5
+      }
+    }
+  ],
+  "IsImportant": true,
+  "CullDistance": 128
+}

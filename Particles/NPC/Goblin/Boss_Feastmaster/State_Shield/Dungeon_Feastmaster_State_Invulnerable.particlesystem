@@ -1,0 +1,16 @@
+{
+ "Spawners": [
+  {
+   "SpawnerId": "Dungeon_Feastmaster_Invulnerable_Shield_Green"
+  },
+  {
+   "SpawnerId": "Dungeon_Feastmaster_Invulnerable_Shield_Lime"
+  },
+  {
+   "SpawnerId": "Dungeon_Feastmaster_Invulnerable_Shield_Motes"
+  }
+ ],
+ "CullDistance": 128,
+ "IsImportant": true,
+ "$Comment": "Shield bubble shown while the Feastmaster feeds."
+}

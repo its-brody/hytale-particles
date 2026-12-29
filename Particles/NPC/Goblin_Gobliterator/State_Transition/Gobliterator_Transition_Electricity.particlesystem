@@ -1,0 +1,9 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "Gobliterator_Transition_Electricity"
+    }
+  ],
+  "IsImportant": true,
+  "CullDistance": 128
+}

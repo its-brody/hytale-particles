@@ -1,0 +1,41 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "GoblinBreach_Lightning4"
+    },
+    {
+      "SpawnerId": "GoblinBreach_Lightning5"
+    },
+    {
+      "SpawnerId": "GoblinBreach_Glow_Passive"
+    },
+    {
+      "SpawnerId": "GoblinBreach_ElectricSparks",
+      "PositionOffset": {
+        "Y": 1
+      }
+    },
+    {
+      "SpawnerId": "GoblinBreach_Glow_Passive",
+      "RotationOffset": {
+        "Yaw": 90
+      }
+    },
+    {
+      "SpawnerId": "Lightning_Sword_Trail"
+    },
+    {
+      "SpawnerId": "GoblinBreach_Lightning6",
+      "RotationOffset": {
+        "Pitch": 180
+      }
+    },
+    {
+      "SpawnerId": "GoblinBreach_Lightning_Circle",
+      "PositionOffset": {
+        "Y": 30
+      }
+    }
+  ],
+  "CullDistance": 300
+}

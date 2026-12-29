@@ -1,0 +1,9 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "Dungeon_Goblin_Temple_Motes_Floor"
+    }
+  ],
+  "CullDistance": 24,
+  "BoundingRadius": 16
+}

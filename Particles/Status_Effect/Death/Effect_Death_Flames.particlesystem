@@ -1,0 +1,37 @@
+{
+  "BoundingRadius": 10,
+  "IsImportant": false,
+  "Spawners": [
+    {
+      "SpawnerId": "Death_Cloud_Dark_Flame",
+      "FixedRotation": true
+    },
+    {
+      "SpawnerId": "Death_Main_Dark_Flames",
+      "FixedRotation": true
+    },
+    {
+      "SpawnerId": "Death_Shockwave_Flames",
+      "PositionOffset": {
+        "X": 0
+      }
+    },
+    {
+      "SpawnerId": "Death_Shockwave2_Flames"
+    },
+    {
+      "SpawnerId": "Explosion_Medium_Sparks_Linger",
+      "FixedRotation": true,
+      "PositionOffset": {
+        "Y": -0.4
+      }
+    },
+    {
+      "SpawnerId": "Death_Smoke",
+      "PositionOffset": {
+        "Y": -0.4
+      },
+      "StartDelay": 0.2
+    }
+  ]
+}

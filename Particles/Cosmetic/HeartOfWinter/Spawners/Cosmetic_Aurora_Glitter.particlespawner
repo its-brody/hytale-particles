@@ -1,0 +1,137 @@
+{
+  "RenderMode": "Erosion",
+  "EmitOffset": {
+    "X": {
+      "Max": 0.95,
+      "Min": 0.4
+    },
+    "Y": {
+      "Max": 0.37,
+      "Min": 0.31
+    },
+    "Z": {
+      "Max": 0.44,
+      "Min": 0.39
+    }
+  },
+  "ParticleRotationInfluence": "Billboard",
+  "LinearFiltering": true,
+  "LightInfluence": 0.0,
+  "ParticleRotateWithSpawner": false,
+  "MaxConcurrentParticles": 20,
+  "ParticleLifeSpan": {
+    "Min": 0.5,
+    "Max": 1.5
+  },
+  "SpawnRate": {
+    "Min": 12,
+    "Max": 16
+  },
+  "InitialVelocity": {
+    "Speed": {
+      "Min": 0.13,
+      "Max": 0.2
+    },
+    "Yaw": {
+      "Min": 0,
+      "Max": 0
+    },
+    "Pitch": {
+      "Min": 90,
+      "Max": 90
+    }
+  },
+  "Attractors": [
+    {
+      "DampingMultiplier": {
+        "X": 0.7350918906249999,
+        "Y": 0.7350918906249999,
+        "Z": 0.7350918906249999
+      }
+    }
+  ],
+  "TotalParticles": {
+    "Min": -1,
+    "Max": -1
+  },
+  "Particle": {
+    "Texture": "Particles/Textures/Basic/Star4.png",
+    "ScaleRatioConstraint": "OneToOne",
+    "Animation": {
+      "0": {
+        "FrameIndex": {
+          "Min": 0,
+          "Max": 0
+        },
+        "Scale": {
+          "X": {
+            "Min": 0.12,
+            "Max": 0.12
+          }
+        },
+        "Opacity": 0,
+        "Color": "#2bd4ff"
+      },
+      "9": {
+        "Scale": {
+          "X": {
+            "Min": 0.67,
+            "Max": 0.67
+          }
+        }
+      },
+      "12": {
+        "Opacity": 0.48
+      },
+      "35": {
+        "Opacity": 0.48
+      },
+      "40": {
+        "Opacity": 1,
+        "Color": "#c6beff",
+        "Scale": {
+          "X": {
+            "Min": 0.65,
+            "Max": 1.1
+          }
+        }
+      },
+      "69": {
+        "Scale": {
+          "X": {
+            "Min": 0.78,
+            "Max": 0.78
+          }
+        }
+      },
+      "100": {
+        "Scale": {
+          "X": {
+            "Min": 0,
+            "Max": 0
+          }
+        },
+        "Opacity": 0,
+        "Color": "#cf38ff"
+      }
+    },
+    "InitialAnimationFrame": {
+      "Scale": {
+        "X": {
+          "Min": 0.015,
+          "Max": 0.025
+        }
+      },
+      "Opacity": 1,
+      "FrameIndex": {
+        "Min": 0,
+        "Max": 0
+      },
+      "Rotation": {
+        "Z": {
+          "Max": 360
+        }
+      }
+    }
+  }
+}

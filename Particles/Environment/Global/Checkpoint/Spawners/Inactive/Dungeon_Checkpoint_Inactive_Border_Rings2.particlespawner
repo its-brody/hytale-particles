@@ -1,0 +1,92 @@
+{
+  "$Comment": "Creates rising blue rings around the checkpoint border area.",
+  "RenderMode": "BlendAdd",
+  "ParticleRotationInfluence": "None",
+  "MaxConcurrentParticles": 15,
+  "ParticleLifeSpan": {
+    "Min": 1.2,
+    "Max": 1.2
+  },
+  "SpawnRate": {
+    "Min": 1,
+    "Max": 1
+  },
+  "Particle": {
+    "Texture": "Particles/Textures/Rnd/Totem_Slow_Circle1.png",
+    "ScaleRatioConstraint": "OneToOne",
+    "SoftParticles": "Enable",
+    "Animation": {
+      "0": {
+        "Opacity": 0,
+        "Scale": {
+          "X": {
+            "Min": 1,
+            "Max": 1
+          }
+        },
+        "Color": "#00c1ff"
+      },
+      "30": {
+        "Opacity": 1,
+        "Color": "#007fff"
+      },
+      "50": {
+        "Color": "#00c1ff"
+      },
+      "80": {
+        "Color": "#007fff"
+      },
+      "100": {
+        "Opacity": 0,
+        "Color": "#007fff",
+        "Scale": {
+          "X": {
+            "Min": 1.05,
+            "Max": 1.05
+          }
+        }
+      }
+    },
+    "InitialAnimationFrame": {
+      "Scale": {
+        "X": {
+          "Min": 0.9,
+          "Max": 0.9
+        }
+      },
+      "Opacity": 0.2,
+      "Rotation": {
+        "X": {
+          "Min": 90,
+          "Max": 90
+        }
+      }
+    },
+    "UVOption": "None",
+    "CameraFarFadeStartDistance": 7,
+    "CameraFarFadeEndDistance": 8.5
+  },
+  "Shape": "Sphere",
+  "TrailSpawnerPositionMultiplier": 0,
+  "TrailSpawnerRotationMultiplier": 0,
+  "ParticleCollision": {
+    "BlockType": "None"
+  },
+  "ParticleRotateWithSpawner": true,
+  "InitialVelocity": {
+    "Speed": {
+      "Min": 1,
+      "Max": 1
+    },
+    "Pitch": {
+      "Min": 90,
+      "Max": 90
+    }
+  },
+  "WaveDelay": {
+    "Min": 0.5,
+    "Max": 0.5
+  },
+  "SpawnBurst": true,
+  "LinearFiltering": true
+}

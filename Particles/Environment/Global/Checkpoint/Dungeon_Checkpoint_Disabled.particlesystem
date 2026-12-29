@@ -1,0 +1,19 @@
+{
+  "$Comment": "Plays when a previously active checkpoint is disabled upon reaching a new checkpoint. Creates a brief lightning strike and rising red motes.",
+  "Spawners": [
+    {
+      "SpawnerId": "Dungeon_Checkpoint_Disabled_Motes",
+      "PositionOffset": {
+        "Y": 1
+      }
+    },
+    {
+      "SpawnerId": "Dungeon_Checkpoint_Disabled_Lightning",
+      "PositionOffset": {
+        "Y": 5
+      }
+    }
+  ],
+  "CullDistance": 64,
+  "IsImportant": true
+}

@@ -1,0 +1,14 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "Cosmetic_Partner4_Shine"
+    },
+    {
+      "SpawnerId": "Cosmetic_Partner_Heart"
+    },
+    {
+      "SpawnerId": "Partner_Shine2"
+    }
+  ],
+  "CullDistance": 25.0
+}

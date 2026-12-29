@@ -1,0 +1,20 @@
+{
+ "$Comment": "Ground telegraph for the Feastmaster vomit: a wedge on the floor that fills up over the charge, showing the area the cone will hit.",
+ "IsImportant": true,
+ "LifeSpan": 1.5,
+ "CullDistance": 128,
+ "Spawners": [
+  {
+   "SpawnerId": "Dungeon_Feastmaster_Vomit_Warning_Cone",
+   "PositionOffset": {
+    "Y": 0.02
+   }
+  },
+  {
+   "SpawnerId": "Dungeon_Feastmaster_Vomit_Warning_Fill",
+   "PositionOffset": {
+    "Y": 0.02
+   }
+  }
+ ]
+}

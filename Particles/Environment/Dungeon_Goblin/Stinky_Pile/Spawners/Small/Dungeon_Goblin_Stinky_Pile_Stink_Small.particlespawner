@@ -1,0 +1,93 @@
+{
+  "$Comment": "Creates stink particles in a small area.",
+  "RenderMode": "BlendLinear",
+  "ParticleRotationInfluence": "BillboardVelocity",
+  "LightInfluence": 0.85,
+  "ParticleRotateWithSpawner": false,
+  "MaxConcurrentParticles": 3,
+  "ParticleLifeSpan": {
+    "Min": 2.5,
+    "Max": 3
+  },
+  "SpawnRate": {
+    "Min": 1,
+    "Max": 1
+  },
+  "Particle": {
+    "Texture": "Particles/Textures/Smoke/Smoke_Drop.png",
+    "ScaleRatioConstraint": "None",
+    "UVOption": "FlipV",
+    "Animation": {
+      "0": {
+        "Opacity": 0,
+        "Color": "#b6b211"
+      },
+      "35": {
+        "Opacity": 1.0
+      },
+      "80": {
+        "Opacity": 1.0
+      },
+      "100": {
+        "Opacity": 0,
+        "Color": "#93872a"
+      }
+    },
+    "InitialAnimationFrame": {
+      "Scale": {
+        "X": {
+          "Min": 0.6,
+          "Max": 0.6
+        },
+        "Y": {
+          "Min": 1.5,
+          "Max": 1.5
+        }
+      },
+      "Opacity": 0.932
+    },
+    "FrameSize": {
+      "Width": 32,
+      "Height": 64
+    }
+  },
+  "LinearFiltering": true,
+  "UVMotion": {
+    "Texture": "Particles/Textures/UVMotion/FlowMapWave.png",
+    "Strength": 10.0,
+    "Scale": 1.8,
+    "SpeedY": -0.4
+  },
+  "Attractors": [
+    {
+      "LinearAcceleration": {
+        "Y": 0.2
+      },
+      "DampingMultiplier": {
+        "Y": 0.2
+      }
+    }
+  ],
+  "EmitOffset": {
+    "Y": {
+      "Min": 0,
+      "Max": 0.5
+    },
+    "X": {
+      "Max": 0.5,
+      "Min": 0
+    },
+    "Z": {
+      "Max": 0.5,
+      "Min": 0
+    }
+  },
+  "TrailSpawnerPositionMultiplier": 1,
+  "TrailSpawnerRotationMultiplier": 1,
+  "Shape": "Sphere",
+  "SpawnBurst": true,
+  "WaveDelay": {
+    "Min": 0.75,
+    "Max": 2
+  }
+}

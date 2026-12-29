@@ -1,0 +1,118 @@
+{
+  "$Comment": "Spawns purple sun beams in the sky.",
+  "RenderMode": "BlendAdd",
+  "ParticleRotationInfluence": "BillboardVelocity",
+  "ParticleLifeSpan": {
+    "Min": 6,
+    "Max": 11
+  },
+  "ParticleRotateWithSpawner": false,
+  "SpawnRate": {
+    "Min": 5,
+    "Max": 5
+  },
+  "InitialVelocity": {
+    "Speed": {
+      "Min": 1,
+      "Max": 1
+    },
+    "Pitch": {
+      "Min": 78,
+      "Max": 78
+    }
+  },
+  "Particle": {
+    "Texture": "Particles/Textures/Basic/Gradient_Reflected.png",
+    "ScaleRatioConstraint": "None",
+    "SoftParticles": "Enable",
+    "Animation": {
+      "0": {
+        "Opacity": 0,
+        "Scale": {
+          "X": {
+            "Min": 0.8,
+            "Max": 0.8
+          }
+        },
+        "Color": "#4a00bb"
+      },
+      "40": {
+        "Opacity": 0.8,
+        "Scale": {
+          "X": {
+            "Min": 1,
+            "Max": 1
+          }
+        }
+      },
+      "60": {
+        "Opacity": 1,
+        "Scale": {
+          "X": {
+            "Min": 1.1,
+            "Max": 1.1
+          }
+        }
+      },
+      "100": {
+        "Opacity": 0,
+        "Scale": {
+          "X": {
+            "Min": 1,
+            "Max": 1
+          }
+        },
+        "Color": "#7d00ce"
+      }
+    },
+    "InitialAnimationFrame": {
+      "Scale": {
+        "X": {
+          "Min": 22,
+          "Max": 96
+        },
+        "Y": {
+          "Min": 220,
+          "Max": 440
+        }
+      },
+      "Opacity": 0.5,
+      "Rotation": {
+        "X": {
+          "Min": 80,
+          "Max": 80
+        }
+      }
+    },
+    "UVOption": "FlipUV"
+  },
+  "TrailSpawnerRotationMultiplier": 0,
+  "TrailSpawnerPositionMultiplier": 0,
+  "UVMotion": {
+    "Texture": "Particles/Textures/UVMotion/FlowMap3.png",
+    "Strength": 2,
+    "Scale": 1,
+    "StrengthCurveType": "IncreaseLinear",
+    "AddRandomUVOffset": true,
+    "SpeedX": 0.05,
+    "SpeedY": 0.05
+  },
+  "MaxConcurrentParticles": 28,
+  "Shape": "Cube",
+  "CameraOffset": -1,
+  "SpawnBurst": true,
+  "WaveDelay": {
+    "Min": 3,
+    "Max": 3
+  },
+  "EmitOffset": {
+    "X": {
+      "Min": 100,
+      "Max": 620
+    },
+    "Z": {
+      "Min": 100,
+      "Max": 620
+    }
+  }
+}

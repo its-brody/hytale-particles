@@ -1,0 +1,12 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "Dungeon_Goblin_Goo_Puddle",
+      "PositionOffset": {
+        "Y": 0.02
+      }
+    }
+  ],
+  "CullDistance": 24,
+  "IsImportant": true
+}

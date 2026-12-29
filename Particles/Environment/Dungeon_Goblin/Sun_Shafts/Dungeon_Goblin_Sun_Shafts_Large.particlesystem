@@ -1,0 +1,38 @@
+{
+  "$Comment": "Produces sun shafts and ray-like effects focused over a large area.",
+  "Spawners": [
+    {
+      "SpawnerId": "Dungeon_Goblin_Sun_Shafts_Large",
+      "PositionOffset": {
+        "Y": -5,
+        "Z": 50,
+        "X": -8
+      }
+    },
+    {
+      "SpawnerId": "Dungeon_Goblin_Sun_Shafts_Large_Center",
+      "PositionOffset": {
+        "Z": 55,
+        "X": -6,
+        "Y": -5
+      }
+    },
+    {
+      "SpawnerId": "Dungeon_Goblin_Sun_Shafts_Large_Center_Bright",
+      "PositionOffset": {
+        "Z": 55,
+        "X": -6,
+        "Y": -5
+      }
+    },
+    {
+      "SpawnerId": "Dungeon_Goblin_Sun_Shafts_Large_Upper",
+      "PositionOffset": {
+        "Y": -5,
+        "Z": 50
+      }
+    }
+  ],
+  "IsImportant": true,
+  "CullDistance": 256
+}

@@ -1,0 +1,23 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "GoblinBreach_Debris2"
+    },
+    {
+      "SpawnerId": "Ability_GroundSlam_Crack",
+      "TotalSpawners": 111,
+      "MaxConcurrent": 15,
+      "SpawnRate": {
+        "Min": 2.5,
+        "Max": 2.5
+      }
+    },
+    {
+      "SpawnerId": "Fire_Projectile_Sparks",
+      "RotationOffset": {
+        "Yaw": 90,
+        "Pitch": 45
+      }
+    }
+  ]
+}

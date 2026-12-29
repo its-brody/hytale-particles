@@ -1,0 +1,10 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "Gobliterator_Slam_Charge_Electricity"
+    }
+  ],
+  "LifeSpan": 1,
+  "CullDistance": 128,
+  "IsImportant": true
+}

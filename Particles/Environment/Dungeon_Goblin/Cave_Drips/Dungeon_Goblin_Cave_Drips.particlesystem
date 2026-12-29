@@ -1,0 +1,34 @@
+{
+  "$Comment": "Creates large but slow drops of water that grow for a short time before falling.",
+  "Spawners": [
+    {
+      "SpawnerId": "Dungeon_Goblin_Cave_Drips",
+      "EmitOffset": {
+        "X": {
+          "Min": 0.2,
+          "Max": 0.4
+        },
+        "Y": {
+          "Min": 0,
+          "Max": 0
+        },
+        "Z": {
+          "Min": 0.2,
+          "Max": 0.4
+        }
+      },
+      "SpawnRate": {
+        "Min": 1,
+        "Max": 1
+      },
+      "TotalSpawners": -1,
+      "MaxConcurrent": 1,
+      "WaveDelay": {
+        "Min": 1,
+        "Max": 7
+      }
+    }
+  ],
+  "IsImportant": true,
+  "CullDistance": 64
+}

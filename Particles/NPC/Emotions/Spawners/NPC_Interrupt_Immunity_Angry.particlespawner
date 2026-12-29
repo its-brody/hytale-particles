@@ -1,0 +1,82 @@
+{
+  "ParticleRotationInfluence": "Billboard",
+  "MaxConcurrentParticles": 1,
+  "ParticleLifeSpan": {
+    "Min": 0.5,
+    "Max": 0.5
+  },
+  "SpawnRate": {
+    "Min": 5,
+    "Max": 10
+  },
+  "Particle": {
+    "Texture": "Particles/Textures/Shapes/Angry1.png",
+    "FrameSize": {
+      "Width": 64,
+      "Height": 64
+    },
+    "Animation": {
+      "0": {
+        "FrameIndex": {
+          "Min": 0,
+          "Max": 0
+        },
+        "Opacity": 1,
+        "Scale": {
+          "X": {
+            "Min": 1,
+            "Max": 1
+          }
+        },
+        "Color": "#ffb43b",
+        "Rotation": {
+          "Z": {
+            "Min": 0,
+            "Max": 0
+          }
+        }
+      },
+      "10": {
+        "Scale": {
+          "X": {
+            "Min": 3,
+            "Max": 4
+          }
+        }
+      },
+      "90": {
+        "FrameIndex": {
+          "Min": 0
+        },
+        "Scale": {
+          "X": {
+            "Min": 3,
+            "Max": 3
+          }
+        }
+      },
+      "100": {
+        "Opacity": 1,
+        "Scale": {
+          "X": {
+            "Min": 1,
+            "Max": 1
+          }
+        },
+        "Color": "#d87812"
+      }
+    },
+    "InitialAnimationFrame": {
+      "Scale": {
+        "X": {
+          "Min": 0.05,
+          "Max": 0.05
+        }
+      },
+      "Color": "#ffb43b"
+    }
+  },
+  "RenderMode": "Erosion",
+  "TrailSpawnerRotationMultiplier": 1,
+  "LinearFiltering": true
+}

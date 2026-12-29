@@ -1,0 +1,60 @@
+{
+  "$Comment": "Creates dark fractures in the air around the void rift.",
+  "RenderMode": "Erosion",
+  "ParticleRotationInfluence": "None",
+  "ParticleLifeSpan": {
+    "Min": 10,
+    "Max": 10
+  },
+  "ParticleRotateWithSpawner": true,
+  "TrailSpawnerPositionMultiplier": 1,
+  "TrailSpawnerRotationMultiplier": 1,
+  "SpawnRate": {
+    "Min": 1,
+    "Max": 1
+  },
+  "Particle": {
+    "Texture": "Particles/Textures/Rnd/Cracks5123_Soft.png",
+    "UVOption": "None",
+    "Animation": {
+      "0": {
+        "Opacity": 0.8,
+        "Color": "#000000"
+      },
+      "50": {
+        "Opacity": 0.95,
+        "Color": "#000000"
+      },
+      "100": {
+        "Opacity": 0.8,
+        "Color": "#000000"
+      }
+    },
+    "InitialAnimationFrame": {
+      "Scale": {
+        "X": {
+          "Min": 12,
+          "Max": 12
+        }
+      },
+      "Opacity": 1,
+      "Color": "#ffffff"
+    },
+    "ScaleRatioConstraint": "OneToOne"
+  },
+  "Shape": "Sphere",
+  "SpawnBurst": true,
+  "WaveDelay": {
+    "Min": 9.98,
+    "Max": 9.98
+  },
+  "MaxConcurrentParticles": 2,
+  "UVMotion": {
+    "Texture": "Particles/Textures/UVMotion/FlowMapSwirl.png",
+    "SpeedX": 10,
+    "Strength": 0.4,
+    "Scale": 1,
+    "SpeedY": 10
+  },
+  "LinearFiltering": true
+}

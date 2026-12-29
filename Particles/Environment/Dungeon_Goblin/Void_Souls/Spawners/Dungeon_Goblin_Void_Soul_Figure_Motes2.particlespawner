@@ -1,0 +1,99 @@
+{
+  "RenderMode": "BlendAdd",
+  "ParticleRotationInfluence": "Billboard",
+  "ParticleLifeSpan": {
+    "Min": 2,
+    "Max": 2
+  },
+  "TrailSpawnerPositionMultiplier": 0,
+  "TrailSpawnerRotationMultiplier": 0,
+  "SpawnRate": {
+    "Min": 8,
+    "Max": 8
+  },
+  "Particle": {
+    "Texture": "Particles/Textures/Basic/Ball2.png",
+    "UVOption": "RandomFlipUV",
+    "Animation": {
+      "0": {
+        "Opacity": 1,
+        "Color": "#ad97ff",
+        "Scale": {
+          "X": {
+            "Min": 0,
+            "Max": 0
+          }
+        }
+      },
+      "10": {
+        "Opacity": 1,
+        "Scale": {
+          "X": {
+            "Min": 1,
+            "Max": 1
+          }
+        }
+      },
+      "50": {
+        "Color": "#b484ff"
+      },
+      "80": {
+        "Opacity": 1
+      },
+      "100": {
+        "Opacity": 0,
+        "Color": "#ad97ff"
+      }
+    },
+    "InitialAnimationFrame": {
+      "Scale": {
+        "X": {
+          "Min": 0.1,
+          "Max": 0.12
+        }
+      },
+      "Opacity": 1
+    },
+    "ScaleRatioConstraint": "OneToOne",
+    "CameraNearFadeStartDistance": 0.5,
+    "CameraNearFadeEndDistance": 1
+  },
+  "Shape": "Sphere",
+  "MaxConcurrentParticles": 16,
+  "LinearFiltering": true,
+  "ParticleRotateWithSpawner": true,
+  "InitialVelocity": {
+    "Speed": {
+      "Min": 0.05,
+      "Max": 0.1
+    }
+  },
+  "EmitOffset": {
+    "X": {
+      "Min": 0.8,
+      "Max": 1
+    },
+    "Y": {
+      "Min": 0.8,
+      "Max": 1
+    },
+    "Z": {
+      "Min": 0.8,
+      "Max": 1
+    }
+  },
+  "Attractors": [
+    {
+      "RadialTangentImpulse": 1,
+      "RadialImpulse": -0.1,
+      "RadialTangentAcceleration": 0.1,
+      "RadialAcceleration": 0.3,
+      "RadialAxis": {
+        "Y": 1,
+        "X": 1,
+        "Z": -1
+      }
+    }
+  ],
+  "UseEmitDirection": true
+}

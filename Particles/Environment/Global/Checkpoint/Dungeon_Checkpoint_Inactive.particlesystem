@@ -1,0 +1,25 @@
+{
+  "$Comment": "Plays when a checkpoint is awaiting activation. Creates rising blue motes and an activation radius around the checkpoint.",
+  "Spawners": [
+    {
+      "SpawnerId": "Dungeon_Checkpoint_Inactive_Motes",
+      "PositionOffset": {
+        "Y": 1
+      }
+    },
+    {
+      "SpawnerId": "Dungeon_Checkpoint_Inactive_Glow"
+    },
+    {
+      "SpawnerId": "Dungeon_Checkpoint_Inactive_Border_Glow"
+    },
+    {
+      "SpawnerId": "Dungeon_Checkpoint_Inactive_Border_Rings"
+    },
+    {
+      "SpawnerId": "Dungeon_Checkpoint_Inactive_Border_Rings2"
+    }
+  ],
+  "CullDistance": 64,
+  "IsImportant": true
+}

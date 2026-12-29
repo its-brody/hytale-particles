@@ -1,0 +1,142 @@
+{
+  "IsImportant": true,
+  "LifeSpan": 3,
+  "CullDistance": 128,
+  "Spawners": [
+    {
+      "SpawnerId": "Gobliterator_Quadrant_Blast_Cone_Fire",
+      "PositionOffset": {
+        "Y": 1.5
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Quadrant_Blast_Cone_Fire_BB",
+      "PositionOffset": {
+        "Y": 1.5
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Quadrant_Blast_Cone_Glow",
+      "PositionOffset": {
+        "Y": 1.5
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Quadrant_Blast_Cone_Smoke",
+      "PositionOffset": {
+        "Y": 1.5
+      },
+      "StartDelay": 0.05
+    },
+    {
+      "SpawnerId": "Gobliterator_Quadrant_Blast_Cone_Smoke_Ground",
+      "StartDelay": 0.05,
+      "PositionOffset": {
+        "Y": 0.01
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Quadrant_Blast_Cone_Sparks",
+      "PositionOffset": {
+        "Y": 1.5
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Quadrant_Blast_Cone_Sparks_Throw",
+      "PositionOffset": {
+        "Y": 1.25,
+        "Z": -0.25
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Quadrant_Blast_Cone_Shockwave",
+      "PositionOffset": {
+        "Y": 1.5
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Quadrant_Blast_Cone_Shockwave_Distortion",
+      "PositionOffset": {
+        "Y": 1.5
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Quadrant_Furnace_Smoke_Ground",
+      "PositionOffset": {
+        "Y": 0.01
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Quadrant_Furnace_Smoke_Shockwave",
+      "PositionOffset": {
+        "Y": 0.01
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Quadrant_Furnace_Distortion",
+      "PositionOffset": {
+        "Y": 1.5
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Quadrant_Furnace_Flames",
+      "PositionOffset": {
+        "Y": 1.5
+      },
+      "RotationOffset": {
+        "Pitch": -20,
+        "Yaw": 90
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Quadrant_Furnace_Flames",
+      "PositionOffset": {
+        "Y": 1.5
+      },
+      "RotationOffset": {
+        "Pitch": -20,
+        "Yaw": -90
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Quadrant_Furnace_Flames",
+      "PositionOffset": {
+        "Y": 1.5
+      },
+      "RotationOffset": {
+        "Pitch": -20,
+        "Yaw": 180
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Quadrant_Furnace_Glow",
+      "PositionOffset": {
+        "Y": 1.5
+      },
+      "RotationOffset": {
+        "Pitch": -20,
+        "Yaw": 90
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Quadrant_Furnace_Glow",
+      "PositionOffset": {
+        "Y": 1.5
+      },
+      "RotationOffset": {
+        "Pitch": -20,
+        "Yaw": -90
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Quadrant_Furnace_Glow",
+      "PositionOffset": {
+        "Y": 1.5
+      },
+      "RotationOffset": {
+        "Pitch": -20,
+        "Yaw": 180
+      }
+    }
+  ]
+}

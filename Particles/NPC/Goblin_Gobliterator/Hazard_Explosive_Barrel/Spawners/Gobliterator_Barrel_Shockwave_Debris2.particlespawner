@@ -1,0 +1,186 @@
+{
+  "Particle": {
+    "Texture": "Particles/Textures/Splash/Sand_Splash.png",
+    "Animation": {
+      "0": {
+        "Opacity": 0,
+        "Scale": {
+          "X": {
+            "Min": 0.1,
+            "Max": 0.1
+          },
+          "Y": {
+            "Max": 0.1,
+            "Min": 0.1
+          }
+        },
+        "Color": "#fee901",
+        "Rotation": {
+          "X": {
+            "Min": 0,
+            "Max": 0
+          }
+        }
+      },
+      "3": {
+        "Scale": {
+          "Y": {
+            "Max": 2,
+            "Min": 2
+          },
+          "X": {
+            "Min": 0.2,
+            "Max": 0.2
+          }
+        },
+        "Opacity": 1,
+        "Color": "#fee901"
+      },
+      "8": {
+        "Scale": {
+          "Y": {
+            "Min": 1.3,
+            "Max": 1.3
+          },
+          "X": {
+            "Min": 0.3,
+            "Max": 0.3
+          }
+        }
+      },
+      "16": {
+        "Scale": {
+          "Y": {
+            "Max": 1,
+            "Min": 1
+          }
+        },
+        "Rotation": {
+          "X": {
+            "Min": 0,
+            "Max": 0
+          }
+        }
+      },
+      "80": {
+        "Rotation": {
+          "X": {
+            "Min": -30,
+            "Max": -30
+          }
+        }
+      },
+      "90": {
+        "Opacity": 1,
+        "Scale": {
+          "X": {
+            "Min": 3,
+            "Max": 3
+          },
+          "Y": {
+            "Min": 1,
+            "Max": 1
+          }
+        }
+      },
+      "100": {
+        "Opacity": 0,
+        "Scale": {
+          "X": {
+            "Min": 3,
+            "Max": 3
+          },
+          "Y": {
+            "Max": 0,
+            "Min": 0
+          }
+        },
+        "Color": "#ff8a4e",
+        "Rotation": {
+          "X": {
+            "Min": -50,
+            "Max": -50
+          }
+        }
+      }
+    },
+    "InitialAnimationFrame": {
+      "Scale": {
+        "X": {
+          "Min": 3.75,
+          "Max": 4.5
+        },
+        "Y": {
+          "Min": 1.5,
+          "Max": 2.25
+        }
+      },
+      "Opacity": 1,
+      "Rotation": {
+        "X": {
+          "Min": -10,
+          "Max": -20
+        }
+      },
+      "FrameIndex": {
+        "Max": 4
+      }
+    },
+    "ScaleRatioConstraint": "None",
+    "UVOption": "FlipV",
+    "FrameSize": {
+      "Width": 64,
+      "Height": 32
+    },
+    "SoftParticlesFadeFactor": 1
+  },
+  "SpawnRate": {
+    "Min": 50,
+    "Max": 50
+  },
+  "MaxConcurrentParticles": 50,
+  "TotalParticles": {
+    "Min": 50,
+    "Max": 50
+  },
+  "ParticleLifeSpan": {
+    "Min": 8.3,
+    "Max": 8.3
+  },
+  "RenderMode": "Erosion",
+  "ParticleRotationInfluence": "Velocity",
+  "UseEmitDirection": true,
+  "InitialVelocity": {
+    "Speed": {
+      "Min": 6,
+      "Max": 6.1
+    }
+  },
+  "ParticleRotateWithSpawner": true,
+  "EmitOffset": {
+    "X": {
+      "Min": 0.1,
+      "Max": 0.1
+    },
+    "Z": {
+      "Min": 0.1,
+      "Max": 0.1
+    }
+  },
+  "TrailSpawnerPositionMultiplier": 1,
+  "TrailSpawnerRotationMultiplier": 1,
+  "SpawnBurst": true,
+  "UVMotion": {
+    "Texture": "Particles/Textures/UVMotion/FlowMap3.png",
+    "AddRandomUVOffset": true,
+    "SpeedX": 0.1,
+    "SpeedY": 2,
+    "Strength": 10,
+    "Scale": 1.5
+  },
+  "IntersectionHighlight": {
+    "HighlightColor": "#fec201",
+    "HighlightThreshold": 1
+  },
+  "LinearFiltering": true
+}

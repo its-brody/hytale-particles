@@ -1,0 +1,155 @@
+{
+  "RenderMode": "Erosion",
+  "ParticleRotationInfluence": "Velocity",
+  "ParticleLifeSpan": {
+    "Min": 0.75,
+    "Max": 0.75
+  },
+  "ParticleRotateWithSpawner": true,
+  "TrailSpawnerPositionMultiplier": 1,
+  "TrailSpawnerRotationMultiplier": 1,
+  "Particle": {
+    "Texture": "Particles/Textures/Basic/Spark_Direction.png",
+    "ScaleRatioConstraint": "OneToOne",
+    "UVOption": "RandomFlipUV",
+    "Animation": {
+      "0": {
+        "Opacity": 0,
+        "Color": "#f7d773",
+        "Scale": {
+          "X": {
+            "Min": 0,
+            "Max": 0
+          },
+          "Y": {
+            "Min": 0,
+            "Max": 0
+          }
+        }
+      },
+      "15": {
+        "Opacity": 1,
+        "Color": "#f4ca4d",
+        "Scale": {
+          "X": {
+            "Min": 0.3,
+            "Max": 0.3
+          },
+          "Y": {
+            "Min": 0.3,
+            "Max": 0.3
+          }
+        }
+      },
+      "30": {
+        "Opacity": 1,
+        "Color": "#e6bb4e"
+      },
+      "45": {
+        "Opacity": 1,
+        "Color": "#e6bb4e"
+      },
+      "60": {
+        "Opacity": 1,
+        "Color": "#c58c2d"
+      },
+      "85": {
+        "Opacity": 0.5,
+        "Color": "#f7d773"
+      },
+      "100": {
+        "Opacity": 0,
+        "Color": "#ffecaf",
+        "Scale": {
+          "X": {
+            "Min": 1,
+            "Max": 1
+          },
+          "Y": {
+            "Min": 1,
+            "Max": 1
+          }
+        }
+      }
+    },
+    "SoftParticles": "Disable",
+    "InitialAnimationFrame": {
+      "Opacity": 0.6,
+      "Scale": {
+        "X": {
+          "Min": 0.9,
+          "Max": 1.2
+        },
+        "Y": {
+          "Min": 0.9,
+          "Max": 1.2
+        }
+      },
+      "Rotation": {
+        "Y": {
+          "Min": 90,
+          "Max": 90
+        },
+        "Z": {
+          "Min": 90,
+          "Max": 90
+        }
+      }
+    }
+  },
+  "Shape": "Sphere",
+  "SpawnRate": {
+    "Min": 40,
+    "Max": 40
+  },
+  "MaxConcurrentParticles": 30,
+  "InitialVelocity": {
+    "Speed": {
+      "Min": 60,
+      "Max": 90
+    },
+    "Pitch": {
+      "Min": -2,
+      "Max": 2
+    },
+    "Yaw": {
+      "Min": -2,
+      "Max": 2
+    }
+  },
+  "UVMotion": {
+    "Texture": "Particles/Textures/UVMotion/FlowMap3.png",
+    "SpeedX": 0.15,
+    "SpeedY": 0.6,
+    "AddRandomUVOffset": true,
+    "Strength": 4,
+    "Scale": 1
+  },
+  "Attractors": [
+    {
+      "DampingMultiplier": {
+        "X": 0.7,
+        "Y": 0.7,
+        "Z": 0.7
+      }
+    },
+    {
+      "RadialImpulse": 10,
+      "Position": {
+        "Z": 3
+      }
+    }
+  ],
+  "EmitOffset": {
+    "X": {
+      "Min": 0.4,
+      "Max": 0.4
+    },
+    "Y": {
+      "Min": 0.4,
+      "Max": 0.4
+    }
+  },
+  "VelocityStretchMultiplier": 15,
+  "IsLowRes": false
+}

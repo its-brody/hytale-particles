@@ -1,0 +1,73 @@
+{
+  "RenderMode": "BlendAdd",
+  "ParticleRotationInfluence": "None",
+  "ParticleLifeSpan": {
+    "Min": 5.5,
+    "Max": 5.5
+  },
+  "ParticleRotateWithSpawner": true,
+  "TrailSpawnerPositionMultiplier": 0,
+  "TrailSpawnerRotationMultiplier": 0,
+  "Particle": {
+    "Texture": "Particles/Textures/Indicators/Warning_Wall_Base.png",
+    "ScaleRatioConstraint": "OneToOne",
+    "UVOption": "None",
+    "Animation": {
+      "0": {
+        "Opacity": 0,
+        "Color": "#ff0000"
+      },
+      "15": {
+        "Opacity": 1
+      },
+      "30": {
+        "Opacity": 0.25
+      },
+      "45": {
+        "Opacity": 1
+      },
+      "60": {
+        "Opacity": 0.25
+      },
+      "75": {
+        "Opacity": 1
+      },
+      "90": {
+        "Opacity": 0.25
+      },
+      "95": {
+        "Opacity": 0.25
+      },
+      "100": {
+        "Opacity": 0,
+        "Color": "#ff0000"
+      }
+    },
+    "SoftParticles": "Require",
+    "InitialAnimationFrame": {
+      "Opacity": 0.5,
+      "Scale": {
+        "X": {
+          "Min": 1.5,
+          "Max": 1.5
+        },
+        "Y": {
+          "Min": 1.5,
+          "Max": 1.5
+        }
+      }
+    },
+    "SoftParticlesFadeFactor": 1
+  },
+  "Shape": "Sphere",
+  "TotalParticles": {
+    "Min": 1,
+    "Max": 1
+  },
+  "SpawnRate": {
+    "Min": 100,
+    "Max": 100
+  },
+  "LinearFiltering": false,
+  "MaxConcurrentParticles": 1
+}

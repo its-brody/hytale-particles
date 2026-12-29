@@ -1,0 +1,182 @@
+{
+  "RenderMode": "Erosion",
+  "ParticleRotationInfluence": "Velocity",
+  "MaxConcurrentParticles": 80,
+  "ParticleLifeSpan": {
+    "Min": 2,
+    "Max": 5
+  },
+  "SpawnRate": {
+    "Min": 20,
+    "Max": 25
+  },
+  "Particle": {
+    "Texture": "Particles/Textures/Basic/Spark.png",
+    "ScaleRatioConstraint": "None",
+    "SoftParticles": "Disable",
+    "Animation": {
+      "0": {
+        "Opacity": 0,
+        "Scale": {
+          "X": {
+            "Min": 0,
+            "Max": 0
+          },
+          "Y": {
+            "Min": 0,
+            "Max": 0
+          }
+        },
+        "Rotation": {
+          "X": {
+            "Min": 0,
+            "Max": 0
+          },
+          "Y": {
+            "Min": 0,
+            "Max": 0
+          },
+          "Z": {
+            "Min": 0,
+            "Max": 0
+          }
+        },
+        "Color": "#996100"
+      },
+      "30": {
+        "Opacity": 1,
+        "Scale": {
+          "X": {
+            "Min": 1,
+            "Max": 1
+          },
+          "Y": {
+            "Min": 1,
+            "Max": 1
+          }
+        },
+        "Color": "#ae8f00"
+      },
+      "50": {
+        "Opacity": 1,
+        "Color": "#9f8f20"
+      },
+      "70": {
+        "Opacity": 1,
+        "Color": "#967720"
+      },
+      "80": {
+        "Opacity": 1,
+        "Color": "#996000"
+      },
+      "99": {
+        "Color": "#834100"
+      },
+      "100": {
+        "Opacity": 0,
+        "Scale": {
+          "X": {
+            "Min": 0,
+            "Max": 0
+          },
+          "Y": {
+            "Min": 0,
+            "Max": 0
+          }
+        },
+        "Rotation": {
+          "X": {
+            "Min": 30,
+            "Max": 270
+          },
+          "Y": {
+            "Min": 30,
+            "Max": 270
+          },
+          "Z": {
+            "Min": 30,
+            "Max": 270
+          }
+        }
+      }
+    },
+    "InitialAnimationFrame": {
+      "Scale": {
+        "X": {
+          "Min": 0.33,
+          "Max": 0.47
+        },
+        "Y": {
+          "Min": 0.33,
+          "Max": 0.47
+        }
+      },
+      "Opacity": 1,
+      "Rotation": {
+        "X": {
+          "Min": 0,
+          "Max": 360
+        },
+        "Y": {
+          "Min": 0,
+          "Max": 360
+        },
+        "Z": {
+          "Min": 0,
+          "Max": 360
+        }
+      }
+    },
+    "UVOption": "RandomFlipUV"
+  },
+  "Shape": "Cube",
+  "EmitOffset": {
+    "X": {
+      "Min": 0,
+      "Max": 6
+    },
+    "Y": {
+      "Min": 0,
+      "Max": 2
+    },
+    "Z": {
+      "Min": 0,
+      "Max": 6
+    }
+  },
+  "Attractors": [
+    {
+      "DampingMultiplier": {
+        "X": 0.01,
+        "Y": 0.94,
+        "Z": 0.01
+      },
+      "LinearAcceleration": {
+        "Y": 0.4
+      },
+      "RadialTangentAcceleration": 15,
+      "RadialTangentImpulse": 0.5,
+      "RadialAxis": {
+        "Y": 1
+      }
+    }
+  ],
+  "InitialVelocity": {
+    "Speed": {
+      "Min": 0.5,
+      "Max": 2
+    },
+    "Yaw": {
+      "Min": 10,
+      "Max": 40
+    },
+    "Pitch": {
+      "Min": 70,
+      "Max": 90
+    }
+  },
+  "TrailSpawnerPositionMultiplier": 1,
+  "TrailSpawnerRotationMultiplier": 1,
+  "ParticleRotateWithSpawner": true,
+  "LightInfluence": 0.33
+}

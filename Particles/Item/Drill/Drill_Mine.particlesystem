@@ -1,0 +1,29 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "Explosion_Fail_Sparks",
+      "PositionOffset": {
+        "Y": 0.3,
+        "Z": 0.5
+      }
+    },
+    {
+      "SpawnerId": "Drill_Smoke_Front",
+      "PositionOffset": {
+        "Z": 0.5,
+        "Y": 0.3
+      },
+      "StartDelay": 0.05
+    },
+    {
+      "SpawnerId": "Drill_Debris",
+      "PositionOffset": {
+        "Y": 0.4,
+        "Z": 0.5
+      }
+    }
+  ],
+  "BoundingRadius": 100.0,
+  "CullDistance": 100.0,
+  "IsImportant": false
+}

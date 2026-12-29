@@ -1,0 +1,75 @@
+{
+  "RenderMode": "BlendAdd",
+  "ParticleRotationInfluence": "None",
+  "LinearFiltering": false,
+  "LightInfluence": 0.0,
+  "ParticleRotateWithSpawner": true,
+  "ParticleLifeSpan": {
+    "Min": 1.7,
+    "Max": 1.7
+  },
+  "SpawnRate": {
+    "Min": 25,
+    "Max": 25
+  },
+  "Particle": {
+    "Texture": "Particles/Textures/Hunt/Indicator_Cone90.png",
+    "ScaleRatioConstraint": "None",
+    "Animation": {
+      "0": {
+        "Opacity": 0,
+        "Color": "#fba0f7"
+      },
+      "20": {},
+      "50": {
+        "Opacity": 0.1
+      },
+      "55": {
+        "Opacity": 0.2
+      },
+      "100": {
+        "Color": "#9056a7",
+        "Opacity": 0
+      }
+    },
+    "InitialAnimationFrame": {
+      "Rotation": {
+        "X": {
+          "Min": 90,
+          "Max": 90
+        }
+      },
+      "Scale": {
+        "X": {
+          "Min": 3,
+          "Max": 3
+        },
+        "Y": {
+          "Min": 3,
+          "Max": 3
+        }
+      }
+    },
+    "SoftParticles": "Disable"
+  },
+  "SpawnBurst": true,
+  "UseEmitDirection": false,
+  "TrailSpawnerPositionMultiplier": 1,
+  "TrailSpawnerRotationMultiplier": 1,
+  "UVMotion": {
+    "Texture": "Particles/Textures/UVMotion/FlowMapSmoke.png",
+    "Scale": 0.2,
+    "Strength": 0.2,
+    "SpeedY": 0.2,
+    "StrengthCurveType": "IncreaseLinear"
+  },
+  "Attractors": [
+    {}
+  ],
+  "Shape": "Sphere",
+  "TotalParticles": {
+    "Min": 1,
+    "Max": 1
+  },
+  "MaxConcurrentParticles": 1
+}

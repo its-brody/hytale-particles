@@ -1,0 +1,70 @@
+{
+  "$Comment": "Creates an inner circular layer to form a scorching hot crater on the ground that cools down over time. Lingers for several seconds.",
+  "Particle": {
+    "Texture": "Particles/Textures/Circles/Smoke.png",
+    "Animation": {
+      "0": {
+        "Opacity": 0,
+        "Color": "#fee901"
+      },
+      "3": {
+        "Color": "#fee901",
+        "Opacity": 1
+      },
+      "20": {
+        "Color": "#ff5700"
+      },
+      "35": {
+        "Color": "#3a210a"
+      },
+      "80": {
+        "Opacity": 1
+      },
+      "100": {
+        "Opacity": 0,
+        "Color": "#331d09"
+      }
+    },
+    "InitialAnimationFrame": {
+      "Scale": {
+        "X": {
+          "Min": 1,
+          "Max": 1
+        }
+      },
+      "Opacity": 0.5,
+      "Rotation": {
+        "X": {
+          "Min": 90,
+          "Max": 90
+        },
+        "Z": {
+          "Min": 180,
+          "Max": 180
+        }
+      }
+    },
+    "ScaleRatioConstraint": "OneToOne",
+    "SoftParticles": "Disable"
+  },
+  "SpawnRate": {
+    "Min": 1,
+    "Max": 1
+  },
+  "MaxConcurrentParticles": 1,
+  "TotalParticles": {
+    "Min": 1,
+    "Max": 1
+  },
+  "ParticleLifeSpan": {
+    "Min": 10,
+    "Max": 10
+  },
+  "RenderMode": "Erosion",
+  "ParticleRotationInfluence": "None",
+  "TrailSpawnerPositionMultiplier": 1,
+  "TrailSpawnerRotationMultiplier": 1,
+  "SpawnBurst": true,
+  "ParticleRotateWithSpawner": true,
+  "CameraOffset": -0.01
+}

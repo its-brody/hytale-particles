@@ -1,0 +1,10 @@
+{
+  "$Comment": "Doorway-sized red warning barrier: the Dungeon_Goblin_Energy_Barrier_Red flash on the same 15x15 quad and UV scale as Dungeon_Goblin_Energy_Barrier_Reveal, so it covers a full arena entrance the way the green reveal does. Lives 5 s so the flash keeps time with the door warning sound and fades out before the green reveal. No position offset: play it with the reveal's transform and it lands on the same plane.",
+  "Spawners": [
+    {
+      "SpawnerId": "Dungeon_Goblin_Energy_Barrier_Red_Large"
+    }
+  ],
+  "IsImportant": true,
+  "CullDistance": 64
+}

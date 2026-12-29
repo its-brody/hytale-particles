@@ -1,0 +1,112 @@
+{
+  "RenderMode": "BlendLinear",
+  "ParticleRotationInfluence": "None",
+  "ParticleRotateWithSpawner": true,
+  "SpawnRate": {
+    "Min": 1,
+    "Max": 1
+  },
+  "Particle": {
+    "Texture": "Particles/Textures/Weather/Aurora.png",
+    "ScaleRatioConstraint": "None",
+    "Animation": {
+      "0": {
+        "Opacity": 0,
+        "Color": "#7d0000"
+      },
+      "7": {
+        "Opacity": 0.5,
+        "Color": "#ff0000"
+      },
+      "14": {
+        "Opacity": 0.1,
+        "Color": "#7d0000"
+      },
+      "21": {
+        "Opacity": 0.5,
+        "Color": "#ff0000"
+      },
+      "29": {
+        "Opacity": 0.1,
+        "Color": "#7d0000"
+      },
+      "36": {
+        "Opacity": 0.5,
+        "Color": "#ff0000"
+      },
+      "43": {
+        "Opacity": 0.1,
+        "Color": "#7d0000"
+      },
+      "50": {
+        "Opacity": 0.5,
+        "Color": "#ff0000"
+      },
+      "57": {
+        "Opacity": 0.1,
+        "Color": "#7d0000"
+      },
+      "64": {
+        "Opacity": 0.5,
+        "Color": "#ff0000"
+      },
+      "71": {
+        "Opacity": 0.1,
+        "Color": "#7d0000"
+      },
+      "79": {
+        "Opacity": 0.5,
+        "Color": "#ff0000"
+      },
+      "93": {
+        "Opacity": 0.7,
+        "Color": "#ff0000"
+      },
+      "100": {
+        "Opacity": 0,
+        "Color": "#7d0000"
+      }
+    },
+    "InitialAnimationFrame": {
+      "Scale": {
+        "X": {
+          "Min": 1.7,
+          "Max": 1.7
+        },
+        "Y": {
+          "Min": 1.9,
+          "Max": 1.9
+        }
+      },
+      "Opacity": 1,
+      "Rotation": {
+        "Min": 80,
+        "Max": 80
+      }
+    },
+    "UVOption": "RandomFlipU"
+  },
+  "TrailSpawnerRotationMultiplier": 0,
+  "TrailSpawnerPositionMultiplier": 0,
+  "UVMotion": {
+    "Texture": "Particles/Textures/UVMotion/FlowMap3.png",
+    "Strength": 25,
+    "Scale": 2.56,
+    "StrengthCurveType": "Constant",
+    "SpeedX": 0.01,
+    "SpeedY": 0.03,
+    "AddRandomUVOffset": true
+  },
+  "Shape": "Sphere",
+  "SpawnBurst": true,
+  "LinearFiltering": true,
+  "TotalParticles": {
+    "Min": 1,
+    "Max": 1
+  },
+  "MaxConcurrentParticles": 1,
+  "ParticleLifeSpan": {
+    "Min": 7,
+    "Max": 7
+  }
+}

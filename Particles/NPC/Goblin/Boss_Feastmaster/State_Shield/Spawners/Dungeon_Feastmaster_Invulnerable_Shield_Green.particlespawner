@@ -1,0 +1,81 @@
+{
+ "RenderMode": "BlendAdd",
+ "ParticleRotationInfluence": "Velocity",
+ "ParticleLifeSpan": {
+  "Min": 2,
+  "Max": 2
+ },
+ "TrailSpawnerPositionMultiplier": 0,
+ "TrailSpawnerRotationMultiplier": 0,
+ "Particle": {
+  "Texture": "Particles/Textures/Circles/Circle_Fading.png",
+  "ScaleRatioConstraint": "OneToOne",
+  "UVOption": "RandomFlipUV",
+  "Animation": {
+   "0": {
+    "Opacity": 0,
+    "Color": "#8a9410"
+   },
+   "20": {
+    "Opacity": 1
+   },
+   "80": {
+    "Opacity": 1
+   },
+   "100": {
+    "Opacity": 0,
+    "Color": "#636800"
+   }
+  },
+  "SoftParticles": "Enable",
+  "InitialAnimationFrame": {
+   "Opacity": 0.028,
+   "Scale": {
+    "X": {
+     "Min": 2,
+     "Max": 2
+    }
+   }
+  },
+  "SoftParticlesFadeFactor": 1
+ },
+ "Shape": "Sphere",
+ "SpawnRate": {
+  "Min": 12,
+  "Max": 12
+ },
+ "MaxConcurrentParticles": 50,
+ "InitialVelocity": {
+  "Speed": {
+   "Min": 0.01,
+   "Max": 0.01
+  }
+ },
+ "UVMotion": {
+  "Texture": "Particles/Textures/UVMotion/FlowMapSmoke.png",
+  "SpeedX": 0,
+  "SpeedY": 0.3,
+  "Scale": 2,
+  "Strength": 4
+ },
+ "EmitOffset": {
+  "X": {
+   "Min": 2,
+   "Max": 2
+  },
+  "Z": {
+   "Min": 2,
+   "Max": 2
+  },
+  "Y": {
+   "Min": 2,
+   "Max": 2
+  }
+ },
+ "UseEmitDirection": true,
+ "IsLowRes": true,
+ "CameraOffset": -0.1,
+ "ParticleRotateWithSpawner": true,
+ "LinearFiltering": true,
+ "$Comment": "Green panel layer of the Feastmaster feeding shield."
+}

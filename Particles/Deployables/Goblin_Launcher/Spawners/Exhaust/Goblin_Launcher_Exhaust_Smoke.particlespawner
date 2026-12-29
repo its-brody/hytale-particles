@@ -1,0 +1,109 @@
+{
+  "Particle": {
+    "Texture": "Particles/Textures/Rnd/Mushroom_Cloud.png",
+    "ScaleRatioConstraint": "None",
+    "Animation": {
+      "0": {
+        "Opacity": 1,
+        "Color": "#303030",
+        "FrameIndex": {
+          "Min": 0,
+          "Max": 0
+        }
+      },
+      "15": {
+        "FrameIndex": {
+          "Min": 1,
+          "Max": 1
+        },
+        "Opacity": 1
+      },
+      "30": {
+        "FrameIndex": {
+          "Min": 2,
+          "Max": 2
+        },
+        "Opacity": 1
+      },
+      "45": {
+        "FrameIndex": {
+          "Min": 3,
+          "Max": 3
+        },
+        "Opacity": 1
+      },
+      "60": {
+        "FrameIndex": {
+          "Min": 4,
+          "Max": 4
+        },
+        "Opacity": 1
+      },
+      "75": {
+        "FrameIndex": {
+          "Min": 5,
+          "Max": 5
+        },
+        "Opacity": 1
+      },
+      "90": {
+        "Opacity": 0,
+        "Color": "#141414",
+        "FrameIndex": {
+          "Min": 6,
+          "Max": 6
+        }
+      }
+    },
+    "InitialAnimationFrame": {
+      "Opacity": 1,
+      "Color": "#ffffff",
+      "Scale": {
+        "X": {
+          "Min": 0.6,
+          "Max": 0.6
+        },
+        "Y": {
+          "Min": 0.7,
+          "Max": 0.7
+        }
+      },
+      "FrameIndex": {
+        "Min": 0,
+        "Max": 0
+      }
+    },
+    "SoftParticles": "Enable",
+    "FrameSize": {
+      "Width": 256,
+      "Height": 256
+    },
+    "UseSpriteBlending": true,
+    "UVOption": "FlipV"
+  },
+  "SpawnRate": {
+    "Min": 1,
+    "Max": 1
+  },
+  "MaxConcurrentParticles": 1,
+  "TotalParticles": {
+    "Min": 1,
+    "Max": 1
+  },
+  "ParticleLifeSpan": {
+    "Min": 0.6,
+    "Max": 0.6
+  },
+  "RenderMode": "BlendLinear",
+  "ParticleRotationInfluence": "BillboardVelocity",
+  "ParticleRotateWithSpawner": true,
+  "TrailSpawnerPositionMultiplier": 0,
+  "TrailSpawnerRotationMultiplier": 0,
+  "SpawnBurst": true,
+  "InitialVelocity": {
+    "Speed": {
+      "Min": 0.01,
+      "Max": 0.01
+    }
+  }
+}

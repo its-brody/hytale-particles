@@ -1,0 +1,18 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "Gobliterator_Stalactite_Warning_Circle",
+      "PositionOffset": {
+        "Y": 0.2
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Stalactite_Warning_Circle_Fill",
+      "PositionOffset": {
+        "Y": 0.1
+      }
+    }
+  ],
+  "IsImportant": true,
+  "CullDistance": 128
+}

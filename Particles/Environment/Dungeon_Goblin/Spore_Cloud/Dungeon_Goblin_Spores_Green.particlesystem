@@ -1,0 +1,12 @@
+{
+  "$Comment": "Creates a small cloud of green mushroom spores with occasional glowing spores.",
+  "Spawners": [
+    {
+      "SpawnerId": "Dungeon_Goblin_Spores_Green"
+    },
+    {
+      "SpawnerId": "Dungeon_Goblin_Spores_Green2"
+    }
+  ],
+  "CullDistance": 40
+}

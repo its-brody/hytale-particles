@@ -1,0 +1,87 @@
+{
+  "$Comment": "Creates rising green rings to indicate that the goblin launcher is ready to fire.",
+  "RenderMode": "BlendAdd",
+  "ParticleRotationInfluence": "None",
+  "MaxConcurrentParticles": 4,
+  "ParticleLifeSpan": {
+    "Min": 0.6,
+    "Max": 0.6
+  },
+  "SpawnRate": {
+    "Min": 1,
+    "Max": 1
+  },
+  "Particle": {
+    "Texture": "Particles/Textures/Rnd/Totem_Slow_Circle1.png",
+    "ScaleRatioConstraint": "OneToOne",
+    "SoftParticles": "Disable",
+    "Animation": {
+      "0": {
+        "Opacity": 0,
+        "Scale": {
+          "X": {
+            "Min": 1,
+            "Max": 1
+          }
+        },
+        "Color": "#ffb500"
+      },
+      "30": {
+        "Opacity": 1
+      },
+      "50": {},
+      "80": {},
+      "100": {
+        "Opacity": 0,
+        "Color": "#fff200",
+        "Scale": {
+          "X": {
+            "Min": 1.1,
+            "Max": 1.1
+          }
+        }
+      }
+    },
+    "InitialAnimationFrame": {
+      "Scale": {
+        "X": {
+          "Min": 0.1,
+          "Max": 0.1
+        }
+      },
+      "Opacity": 1,
+      "Rotation": {
+        "X": {
+          "Min": 90,
+          "Max": 90
+        }
+      }
+    },
+    "UVOption": "None",
+    "CameraNearFadeStartDistance": 2,
+    "CameraNearFadeEndDistance": 4
+  },
+  "Shape": "Sphere",
+  "TrailSpawnerPositionMultiplier": 0,
+  "TrailSpawnerRotationMultiplier": 0,
+  "ParticleCollision": {
+    "BlockType": "None"
+  },
+  "ParticleRotateWithSpawner": true,
+  "InitialVelocity": {
+    "Speed": {
+      "Min": 1,
+      "Max": 1
+    },
+    "Pitch": {
+      "Min": 90,
+      "Max": 90
+    }
+  },
+  "WaveDelay": {
+    "Min": 0.25,
+    "Max": 0.25
+  },
+  "SpawnBurst": true,
+  "LinearFiltering": true
+}

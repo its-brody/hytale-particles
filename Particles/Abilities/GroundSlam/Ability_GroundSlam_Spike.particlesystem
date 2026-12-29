@@ -1,0 +1,84 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "Ability_GroundSlam_Debris"
+    },
+    {
+      "SpawnerId": "Ability_GroundSlam_Crack_Center",
+      "PositionOffset": {
+        "Y": -0.05
+      }
+    },
+    {
+      "SpawnerId": "Ability_GroundSlam_Spark",
+      "RotationOffset": {
+        "Pitch": 90
+      }
+    },
+    {
+      "SpawnerId": "Ability_GroundSlam_Shockwave1"
+    },
+    {
+      "SpawnerId": "Ability_GroundSlam_Shockwave2",
+      "PositionOffset": {
+        "X": 0,
+        "Y": 0
+      }
+    },
+    {
+      "SpawnerId": "Ability_GroundSlam_Shockwave3"
+    },
+    {
+      "SpawnerId": "Ability_GroundSlam_Spike_Main",
+      "PositionOffset": {
+        "Y": 0.2
+      }
+    },
+    {
+      "SpawnerId": "Ability_GroundSlam_Spike_Side"
+    },
+    {
+      "SpawnerId": "Ability_GroundSlam_Debris_End",
+      "StartDelay": 0.2,
+      "PositionOffset": {
+        "Y": 0.5
+      }
+    },
+    {
+      "SpawnerId": "Ability_GroundSlam_Spike_Side_Big"
+    },
+    {
+      "SpawnerId": "Ability_GroundSlam_Spike_Side_Big_Sparse"
+    },
+    {
+      "SpawnerId": "Ability_GroundSlam_Dust"
+    },
+    {
+      "SpawnerId": "Ability_GroundSlam_Debris_End2",
+      "StartDelay": 0.45,
+      "PositionOffset": {
+        "Y": 0.2
+      },
+      "FixedRotation": false
+    },
+    {
+      "SpawnerId": "Ability_GroundSlam_Shockwave_Debris"
+    },
+    {
+      "SpawnerId": "Ability_GroundSlam_Shockwave_Debris",
+      "PositionOffset": {
+        "Y": -0.1
+      }
+    },
+    {
+      "SpawnerId": "Ability_GroundSlam_Shockwave_Ring"
+    },
+    {
+      "SpawnerId": "Example_Glow_Front"
+    },
+    {
+      "SpawnerId": "GroundSlam_Sparks_Wide"
+    }
+  ],
+  "IsImportant": false
+}

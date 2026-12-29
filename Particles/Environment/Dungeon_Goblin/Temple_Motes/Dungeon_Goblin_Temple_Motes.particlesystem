@@ -1,0 +1,30 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "Dungeon_Goblin_Temple_Motes_Orange",
+      "PositionOffset": {
+        "Y": 9
+      }
+    },
+    {
+      "SpawnerId": "Dungeon_Goblin_Temple_Motes_Orange2",
+      "PositionOffset": {
+        "Y": 9
+      }
+    },
+    {
+      "SpawnerId": "Dungeon_Goblin_Temple_Motes_Yellow",
+      "PositionOffset": {
+        "Y": 9
+      }
+    },
+    {
+      "SpawnerId": "Dungeon_Goblin_Temple_Motes_Yellow2",
+      "PositionOffset": {
+        "Y": 9
+      }
+    }
+  ],
+  "CullDistance": 32,
+  "BoundingRadius": 16
+}

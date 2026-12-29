@@ -1,0 +1,109 @@
+{
+  "RenderMode": "BlendAdd",
+  "ParticleRotationInfluence": "BillboardVelocity",
+  "LinearFiltering": true,
+  "LightInfluence": 0,
+  "ParticleRotateWithSpawner": true,
+  "MaxConcurrentParticles": 22,
+  "ParticleLifeSpan": {
+    "Min": 3,
+    "Max": 5
+  },
+  "SpawnRate": {
+    "Min": 7,
+    "Max": 15
+  },
+  "Attractors": [
+    {
+      "RadialTangentAcceleration": 30,
+      "RadialAxis": {
+        "Y": 1
+      },
+      "RadialAcceleration": -8,
+      "DampingMultiplier": {
+        "X": 0.9,
+        "Z": 0.9,
+        "Y": 0.9
+      }
+    }
+  ],
+  "$Comment": "Smol sparks for the circle portal",
+  "EmitOffset": {
+    "X": {
+      "Min": 12,
+      "Max": 18
+    },
+    "Z": {
+      "Min": 12,
+      "Max": 18
+    },
+    "Y": {
+      "Min": 12,
+      "Max": 18
+    }
+  },
+  "Particle": {
+    "Texture": "Particles/Textures/Rnd/Beam2.png",
+    "ScaleRatioConstraint": "None",
+    "UVOption": "RandomFlipU",
+    "Animation": {
+      "0": {
+        "Opacity": 0.0,
+        "Color": "#313e95",
+        "Scale": {
+          "X": {
+            "Min": 0.5,
+            "Max": 0.5
+          },
+          "Y": {
+            "Min": 0.5,
+            "Max": 0.5
+          }
+        }
+      },
+      "20": {
+        "Opacity": 1.0
+      },
+      "60": {
+        "Opacity": 0.7,
+        "Color": "#3c6aff"
+      },
+      "100": {
+        "Scale": {
+          "X": {
+            "Min": 0.5,
+            "Max": 0.5
+          },
+          "Y": {
+            "Min": 1,
+            "Max": 1
+          }
+        },
+        "Opacity": 0,
+        "Color": "#1911a6"
+      }
+    },
+    "InitialAnimationFrame": {
+      "Scale": {
+        "X": {
+          "Min": 4,
+          "Max": 8
+        },
+        "Y": {
+          "Min": 14,
+          "Max": 18
+        }
+      },
+      "Opacity": 0.084
+    }
+  },
+  "UVMotion": {
+    "Texture": "Particles/Textures/UVMotion/FlowMap3.png",
+    "Scale": 1.36,
+    "Strength": 6.6,
+    "StrengthCurveType": "Constant",
+    "SpeedY": 2.0
+  },
+  "TrailSpawnerRotationMultiplier": 1,
+  "TrailSpawnerPositionMultiplier": 1
+}

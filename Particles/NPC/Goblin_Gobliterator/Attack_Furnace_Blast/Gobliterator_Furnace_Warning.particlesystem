@@ -1,0 +1,26 @@
+{
+  "$Comment": "Creates a circular damage indicator with a defined edge. Scale is controlled via the interaction to sync with hit selector. Recommended scale is selector MaxRadius plus half of selector Width plus 0.05.",
+  "Spawners": [
+    {
+      "SpawnerId": "Gobliterator_Furnace_Indicator",
+      "PositionOffset": {
+        "Y": 0.02
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Furnace_Indicator_Fill",
+      "PositionOffset": {
+        "Y": 0.02
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Furnace_Indicator_Edge",
+      "PositionOffset": {
+        "Y": 0.015
+      }
+    }
+  ],
+  "LifeSpan": 1.5,
+  "CullDistance": 128,
+  "IsImportant": true
+}

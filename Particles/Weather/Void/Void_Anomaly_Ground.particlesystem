@@ -1,0 +1,10 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "Void_Smoke_Ground"
+    },
+    {
+      "SpawnerId": "Void_Ground_Fumes"
+    }
+  ]
+}

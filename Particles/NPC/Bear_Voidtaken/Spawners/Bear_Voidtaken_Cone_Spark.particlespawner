@@ -1,0 +1,100 @@
+{
+  "RenderMode": "Erosion",
+  "ParticleRotationInfluence": "BillboardVelocity",
+  "LinearFiltering": false,
+  "LightInfluence": 0.0,
+  "ParticleRotateWithSpawner": false,
+  "ParticleLifeSpan": {
+    "Min": 0.5,
+    "Max": 1.4
+  },
+  "SpawnRate": {
+    "Min": 45,
+    "Max": 45
+  },
+  "Particle": {
+    "Texture": "Particles/Textures/Basic/Glow_Direction.png",
+    "Animation": {
+      "0": {
+        "Opacity": 0,
+        "Color": "#ffb2fb"
+      },
+      "20": {
+        "Opacity": 1
+      },
+      "100": {
+        "Color": "#fba0f7",
+        "Opacity": 0
+      }
+    },
+    "FrameSize": {
+      "Width": 32,
+      "Height": 32
+    },
+    "SoftParticles": "Require",
+    "InitialAnimationFrame": {
+      "Scale": {
+        "X": {
+          "Min": 0.25,
+          "Max": 0.25
+        },
+        "Y": {
+          "Min": 1,
+          "Max": 1
+        }
+      },
+      "Rotation": {
+        "Z": {
+          "Min": 180,
+          "Max": 180
+        }
+      }
+    },
+    "ScaleRatioConstraint": "None"
+  },
+  "SpawnBurst": true,
+  "InitialVelocity": {
+    "Speed": {
+      "Min": 5,
+      "Max": 45
+    },
+    "Yaw": {
+      "Min": -45,
+      "Max": 45
+    },
+    "Pitch": {
+      "Max": 20
+    }
+  },
+  "UseEmitDirection": false,
+  "TrailSpawnerPositionMultiplier": 1,
+  "TrailSpawnerRotationMultiplier": 1,
+  "UVMotion": {
+    "Texture": "Particles/Textures/UVMotion/FlowMapSmoke.png",
+    "Scale": 0.44,
+    "Strength": 0.8,
+    "SpeedY": 0.64,
+    "StrengthCurveType": "IncreaseLinear"
+  },
+  "EmitOffset": {
+    "Z": {
+      "Max": 0.5
+    }
+  },
+  "Attractors": [
+    {
+      "DampingMultiplier": {
+        "X": 0.75,
+        "Y": 0.75,
+        "Z": 0.75
+      },
+      "RadialTangentImpulse": 0.5
+    }
+  ],
+  "Shape": "Sphere",
+  "TotalParticles": {
+    "Min": 45,
+    "Max": 45
+  },
+  "MaxConcurrentParticles": 45
+}

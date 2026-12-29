@@ -1,0 +1,138 @@
+{
+  "$Comment": "Creates large yellow electricity that displays around the bright glow effect during the explosion.",
+  "RenderMode": "Erosion",
+  "ParticleRotationInfluence": "Velocity",
+  "MaxConcurrentParticles": 33,
+  "ParticleLifeSpan": {
+    "Min": 0.66,
+    "Max": 0.8
+  },
+  "SpawnRate": {
+    "Min": 3,
+    "Max": 5
+  },
+  "Particle": {
+    "Texture": "Particles/Textures/Rnd/LightningArch.png",
+    "ScaleRatioConstraint": "None",
+    "SoftParticles": "Enable",
+    "Animation": {
+      "0": {
+        "Color": "#ffebab",
+        "Scale": {
+          "X": {
+            "Min": 1,
+            "Max": 1
+          },
+          "Y": {
+            "Min": 1,
+            "Max": 1
+          }
+        },
+        "Opacity": 1
+      },
+      "25": {
+        "Opacity": 0.9375
+      },
+      "30": {
+        "Color": "#ffe494",
+        "Opacity": 0
+      },
+      "31": {},
+      "50": {
+        "Color": "#ffe28c",
+        "Opacity": 0.75
+      },
+      "70": {
+        "Color": "#fff090",
+        "Opacity": 0
+      },
+      "71": {},
+      "75": {
+        "Opacity": 0.4375
+      },
+      "80": {
+        "Color": "#ffe69a"
+      },
+      "100": {
+        "Color": "#f7d773",
+        "Scale": {
+          "X": {
+            "Min": 1,
+            "Max": 1
+          },
+          "Y": {
+            "Min": 3,
+            "Max": 4
+          }
+        },
+        "Opacity": 0
+      }
+    },
+    "InitialAnimationFrame": {
+      "Scale": {
+        "X": {
+          "Min": 1,
+          "Max": 2
+        },
+        "Y": {
+          "Min": 0.5,
+          "Max": 0.7
+        }
+      },
+      "Opacity": 1,
+      "FrameIndex": {
+        "Min": 0,
+        "Max": 2
+      },
+      "Rotation": {
+        "Y": {
+          "Min": 90,
+          "Max": 90
+        }
+      }
+    },
+    "UVOption": "RandomFlipU",
+    "FrameSize": {
+      "Width": 128,
+      "Height": 128
+    }
+  },
+  "IsLowRes": false,
+  "Shape": "Sphere",
+  "ParticleRotateWithSpawner": true,
+  "TrailSpawnerPositionMultiplier": 0,
+  "TrailSpawnerRotationMultiplier": 0,
+  "EmitOffset": {
+    "X": {
+      "Min": 3,
+      "Max": 3
+    },
+    "Z": {
+      "Min": 3,
+      "Max": 3
+    }
+  },
+  "UVMotion": {
+    "Texture": "Particles/Textures/UVMotion/FlowMapSmoke.png",
+    "Scale": 1.4,
+    "Strength": 4,
+    "SpeedX": 0.2,
+    "SpeedY": 1
+  },
+  "SpawnBurst": true,
+  "WaveDelay": {
+    "Min": 0.1,
+    "Max": 0.2
+  },
+  "TotalParticles": {
+    "Min": 33,
+    "Max": 33
+  },
+  "InitialVelocity": {
+    "Speed": {
+      "Min": 0.01,
+      "Max": 0.01
+    }
+  },
+  "UseEmitDirection": true
+}

@@ -1,0 +1,16 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "Cosmetic_Aurora_Cape_Wide"
+    },
+    {
+      "SpawnerId": "Cosmetic_Aurora_Cape",
+      "PositionOffset": {
+        "X": 0,
+        "Y": 0.28,
+        "Z": 0
+      }
+    }
+  ],
+  "CullDistance": 30
+}

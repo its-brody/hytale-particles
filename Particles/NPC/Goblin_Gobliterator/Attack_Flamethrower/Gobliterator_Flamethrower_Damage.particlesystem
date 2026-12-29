@@ -1,0 +1,14 @@
+{
+  "IsImportant": true,
+  "LifeSpan": 4,
+  "CullDistance": 128,
+  "Spawners": [
+    {
+      "SpawnerId": "Gobliterator_Flamethrower_Damage_Line",
+      "PositionOffset": {
+        "Y": 0.01
+      },
+      "StartDelay": 0.2
+    }
+  ]
+}

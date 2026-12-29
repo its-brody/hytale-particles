@@ -1,0 +1,22 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "Goblin_Decorative_Sparks",
+      "PositionOffset": {
+        "Z": 0.6,
+        "X": 0.5
+      }
+    },
+    {
+      "SpawnerId": "GoblinBreach_CrackSpark",
+      "RotationOffset": {
+        "Yaw": -90
+      },
+      "PositionOffset": {
+        "Y": 0.2,
+        "Z": 0.4,
+        "X": 0.5
+      }
+    }
+  ]
+}

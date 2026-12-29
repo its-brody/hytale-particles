@@ -1,0 +1,134 @@
+{
+  "RenderMode": "BlendAdd",
+  "EmitOffset": {
+    "X": {
+      "Min": 0,
+      "Max": 0.19
+    },
+    "Y": {
+      "Min": 0,
+      "Max": 0.15
+    },
+    "Z": {
+      "Min": 0,
+      "Max": 0.18
+    }
+  },
+  "ParticleRotationInfluence": "Billboard",
+  "LinearFiltering": true,
+  "MaxConcurrentParticles": 8,
+  "ParticleLifeSpan": {
+    "Min": 2.3333333333333335,
+    "Max": 2.5
+  },
+  "ParticleRotateWithSpawner": false,
+  "TrailSpawnerPositionMultiplier": 0,
+  "SpawnRate": {
+    "Min": 1,
+    "Max": 2
+  },
+  "InitialVelocity": {},
+  "ParticleCollision": {
+    "BlockType": "None",
+    "Action": "Expire"
+  },
+  "Particle": {
+    "Texture": "Particles/Textures/Shapes/Bubble.png",
+    "FrameSize": {
+      "Width": 64,
+      "Height": 64
+    },
+    "Animation": {
+      "0": {
+        "Scale": {
+          "X": {
+            "Min": 0.37,
+            "Max": 0.37
+          },
+          "Y": {
+            "Min": 1,
+            "Max": 1
+          }
+        },
+        "Opacity": 0
+      },
+      "10": {
+        "Opacity": 1
+      },
+      "30": {
+        "Scale": {
+          "X": {
+            "Min": 0.65,
+            "Max": 0.51
+          },
+          "Y": {
+            "Min": 3,
+            "Max": 2
+          }
+        }
+      },
+      "60": {
+        "Scale": {
+          "X": {
+            "Min": 0.93,
+            "Max": 0.65
+          },
+          "Y": {
+            "Min": 5,
+            "Max": 3
+          }
+        }
+      },
+      "90": {
+        "Scale": {
+          "X": {
+            "Min": 1.21,
+            "Max": 0.79
+          },
+          "Y": {
+            "Min": 7,
+            "Max": 4
+          }
+        },
+        "Opacity": 1
+      },
+      "100": {
+        "Opacity": 0
+      }
+    },
+    "InitialAnimationFrame": {
+      "Scale": {
+        "X": {
+          "Min": 0.03,
+          "Max": 0.1
+        },
+        "Y": {
+          "Min": 0.1,
+          "Max": 0.2
+        }
+      },
+      "Opacity": 0.216,
+      "Color": "#52c8ff"
+    },
+    "CollisionAnimationFrame": {
+      "Opacity": 1
+    },
+    "SoftParticles": "Enable"
+  },
+  "Attractors": [
+    {
+      "DampingMultiplier": {
+        "X": 0.8,
+        "Y": 0.8,
+        "Z": 0.8
+      },
+      "LinearAcceleration": {
+        "X": 0,
+        "Y": 0.09,
+        "Z": 0
+      }
+    }
+  ],
+  "Shape": "Cube",
+  "LightInfluence": 0
+}

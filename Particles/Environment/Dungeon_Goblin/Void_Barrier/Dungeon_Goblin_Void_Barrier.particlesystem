@@ -1,0 +1,10 @@
+{
+  "$Comment": "Creates a void barrier. Only becomes visible when a player collides with the void barrier trigger volume.",
+  "Spawners": [
+    {
+      "SpawnerId": "Dungeon_Goblin_Void_Barrier"
+    }
+  ],
+  "IsImportant": true,
+  "CullDistance": 64
+}

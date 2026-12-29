@@ -1,0 +1,214 @@
+{
+  "$Comment": "Creates a huge explosion with a lingering electric glow and flaming balls that fly outwards.",
+  "Spawners": [
+    {
+      "SpawnerId": "Gobliterator_Self_Destruct_Mushroom",
+      "PositionOffset": {
+        "Y": 6
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Self_Destruct_Explosion_Lines"
+    },
+    {
+      "SpawnerId": "Gobliterator_Self_Destruct_Shockwave"
+    },
+    {
+      "SpawnerId": "Gobliterator_Self_Destruct_Shockwave2"
+    },
+    {
+      "SpawnerId": "Gobliterator_Self_Destruct_Shockwave3"
+    },
+    {
+      "SpawnerId": "Gobliterator_Self_Destruct_Shockwave_Ground",
+      "PositionOffset": {
+        "Y": 0.02
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Self_Destruct_Shockwave_Ground2",
+      "PositionOffset": {
+        "Y": 0.02
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Self_Destruct_Shockwave_Ground3",
+      "PositionOffset": {
+        "Y": 0.02
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Self_Destruct_Smoke",
+      "StartDelay": 1.6
+    },
+    {
+      "SpawnerId": "Gobliterator_Self_Destruct_Electricity",
+      "StartDelay": 0.4
+    },
+    {
+      "SpawnerId": "Gobliterator_Self_Destruct_Electricity2"
+    },
+    {
+      "SpawnerId": "Gobliterator_Self_Destruct_Cracks_Linger",
+      "PositionOffset": {
+        "Y": 0.02
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Self_Destruct_Cracks_Linger2",
+      "PositionOffset": {
+        "Y": 0.03
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Self_Destruct_Cracks_Linger3",
+      "PositionOffset": {
+        "Y": 0.03
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Self_Destruct_Explosion_Glow"
+    },
+    {
+      "SpawnerId": "Gobliterator_Self_Destruct_Explosion_Glow2"
+    },
+    {
+      "SpawnerId": "Gobliterator_Self_Destruct_Explosion_Glow3",
+      "PositionOffset": {
+        "Y": 0.04
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Self_Destruct_Sparks",
+      "PositionOffset": {
+        "Y": 1.5
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Self_Destruct_Explosion_Debris"
+    },
+    {
+      "SpawnerId": "Gobliterator_Self_Destruct_Explosion_Debris2"
+    },
+    {
+      "SpawnerId": "Gobliterator_Self_Destruct_Explosion_Flyoff",
+      "InitialVelocity": {
+        "Speed": {
+          "Min": 17,
+          "Max": 21
+        },
+        "Pitch": {
+          "Min": 60,
+          "Max": 80
+        },
+        "Yaw": {
+          "Min": 0,
+          "Max": 360
+        }
+      },
+      "Attractors": [
+        {
+          "Position": {
+            "Y": 3
+          },
+          "RadialAcceleration": 1,
+          "LinearAcceleration": {
+            "Y": -55
+          },
+          "DampingMultiplier": {
+            "X": 1.01,
+            "Y": 0.99,
+            "Z": 1.01
+          }
+        }
+      ],
+      "TotalSpawners": 5,
+      "MaxConcurrent": 5,
+      "SpawnRate": {
+        "Min": 1000,
+        "Max": 1000
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Self_Destruct_Explosion_Flyoff2",
+      "InitialVelocity": {
+        "Speed": {
+          "Min": 23,
+          "Max": 26
+        },
+        "Pitch": {
+          "Min": 60,
+          "Max": 80
+        },
+        "Yaw": {
+          "Min": 0,
+          "Max": 360
+        }
+      },
+      "Attractors": [
+        {
+          "Position": {
+            "Y": 3
+          },
+          "RadialAcceleration": 1,
+          "LinearAcceleration": {
+            "Y": -55
+          },
+          "DampingMultiplier": {
+            "X": 1.01,
+            "Y": 0.99,
+            "Z": 1.01
+          }
+        }
+      ],
+      "TotalSpawners": 6,
+      "MaxConcurrent": 6,
+      "SpawnRate": {
+        "Min": 1000,
+        "Max": 1000
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Self_Destruct_Explosion_Flyoff3",
+      "InitialVelocity": {
+        "Speed": {
+          "Min": 25,
+          "Max": 30
+        },
+        "Pitch": {
+          "Min": 60,
+          "Max": 80
+        },
+        "Yaw": {
+          "Min": 0,
+          "Max": 360
+        }
+      },
+      "Attractors": [
+        {
+          "Position": {
+            "Y": 3
+          },
+          "RadialAcceleration": 1,
+          "LinearAcceleration": {
+            "Y": -50
+          },
+          "DampingMultiplier": {
+            "X": 1.01,
+            "Y": 1,
+            "Z": 1.01
+          }
+        }
+      ],
+      "TotalSpawners": 8,
+      "MaxConcurrent": 8,
+      "SpawnRate": {
+        "Min": 1000,
+        "Max": 1000
+      }
+    }
+  ],
+  "IsImportant": true,
+  "CullDistance": 128,
+  "LifeSpan": 5
+}

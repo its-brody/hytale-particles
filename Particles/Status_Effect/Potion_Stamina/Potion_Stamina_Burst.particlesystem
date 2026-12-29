@@ -1,0 +1,11 @@
+{
+  "LifeSpan": 2.0,
+  "Spawners": [
+    {
+      "SpawnerId": "Potion_Stamina_Implosion",
+      "PositionOffset": {
+        "Y": 0.25
+      }
+    }
+  ]
+}

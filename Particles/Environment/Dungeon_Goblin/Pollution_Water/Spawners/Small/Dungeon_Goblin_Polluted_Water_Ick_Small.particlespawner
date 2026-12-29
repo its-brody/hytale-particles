@@ -1,0 +1,124 @@
+{
+  "$Comment": "Creates small icky clouds that float above the water surface.",
+  "RenderMode": "BlendLinear",
+  "ParticleRotationInfluence": "None",
+  "MaxConcurrentParticles": 6,
+  "ParticleLifeSpan": {
+    "Min": 22,
+    "Max": 32
+  },
+  "SpawnRate": {
+    "Min": 1,
+    "Max": 1
+  },
+  "Particle": {
+    "Texture": "Particles/Textures/Smoke/Smoke_Smooth3.png",
+    "ScaleRatioConstraint": "OneToOne",
+    "SoftParticles": "Enable",
+    "Animation": {
+      "0": {
+        "Opacity": 0,
+        "Color": "#9ac657",
+        "Scale": {
+          "X": {
+            "Min": 0.5,
+            "Max": 0.5
+          }
+        }
+      },
+      "30": {
+        "Opacity": 1,
+        "Color": "#afd952",
+        "Scale": {
+          "X": {
+            "Min": 0.7,
+            "Max": 0.7
+          }
+        }
+      },
+      "50": {
+        "Opacity": 1,
+        "Color": "#b9ce5e"
+      },
+      "70": {
+        "Opacity": 1,
+        "Color": "#b6cc44"
+      },
+      "80": {
+        "Opacity": 1,
+        "Color": "#c6bf34"
+      },
+      "100": {
+        "Opacity": 0,
+        "Color": "#a7914d",
+        "Scale": {
+          "X": {
+            "Min": 1,
+            "Max": 1
+          }
+        }
+      }
+    },
+    "InitialAnimationFrame": {
+      "Scale": {
+        "X": {
+          "Min": 1,
+          "Max": 1.5
+        }
+      },
+      "Opacity": 0.25,
+      "Rotation": {
+        "X": {
+          "Min": 90,
+          "Max": 90
+        },
+        "Y": {
+          "Min": 0,
+          "Max": 360
+        }
+      },
+      "FrameIndex": {
+        "Min": 0,
+        "Max": 3
+      }
+    },
+    "UVOption": "RandomFlipUV",
+    "FrameSize": {
+      "Width": 64,
+      "Height": 64
+    }
+  },
+  "Shape": "Cube",
+  "EmitOffset": {
+    "X": {
+      "Min": 1,
+      "Max": 6
+    },
+    "Z": {
+      "Min": 1,
+      "Max": 6
+    }
+  },
+  "Attractors": [
+    {
+      "DampingMultiplier": {
+        "X": 0.94,
+        "Y": 0.94,
+        "Z": 0.94
+      },
+      "RadialTangentAcceleration": 0.1
+    }
+  ],
+  "TrailSpawnerPositionMultiplier": 1,
+  "TrailSpawnerRotationMultiplier": 0,
+  "ParticleRotateWithSpawner": false,
+  "LightInfluence": 0.33,
+  "UVMotion": {
+    "Texture": "Particles/Textures/UVMotion/FlowMapSplash.png",
+    "SpeedX": 0.03,
+    "SpeedY": 0.03,
+    "Strength": 2,
+    "AddRandomUVOffset": true,
+    "Scale": 1
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "$Comment": "Creates electricity arcs, delayed bursts of sparks, then a sequence of explosions traveling down where the stairs appear.",
+  "Spawners": [
+    {
+      "SpawnerId": "Dungeon_Goblin_Arena_Skull_Electricity",
+      "PositionOffset": {
+        "Y": 8,
+        "Z": 2
+      }
+    },
+    {
+      "SpawnerId": "Dungeon_Goblin_Arena_Skull_Sparks",
+      "PositionOffset": {
+        "Y": 10,
+        "X": -4,
+        "Z": 3
+      },
+      "RotationOffset": {
+        "Yaw": 180
+      }
+    },
+    {
+      "SpawnerId": "Dungeon_Goblin_Arena_Skull_Sparks",
+      "StartDelay": 1,
+      "PositionOffset": {
+        "Y": 10,
+        "X": 4,
+        "Z": 3
+      },
+      "RotationOffset": {
+        "Yaw": 180
+      }
+    },
+    {
+      "SpawnerId": "Dungeon_Goblin_Arena_Skull_Sparks",
+      "PositionOffset": {
+        "Y": 10,
+        "X": -4,
+        "Z": 3
+      },
+      "RotationOffset": {
+        "Yaw": 180
+      },
+      "StartDelay": 2.5
+    },
+    {
+      "SpawnerId": "Dungeon_Goblin_Arena_Skull_Sparks",
+      "StartDelay": 2.7,
+      "PositionOffset": {
+        "Y": 10,
+        "X": 4,
+        "Z": 3
+      },
+      "RotationOffset": {
+        "Yaw": 180
+      }
+    },
+    {
+      "SpawnerId": "Dungeon_Goblin_Arena_Skull_Explosion",
+      "StartDelay": 4,
+      "PositionOffset": {
+        "Z": -3
+      }
+    },
+    {
+      "SpawnerId": "Dungeon_Goblin_Arena_Skull_Explosion",
+      "PositionOffset": {
+        "Y": -4,
+        "Z": 2
+      },
+      "StartDelay": 4.16
+    },
+    {
+      "SpawnerId": "Dungeon_Goblin_Arena_Skull_Explosion",
+      "PositionOffset": {
+        "Y": -6,
+        "Z": 7
+      },
+      "StartDelay": 4.32
+    },
+    {
+      "SpawnerId": "Dungeon_Goblin_Arena_Skull_Flash",
+      "StartDelay": 4,
+      "PositionOffset": {
+        "Z": -3
+      }
+    },
+    {
+      "SpawnerId": "Dungeon_Goblin_Arena_Skull_Flash",
+      "PositionOffset": {
+        "Z": 2,
+        "Y": -4
+      },
+      "StartDelay": 4.16
+    },
+    {
+      "SpawnerId": "Dungeon_Goblin_Arena_Skull_Flash",
+      "PositionOffset": {
+        "Z": 7,
+        "Y": -8
+      },
+      "StartDelay": 4.32
+    }
+  ],
+  "LifeSpan": 7,
+  "CullDistance": 128,
+  "IsImportant": true
+}

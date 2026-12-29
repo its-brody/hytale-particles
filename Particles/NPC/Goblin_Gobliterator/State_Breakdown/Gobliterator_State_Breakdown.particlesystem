@@ -1,0 +1,63 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "Gobliterator_Breakdown_Smoke_Up",
+      "PositionOffset": {
+        "X": 0,
+        "Y": 0.2,
+        "Z": 0
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Breakdown_Smoke_Down",
+      "PositionOffset": {
+        "X": 0,
+        "Y": 0.5,
+        "Z": 0
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Breakdown_Electricity",
+      "StartDelay": 0.33
+    },
+    {
+      "SpawnerId": "Gobliterator_Breakdown_Sparks",
+      "RotationOffset": {
+        "Yaw": 95
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Breakdown_Sparks",
+      "StartDelay": 0.7,
+      "RotationOffset": {
+        "Yaw": -135
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Breakdown_Sparks",
+      "StartDelay": 1.4,
+      "RotationOffset": {
+        "Yaw": 160,
+        "Pitch": 15
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Breakdown_Sparks",
+      "StartDelay": 1.9,
+      "RotationOffset": {
+        "Yaw": 45,
+        "Pitch": 15
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Breakdown_Sparks",
+      "StartDelay": 2.4,
+      "RotationOffset": {
+        "Yaw": 15,
+        "Pitch": 15
+      }
+    }
+  ],
+  "CullDistance": 128,
+  "IsImportant": true
+}

@@ -1,0 +1,128 @@
+{
+  "RenderMode": "Erosion",
+  "ParticleRotationInfluence": "Velocity",
+  "MaxConcurrentParticles": 6,
+  "ParticleLifeSpan": {
+    "Min": 0.75,
+    "Max": 1.25
+  },
+  "SpawnRate": {
+    "Min": 3,
+    "Max": 5
+  },
+  "Particle": {
+    "Texture": "Particles/Textures/Rnd/LightningArch.png",
+    "ScaleRatioConstraint": "None",
+    "SoftParticles": "Disable",
+    "Animation": {
+      "0": {
+        "Color": "#ffebab",
+        "Scale": {
+          "X": {
+            "Min": 1,
+            "Max": 1
+          },
+          "Y": {
+            "Min": 0.5,
+            "Max": 0.5
+          }
+        },
+        "Opacity": 1
+      },
+      "25": {
+        "Opacity": 0.9375
+      },
+      "30": {
+        "Color": "#ffe494",
+        "Opacity": 0
+      },
+      "31": {},
+      "50": {
+        "Color": "#ffe28c",
+        "Opacity": 0.75
+      },
+      "70": {
+        "Color": "#fff090",
+        "Opacity": 0
+      },
+      "71": {},
+      "75": {
+        "Opacity": 0.4375
+      },
+      "80": {
+        "Color": "#ffe69a"
+      },
+      "100": {
+        "Color": "#f7d773",
+        "Scale": {
+          "X": {
+            "Min": 1,
+            "Max": 1
+          },
+          "Y": {
+            "Min": 3,
+            "Max": 4
+          }
+        },
+        "Opacity": 0
+      }
+    },
+    "InitialAnimationFrame": {
+      "Scale": {
+        "X": {
+          "Min": 0.75,
+          "Max": 1.5
+        },
+        "Y": {
+          "Min": 0.2,
+          "Max": 0.4
+        }
+      },
+      "Opacity": 1,
+      "Rotation": {
+        "X": {
+          "Min": -5,
+          "Max": -15
+        }
+      }
+    },
+    "UVOption": "RandomFlipU",
+    "FrameSize": {
+      "Width": 128,
+      "Height": 128
+    }
+  },
+  "IsLowRes": false,
+  "Shape": "Sphere",
+  "TotalParticles": {
+    "Min": 6,
+    "Max": 6
+  },
+  "ParticleRotateWithSpawner": true,
+  "TrailSpawnerPositionMultiplier": 1,
+  "TrailSpawnerRotationMultiplier": 1,
+  "EmitOffset": {
+    "X": {
+      "Min": 1,
+      "Max": 1
+    },
+    "Z": {
+      "Min": 1,
+      "Max": 1
+    }
+  },
+  "UVMotion": {
+    "Texture": "Particles/Textures/UVMotion/FlowMapSmoke.png",
+    "Scale": 1.4,
+    "Strength": 4,
+    "SpeedX": 0.2,
+    "SpeedY": 1
+  },
+  "UseEmitDirection": true,
+  "InitialVelocity": {
+    "Speed": {
+      "Min": 0.01,
+      "Max": 0.01
+    }
+  }
+}

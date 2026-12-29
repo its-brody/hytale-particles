@@ -1,0 +1,128 @@
+{
+  "RenderMode": "BlendLinear",
+  "ParticleRotationInfluence": "Velocity",
+  "LinearFiltering": true,
+  "MaxConcurrentParticles": 50,
+  "ParticleLifeSpan": {
+    "Min": 0.33,
+    "Max": 0.5
+  },
+  "TrailSpawnerPositionMultiplier": 1,
+  "TrailSpawnerRotationMultiplier": 1,
+  "ParticleCollision": {
+    "BlockType": "Solid",
+    "Action": "Linger"
+  },
+  "Particle": {
+    "Texture": "Particles/Textures/Rnd/Smoke_Floor_Big.png",
+    "ScaleRatioConstraint": "None",
+    "SoftParticles": "Disable",
+    "Animation": {
+      "0": {
+        "Opacity": 0,
+        "Color": "#ffee7c",
+        "Scale": {
+          "X": {
+            "Min": 0,
+            "Max": 0
+          },
+          "Y": {
+            "Min": 0,
+            "Max": 0
+          }
+        }
+      },
+      "30": {
+        "Opacity": 1,
+        "Color": "#ff9739"
+      },
+      "50": {
+        "Opacity": 1,
+        "Color": "#b3b3b3"
+      },
+      "70": {
+        "Opacity": 0.2,
+        "Color": "#d2d0b9"
+      },
+      "100": {
+        "Opacity": 0,
+        "Color": "#454545",
+        "Scale": {
+          "X": {
+            "Min": 1,
+            "Max": 1
+          },
+          "Y": {
+            "Max": 1,
+            "Min": 1
+          }
+        }
+      }
+    },
+    "InitialAnimationFrame": {
+      "Scale": {
+        "X": {
+          "Min": 4,
+          "Max": 4
+        },
+        "Y": {
+          "Min": 4,
+          "Max": 4
+        }
+      },
+      "Opacity": 0.1,
+      "Rotation": {
+        "X": {
+          "Min": 90,
+          "Max": 90
+        }
+      }
+    }
+  },
+  "IsLowRes": false,
+  "Shape": "Sphere",
+  "UseEmitDirection": true,
+  "SpawnBurst": true,
+  "UVMotion": {
+    "Texture": "Particles/Textures/UVMotion/FlowMapSplash.png",
+    "Strength": 15,
+    "Scale": 1,
+    "StrengthCurveType": "IncreaseLinear",
+    "AddRandomUVOffset": true,
+    "SpeedY": 0.05
+  },
+  "EmitOffset": {
+    "X": {
+      "Min": 1,
+      "Max": 1
+    },
+    "Z": {
+      "Min": 1,
+      "Max": 1
+    }
+  },
+  "InitialVelocity": {
+    "Speed": {
+      "Min": 0.7,
+      "Max": 1.2
+    }
+  },
+  "Attractors": [
+    {
+      "RadialAcceleration": 15
+    }
+  ],
+  "WaveDelay": {
+    "Min": 2,
+    "Max": 2
+  },
+  "SpawnRate": {
+    "Min": 50,
+    "Max": 50
+  },
+  "VelocityStretchMultiplier": 75,
+  "TotalParticles": {
+    "Min": 50,
+    "Max": 50
+  }
+}

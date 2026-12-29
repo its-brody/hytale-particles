@@ -1,0 +1,64 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "Bear_Voidtaken_Charge_Bits",
+      "RotationOffset": {
+        "Yaw": 180
+      },
+      "PositionOffset": {
+        "Y": 0.05,
+        "Z": 10
+      }
+    },
+    {
+      "SpawnerId": "Bear_Voidtaken_Charge_Smoke",
+      "RotationOffset": {
+        "Yaw": 180
+      },
+      "PositionOffset": {
+        "Y": 0.05,
+        "Z": 10
+      }
+    },
+    {
+      "SpawnerId": "Bear_Voidtaken_Charge_Circle",
+      "RotationOffset": {
+        "Yaw": 180
+      },
+      "PositionOffset": {
+        "Z": 10,
+        "Y": 5
+      }
+    },
+    {
+      "SpawnerId": "Bear_Voidtaken_Charge_FrontFire",
+      "PositionOffset": {
+        "Y": 5,
+        "Z": 10
+      }
+    },
+    {
+      "SpawnerId": "Bear_Voidtaken_Charge_FrontFire2",
+      "PositionOffset": {
+        "Y": 5,
+        "Z": 10
+      }
+    },
+    {
+      "SpawnerId": "Bear_Voidtaken_Charge_FrontSpark",
+      "PositionOffset": {
+        "Y": 5,
+        "Z": 10
+      }
+    },
+    {
+      "SpawnerId": "Bear_Voidtaken_Charge_Lines",
+      "PositionOffset": {
+        "Y": 5,
+        "Z": 10
+      }
+    }
+  ],
+  "CullDistance": 100.0,
+  "IsImportant": false
+}

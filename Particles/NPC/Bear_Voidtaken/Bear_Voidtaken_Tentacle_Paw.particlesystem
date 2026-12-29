@@ -1,0 +1,11 @@
+{
+  "$Comment": "Port of the world-boss paw-storm impact burst, played with the tentacle spawn.",
+  "Spawners": [
+    { "SpawnerId": "Bear_Voidtaken_Tentacle_Paw_Outer", "PositionOffset": { "Y": -0.5 } },
+    { "SpawnerId": "Bear_Voidtaken_Tentacle_Paw_In", "PositionOffset": { "Y": 0.05 } },
+    { "SpawnerId": "Bear_Voidtaken_Tentacle_Paw_Spark", "PositionOffset": { "Y": 0 } },
+    { "SpawnerId": "Bear_Voidtaken_Tentacle_Paw_Ground", "PositionOffset": { "Y": 0.05 } }
+  ],
+  "CullDistance": 100.0,
+  "IsImportant": false
+}

@@ -1,0 +1,152 @@
+{
+  "$Comment": "Creates a large ring of lava embers.",
+  "RenderMode": "Erosion",
+  "ParticleRotationInfluence": "BillboardVelocity",
+  "ParticleLifeSpan": {
+    "Min": 1,
+    "Max": 1.5
+  },
+  "ParticleRotateWithSpawner": true,
+  "Particle": {
+    "Texture": "Particles/Textures/Fire/Lava_Bubble2.png",
+    "ScaleRatioConstraint": "None",
+    "UVOption": "RandomFlipUV",
+    "Animation": {
+      "0": {
+        "Opacity": 1,
+        "Color": "#ffffff",
+        "Scale": {
+          "X": {
+            "Min": 1,
+            "Max": 1
+          },
+          "Y": {
+            "Min": 1,
+            "Max": 1
+          }
+        },
+        "FrameIndex": {
+          "Min": 0,
+          "Max": 0
+        }
+      },
+      "15": {
+        "Opacity": 1,
+        "Color": "#fff496"
+      },
+      "30": {
+        "Opacity": 1
+      },
+      "45": {
+        "Opacity": 1,
+        "Scale": {
+          "Y": {
+            "Min": 1,
+            "Max": 1
+          },
+          "X": {
+            "Min": 1,
+            "Max": 1
+          }
+        }
+      },
+      "60": {
+        "Color": "#ff9a00"
+      },
+      "85": {
+        "Color": "#ff5700"
+      },
+      "100": {
+        "Opacity": 0,
+        "Color": "#5f2200",
+        "Scale": {
+          "X": {
+            "Min": 0.2,
+            "Max": 0.2
+          },
+          "Y": {
+            "Min": 0.2,
+            "Max": 0.2
+          }
+        }
+      }
+    },
+    "SoftParticles": "Disable",
+    "InitialAnimationFrame": {
+      "Opacity": 0.6,
+      "Scale": {
+        "X": {
+          "Min": 0.15,
+          "Max": 0.3
+        },
+        "Y": {
+          "Min": 0.15,
+          "Max": 0.3
+        }
+      },
+      "Rotation": {
+        "Z": {
+          "Min": 0,
+          "Max": 360
+        }
+      }
+    },
+    "UseSpriteBlending": true,
+    "FrameSize": {
+      "Width": 32,
+      "Height": 32
+    }
+  },
+  "Shape": "Sphere",
+  "SpawnRate": {
+    "Min": 64,
+    "Max": 64
+  },
+  "LinearFiltering": true,
+  "MaxConcurrentParticles": 64,
+  "InitialVelocity": {
+    "Speed": {
+      "Min": 5,
+      "Max": 11
+    },
+    "Pitch": {
+      "Min": 70,
+      "Max": 110
+    },
+    "Yaw": {
+      "Min": 0,
+      "Max": 360
+    }
+  },
+  "UVMotion": {
+    "Texture": "Particles/Textures/UVMotion/FlowMapSplash.png",
+    "Strength": 4,
+    "Scale": 1,
+    "AddRandomUVOffset": true,
+    "SpeedX": 0.1,
+    "SpeedY": 0.1,
+    "StrengthCurveType": "Constant"
+  },
+  "Attractors": [
+    {
+      "LinearAcceleration": {
+        "Y": -25
+      }
+    }
+  ],
+  "ParticleCollision": {
+    "BlockType": "Solid",
+    "Action": "Linger"
+  },
+  "LifeSpan": 5,
+  "EmitOffset": {
+    "X": {
+      "Min": 22,
+      "Max": 24
+    },
+    "Z": {
+      "Min": 22,
+      "Max": 24
+    }
+  }
+}

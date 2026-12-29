@@ -1,0 +1,38 @@
+{
+  "$Comment": "Creates clusters of purple motes that fly around the environment in random swarms.",
+  "Spawners": [
+    {
+      "SpawnerId": "Dungeon_Goblin_Void_Motes_Cluster",
+      "MaxConcurrent": 25,
+      "TotalSpawners": -1,
+      "SpawnRate": {
+        "Min": 1,
+        "Max": 1.1
+      },
+      "EmitOffset": {
+        "X": {
+          "Min": 10,
+          "Max": 40
+        },
+        "Y": {
+          "Min": 0,
+          "Max": 8
+        },
+        "Z": {
+          "Min": 10,
+          "Max": 40
+        }
+      },
+      "PositionOffset": {
+        "Y": 8
+      },
+      "Attractors": [
+        {
+          "RadialTangentImpulse": 3
+        }
+      ]
+    }
+  ],
+  "CullDistance": 96,
+  "IsImportant": true
+}

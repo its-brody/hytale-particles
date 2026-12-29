@@ -1,0 +1,76 @@
+{
+  "Particle": {
+    "Texture": "Particles/Textures/Rnd/Water_Splash_AlphaRandom.png",
+    "Animation": {
+      "0": {
+        "Opacity": 0
+      },
+      "1": {
+        "Opacity": 1
+      },
+      "99": {
+        "Opacity": 1
+      },
+      "100": {
+        "Opacity": 0
+      }
+    },
+    "SoftParticles": "Disable",
+    "FrameSize": {
+      "Width": 64,
+      "Height": 64
+    },
+    "InitialAnimationFrame": {
+      "Rotation": {
+        "X": {
+          "Min": 90,
+          "Max": 90
+        },
+        "Z": {
+          "Min": 0,
+          "Max": 360
+        }
+      },
+      "Opacity": 0.33,
+      "Color": "#ecff4b",
+      "FrameIndex": {
+        "Min": 0,
+        "Max": 3
+      },
+      "Scale": {
+        "X": {
+          "Min": 0.9,
+          "Max": 1.5
+        }
+      }
+    },
+    "ScaleRatioConstraint": "OneToOne",
+    "UVOption": "None"
+  },
+  "MaxConcurrentParticles": 3,
+  "SpawnRate": {
+    "Min": 2,
+    "Max": 3
+  },
+  "ParticleLifeSpan": {
+    "Min": 120,
+    "Max": 120
+  },
+  "ParticleRotationInfluence": "None",
+  "ParticleRotateWithSpawner": true,
+  "TrailSpawnerPositionMultiplier": 0,
+  "TrailSpawnerRotationMultiplier": 0,
+  "RenderMode": "BlendLinear",
+  "LinearFiltering": true,
+  "CameraOffset": -0.1,
+  "LightInfluence": 0.2,
+  "SpawnBurst": true,
+  "UVMotion": {
+    "Texture": "Particles/Textures/UVMotion/FlowMap.png",
+    "Scale": 1,
+    "Strength": 2,
+    "SpeedX": 0.02,
+    "SpeedY": 0.02,
+    "AddRandomUVOffset": true
+  }
+}

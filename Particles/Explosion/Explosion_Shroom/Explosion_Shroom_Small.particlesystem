@@ -1,0 +1,368 @@
+{
+  "BoundingRadius": 100.0,
+  "CullDistance": 100.0,
+  "IsImportant": false,
+  "Spawners": [
+    {
+      "SpawnerId": "Explosion_Shroom_Glow2",
+      "PositionOffset": {
+        "Z": 0
+      }
+    },
+    {
+      "SpawnerId": "Explosion_Shroom_Lines"
+    },
+    {
+      "SpawnerId": "Explosion_Shroom_Shockwave"
+    },
+    {
+      "SpawnerId": "Explosion_Shroom_Sparks",
+      "StartDelay": 0.41
+    },
+    {
+      "SpawnerId": "Explosion_Shroom_Pop",
+      "PositionOffset": {
+        "Y": 0.8,
+        "Z": 0.0
+      },
+      "EmitOffset": {
+        "X": {
+          "Max": 2
+        },
+        "Y": {
+          "Max": 1
+        },
+        "Z": {
+          "Max": 2
+        }
+      },
+      "StartDelay": 0.2
+    },
+    {
+      "SpawnerId": "Explosion_Shroom_Pop",
+      "PositionOffset": {
+        "Y": 0.8,
+        "Z": 0.0
+      },
+      "EmitOffset": {
+        "X": {
+          "Max": 2
+        },
+        "Y": {
+          "Max": 1
+        },
+        "Z": {
+          "Max": 2
+        }
+      },
+      "StartDelay": 0.23
+    },
+    {
+      "SpawnerId": "Explosion_Shroom_Pop",
+      "PositionOffset": {
+        "Y": 0.8,
+        "Z": 0.0
+      },
+      "EmitOffset": {
+        "X": {
+          "Max": 3
+        },
+        "Y": {
+          "Max": 2
+        },
+        "Z": {
+          "Max": 3
+        }
+      },
+      "StartDelay": 0.33
+    },
+    {
+      "SpawnerId": "Explosion_Shroom_Pop",
+      "PositionOffset": {
+        "Y": 0.8,
+        "Z": 0.0
+      },
+      "EmitOffset": {
+        "X": {
+          "Max": 4
+        },
+        "Y": {
+          "Max": 3
+        },
+        "Z": {
+          "Max": 4
+        }
+      },
+      "StartDelay": 0.35
+    },
+    {
+      "SpawnerId": "Explosion_Shroom_Pop",
+      "PositionOffset": {
+        "Y": 0.8,
+        "Z": 0.0
+      },
+      "EmitOffset": {
+        "X": {
+          "Max": 4
+        },
+        "Y": {
+          "Max": 3
+        },
+        "Z": {
+          "Max": 4
+        }
+      },
+      "StartDelay": 0.38
+    },
+    {
+      "SpawnerId": "Explosion_Shroom_Pop",
+      "PositionOffset": {
+        "Y": 0.8,
+        "Z": 0.0
+      },
+      "EmitOffset": {
+        "X": {
+          "Max": 6
+        },
+        "Y": {
+          "Max": 4
+        },
+        "Z": {
+          "Max": 6
+        }
+      },
+      "StartDelay": 0.41
+    },
+    {
+      "SpawnerId": "Explosion_Shroom_Pop",
+      "PositionOffset": {
+        "Y": 0.8,
+        "Z": 0.0
+      },
+      "EmitOffset": {
+        "X": {
+          "Max": 6
+        },
+        "Y": {
+          "Max": 4
+        },
+        "Z": {
+          "Max": 6
+        }
+      },
+      "StartDelay": 0.43
+    },
+    {
+      "SpawnerId": "Explosion_Shroom_Pop",
+      "PositionOffset": {
+        "Y": 0.8,
+        "Z": 0.0
+      },
+      "EmitOffset": {
+        "X": {
+          "Max": 8
+        },
+        "Y": {
+          "Max": 6
+        },
+        "Z": {
+          "Max": 8
+        }
+      },
+      "StartDelay": 0.45
+    },
+    {
+      "SpawnerId": "Explosion_Shroom_Pop",
+      "PositionOffset": {
+        "Y": 0.8,
+        "Z": 0.0
+      },
+      "EmitOffset": {
+        "X": {
+          "Max": 6
+        },
+        "Y": {
+          "Max": 4
+        },
+        "Z": {
+          "Max": 6
+        }
+      },
+      "StartDelay": 0.46
+    },
+    {
+      "SpawnerId": "Explosion_Shroom_Pop",
+      "PositionOffset": {
+        "Y": 0.8,
+        "Z": 0.0
+      },
+      "EmitOffset": {
+        "X": {
+          "Max": 8
+        },
+        "Y": {
+          "Max": 6
+        },
+        "Z": {
+          "Max": 8
+        }
+      },
+      "StartDelay": 0.47
+    },
+    {
+      "SpawnerId": "Explosion_Shroom_Pop",
+      "PositionOffset": {
+        "Y": 0.8,
+        "Z": 0.0
+      },
+      "EmitOffset": {
+        "X": {
+          "Max": 6
+        },
+        "Y": {
+          "Max": 4
+        },
+        "Z": {
+          "Max": 6
+        }
+      },
+      "StartDelay": 0.48
+    },
+    {
+      "SpawnerId": "Explosion_Shroom_Pop",
+      "PositionOffset": {
+        "Y": 0.8,
+        "Z": 0.0
+      },
+      "EmitOffset": {
+        "X": {
+          "Max": 6
+        },
+        "Y": {
+          "Max": 4
+        },
+        "Z": {
+          "Max": 6
+        }
+      },
+      "StartDelay": 0.49
+    },
+    {
+      "SpawnerId": "Explosion_Shroom_Pop",
+      "PositionOffset": {
+        "Y": 0.8,
+        "Z": 0.0
+      },
+      "EmitOffset": {
+        "X": {
+          "Max": 2
+        },
+        "Y": {
+          "Max": 1
+        },
+        "Z": {
+          "Max": 2
+        }
+      },
+      "StartDelay": 0.3
+    },
+    {
+      "SpawnerId": "Explosion_Shroom_Pop",
+      "PositionOffset": {
+        "Y": 0.8,
+        "Z": 0.0
+      },
+      "EmitOffset": {
+        "X": {
+          "Max": 2
+        },
+        "Y": {
+          "Max": 1
+        },
+        "Z": {
+          "Max": 2
+        }
+      },
+      "StartDelay": 0.18
+    },
+    {
+      "SpawnerId": "Explosion_Shroom_Shockwave_Small"
+    },
+    {
+      "SpawnerId": "Explosion_Shroom_Shockwave_Small",
+      "StartDelay": 0.1,
+      "PositionOffset": {
+        "X": 1,
+        "Y": -1
+      }
+    },
+    {
+      "SpawnerId": "Explosion_Shroom_Shockwave_Small",
+      "StartDelay": 0.2,
+      "PositionOffset": {
+        "X": -1,
+        "Y": 1
+      }
+    },
+    {
+      "SpawnerId": "Explosion_Shroom_SporeCloud"
+    },
+    {
+      "SpawnerId": "Explosion_Shroom_Pop",
+      "PositionOffset": {
+        "Y": 0.8,
+        "Z": 0.0
+      },
+      "EmitOffset": {
+        "X": {
+          "Max": 8
+        },
+        "Y": {
+          "Max": 6
+        },
+        "Z": {
+          "Max": 8
+        }
+      },
+      "StartDelay": 0.7
+    },
+    {
+      "SpawnerId": "Explosion_Shroom_Pop",
+      "PositionOffset": {
+        "Y": 0.8,
+        "Z": 0.0
+      },
+      "EmitOffset": {
+        "X": {
+          "Max": 8
+        },
+        "Y": {
+          "Max": 6
+        },
+        "Z": {
+          "Max": 8
+        }
+      },
+      "StartDelay": 0.6
+    },
+    {
+      "SpawnerId": "Explosion_Shroom_Pop",
+      "PositionOffset": {
+        "Y": 0.8,
+        "Z": 0.0
+      },
+      "EmitOffset": {
+        "X": {
+          "Max": 8
+        },
+        "Y": {
+          "Max": 6
+        },
+        "Z": {
+          "Max": 8
+        }
+      },
+      "StartDelay": 0.55
+    }
+  ]
+}

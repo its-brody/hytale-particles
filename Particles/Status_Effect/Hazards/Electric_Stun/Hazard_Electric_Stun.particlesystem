@@ -1,0 +1,9 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "Hazard_Electric_Stun"
+    }
+  ],
+  "CullDistance": 100,
+  "IsImportant": true
+}

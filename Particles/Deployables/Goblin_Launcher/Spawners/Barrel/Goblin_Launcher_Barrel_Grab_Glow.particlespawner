@@ -1,0 +1,72 @@
+{
+  "$Comment": "Creates a bright color shifting beam to indicate that an explosive barrel is ready to be picked up.",
+  "RenderMode": "BlendAdd",
+  "ParticleRotationInfluence": "BillboardY",
+  "ParticleLifeSpan": {
+    "Min": 2,
+    "Max": 2
+  },
+  "TrailSpawnerPositionMultiplier": 0,
+  "TrailSpawnerRotationMultiplier": 0,
+  "Particle": {
+    "Texture": "Particles/Textures/Basic/Gradient_Reflected.png",
+    "ScaleRatioConstraint": "None",
+    "UVOption": "RandomFlipU",
+    "Animation": {
+      "0": {
+        "Opacity": 0,
+        "Color": "#ff7200"
+      },
+      "50": {
+        "Opacity": 1,
+        "Color": "#72ff00"
+      },
+      "70": {
+        "Opacity": 1,
+        "Color": "#ff7200"
+      },
+      "100": {
+        "Opacity": 0,
+        "Color": "#ff7200"
+      }
+    },
+    "SoftParticles": "Enable",
+    "InitialAnimationFrame": {
+      "Opacity": 0.3,
+      "Scale": {
+        "X": {
+          "Min": 0.5,
+          "Max": 0.5
+        },
+        "Y": {
+          "Min": 5,
+          "Max": 5
+        }
+      }
+    },
+    "SoftParticlesFadeFactor": 1.25,
+    "CameraNearFadeStartDistance": 2,
+    "CameraNearFadeEndDistance": 4
+  },
+  "Shape": "Sphere",
+  "SpawnRate": {
+    "Min": 4,
+    "Max": 4
+  },
+  "MaxConcurrentParticles": 8,
+  "ParticleRotateWithSpawner": true,
+  "LinearFiltering": true,
+  "UVMotion": {
+    "Texture": "Particles/Textures/UVMotion/FlowMap3.png",
+    "Strength": 2,
+    "Scale": 1,
+    "SpeedX": 0.15,
+    "AddRandomUVOffset": true,
+    "SpeedY": 0.6
+  },
+  "SpawnBurst": true,
+  "WaveDelay": {
+    "Min": 1,
+    "Max": 1
+  }
+}

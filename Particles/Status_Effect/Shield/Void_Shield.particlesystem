@@ -1,0 +1,16 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "Shield_Void_Circle"
+    },
+    {
+      "SpawnerId": "Shield_Void_Particles"
+    },
+    {
+      "SpawnerId": "Shield_Void_Spark",
+      "PositionOffset": {
+        "Y": -0.5
+      }
+    }
+  ]
+}

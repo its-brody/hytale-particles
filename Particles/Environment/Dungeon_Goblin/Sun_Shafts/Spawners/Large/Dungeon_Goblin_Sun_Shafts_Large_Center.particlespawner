@@ -1,0 +1,131 @@
+{
+  "$Comment": "Inner ring of faint sun rays that extend downwards.",
+  "RenderMode": "BlendAdd",
+  "ParticleRotationInfluence": "BillboardVelocity",
+  "ParticleLifeSpan": {
+    "Min": 4,
+    "Max": 7
+  },
+  "ParticleRotateWithSpawner": false,
+  "SpawnRate": {
+    "Min": 2,
+    "Max": 2
+  },
+  "InitialVelocity": {
+    "Speed": {
+      "Min": 0.01,
+      "Max": 0.01
+    }
+  },
+  "Particle": {
+    "Texture": "Particles/Textures/Basic/Gradient_Reflected.png",
+    "ScaleRatioConstraint": "None",
+    "SoftParticles": "Enable",
+    "Animation": {
+      "0": {
+        "Opacity": 0,
+        "Scale": {
+          "X": {
+            "Min": 0.8,
+            "Max": 0.8
+          }
+        },
+        "Color": "#2c2414"
+      },
+      "40": {
+        "Opacity": 0.75,
+        "Scale": {
+          "X": {
+            "Min": 1,
+            "Max": 1
+          }
+        },
+        "Color": "#2f2614"
+      },
+      "60": {
+        "Opacity": 1,
+        "Scale": {
+          "X": {
+            "Min": 1.1,
+            "Max": 1.1
+          }
+        },
+        "Color": "#332e22"
+      },
+      "100": {
+        "Opacity": 0,
+        "Scale": {
+          "X": {
+            "Min": 1,
+            "Max": 1
+          }
+        },
+        "Color": "#3b3834"
+      }
+    },
+    "InitialAnimationFrame": {
+      "Scale": {
+        "X": {
+          "Min": 15,
+          "Max": 22
+        },
+        "Y": {
+          "Min": 160,
+          "Max": 300
+        }
+      },
+      "Opacity": 0.25,
+      "Rotation": {
+        "X": {
+          "Min": 80,
+          "Max": 80
+        }
+      }
+    },
+    "UVOption": "FlipUV",
+    "SoftParticlesFadeFactor": 0.1,
+    "CameraNearFadeStartDistance": 32,
+    "CameraNearFadeEndDistance": 128
+  },
+  "TrailSpawnerRotationMultiplier": 0,
+  "TrailSpawnerPositionMultiplier": 0,
+  "UVMotion": {
+    "Texture": "Particles/Textures/UVMotion/FlowMap3.png",
+    "Strength": 2,
+    "Scale": 1,
+    "StrengthCurveType": "IncreaseLinear",
+    "AddRandomUVOffset": true,
+    "SpeedX": 0.05,
+    "SpeedY": 0.05
+  },
+  "MaxConcurrentParticles": 6,
+  "Shape": "Sphere",
+  "EmitOffset": {
+    "X": {
+      "Min": 14,
+      "Max": 16
+    },
+    "Z": {
+      "Min": 4,
+      "Max": 6
+    }
+  },
+  "Attractors": [
+    {
+      "Position": {
+        "Z": -50,
+        "X": -15
+      },
+      "RadialImpulse": 0.016,
+      "LinearImpulse": {
+        "Y": -0.04
+      }
+    }
+  ],
+  "CameraOffset": -1,
+  "SpawnBurst": true,
+  "WaveDelay": {
+    "Min": 2,
+    "Max": 3
+  }
+}

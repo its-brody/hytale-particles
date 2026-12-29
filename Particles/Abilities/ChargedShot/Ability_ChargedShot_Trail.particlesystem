@@ -1,0 +1,13 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "Ability_ChargedShot_Trail_Snowflake",
+      "SpawnRate": {
+        "Min": 6,
+        "Max": 10
+      },
+      "MaxConcurrent": 8
+    }
+  ],
+  "BoundingRadius": 3
+}

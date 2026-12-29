@@ -1,0 +1,77 @@
+{
+  "$Comment": "Fireball_Charge_To_4 stretched to fit the cast in Ability_Fireball_Cast, which runs as long as the 100 frame Cast_Magic animation. Its four stages step up in particle scale, which is what grows the ball, so all four have to fit inside the cast or it never reaches full size. Delays and lifespans are its 0.5s and 1s values scaled by 0.667, which keeps the same overlap between stages and lands the last stage on 1.667s.",
+  "Spawners": [
+    {
+      "SpawnerId": "Fireball_Charge_Core_0",
+      "FixedRotation": false,
+      "LifeSpan": {
+        "Min": 0.667,
+        "Max": 0.667
+      }
+    },
+    {
+      "SpawnerId": "Fireball_Charge_Core2_0",
+      "FixedRotation": false,
+      "LifeSpan": {
+        "Min": 0.667,
+        "Max": 0.667
+      }
+    },
+    {
+      "SpawnerId": "Fireball_Charge_Core_1",
+      "FixedRotation": false,
+      "StartDelay": 0.333,
+      "LifeSpan": {
+        "Min": 0.667,
+        "Max": 0.667
+      }
+    },
+    {
+      "SpawnerId": "Fireball_Charge_Core2_1",
+      "FixedRotation": false,
+      "StartDelay": 0.333,
+      "LifeSpan": {
+        "Min": 0.667,
+        "Max": 0.667
+      }
+    },
+    {
+      "SpawnerId": "Fireball_Charge_Core_2",
+      "FixedRotation": false,
+      "StartDelay": 0.667,
+      "LifeSpan": {
+        "Min": 0.667,
+        "Max": 0.667
+      }
+    },
+    {
+      "SpawnerId": "Fireball_Charge_Core2_2",
+      "FixedRotation": false,
+      "StartDelay": 0.667,
+      "LifeSpan": {
+        "Min": 0.667,
+        "Max": 0.667
+      }
+    },
+    {
+      "SpawnerId": "Fireball_Charge_Core_3",
+      "FixedRotation": false,
+      "StartDelay": 1.0,
+      "LifeSpan": {
+        "Min": 0.667,
+        "Max": 0.667
+      }
+    },
+    {
+      "SpawnerId": "Fireball_Charge_Core2_3",
+      "FixedRotation": false,
+      "StartDelay": 1.0,
+      "LifeSpan": {
+        "Min": 0.667,
+        "Max": 0.667
+      }
+    }
+  ],
+  "CullDistance": 100.0,
+  "IsImportant": false
+}

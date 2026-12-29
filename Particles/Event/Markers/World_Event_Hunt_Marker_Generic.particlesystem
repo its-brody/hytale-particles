@@ -1,0 +1,10 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "World_Event_Hunt_Marker_Beam_Generic",
+      "FixedRotation": true
+    }
+  ],
+  "CullDistance": 1024,
+  "IsImportant": true
+}

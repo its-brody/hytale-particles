@@ -1,0 +1,12 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "Hazard_Electric_Stun_FirstPerson",
+      "PositionOffset": {
+        "Z": 1
+      }
+    }
+  ],
+  "CullDistance": 100,
+  "IsImportant": true
+}

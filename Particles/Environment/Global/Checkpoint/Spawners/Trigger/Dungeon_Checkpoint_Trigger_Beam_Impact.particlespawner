@@ -1,0 +1,118 @@
+{
+  "$Comment": "Creates brief beam impact glow on the ground during the animation.",
+  "RenderMode": "BlendLinear",
+  "ParticleRotationInfluence": "Velocity",
+  "ParticleLifeSpan": {
+    "Min": 0.6,
+    "Max": 0.6
+  },
+  "TrailSpawnerPositionMultiplier": 0,
+  "TrailSpawnerRotationMultiplier": 0,
+  "Particle": {
+    "Texture": "Particles/Textures/Basic/Gradient_Reflected.png",
+    "ScaleRatioConstraint": "None",
+    "UVOption": "RandomFlipU",
+    "Animation": {
+      "0": {
+        "Opacity": 0,
+        "Color": "#00c644",
+        "Scale": {
+          "X": {
+            "Min": 1,
+            "Max": 1
+          },
+          "Y": {
+            "Min": 0.75,
+            "Max": 0.75
+          }
+        }
+      },
+      "10": {
+        "Opacity": 1
+      },
+      "100": {
+        "Opacity": 0,
+        "Color": "#7bc577",
+        "Scale": {
+          "X": {
+            "Min": 1.5,
+            "Max": 1.5
+          },
+          "Y": {
+            "Min": 2,
+            "Max": 2
+          }
+        }
+      }
+    },
+    "SoftParticles": "Enable",
+    "InitialAnimationFrame": {
+      "Opacity": 0.15,
+      "Scale": {
+        "X": {
+          "Min": 1,
+          "Max": 1
+        },
+        "Y": {
+          "Min": 1.5,
+          "Max": 1.5
+        }
+      },
+      "Rotation": {
+        "X": {
+          "Min": -15,
+          "Max": -15
+        }
+      }
+    }
+  },
+  "Shape": "Sphere",
+  "SpawnRate": {
+    "Min": 32,
+    "Max": 32
+  },
+  "MaxConcurrentParticles": 128,
+  "UVMotion": {
+    "Texture": "Particles/Textures/UVMotion/FlowMap3.png",
+    "SpeedX": 0.15,
+    "SpeedY": 0.6,
+    "AddRandomUVOffset": true,
+    "Strength": 4,
+    "Scale": 1
+  },
+  "VelocityStretchMultiplier": 15,
+  "EmitOffset": {
+    "X": {
+      "Min": 0.6,
+      "Max": 0.6
+    },
+    "Z": {
+      "Min": 0.6,
+      "Max": 0.6
+    }
+  },
+  "ParticleRotateWithSpawner": true,
+  "InitialVelocity": {
+    "Speed": {
+      "Min": 1.5,
+      "Max": 1.5
+    }
+  },
+  "Attractors": [
+    {
+      "Radius": 1,
+      "DampingMultiplier": {
+        "X": 0.9,
+        "Y": 0.9,
+        "Z": 0.9
+      }
+    }
+  ],
+  "UseEmitDirection": true,
+  "SpawnBurst": true,
+  "LinearFiltering": true,
+  "WaveDelay": {
+    "Min": 0.2,
+    "Max": 0.2
+  }
+}

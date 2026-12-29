@@ -1,0 +1,75 @@
+{
+  "$Comment": "Creates a massive cinematic void rift.",
+  "Spawners": [
+    {
+      "SpawnerId": "Dungeon_Goblin_Void_Cinematic_Portal_Vortex1",
+      "PositionOffset": {
+        "Y": 20,
+        "Z": -134
+      }
+    },
+    {
+      "SpawnerId": "Dungeon_Goblin_Void_Cinematic_Portal_Vortex2",
+      "PositionOffset": {
+        "Y": 20,
+        "Z": -136
+      }
+    },
+    {
+      "SpawnerId": "Dungeon_Goblin_Void_Cinematic_Portal_Vortex3",
+      "PositionOffset": {
+        "Y": 20,
+        "Z": -128
+      }
+    },
+    {
+      "SpawnerId": "Dungeon_Goblin_Void_Cinematic_Portal_Vortex4",
+      "PositionOffset": {
+        "Y": 20,
+        "Z": -127
+      }
+    },
+    {
+      "SpawnerId": "Dungeon_Goblin_Void_Cinematic_Portal_Cracks",
+      "PositionOffset": {
+        "Z": -140,
+        "Y": 25
+      }
+    },
+    {
+      "SpawnerId": "Dungeon_Goblin_Void_Cinematic_Portal_Lightning",
+      "PositionOffset": {
+        "Y": 20,
+        "Z": -130
+      }
+    },
+    {
+      "SpawnerId": "Dungeon_Goblin_Void_Cinematic_Portal_Lines1",
+      "PositionOffset": {
+        "Y": 20,
+        "Z": -128
+      }
+    },
+    {
+      "SpawnerId": "Dungeon_Goblin_Void_Cinematic_Portal_Lines2",
+      "PositionOffset": {
+        "Y": 20,
+        "Z": -128
+      }
+    },
+    {
+      "SpawnerId": "Dungeon_Goblin_Void_Cinematic_Portal_Suction",
+      "PositionOffset": {
+        "Y": 10
+      }
+    },
+    {
+      "SpawnerId": "Dungeon_Goblin_Void_Cinematic_Portal_Suction2",
+      "PositionOffset": {
+        "Y": 10
+      }
+    }
+  ],
+  "IsImportant": true,
+  "CullDistance": 128
+}

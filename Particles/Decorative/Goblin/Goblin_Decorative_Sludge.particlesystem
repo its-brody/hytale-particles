@@ -1,0 +1,8 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "Goblin_Sludge_Drip"
+    }
+  ],
+  "CullDistance": 100
+}

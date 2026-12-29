@@ -1,0 +1,142 @@
+{
+  "$Comment": "Creates a shower of sparks.",
+  "RenderMode": "Erosion",
+  "ParticleRotationInfluence": "BillboardVelocity",
+  "LinearFiltering": true,
+  "LightInfluence": 0,
+  "ParticleRotateWithSpawner": true,
+  "TrailSpawnerPositionMultiplier": 1,
+  "TrailSpawnerRotationMultiplier": 1,
+  "MaxConcurrentParticles": 33,
+  "ParticleLifeSpan": {
+    "Min": 1,
+    "Max": 3
+  },
+  "InitialVelocity": {
+    "Speed": {
+      "Min": 12,
+      "Max": 38
+    },
+    "Yaw": {
+      "Min": -180,
+      "Max": 180
+    },
+    "Pitch": {
+      "Min": 82,
+      "Max": 88
+    }
+  },
+  "Attractors": [
+    {
+      "Position": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0
+      },
+      "Radius": 0,
+      "RadialAcceleration": 3,
+      "RadialTangentAcceleration": 0,
+      "LinearAcceleration": {
+        "X": 0,
+        "Y": -50,
+        "Z": 0
+      }
+    }
+  ],
+  "Particle": {
+    "Texture": "Particles/Textures/Basic/Glow.png",
+    "ScaleRatioConstraint": "None",
+    "UVOption": "None",
+    "Animation": {
+      "0": {
+        "FrameIndex": {
+          "Min": 0,
+          "Max": 0
+        },
+        "Opacity": 1,
+        "Color": "#ffffff",
+        "Scale": {
+          "X": {
+            "Min": 0.6,
+            "Max": 1
+          },
+          "Y": {
+            "Min": 0.6,
+            "Max": 1
+          }
+        }
+      },
+      "20": {
+        "Scale": {
+          "X": {
+            "Min": 0.2,
+            "Max": 0.2
+          },
+          "Y": {
+            "Min": 1.5,
+            "Max": 1.5
+          }
+        },
+        "Color": "#fff0d2"
+      },
+      "40": {
+        "Color": "#fff4d3"
+      },
+      "60": {
+        "Opacity": 0.6,
+        "Color": "#ffff26"
+      },
+      "100": {
+        "Opacity": 0,
+        "Scale": {
+          "X": {
+            "Min": 1,
+            "Max": 1
+          },
+          "Y": {
+            "Min": 1,
+            "Max": 1
+          }
+        },
+        "Color": "#cf9800"
+      }
+    },
+    "InitialAnimationFrame": {
+      "Opacity": 1,
+      "FrameIndex": {
+        "Min": 0,
+        "Max": 0
+      },
+      "Scale": {
+        "X": {
+          "Min": 0.15,
+          "Max": 0.2
+        },
+        "Y": {
+          "Min": 0.25,
+          "Max": 0.35
+        }
+      }
+    },
+    "SoftParticles": "Disable"
+  },
+  "SpawnRate": {
+    "Min": 33,
+    "Max": 33
+  },
+  "EmitOffset": {
+    "Z": {
+      "Min": 0,
+      "Max": 0.1
+    }
+  },
+  "ParticleCollision": {
+    "BlockType": "Solid",
+    "Action": "Linger"
+  },
+  "TotalParticles": {
+    "Min": 66,
+    "Max": 66
+  },
+  "LifeSpan": 0
+}

@@ -1,0 +1,135 @@
+{
+  "RenderMode": "Erosion",
+  "EmitOffset": {
+    "X": {
+      "Min": 0,
+      "Max": 5
+    },
+    "Y": {
+      "Min": 0,
+      "Max": 5
+    },
+    "Z": {
+      "Min": 0,
+      "Max": 5
+    }
+  },
+  "ParticleRotationInfluence": "Billboard",
+  "LinearFiltering": false,
+  "ParticleRotateWithSpawner": true,
+  "TrailSpawnerPositionMultiplier": 1,
+  "TrailSpawnerRotationMultiplier": 1,
+  "ParticleLifeSpan": {
+    "Min": 0.3,
+    "Max": 0.5
+  },
+  "SpawnRate": {
+    "Min": 20,
+    "Max": 30
+  },
+  "TotalParticles": {
+    "Min": 15,
+    "Max": 15
+  },
+  "InitialVelocity": {
+    "Pitch": {
+      "Min": -180,
+      "Max": 60.0
+    },
+    "Yaw": {
+      "Min": -180,
+      "Max": 180
+    }
+  },
+  "Attractors": [
+    {
+      "LinearAcceleration": {
+        "Y": -1.0
+      }
+    }
+  ],
+  "Particle": {
+    "Texture": "Particles/Textures/Fire/Explosion_Erosion.png",
+    "ScaleRatioConstraint": "OneToOne",
+    "Animation": {
+      "0": {
+        "Scale": {
+          "X": {
+            "Min": 1,
+            "Max": 1
+          },
+          "Y": {
+            "Min": 1,
+            "Max": 1
+          }
+        },
+        "Rotation": {
+          "Z": {
+            "Min": 0,
+            "Max": 0
+          }
+        },
+        "Color": "#ffffff",
+        "Opacity": 1
+      },
+      "30": {
+        "Color": "#ffe71e",
+        "Opacity": 0.82
+      },
+      "50": {
+        "Opacity": 0.404
+      },
+      "70": {
+        "Opacity": 0.136,
+        "Color": "#a03333"
+      },
+      "100": {
+        "Scale": {
+          "X": {
+            "Min": 0.83,
+            "Max": 0.63
+          },
+          "Y": {
+            "Min": 0.5,
+            "Max": 0.38
+          }
+        },
+        "Color": "#2e0b07",
+        "Opacity": 0.068
+      }
+    },
+    "InitialAnimationFrame": {
+      "Rotation": {
+        "Z": {
+          "Min": 0,
+          "Max": 360
+        }
+      },
+      "Scale": {
+        "X": {
+          "Min": 0.5,
+          "Max": 1.5
+        },
+        "Y": {
+          "Min": 0.5,
+          "Max": 1.5
+        }
+      },
+      "Opacity": 0.832,
+      "Color": "#fff6f6",
+      "FrameIndex": {
+        "Min": 0,
+        "Max": 0
+      }
+    }
+  },
+  "SpawnBurst": false,
+  "UVMotion": {
+    "Texture": "Particles/Textures/UVMotion/FlowMap.png",
+    "Scale": 1.56,
+    "Strength": 0,
+    "SpeedY": -0.09,
+    "SpeedX": 0.07,
+    "StrengthCurveType": "IncreaseQuartOut"
+  }
+}

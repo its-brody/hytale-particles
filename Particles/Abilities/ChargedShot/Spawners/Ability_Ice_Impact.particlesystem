@@ -1,0 +1,34 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "Ability_Ice_Impact_Fragments"
+    },
+    {
+      "SpawnerId": "Ability_Ice_Impact_Mist",
+      "PositionOffset": {
+        "X": 0,
+        "Z": 0
+      }
+    },
+    {
+      "SpawnerId": "Ability_Ice_Impact_Shockwave",
+      "PositionOffset": {
+        "X": 0,
+        "Y": 0.3,
+        "Z": 0
+      }
+    },
+    {
+      "SpawnerId": "Ability_ChargedShot_Impact_Particles"
+    },
+    {
+      "SpawnerId": "Ability_Ice_Impact_Shockwave2",
+      "PositionOffset": {
+        "Y": 0.3
+      }
+    },
+    {
+      "SpawnerId": "Ability_Ice_Impact_Hit"
+    }
+  ]
+}

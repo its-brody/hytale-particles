@@ -1,0 +1,109 @@
+{
+  "$Comment": "Adds spiraling debris pixels which are pulled towards the void rift.",
+  "RenderMode": "Erosion",
+  "MaxConcurrentParticles": 100,
+  "ParticleLifeSpan": {
+    "Min": 2,
+    "Max": 2
+  },
+  "Particle": {
+    "Texture": "Particles/Textures/Smoke/Sparks_Cloud.png",
+    "ScaleRatioConstraint": "OneToOne",
+    "SoftParticles": "Disable",
+    "Animation": {
+      "0": {
+        "Opacity": 0,
+        "Rotation": {
+          "Z": {
+            "Min": 0,
+            "Max": 0
+          }
+        },
+        "Color": "#3b2951"
+      },
+      "20": {
+        "Opacity": 1
+      },
+      "50": {
+        "Opacity": 1
+      },
+      "80": {
+        "Opacity": 1,
+        "Color": "#000000"
+      },
+      "100": {
+        "Opacity": 0,
+        "Rotation": {
+          "Z": {
+            "Min": -180,
+            "Max": 180
+          }
+        },
+        "Color": "#000000"
+      }
+    },
+    "InitialAnimationFrame": {
+      "Scale": {
+        "X": {
+          "Min": 1.75,
+          "Max": 3.5
+        }
+      },
+      "Opacity": 1,
+      "Color": "#ffffff",
+      "FrameIndex": {
+        "Min": 0,
+        "Max": 3
+      }
+    },
+    "FrameSize": {
+      "Width": 64,
+      "Height": 64
+    },
+    "CameraNearFadeStartDistance": 12,
+    "CameraNearFadeEndDistance": 24
+  },
+  "ParticleRotateWithSpawner": true,
+  "SpawnRate": {
+    "Min": 40,
+    "Max": 50
+  },
+  "ParticleRotationInfluence": "Billboard",
+  "TrailSpawnerPositionMultiplier": 0,
+  "TrailSpawnerRotationMultiplier": 0,
+  "InitialVelocity": {
+    "Speed": {
+      "Min": 0.1,
+      "Max": 0.1
+    }
+  },
+  "EmitOffset": {
+    "X": {
+      "Min": 10,
+      "Max": 50
+    },
+    "Y": {
+      "Min": 10,
+      "Max": 50
+    }
+  },
+  "Attractors": [
+    {
+      "Position": {
+        "Z": -128
+      },
+      "RadialAcceleration": -25,
+      "RadialImpulse": -25
+    },
+    {
+      "Position": {
+        "Z": -128
+      },
+      "RadialTangentAcceleration": 35,
+      "RadialAxis": {
+        "Z": 1
+      },
+      "Radius": 100
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "ImbuePoison_Drops",
+      "FixedRotation": true
+    },
+    {
+      "SpawnerId": "ImbuePoison_Drops",
+      "FixedRotation": true,
+      "PositionOffset": {
+        "Y": 0.2
+      },
+      "StartDelay": 0.1
+    },
+    {
+      "SpawnerId": "ImbuePoison_Drops",
+      "FixedRotation": true,
+      "PositionOffset": {
+        "Y": 0.4
+      },
+      "StartDelay": 0.2
+    },
+    {
+      "SpawnerId": "ImbuePoison_Drops",
+      "FixedRotation": true,
+      "PositionOffset": {
+        "Y": 0.6
+      },
+      "StartDelay": 0.05
+    },
+    {
+      "SpawnerId": "ImbuePoison_Cloud"
+    }
+  ]
+}

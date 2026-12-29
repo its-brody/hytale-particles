@@ -1,0 +1,19 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "Cosmetic_Partner1_Shine"
+    },
+    {
+      "SpawnerId": "Cosmetic_Partner_Mist"
+    },
+    {
+      "SpawnerId": "Cosmetic_Partner_Spiral",
+      "RotationOffset": {
+        "Yaw": 0,
+        "Pitch": 0,
+        "Roll": 90
+      }
+    }
+  ],
+  "CullDistance": 25.0
+}

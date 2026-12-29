@@ -1,0 +1,40 @@
+{
+ "Spawners": [
+  {
+   "SpawnerId": "Dungeon_Feastmaster_Protected_Shield_Spin",
+   "PositionOffset": {
+    "Z": 2.2
+   }
+  },
+  {
+   "SpawnerId": "Dungeon_Feastmaster_Protected_Shield_Spin",
+   "PositionOffset": {
+    "Z": -2.2
+   },
+   "RotationOffset": {
+    "Yaw": 180
+   }
+  },
+  {
+   "SpawnerId": "Dungeon_Feastmaster_Protected_Shield_Spin",
+   "PositionOffset": {
+    "X": 2.2
+   },
+   "RotationOffset": {
+    "Yaw": 90
+   }
+  },
+  {
+   "SpawnerId": "Dungeon_Feastmaster_Protected_Shield_Spin",
+   "PositionOffset": {
+    "X": -2.2
+   },
+   "RotationOffset": {
+    "Yaw": -90
+   }
+  }
+ ],
+ "CullDistance": 128,
+ "IsImportant": true,
+ "$Comment": "Rotating shield layer shown while the Feastmaster feeds."
+}

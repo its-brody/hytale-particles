@@ -1,0 +1,13 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "Ability_ChargedShot_Hand_Core_0",
+      "FixedRotation": false
+    },
+    {
+      "SpawnerId": "Ability_ChargedShot_Hand_Core2_0",
+      "FixedRotation": false
+    }
+  ],
+  "BoundingRadius": 3
+}

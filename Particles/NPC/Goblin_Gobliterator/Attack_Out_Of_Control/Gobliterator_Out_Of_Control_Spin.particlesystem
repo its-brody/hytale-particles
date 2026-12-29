@@ -1,0 +1,22 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "Gobliterator_Spin_Trails"
+    },
+    {
+      "SpawnerId": "Gobliterator_Spin_Trails_Soft"
+    },
+    {
+      "SpawnerId": "Gobliterator_Spin_Scrap"
+    },
+    {
+      "SpawnerId": "Gobliterator_Spin_Electricity",
+      "PositionOffset": {
+        "Y": 1
+      }
+    }
+  ],
+  "LifeSpan": 1,
+  "IsImportant": true,
+  "CullDistance": 128
+}

@@ -1,0 +1,98 @@
+{
+  "RenderMode": "BlendAdd",
+  "ParticleRotationInfluence": "Velocity",
+  "LinearFiltering": false,
+  "ParticleRotateWithSpawner": true,
+  "MaxConcurrentParticles": 30,
+  "ParticleLifeSpan": {
+    "Min": 0.4,
+    "Max": 0.6
+  },
+  "SpawnRate": {
+    "Min": 40,
+    "Max": 40
+  },
+  "Particle": {
+    "Texture": "Particles/Textures/Smoke/Smoke_Smooth3.png",
+    "ScaleRatioConstraint": "None",
+    "UVOption": "None",
+    "Animation": {
+      "0": {
+        "FrameIndex": {
+          "Min": 0,
+          "Max": 0
+        },
+        "Opacity": 0
+      },
+      "50": {
+        "Opacity": 1
+      },
+      "100": {
+        "Opacity": 0
+      }
+    },
+    "InitialAnimationFrame": {
+      "Opacity": 1,
+      "FrameIndex": {
+        "Min": 0,
+        "Max": 3
+      },
+      "Color": "#7bdcff",
+      "Scale": {
+        "X": {
+          "Min": 0.03,
+          "Max": 0.05
+        },
+        "Y": {
+          "Min": 0.5,
+          "Max": 0.5
+        }
+      },
+      "Rotation": {
+        "Z": {
+          "Min": 90,
+          "Max": 90
+        },
+        "Y": {
+          "Min": 90,
+          "Max": 90
+        }
+      }
+    },
+    "FrameSize": {
+      "Width": 64,
+      "Height": 64
+    }
+  },
+  "SpawnBurst": false,
+  "UVMotion": {
+    "Texture": "Particles/Textures/UVMotion/FlowMap.png",
+    "Strength": 5,
+    "Scale": 0,
+    "SpeedX": 0.4
+  },
+  "EmitOffset": {
+    "X": {
+      "Max": 0.3,
+      "Min": 0.3
+    },
+    "Z": {
+      "Min": 0.3,
+      "Max": 0.3
+    }
+  },
+  "UseEmitDirection": true,
+  "InitialVelocity": {
+    "Speed": {
+      "Min": 0.1,
+      "Max": 0.1
+    }
+  },
+  "Attractors": [
+    {
+      "RadialAcceleration": -12,
+      "RadialTangentImpulse": -8,
+      "RadialTangentAcceleration": -3
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+ "$Comment": "The Feastmaster vomit cone: bubbling vomit sprays from the mouth and washes over the ground in front of the boss.",
+ "Spawners": [
+  {
+   "SpawnerId": "Goblin_Feastmaster_Vomit_Throat",
+   "PositionOffset": {
+    "Z": -0.5,
+    "Y": 1.6
+   }
+  },
+  {
+   "SpawnerId": "Goblin_Feastmaster_Vomit_Throat2",
+   "PositionOffset": {
+    "Y": 1.6
+   }
+  },
+  {
+   "SpawnerId": "Goblin_Feastmaster_Vomit_Wave",
+   "PositionOffset": {
+    "Y": 1.6
+   }
+  },
+  {
+   "SpawnerId": "Goblin_Feastmaster_Vomit_Wave",
+   "RotationOffset": {
+    "Pitch": -10
+   },
+   "PositionOffset": {
+    "Y": 1.6
+   }
+  },
+  {
+   "SpawnerId": "Goblin_Feastmaster_Vomit_Wave",
+   "RotationOffset": {
+    "Pitch": -20
+   },
+   "PositionOffset": {
+    "Y": 1.6
+   }
+  },
+  {
+   "SpawnerId": "Goblin_Feastmaster_Vomit_Sludge",
+   "PositionOffset": {
+    "Y": 1.6
+   }
+  },
+  {
+   "SpawnerId": "Goblin_Feastmaster_Vomit_Sludge2",
+   "PositionOffset": {
+    "Y": 1.6
+   }
+  },
+  {
+   "SpawnerId": "Goblin_Feastmaster_Vomit_Sludge3",
+   "PositionOffset": {
+    "Y": 1.6
+   }
+  },
+  {
+   "SpawnerId": "Goblin_Feastmaster_Vomit_Linger",
+   "PositionOffset": {
+    "Y": 1.6
+   }
+  }
+ ],
+ "CullDistance": 64,
+ "IsImportant": true,
+ "LifeSpan": 3
+}

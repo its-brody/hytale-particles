@@ -1,0 +1,43 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "Bear_Voidtaken_Cone_Smoke",
+      "PositionOffset": {
+        "Y": 0.05
+      }
+    },
+    {
+      "SpawnerId": "Bear_Voidtaken_Cone_Fire",
+      "PositionOffset": {
+        "Y": 0.05
+      }
+    },
+    {
+      "SpawnerId": "Bear_Voidtaken_Cone_Bits",
+      "PositionOffset": {
+        "Y": 0.05
+      }
+    },
+    {
+      "SpawnerId": "Bear_Voidtaken_Cone_FireLong",
+      "PositionOffset": {
+        "Y": 0.05,
+        "Z": -1.5
+      }
+    },
+    {
+      "SpawnerId": "Bear_Voidtaken_Cone_Distort",
+      "PositionOffset": {
+        "Y": 0.05
+      }
+    },
+    {
+      "SpawnerId": "Bear_Voidtaken_Cone_Spark",
+      "PositionOffset": {
+        "Y": 0.05
+      }
+    }
+  ],
+  "CullDistance": 100.0,
+  "IsImportant": false
+}

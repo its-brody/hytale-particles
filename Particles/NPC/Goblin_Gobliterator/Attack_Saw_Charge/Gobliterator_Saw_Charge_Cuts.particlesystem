@@ -1,0 +1,19 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "Gobliterator_Saw_Charge_Cuts",
+      "PositionOffset": {
+        "Y": 0.01
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Saw_Charge_Cuts_Edge",
+      "PositionOffset": {
+        "Y": 0.01
+      }
+    }
+  ],
+  "LifeSpan": 0.2,
+  "IsImportant": true,
+  "CullDistance": 128
+}

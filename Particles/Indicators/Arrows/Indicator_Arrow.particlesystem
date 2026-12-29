@@ -1,0 +1,10 @@
+{
+  "$Comment": "This particle system creates a floating red arrow indicator. Useful for pointing at things.",
+  "Spawners": [
+    {
+      "SpawnerId": "Indicator_Arrow"
+    }
+  ],
+  "CullDistance": 128,
+  "IsImportant": true
+}

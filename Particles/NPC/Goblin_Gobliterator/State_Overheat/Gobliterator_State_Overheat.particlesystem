@@ -1,0 +1,39 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "Gobliterator_Overheat_Sparks_Up",
+      "PositionOffset": {
+        "Y": 0.0
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Overheat_Sparks",
+      "PositionOffset": {
+        "Y": -0.5,
+        "X": 0.0,
+        "Z": 0.0
+      },
+      "FixedRotation": false,
+      "StartDelay": 0.25
+    },
+    {
+      "SpawnerId": "Gobliterator_Overheat_Flames",
+      "PositionOffset": {
+        "Y": 0.0
+      },
+      "FixedRotation": true,
+      "TotalSpawners": 4,
+      "MaxConcurrent": 4
+    },
+    {
+      "SpawnerId": "Gobliterator_Overheat_Smoke",
+      "PositionOffset": {
+        "Y": 0.2
+      },
+      "StartDelay": 1.6
+    }
+  ],
+  "CullDistance": 128,
+  "IsImportant": true,
+  "LifeSpan": 10
+}

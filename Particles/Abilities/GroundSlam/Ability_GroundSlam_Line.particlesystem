@@ -1,0 +1,89 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "GoblinBreach_Debris2",
+      "LifeSpan": {
+        "Min": 0.2,
+        "Max": 0.2
+      },
+      "PositionOffset": {
+        "Y": -0.2
+      }
+    },
+    {
+      "SpawnerId": "GoblinBreach_Debris2",
+      "LifeSpan": {
+        "Min": 0.2,
+        "Max": 0.2
+      },
+      "PositionOffset": {
+        "X": 0.4,
+        "Y": -0.2
+      }
+    },
+    {
+      "SpawnerId": "GoblinBreach_Debris2",
+      "LifeSpan": {
+        "Min": 0.2,
+        "Max": 0.2
+      },
+      "PositionOffset": {
+        "X": -0.4,
+        "Y": -0.2
+      }
+    },
+    {
+      "SpawnerId": "Ability_GroundSlam_Crack",
+      "RotationOffset": {
+        "Yaw": 90,
+        "Pitch": 90
+      },
+      "PositionOffset": {
+        "Y": -0.15
+      }
+    },
+    {
+      "SpawnerId": "Ability_GroundSlam_Crack",
+      "RotationOffset": {
+        "Yaw": 90,
+        "Pitch": 90
+      },
+      "PositionOffset": {
+        "Y": -0.15,
+        "Z": 1
+      }
+    },
+    {
+      "SpawnerId": "Fire_Projectile_Sparks",
+      "RotationOffset": {
+        "Yaw": 0,
+        "Pitch": 45
+      },
+      "LifeSpan": {
+        "Min": 0.2,
+        "Max": 0.2
+      }
+    },
+    {
+      "SpawnerId": "Ability_GroundSlam_Spike_Line",
+      "RotationOffset": {
+        "Yaw": 90
+      },
+      "PositionOffset": {
+        "X": -0.31,
+        "Y": -0.2
+      }
+    },
+    {
+      "SpawnerId": "Ability_GroundSlam_Spike_Line",
+      "RotationOffset": {
+        "Yaw": -90
+      },
+      "PositionOffset": {
+        "X": 0.31,
+        "Y": -0.2
+      },
+      "StartDelay": 0
+    }
+  ]
+}

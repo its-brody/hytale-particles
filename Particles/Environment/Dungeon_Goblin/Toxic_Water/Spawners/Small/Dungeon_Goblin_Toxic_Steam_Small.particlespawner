@@ -1,0 +1,132 @@
+{
+  "$Comment": "Rising steam effect for toxic water.",
+  "RenderMode": "BlendAdd",
+  "ParticleRotationInfluence": "Billboard",
+  "MaxConcurrentParticles": 3,
+  "ParticleLifeSpan": {
+    "Min": 4,
+    "Max": 7
+  },
+  "SpawnRate": {
+    "Min": 2,
+    "Max": 2
+  },
+  "Particle": {
+    "Texture": "Particles/Textures/Smoke/Smoke_Mist.png",
+    "ScaleRatioConstraint": "None",
+    "SoftParticles": "Enable",
+    "Animation": {
+      "0": {
+        "Opacity": 0,
+        "Color": "#c0ff5f",
+        "Scale": {
+          "X": {
+            "Min": 0.5,
+            "Max": 0.5
+          }
+        }
+      },
+      "30": {
+        "Opacity": 1,
+        "Scale": {
+          "X": {
+            "Min": 0.7,
+            "Max": 0.7
+          }
+        }
+      },
+      "50": {
+        "Opacity": 1
+      },
+      "70": {
+        "Opacity": 1
+      },
+      "80": {
+        "Opacity": 1
+      },
+      "100": {
+        "Opacity": 0,
+        "Color": "#d3ff72",
+        "Scale": {
+          "X": {
+            "Min": 1,
+            "Max": 1
+          }
+        }
+      }
+    },
+    "InitialAnimationFrame": {
+      "Scale": {
+        "X": {
+          "Min": 0.75,
+          "Max": 1
+        },
+        "Y": {
+          "Min": 1,
+          "Max": 1.5
+        }
+      },
+      "Opacity": 0.3,
+      "Rotation": {
+        "X": {
+          "Min": 90,
+          "Max": 90
+        },
+        "Y": {
+          "Min": 0,
+          "Max": 360
+        }
+      },
+      "FrameIndex": {
+        "Min": 0,
+        "Max": 3
+      }
+    },
+    "UVOption": "RandomFlipU",
+    "CameraNearFadeStartDistance": 3,
+    "CameraNearFadeEndDistance": 5,
+    "SoftParticlesFadeFactor": 0.5,
+    "FrameSize": {
+      "Width": 32,
+      "Height": 64
+    }
+  },
+  "Shape": "Cube",
+  "EmitOffset": {
+    "X": {
+      "Min": 0,
+      "Max": 3
+    },
+    "Z": {
+      "Min": 0,
+      "Max": 3
+    },
+    "Y": {
+      "Min": 0,
+      "Max": 0.5
+    }
+  },
+  "TrailSpawnerPositionMultiplier": 1,
+  "TrailSpawnerRotationMultiplier": 1,
+  "ParticleRotateWithSpawner": true,
+  "UVMotion": {
+    "Texture": "Particles/Textures/UVMotion/FlowMapSplash.png",
+    "SpeedX": 0.03,
+    "SpeedY": 0.2,
+    "Strength": 4,
+    "AddRandomUVOffset": true,
+    "Scale": 1
+  },
+  "InitialVelocity": {
+    "Pitch": {
+      "Min": 90,
+      "Max": 90
+    }
+  },
+  "LinearFiltering": true,
+  "WaveDelay": {
+    "Min": 2,
+    "Max": 2
+  },
+  "SpawnBurst": true
+}

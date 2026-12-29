@@ -1,0 +1,8 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "Cosmetic_Aurora_Cape"
+    }
+  ],
+  "CullDistance": 30
+}

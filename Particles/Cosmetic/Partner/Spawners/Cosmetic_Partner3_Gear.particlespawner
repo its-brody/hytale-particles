@@ -1,0 +1,113 @@
+{
+  "RenderMode": "BlendAdd",
+  "ParticleRotationInfluence": "None",
+  "LinearFiltering": false,
+  "LightInfluence": 0,
+  "ParticleRotateWithSpawner": true,
+  "TrailSpawnerPositionMultiplier": 0,
+  "TrailSpawnerRotationMultiplier": 0,
+  "MaxConcurrentParticles": 4,
+  "ParticleLifeSpan": {
+    "Min": 2,
+    "Max": 2
+  },
+  "SpawnRate": {
+    "Min": 1,
+    "Max": 1
+  },
+  "InitialVelocity": {
+    "Yaw": {
+      "Min": -15,
+      "Max": 15
+    },
+    "Pitch": {
+      "Min": 80,
+      "Max": 100
+    }
+  },
+  "Attractors": [],
+  "Particle": {
+    "Texture": "Particles/Textures/Shapes/Gear.png",
+    "ScaleRatioConstraint": "OneToOne",
+    "UVOption": "FlipU",
+    "Animation": {
+      "0": {
+        "FrameIndex": {
+          "Min": 0,
+          "Max": 0
+        },
+        "Opacity": 0,
+        "Scale": {
+          "X": {
+            "Min": 1.5,
+            "Max": 1.5
+          }
+        },
+        "Rotation": {
+          "Z": {
+            "Min": 0,
+            "Max": 0
+          }
+        },
+        "Color": "#ff9732"
+      },
+      "20": {
+        "Opacity": 0.8
+      },
+      "80": {
+        "Opacity": 1
+      },
+      "100": {
+        "Rotation": {
+          "Z": {
+            "Min": 360,
+            "Max": 360
+          }
+        },
+        "Opacity": 0,
+        "Color": "#fffadf"
+      }
+    },
+    "InitialAnimationFrame": {
+      "Rotation": {
+        "X": {
+          "Max": 90,
+          "Min": 90
+        },
+        "Y": {
+          "Max": 0,
+          "Min": 0
+        },
+        "Z": {
+          "Min": 0,
+          "Max": 0
+        }
+      },
+      "Scale": {
+        "X": {
+          "Min": 0.04,
+          "Max": 0.04
+        }
+      },
+      "Opacity": 0.44,
+      "FrameIndex": {
+        "Min": 0,
+        "Max": 0
+      },
+      "Color": "#e4aaff"
+    },
+    "SoftParticlesFadeFactor": 2.0,
+    "SoftParticles": "Disable"
+  },
+  "EmitOffset": {
+    "Y": {
+      "Max": 0,
+      "Min": 0
+    }
+  },
+  "SpawnBurst": true,
+  "WaveDelay": {
+    "Min": 1,
+    "Max": 1
+  }
+}

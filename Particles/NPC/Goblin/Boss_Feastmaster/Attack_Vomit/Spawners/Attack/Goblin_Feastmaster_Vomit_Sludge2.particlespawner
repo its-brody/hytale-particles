@@ -1,0 +1,138 @@
+{
+  "$Comment": "Creates blending sludge that expands outwards in a cone shape, rapidly slowing down in the air as it grows. Helps give the erosion sludge more texture.",
+  "RenderMode": "BlendLinear",
+  "ParticleRotationInfluence": "BillboardVelocity",
+  "ParticleLifeSpan": {
+    "Min": 0.6,
+    "Max": 0.7
+  },
+  "ParticleRotateWithSpawner": true,
+  "TrailSpawnerPositionMultiplier": 1,
+  "TrailSpawnerRotationMultiplier": 1,
+  "Particle": {
+    "Texture": "Particles/Textures/Rnd/Splash6.png",
+    "ScaleRatioConstraint": "None",
+    "UVOption": "None",
+    "Animation": {
+      "0": {
+        "Opacity": 0,
+        "Color": "#c4d12c",
+        "Scale": {
+          "X": {
+            "Min": 1,
+            "Max": 1
+          },
+          "Y": {
+            "Min": 0,
+            "Max": 0
+          }
+        }
+      },
+      "20": {
+        "Opacity": 1,
+        "Scale": {
+          "Y": {
+            "Min": 1,
+            "Max": 1
+          },
+          "X": {
+            "Min": 1,
+            "Max": 1
+          }
+        }
+      },
+      "40": {
+        "Opacity": 1
+      },
+      "100": {
+        "Opacity": 0,
+        "Color": "#5e6b40",
+        "Scale": {
+          "X": {
+            "Min": 1,
+            "Max": 1
+          },
+          "Y": {
+            "Min": 1,
+            "Max": 1
+          }
+        }
+      }
+    },
+    "SoftParticles": "Enable",
+    "InitialAnimationFrame": {
+      "Opacity": 0.512,
+      "Scale": {
+        "X": {
+          "Min": 1,
+          "Max": 1
+        },
+        "Y": {
+          "Min": 3,
+          "Max": 5
+        }
+      },
+      "Rotation": {
+        "X": {
+          "Min": 90,
+          "Max": 90
+        }
+      },
+      "FrameIndex": {
+        "Min": 2,
+        "Max": 3
+      }
+    },
+    "FrameSize": {
+      "Width": 32,
+      "Height": 128
+    },
+    "SoftParticlesFadeFactor": 0.75,
+    "CameraNearFadeEndDistance": 3,
+    "CameraNearFadeStartDistance": 2
+  },
+  "Shape": "Sphere",
+  "TotalParticles": {
+    "Min": 20,
+    "Max": 20
+  },
+  "SpawnRate": {
+    "Min": 20,
+    "Max": 20
+  },
+  "LinearFiltering": true,
+  "MaxConcurrentParticles": 20,
+  "UVMotion": {
+    "Texture": "Particles/Textures/UVMotion/FlowMap.png",
+    "AddRandomUVOffset": true,
+    "Strength": 2,
+    "Scale": 1,
+    "StrengthCurveType": "DecreaseQuartIn",
+    "SpeedX": -0.2,
+    "SpeedY": -0.5
+  },
+  "InitialVelocity": {
+    "Speed": {
+      "Min": 50,
+      "Max": 100
+    },
+    "Yaw": {
+      "Min": -22.5,
+      "Max": 22.5
+    },
+    "Pitch": {
+      "Min": -20,
+      "Max": 5
+    }
+  },
+  "Attractors": [
+    {
+      "DampingMultiplier": {
+        "X": 0.7,
+        "Y": 0.7,
+        "Z": 0.7
+      }
+    }
+  ],
+  "SpawnBurst": true
+}

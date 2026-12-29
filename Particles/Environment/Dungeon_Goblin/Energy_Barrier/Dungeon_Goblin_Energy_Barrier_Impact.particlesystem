@@ -1,0 +1,10 @@
+{
+  "$Comment": "Creates an expanding distortion ring when a player collides with the force barrier trigger volume.",
+  "Spawners": [
+    {
+      "SpawnerId": "Dungeon_Goblin_Energy_Barrier_Impact"
+    }
+  ],
+  "IsImportant": true,
+  "CullDistance": 32
+}

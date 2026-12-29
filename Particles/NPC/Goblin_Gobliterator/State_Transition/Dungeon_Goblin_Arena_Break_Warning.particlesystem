@@ -1,0 +1,18 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "Dungeon_Goblin_Arena_Break_Warning",
+      "FixedRotation": true,
+      "PositionOffset": {
+        "Y": 0.01,
+        "X": 0.5,
+        "Z": 0.5
+      },
+      "RotationOffset": {
+        "Yaw": 180
+      }
+    }
+  ],
+  "IsImportant": true,
+  "CullDistance": 128
+}

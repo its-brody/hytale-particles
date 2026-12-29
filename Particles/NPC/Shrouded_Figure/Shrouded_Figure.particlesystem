@@ -1,0 +1,72 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "Void_Lightning_Centered",
+      "PositionOffset": {
+        "X": 0,
+        "Z": 0
+      }
+    },
+    {
+      "SpawnerId": "Void_Shroud",
+      "PositionOffset": {
+        "Y": -0.1
+      }
+    },
+    {
+      "SpawnerId": "Void_Shroud_Fumes"
+    },
+    {
+      "SpawnerId": "Void_Shroud_Ground",
+      "PositionOffset": {
+        "Y": -0.8
+      }
+    },
+    {
+      "SpawnerId": "Void_Shroud_Wide",
+      "PositionOffset": {
+        "Y": -0.5
+      }
+    },
+    {
+      "SpawnerId": "Void_Shroud_Wide",
+      "PositionOffset": {
+        "Y": -0.6
+      }
+    },
+    {
+      "SpawnerId": "Void_Shroud_Wide",
+      "PositionOffset": {
+        "Y": -0.5
+      }
+    },
+    {
+      "SpawnerId": "Void_Shroud_Fumes_Ground",
+      "PositionOffset": {
+        "Y": -0.9
+      }
+    },
+    {
+      "SpawnerId": "Void_Shroud",
+      "PositionOffset": {
+        "Y": -0.5
+      }
+    },
+    {
+      "SpawnerId": "Void_Lightning_Ground",
+      "PositionOffset": {
+        "Y": -0.8
+      }
+    },
+    {
+      "SpawnerId": "Void_Shroud_Light"
+    },
+    {
+      "SpawnerId": "Void_Glow",
+      "PositionOffset": {
+        "Z": 0.1,
+        "Y": -0.1
+      }
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "$Comment": "Creates a brief falling water spout with fish inside.",
+  "Spawners": [
+    {
+      "SpawnerId": "Dungeon_Goblin_Water_Spout",
+      "PositionOffset": {
+        "Y": 2
+      }
+    },
+    {
+      "SpawnerId": "Dungeon_Goblin_Water_Spout2",
+      "PositionOffset": {
+        "Y": 2
+      },
+      "StartDelay": 0.1
+    },
+    {
+      "SpawnerId": "Dungeon_Goblin_Water_Spout_Splash",
+      "PositionOffset": {
+        "Y": 1.4
+      },
+      "StartDelay": 0.5
+    },
+    {
+      "SpawnerId": "Dungeon_Goblin_Water_Spout_Splash2",
+      "PositionOffset": {
+        "Y": 1
+      },
+      "StartDelay": 0.1
+    },
+    {
+      "SpawnerId": "Dungeon_Goblin_Water_Spout_Fish",
+      "StartDelay": 0.5,
+      "PositionOffset": {
+        "Y": 1
+      }
+    }
+  ],
+  "CullDistance": 64,
+  "IsImportant": true
+}

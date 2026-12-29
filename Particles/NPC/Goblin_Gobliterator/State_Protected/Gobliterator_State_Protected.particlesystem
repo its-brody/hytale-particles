@@ -1,0 +1,39 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "Gobliterator_Protected_Shield_Spin",
+      "PositionOffset": {
+        "Z": 2.2
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Protected_Shield_Spin",
+      "PositionOffset": {
+        "Z": -2.2
+      },
+      "RotationOffset": {
+        "Yaw": 180
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Protected_Shield_Spin",
+      "PositionOffset": {
+        "X": 2.2
+      },
+      "RotationOffset": {
+        "Yaw": 90
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Protected_Shield_Spin",
+      "PositionOffset": {
+        "X": -2.2
+      },
+      "RotationOffset": {
+        "Yaw": -90
+      }
+    }
+  ],
+  "CullDistance": 128,
+  "IsImportant": true
+}

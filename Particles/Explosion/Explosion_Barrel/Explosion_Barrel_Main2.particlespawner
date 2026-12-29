@@ -1,0 +1,128 @@
+{
+  "Particle": {
+    "Texture": "Particles/Textures/Fire/Explosion_Erosion.png",
+    "Animation": {
+      "0": {
+        "Opacity": 0,
+        "Scale": {
+          "X": {
+            "Min": 1,
+            "Max": 1
+          },
+          "Y": {
+            "Min": 1,
+            "Max": 1
+          }
+        },
+        "Color": "#ffebac"
+      },
+      "15": {
+        "Opacity": 1
+      },
+      "40": {
+        "Opacity": 0.74,
+        "Color": "#ffffaf"
+      },
+      "60": {
+        "Opacity": 0.46,
+        "Color": "#ffc900"
+      },
+      "70": {
+        "Opacity": 0.324
+      },
+      "80": {
+        "Opacity": 0.204,
+        "Color": "#ff631c"
+      },
+      "90": {
+        "Opacity": 0.096
+      },
+      "100": {
+        "Opacity": 0,
+        "Color": "#450f08",
+        "Scale": {
+          "X": {
+            "Min": 0.7,
+            "Max": 0.7
+          },
+          "Y": {
+            "Min": 0.7,
+            "Max": 0.7
+          }
+        }
+      }
+    },
+    "InitialAnimationFrame": {
+      "Scale": {
+        "X": {
+          "Min": 1,
+          "Max": 2
+        }
+      },
+      "Opacity": 1,
+      "Rotation": {
+        "Z": {
+          "Max": 360
+        }
+      }
+    },
+    "UVOption": "RandomFlipU",
+    "ScaleRatioConstraint": "OneToOne",
+    "FrameSize": {
+      "Width": 64,
+      "Height": 64
+    }
+  },
+  "ParticleLifeSpan": {
+    "Min": 0.2,
+    "Max": 1
+  },
+  "SpawnRate": {
+    "Min": 111,
+    "Max": 111
+  },
+  "MaxConcurrentParticles": 8,
+  "ParticleRotateWithSpawner": true,
+  "ParticleRotationInfluence": "BillboardVelocity",
+  "RenderMode": "Erosion",
+  "SpawnBurst": false,
+  "TotalParticles": {
+    "Min": 10,
+    "Max": 10
+  },
+  "LinearFiltering": false,
+  "UseEmitDirection": true,
+  "Attractors": [
+    {
+      "DampingMultiplier": {
+        "X": 1.0,
+        "Y": 1,
+        "Z": 1.0
+      },
+      "LinearImpulse": {
+        "X": 0,
+        "Z": 0,
+        "Y": 1.5
+      }
+    }
+  ],
+  "CameraOffset": -0.16,
+  "UVMotion": {
+    "Texture": "Particles/Textures/UVMotion/FlowMap.png",
+    "StrengthCurveType": "IncreaseLinear",
+    "SpeedY": 0.64,
+    "Scale": 2.16,
+    "Strength": 1.6
+  },
+  "EmitOffset": {
+    "Z": {
+      "Max": 3
+    },
+    "X": {
+      "Max": 3
+    },
+    "Y": {
+      "Max": 2
+    }
+  }
+}

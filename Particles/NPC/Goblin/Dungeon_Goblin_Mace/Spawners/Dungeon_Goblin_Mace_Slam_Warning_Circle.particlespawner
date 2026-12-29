@@ -1,0 +1,109 @@
+{
+  "RenderMode": "BlendAdd",
+  "ParticleRotationInfluence": "Velocity",
+  "ParticleLifeSpan": {
+    "Min": 2.5,
+    "Max": 2.5
+  },
+  "ParticleRotateWithSpawner": true,
+  "TrailSpawnerPositionMultiplier": 1,
+  "TrailSpawnerRotationMultiplier": 1,
+  "Particle": {
+    "Texture": "Particles/Textures/Indicators/Warning_Circle_Fill.png",
+    "ScaleRatioConstraint": "OneToOne",
+    "UVOption": "None",
+    "Animation": {
+      "0": {
+        "Opacity": 0,
+        "Color": "#ff0000",
+        "Scale": {
+          "X": {
+            "Min": 1,
+            "Max": 1
+          }
+        }
+      },
+      "12": {
+        "Opacity": 0.6
+      },
+      "24": {
+        "Opacity": 0.15
+      },
+      "36": {
+        "Opacity": 0.6
+      },
+      "48": {
+        "Opacity": 0.15
+      },
+      "60": {
+        "Opacity": 0.6
+      },
+      "72": {
+        "Opacity": 0.15
+      },
+      "80": {
+        "Opacity": 0,
+        "Color": "#ff0000",
+        "Scale": {
+          "X": {
+            "Min": 0.1,
+            "Max": 0.1
+          }
+        }
+      },
+      "82": {
+        "Opacity": 0.6,
+        "Color": "#ff8600"
+      },
+      "88": {
+        "Opacity": 0.6,
+        "Color": "#ff8600"
+      },
+      "100": {
+        "Opacity": 0,
+        "Color": "#ff8600",
+        "Scale": {
+          "X": {
+            "Min": 2,
+            "Max": 2
+          }
+        }
+      }
+    },
+    "SoftParticles": "Disable",
+    "InitialAnimationFrame": {
+      "Opacity": 0.55,
+      "Rotation": {
+        "X": {
+          "Min": 90,
+          "Max": 90
+        }
+      },
+      "Scale": {
+        "X": {
+          "Min": 6.25,
+          "Max": 6.25
+        }
+      }
+    }
+  },
+  "Shape": "Sphere",
+  "TotalParticles": {
+    "Min": 1,
+    "Max": 1
+  },
+  "SpawnRate": {
+    "Min": 1,
+    "Max": 1
+  },
+  "LinearFiltering": true,
+  "MaxConcurrentParticles": 1,
+  "InitialVelocity": {
+    "Speed": {
+      "Min": 0.01,
+      "Max": 0.01
+    }
+  },
+  "SpawnBurst": true,
+  "$Comment": "Red disc that shrinks to a point over 2 s, then expands orange and fades."
+}

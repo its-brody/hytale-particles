@@ -1,0 +1,16 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "Void_Storm_Clouds"
+    },
+    {
+      "SpawnerId": "Void_Storm_Clouds_Dark"
+    },
+    {
+      "SpawnerId": "Void_Ember_Fast"
+    },
+    {
+      "SpawnerId": "Void_Ember_Fast"
+    }
+  ]
+}

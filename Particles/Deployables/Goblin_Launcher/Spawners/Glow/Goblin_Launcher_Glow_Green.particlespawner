@@ -1,0 +1,104 @@
+{
+  "$Comment": "Creates a circular green border to indicate that the goblin launcher is ready to fire.",
+  "RenderMode": "BlendAdd",
+  "ParticleRotationInfluence": "BillboardY",
+  "ParticleLifeSpan": {
+    "Min": 1,
+    "Max": 1
+  },
+  "TrailSpawnerPositionMultiplier": 0,
+  "TrailSpawnerRotationMultiplier": 0,
+  "Particle": {
+    "Texture": "Particles/Textures/Basic/Gradient_Reflected.png",
+    "ScaleRatioConstraint": "None",
+    "UVOption": "None",
+    "Animation": {
+      "0": {
+        "Opacity": 0,
+        "Color": "#c0d66c"
+      },
+      "30": {
+        "Opacity": 1,
+        "Color": "#fffa54"
+      },
+      "70": {
+        "Opacity": 1,
+        "Color": "#d3d66c"
+      },
+      "100": {
+        "Opacity": 0,
+        "Color": "#c8d66c"
+      }
+    },
+    "SoftParticles": "Enable",
+    "InitialAnimationFrame": {
+      "Opacity": 0.2,
+      "Scale": {
+        "X": {
+          "Min": 2,
+          "Max": 2
+        },
+        "Y": {
+          "Min": 10,
+          "Max": 10
+        }
+      },
+      "Rotation": {
+        "X": {
+          "Min": -15,
+          "Max": -15
+        }
+      }
+    },
+    "SoftParticlesFadeFactor": 1,
+    "CameraNearFadeStartDistance": 6,
+    "CameraNearFadeEndDistance": 8
+  },
+  "Shape": "Sphere",
+  "SpawnRate": {
+    "Min": 8,
+    "Max": 8
+  },
+  "MaxConcurrentParticles": 8,
+  "VelocityStretchMultiplier": 15,
+  "ParticleRotateWithSpawner": true,
+  "Attractors": [
+    {
+      "Radius": 1,
+      "DampingMultiplier": {
+        "X": 0.9,
+        "Y": 0.9,
+        "Z": 0.9
+      }
+    }
+  ],
+  "UseEmitDirection": true,
+  "InitialVelocity": {
+    "Speed": {
+      "Min": 0.01,
+      "Max": 0.01
+    }
+  },
+  "UVMotion": {
+    "Texture": "Particles/Textures/UVMotion/FlowMapSmoke.png",
+    "Strength": 4,
+    "Scale": 3,
+    "SpeedY": 0.2,
+    "AddRandomUVOffset": true,
+    "SpeedX": 0.1
+  },
+  "LinearFiltering": true,
+  "EmitOffset": {
+    "X": {
+      "Min": 0,
+      "Max": 0.3
+    },
+    "Z": {
+      "Min": 0,
+      "Max": 0.3
+    },
+    "Y": {
+      "Min": 0
+    }
+  }
+}

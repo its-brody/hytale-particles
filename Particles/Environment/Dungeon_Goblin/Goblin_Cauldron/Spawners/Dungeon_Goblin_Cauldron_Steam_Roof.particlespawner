@@ -1,0 +1,120 @@
+{
+  "$Comment": "Creates a flat steam haze layer above the cauldron.",
+  "RenderMode": "BlendLinear",
+  "ParticleRotationInfluence": "None",
+  "MaxConcurrentParticles": 30,
+  "ParticleLifeSpan": {
+    "Min": 6,
+    "Max": 9
+  },
+  "SpawnRate": {
+    "Min": 1,
+    "Max": 5
+  },
+  "Particle": {
+    "Texture": "Particles/Textures/Smoke/Smoke_Cartoon.png",
+    "ScaleRatioConstraint": "OneToOne",
+    "SoftParticles": "Enable",
+    "Animation": {
+      "0": {
+        "Opacity": 0,
+        "Scale": {
+          "X": {
+            "Min": 0,
+            "Max": 0
+          },
+          "Y": {
+            "Min": 0,
+            "Max": 0
+          }
+        },
+        "Color": "#474c41"
+      },
+      "30": {
+        "Opacity": 1
+      },
+      "70": {
+        "Opacity": 1
+      },
+      "100": {
+        "Opacity": 0,
+        "Scale": {
+          "X": {
+            "Min": 1,
+            "Max": 1
+          },
+          "Y": {
+            "Min": 1,
+            "Max": 1
+          }
+        },
+        "Color": "#353732"
+      }
+    },
+    "InitialAnimationFrame": {
+      "Scale": {
+        "X": {
+          "Min": 5,
+          "Max": 15
+        }
+      },
+      "Opacity": 0.25,
+      "Rotation": {
+        "X": {
+          "Min": 90,
+          "Max": 90
+        },
+        "Y": {
+          "Min": 0,
+          "Max": 360
+        }
+      },
+      "FrameIndex": {
+        "Min": 0,
+        "Max": 3
+      }
+    },
+    "UVOption": "RandomFlipUV",
+    "FrameSize": {
+      "Width": 64,
+      "Height": 64
+    }
+  },
+  "Shape": "Sphere",
+  "EmitOffset": {
+    "X": {
+      "Min": 1,
+      "Max": 22
+    },
+    "Z": {
+      "Min": 1,
+      "Max": 22
+    },
+    "Y": {
+      "Min": 0,
+      "Max": 3
+    }
+  },
+  "Attractors": [
+    {
+      "DampingMultiplier": {
+        "X": 0.94,
+        "Y": 0.94,
+        "Z": 0.94
+      },
+      "RadialTangentAcceleration": 0.1
+    }
+  ],
+  "TrailSpawnerPositionMultiplier": 1,
+  "TrailSpawnerRotationMultiplier": 0,
+  "ParticleRotateWithSpawner": false,
+  "LightInfluence": 0.33,
+  "UVMotion": {
+    "Texture": "Particles/Textures/UVMotion/FlowMapSplash.png",
+    "SpeedX": 0.03,
+    "SpeedY": 0.03,
+    "Strength": 2,
+    "AddRandomUVOffset": true,
+    "Scale": 1
+  }
+}

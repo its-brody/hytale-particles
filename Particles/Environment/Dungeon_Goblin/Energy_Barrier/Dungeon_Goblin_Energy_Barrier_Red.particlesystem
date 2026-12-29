@@ -1,0 +1,13 @@
+{
+  "$Comment": "Creates a red warning barrier that flashes once per second over its 7 second lifetime.",
+  "Spawners": [
+    {
+      "SpawnerId": "Dungeon_Goblin_Energy_Barrier_Red",
+      "PositionOffset": {
+        "Z": -1
+      }
+    }
+  ],
+  "IsImportant": true,
+  "CullDistance": 32
+}

@@ -1,0 +1,183 @@
+{
+  "RenderMode": "Erosion",
+  "ParticleRotationInfluence": "Billboard",
+  "LinearFiltering": true,
+  "LightInfluence": 0,
+  "ParticleRotateWithSpawner": false,
+  "TrailSpawnerPositionMultiplier": 1,
+  "TrailSpawnerRotationMultiplier": 1,
+  "MaxConcurrentParticles": 1,
+  "ParticleLifeSpan": {
+    "Min": 2,
+    "Max": 2
+  },
+  "TotalParticles": {
+    "Min": 1,
+    "Max": 1
+  },
+  "InitialVelocity": {
+    "Speed": {
+      "Min": 1,
+      "Max": 1
+    },
+    "Yaw": {
+      "Min": 0,
+      "Max": 0
+    },
+    "Pitch": {
+      "Min": 90,
+      "Max": 90
+    }
+  },
+  "Particle": {
+    "Texture": "Particles/Textures/Rnd/Totem_GlassUhr.png",
+    "ScaleRatioConstraint": "OneToOne",
+    "Animation": {
+      "0": {
+        "FrameIndex": {
+          "Min": 0,
+          "Max": 0
+        },
+        "Scale": {
+          "X": {
+            "Min": 1,
+            "Max": 1
+          }
+        },
+        "Opacity": 1,
+        "Rotation": {
+          "Z": {
+            "Min": 0,
+            "Max": 0
+          }
+        },
+        "Color": "#fdbeff"
+      },
+      "10": {
+        "Rotation": {
+          "Z": {
+            "Min": 5,
+            "Max": 5
+          }
+        }
+      },
+      "15": {
+        "Rotation": {
+          "Z": {
+            "Min": 15,
+            "Max": 15
+          }
+        }
+      },
+      "20": {
+        "Rotation": {
+          "Z": {
+            "Min": 30,
+            "Max": 30
+          }
+        }
+      },
+      "25": {
+        "Rotation": {
+          "Z": {
+            "Min": 50,
+            "Max": 50
+          }
+        }
+      },
+      "30": {
+        "Rotation": {
+          "Z": {
+            "Min": 90,
+            "Max": 90
+          }
+        }
+      },
+      "35": {
+        "Rotation": {
+          "Z": {
+            "Min": 130,
+            "Max": 130
+          }
+        }
+      },
+      "40": {
+        "Rotation": {
+          "Z": {
+            "Min": 160,
+            "Max": 160
+          }
+        }
+      },
+      "45": {
+        "Rotation": {
+          "Z": {
+            "Min": 170,
+            "Max": 170
+          }
+        },
+        "Color": "#fa43ff"
+      },
+      "50": {
+        "Rotation": {
+          "Z": {
+            "Min": 175,
+            "Max": 175
+          }
+        }
+      },
+      "65": {
+        "Color": "#9c53f7",
+        "Opacity": 1,
+        "Rotation": {
+          "Z": {
+            "Min": 178,
+            "Max": 178
+          }
+        }
+      },
+      "100": {
+        "Scale": {
+          "X": {
+            "Min": 1,
+            "Max": 1
+          }
+        },
+        "Opacity": 0,
+        "Rotation": {
+          "Z": {
+            "Min": 180,
+            "Max": 180
+          }
+        }
+      }
+    },
+    "InitialAnimationFrame": {
+      "Scale": {
+        "X": {
+          "Min": 0.2,
+          "Max": 0.2
+        }
+      },
+      "Opacity": 1,
+      "FrameIndex": {
+        "Min": 0,
+        "Max": 0
+      }
+    }
+  },
+  "SpawnBurst": true,
+  "SpawnRate": {
+    "Min": 1,
+    "Max": 1
+  },
+  "Attractors": [
+    {
+      "DampingMultiplier": {
+        "X": 1,
+        "Z": 1,
+        "Y": 0.8
+      }
+    }
+  ]
+}

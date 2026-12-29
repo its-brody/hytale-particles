@@ -1,0 +1,31 @@
+{
+  "$Comment": "Creates a sparse cloud of orange and yellow spores that slowly fall from the air.",
+  "Spawners": [
+    {
+      "SpawnerId": "Dungeon_Goblin_Spores_Skylight_Orange",
+      "PositionOffset": {
+        "Y": 15
+      }
+    },
+    {
+      "SpawnerId": "Dungeon_Goblin_Spores_Skylight_Orange2",
+      "PositionOffset": {
+        "Y": 15
+      }
+    },
+    {
+      "SpawnerId": "Dungeon_Goblin_Spores_Skylight_Yellow",
+      "PositionOffset": {
+        "Y": 15
+      }
+    },
+    {
+      "SpawnerId": "Dungeon_Goblin_Spores_Skylight_Yellow2",
+      "PositionOffset": {
+        "Y": 15
+      }
+    }
+  ],
+  "CullDistance": 64,
+  "BoundingRadius": 16
+}

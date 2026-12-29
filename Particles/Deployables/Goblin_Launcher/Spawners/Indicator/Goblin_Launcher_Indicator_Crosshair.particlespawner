@@ -1,0 +1,79 @@
+{
+  "ParticleRotationInfluence": "None",
+  "ParticleLifeSpan": {
+    "Min": 1,
+    "Max": 1
+  },
+  "ParticleRotateWithSpawner": true,
+  "Particle": {
+    "Texture": "Particles/Textures/Indicators/Indicator_Target.png",
+    "ScaleRatioConstraint": "OneToOne",
+    "UVOption": "None",
+    "Animation": {
+      "0": {
+        "Color": "#ff0000",
+        "Scale": {
+          "X": {
+            "Min": 1,
+            "Max": 1
+          }
+        },
+        "Opacity": 0
+      },
+      "10": {
+        "Opacity": 0
+      },
+      "25": {
+        "Opacity": 1
+      },
+      "50": {},
+      "75": {},
+      "100": {
+        "Color": "#640000",
+        "Scale": {
+          "X": {
+            "Min": 1.25,
+            "Max": 1.25
+          }
+        },
+        "Opacity": 0
+      }
+    },
+    "SoftParticles": "Disable",
+    "InitialAnimationFrame": {
+      "Opacity": 1,
+      "Scale": {
+        "X": {
+          "Min": 0.105,
+          "Max": 0.105
+        }
+      },
+      "Rotation": {
+        "Z": {
+          "Min": 45,
+          "Max": 45
+        }
+      }
+    }
+  },
+  "Shape": "Sphere",
+  "SpawnRate": {
+    "Min": 1,
+    "Max": 1
+  },
+  "MaxConcurrentParticles": 5,
+  "InitialVelocity": {
+    "Pitch": {
+      "Min": 90,
+      "Max": 90
+    }
+  },
+  "SpawnBurst": true,
+  "WaveDelay": {
+    "Min": 0.2,
+    "Max": 0.2
+  },
+  "TrailSpawnerPositionMultiplier": 0,
+  "TrailSpawnerRotationMultiplier": 0,
+  "RenderMode": "BlendLinear"
+}

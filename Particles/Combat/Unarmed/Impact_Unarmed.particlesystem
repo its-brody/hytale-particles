@@ -1,0 +1,23 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "Impact_Unarmed_Flash",
+      "PositionOffset": {
+        "Z": 0.1
+      }
+    },
+    {
+      "SpawnerId": "Impact_Basic_Sparks_Small"
+    },
+    {
+      "SpawnerId": "Impact_Unarmed_Distortion"
+    },
+    {
+      "SpawnerId": "Impact_Basic_Circle"
+    },
+    {
+      "SpawnerId": "Impact_Unarmed_Sparks_Small_Linger"
+    }
+  ],
+  "IsImportant": false
+}

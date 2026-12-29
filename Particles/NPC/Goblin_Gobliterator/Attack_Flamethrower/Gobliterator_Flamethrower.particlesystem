@@ -1,0 +1,78 @@
+{
+  "IsImportant": true,
+  "CullDistance": 128,
+  "Spawners": [
+    {
+      "SpawnerId": "Gobliterator_Flamethrower_Glow_Rays",
+      "PositionOffset": {
+        "Z": 0.8,
+        "Y": 0.5
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Flamethrower_Glow",
+      "PositionOffset": {
+        "Z": 0.8,
+        "Y": 0.5
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Flamethrower_Glow_Star",
+      "PositionOffset": {
+        "Z": 0.8,
+        "Y": 0.5
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Flamethrower_Furnace_Flames",
+      "PositionOffset": {
+        "Z": 1,
+        "Y": 0.5
+      },
+      "RotationOffset": {
+        "Pitch": -7.5
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Flamethrower_Cone_Fire_Small",
+      "PositionOffset": {
+        "Z": 1,
+        "Y": 0.33
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Flamethrower_Cone_Fire_Main_BB",
+      "PositionOffset": {
+        "Z": 1,
+        "Y": 0.33
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Flamethrower_Cone_Fire_Main",
+      "PositionOffset": {
+        "Z": 1,
+        "Y": 0.33
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Flamethrower_Cone_Fire_Distortion",
+      "PositionOffset": {
+        "Z": 1,
+        "Y": 0.33
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Flamethrower_Cone_Smoke",
+      "PositionOffset": {
+        "Y": 0.33
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Flamethrower_Cone_Smoke_Erosion",
+      "PositionOffset": {
+        "Y": 0.33
+      }
+    }
+  ],
+  "LifeSpan": 0.3
+}

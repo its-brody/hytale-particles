@@ -1,0 +1,97 @@
+{
+  "RenderMode": "Erosion",
+  "ParticleRotationInfluence": "Velocity",
+  "ParticleLifeSpan": {
+    "Min": 0.22,
+    "Max": 0.27
+  },
+  "TrailSpawnerPositionMultiplier": 0,
+  "TrailSpawnerRotationMultiplier": 0,
+  "Particle": {
+    "Texture": "Particles/Textures/Fire/Fire_Small.png",
+    "ScaleRatioConstraint": "None",
+    "UVOption": "RandomFlipUV",
+    "Animation": {
+      "0": {
+        "Opacity": 1,
+        "Color": "#fff200"
+      },
+      "50": {
+        "Color": "#ff9c00"
+      },
+      "100": {
+        "Opacity": 0,
+        "Color": "#ff7c00"
+      }
+    },
+    "SoftParticles": "Disable",
+    "InitialAnimationFrame": {
+      "Opacity": 0.6,
+      "Scale": {
+        "X": {
+          "Min": 2,
+          "Max": 3.4
+        },
+        "Y": {
+          "Min": 1,
+          "Max": 1.2
+        }
+      },
+      "FrameIndex": {
+        "Min": 0,
+        "Max": 3
+      },
+      "Rotation": {
+        "X": {
+          "Min": 0,
+          "Max": 360
+        },
+        "Y": {
+          "Min": 90,
+          "Max": 90
+        }
+      }
+    },
+    "FrameSize": {
+      "Width": 32,
+      "Height": 32
+    }
+  },
+  "Shape": "Cube",
+  "SpawnRate": {
+    "Min": 150,
+    "Max": 150
+  },
+  "MaxConcurrentParticles": 25,
+  "UVMotion": {
+    "Texture": "Particles/Textures/UVMotion/FlowMap3.png",
+    "SpeedX": 0.15,
+    "SpeedY": 0.6,
+    "AddRandomUVOffset": true,
+    "Strength": 4,
+    "Scale": 1
+  },
+  "VelocityStretchMultiplier": 15,
+  "EmitOffset": {
+    "Y": {
+      "Min": 0.26,
+      "Max": 0.26
+    },
+    "X": {
+      "Min": 0.26,
+      "Max": 0.66
+    }
+  },
+  "TotalParticles": {
+    "Min": 25,
+    "Max": 25
+  },
+  "ParticleRotateWithSpawner": true,
+  "SpawnBurst": false,
+  "InitialVelocity": {
+    "Speed": {
+      "Min": 12,
+      "Max": 12
+    }
+  }
+}

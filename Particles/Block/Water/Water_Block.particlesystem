@@ -1,0 +1,15 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "Bubbles_Inside",
+      "PositionOffset": {
+        "Y": -0.06
+      },
+      "FixedRotation": false
+    },
+    {
+      "SpawnerId": "Water_Drops",
+      "FixedRotation": true
+    }
+  ]
+}

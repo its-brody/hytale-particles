@@ -1,0 +1,39 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "Goblin_Feastmaster_Dust",
+      "PositionOffset": {
+        "X": -1
+      },
+      "TotalSpawners": 2,
+      "SpawnRate": {
+        "Min": 3,
+        "Max": 3
+      },
+      "MaxConcurrent": 5
+    },
+    {
+      "SpawnerId": "Hedera_Scream_Shockwave1",
+      "StartDelay": 1.3,
+      "PositionOffset": {
+        "Y": 2
+      }
+    },
+    {
+      "SpawnerId": "Hedera_Scream_Distortion",
+      "StartDelay": 1.3,
+      "PositionOffset": {
+        "Y": 2
+      }
+    },
+    {
+      "SpawnerId": "Hedera_Scream_Shockwave2",
+      "StartDelay": 1.3,
+      "PositionOffset": {
+        "Y": 2
+      }
+    }
+  ],
+  "IsImportant": true,
+  "LifeSpan": 3
+}

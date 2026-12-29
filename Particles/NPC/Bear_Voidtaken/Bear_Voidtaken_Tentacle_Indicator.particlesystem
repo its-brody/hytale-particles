@@ -1,0 +1,9 @@
+{
+  "$Comment": "Port of the world-boss paw-storm telegraph, played before the tentacle erupts.",
+  "Spawners": [
+    { "SpawnerId": "Bear_Voidtaken_Tentacle_Indicator_In", "PositionOffset": { "Y": 0.15 } },
+    { "SpawnerId": "Bear_Voidtaken_Tentacle_Indicator_Out", "PositionOffset": { "Y": 0.15 } }
+  ],
+  "CullDistance": 100.0,
+  "IsImportant": false
+}

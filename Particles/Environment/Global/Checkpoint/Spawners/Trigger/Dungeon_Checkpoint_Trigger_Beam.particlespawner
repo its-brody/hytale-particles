@@ -1,0 +1,94 @@
+{
+  "$Comment": "Summons a beam from the sky that flows into the checkpoint.",
+  "RenderMode": "BlendAdd",
+  "ParticleRotationInfluence": "BillboardVelocity",
+  "MaxConcurrentParticles": 12,
+  "ParticleLifeSpan": {
+    "Min": 1.2,
+    "Max": 1.2
+  },
+  "SpawnRate": {
+    "Min": 1.0,
+    "Max": 1.0
+  },
+  "Particle": {
+    "Texture": "Particles/Textures/Rnd/Beam2.png",
+    "ScaleRatioConstraint": "None",
+    "Animation": {
+      "0": {
+        "Opacity": 0.0,
+        "Color": "#00ac05",
+        "Scale": {
+          "X": {
+            "Min": 1.0,
+            "Max": 1.0
+          },
+          "Y": {
+            "Min": 1.0,
+            "Max": 1.0
+          }
+        }
+      },
+      "40": {
+        "Opacity": 1.0
+      },
+      "100": {
+        "Opacity": 0.0,
+        "Color": "#0fff00",
+        "Scale": {
+          "X": {
+            "Min": 7.0,
+            "Max": 7.0
+          },
+          "Y": {
+            "Min": 1.0,
+            "Max": 1.0
+          }
+        }
+      }
+    },
+    "InitialAnimationFrame": {
+      "Scale": {
+        "X": {
+          "Min": 1.0,
+          "Max": 1.0
+        },
+        "Y": {
+          "Min": 1.0,
+          "Max": 1.0
+        }
+      },
+      "Opacity": 0.5,
+      "Rotation": {
+        "Z": {
+          "Min": 90.0,
+          "Max": 90.0
+        }
+      }
+    },
+    "SoftParticlesFadeFactor": 2.0
+  },
+  "LinearFiltering": true,
+  "UVMotion": {
+    "Texture": "Particles/Textures/UVMotion/FlowMapTest.png",
+    "Scale": 1.0,
+    "StrengthCurveType": "Constant",
+    "Strength": 0.0
+  },
+  "ParticleRotateWithSpawner": true,
+  "WaveDelay": {
+    "Min": 0.4,
+    "Max": 0.4
+  },
+  "SpawnBurst": true,
+  "InitialVelocity": {
+    "Speed": {
+      "Min": 15,
+      "Max": 15
+    },
+    "Pitch": {
+      "Min": -90,
+      "Max": -90
+    }
+  }
+}

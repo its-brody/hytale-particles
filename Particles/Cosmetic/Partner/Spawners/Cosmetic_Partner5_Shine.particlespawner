@@ -1,0 +1,150 @@
+{
+  "RenderMode": "Erosion",
+  "ParticleRotationInfluence": "Billboard",
+  "LinearFiltering": true,
+  "LightInfluence": 0,
+  "ParticleRotateWithSpawner": true,
+  "TrailSpawnerPositionMultiplier": 0,
+  "TrailSpawnerRotationMultiplier": 0,
+  "MaxConcurrentParticles": 20,
+  "ParticleLifeSpan": {
+    "Min": 1,
+    "Max": 2
+  },
+  "SpawnRate": {
+    "Min": 8,
+    "Max": 14
+  },
+  "TotalParticles": {
+    "Min": -1,
+    "Max": -1
+  },
+  "InitialVelocity": {
+    "Speed": {
+      "Min": 0.1,
+      "Max": 0.1
+    }
+  },
+  "Particle": {
+    "Texture": "Particles/Textures/Basic/Star2.png",
+    "ScaleRatioConstraint": "OneToOne",
+    "Animation": {
+      "0": {
+        "FrameIndex": {
+          "Min": 0,
+          "Max": 0
+        },
+        "Scale": {
+          "X": {
+            "Min": 0.03,
+            "Max": 0.03
+          },
+          "Y": {
+            "Min": 1,
+            "Max": 1
+          }
+        },
+        "Rotation": {
+          "Z": {
+            "Min": 0,
+            "Max": 0
+          }
+        },
+        "Opacity": 0
+      },
+      "10": {
+        "Opacity": 1
+      },
+      "20": {
+        "Scale": {
+          "X": {
+            "Min": 0.1,
+            "Max": 0.16
+          }
+        }
+      },
+      "30": {
+        "Opacity": 0.9
+      },
+      "64": {
+        "Color": "#ffffff"
+      },
+      "100": {
+        "Scale": {
+          "X": {
+            "Min": 0,
+            "Max": 0
+          },
+          "Y": {
+            "Min": 0.2,
+            "Max": 0.3
+          }
+        },
+        "Opacity": 0,
+        "Rotation": {
+          "Z": {
+            "Min": -250,
+            "Max": -200
+          }
+        }
+      }
+    },
+    "UVOption": "RandomFlipU",
+    "InitialAnimationFrame": {
+      "Scale": {
+        "X": {
+          "Min": 0.05,
+          "Max": 0.1
+        },
+        "Y": {
+          "Min": 1,
+          "Max": 2
+        }
+      },
+      "Opacity": 0.65,
+      "FrameIndex": {
+        "Min": 0,
+        "Max": 0
+      },
+      "Rotation": {
+        "Z": {
+          "Min": 0,
+          "Max": 360
+        }
+      }
+    }
+  },
+  "EmitOffset": {
+    "Y": {
+      "Min": 0,
+      "Max": 0.12
+    },
+    "Z": {
+      "Min": 0,
+      "Max": 0.12
+    },
+    "X": {
+      "Min": 0,
+      "Max": 0.07
+    }
+  },
+  "UseEmitDirection": true,
+  "Attractors": [
+    {
+      "DampingMultiplier": {
+        "X": 0.8,
+        "Y": 0.8,
+        "Z": 0.8
+      }
+    },
+    {
+      "RadialAcceleration": -0.16,
+      "RadialTangentAcceleration": 0.22,
+      "RadialAxis": {
+        "X": 1,
+        "Y": 0,
+        "Z": 0
+      }
+    }
+  ]
+}

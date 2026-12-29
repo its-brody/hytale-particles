@@ -1,0 +1,20 @@
+{
+  "$Comment": "Spawns flames and smoke that shoot from the exhaust hatch on the Goblin Launcher when it fires.",
+  "Spawners": [
+    {
+      "SpawnerId": "Goblin_Launcher_Exhaust_Fire"
+    },
+    {
+      "SpawnerId": "Goblin_Launcher_Exhaust_Smoke",
+      "PositionOffset": {
+        "Z": -3
+      }
+    },
+    {
+      "SpawnerId": "Goblin_Launcher_Exhaust_Glow"
+    }
+  ],
+  "IsImportant": true,
+  "CullDistance": 128,
+  "LifeSpan": 1
+}

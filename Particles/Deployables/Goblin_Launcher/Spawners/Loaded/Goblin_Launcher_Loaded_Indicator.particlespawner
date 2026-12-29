@@ -1,0 +1,80 @@
+{
+  "RenderMode": "Erosion",
+  "ParticleRotationInfluence": "None",
+  "ParticleLifeSpan": {
+    "Min": 2.02,
+    "Max": 2.02
+  },
+  "ParticleRotateWithSpawner": true,
+  "Particle": {
+    "Texture": "Particles/Textures/Indicators/Indicator_Chevrons.png",
+    "ScaleRatioConstraint": "OneToOne",
+    "UVOption": "None",
+    "Animation": {
+      "0": {
+        "Color": "#ff0000"
+      },
+      "25": {},
+      "50": {
+        "Color": "#ff7900"
+      },
+      "75": {},
+      "100": {
+        "Color": "#ff0000"
+      }
+    },
+    "SoftParticles": "Disable",
+    "InitialAnimationFrame": {
+      "Opacity": 1,
+      "Scale": {
+        "X": {
+          "Min": 0.75,
+          "Max": 0.75
+        }
+      }
+    }
+  },
+  "Shape": "Sphere",
+  "SpawnRate": {
+    "Min": 1,
+    "Max": 1
+  },
+  "MaxConcurrentParticles": 2,
+  "Attractors": [
+    {
+      "Radius": 0.25,
+      "Position": {
+        "Y": 0.25
+      },
+      "LinearAcceleration": {
+        "Y": -0.98
+      }
+    },
+    {
+      "Radius": 0.25,
+      "Position": {
+        "Y": -0.25
+      },
+      "LinearAcceleration": {
+        "Y": 0.98
+      }
+    }
+  ],
+  "InitialVelocity": {
+    "Speed": {
+      "Min": 0.4855,
+      "Max": 0.4855
+    },
+    "Pitch": {
+      "Min": 90,
+      "Max": 90
+    }
+  },
+  "SpawnBurst": true,
+  "WaveDelay": {
+    "Min": 2,
+    "Max": 2
+  },
+  "TrailSpawnerPositionMultiplier": 0,
+  "TrailSpawnerRotationMultiplier": 0
+}

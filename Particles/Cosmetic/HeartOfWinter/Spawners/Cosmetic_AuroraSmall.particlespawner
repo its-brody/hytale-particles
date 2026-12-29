@@ -1,0 +1,94 @@
+{
+  "RenderMode": "BlendAdd",
+  "ParticleRotationInfluence": "BillboardY",
+  "MaxConcurrentParticles": 2,
+  "ParticleLifeSpan": {
+    "Min": 1,
+    "Max": 2
+  },
+  "SpawnRate": {
+    "Min": 1.0,
+    "Max": 3
+  },
+  "Particle": {
+    "Texture": "Particles/Textures/Basic/LightLines.png",
+    "Animation": {
+      "0": {
+        "Opacity": 0,
+        "Scale": {
+          "X": {
+            "Min": 0.58,
+            "Max": 0.58
+          },
+          "Y": {
+            "Min": 0.58,
+            "Max": 0.58
+          }
+        },
+        "Color": "#73fff7"
+      },
+      "11": {
+        "Opacity": 0.58
+      },
+      "43": {
+        "Color": "#3892ff",
+        "Opacity": 1
+      },
+      "75": {
+        "Opacity": 0.58
+      },
+      "87": {
+        "Color": "#a138ff"
+      },
+      "100": {
+        "Opacity": 0.0
+      }
+    },
+    "InitialAnimationFrame": {
+      "Scale": {
+        "X": {
+          "Min": 0.34,
+          "Max": 0.67
+        },
+        "Y": {
+          "Min": 0.43,
+          "Max": 0.75
+        }
+      },
+      "Opacity": 0.59,
+      "Color": "#01daff"
+    },
+    "SoftParticles": "Enable",
+    "SoftParticlesFadeFactor": 1.995,
+    "UVOption": "RandomFlipU",
+    "ScaleRatioConstraint": "None"
+  },
+  "LinearFiltering": true,
+  "UVMotion": {
+    "Texture": "Particles/Textures/UVMotion/FlowMap3.png",
+    "Scale": 1.2,
+    "Strength": 4.5,
+    "AddRandomUVOffset": true,
+    "SpeedX": 0.2,
+    "StrengthCurveType": "IncreaseQuartOut"
+  },
+  "ParticleRotateWithSpawner": true,
+  "SpawnBurst": false,
+  "InitialVelocity": {
+    "Speed": {
+      "Min": -0.15,
+      "Max": 0.15
+    },
+    "Yaw": {
+      "Min": 90,
+      "Max": 90
+    }
+  },
+  "UseEmitDirection": false,
+  "EmitOffset": {
+    "X": {
+      "Min": 0.28,
+      "Max": 0.53
+    }
+  }
+}

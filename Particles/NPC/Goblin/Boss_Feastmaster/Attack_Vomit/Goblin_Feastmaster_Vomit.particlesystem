@@ -1,0 +1,70 @@
+{
+  "$Comment": "Creates a large, 45 degree cone of bubbling vomit that lingers on the ground for a few seconds.",
+  "Spawners": [
+    {
+      "SpawnerId": "Goblin_Feastmaster_Vomit_Throat",
+      "PositionOffset": {
+        "Z": -0.5
+      }
+    },
+    {
+      "SpawnerId": "Goblin_Feastmaster_Vomit_Throat2"
+    },
+    {
+      "SpawnerId": "Goblin_Feastmaster_Vomit_Wave"
+    },
+    {
+      "SpawnerId": "Goblin_Feastmaster_Vomit_Wave",
+      "RotationOffset": {
+        "Pitch": -10
+      }
+    },
+    {
+      "SpawnerId": "Goblin_Feastmaster_Vomit_Wave",
+      "RotationOffset": {
+        "Pitch": -20
+      }
+    },
+    {
+      "SpawnerId": "Goblin_Feastmaster_Vomit_Sludge"
+    },
+    {
+      "SpawnerId": "Goblin_Feastmaster_Vomit_Sludge2"
+    },
+    {
+      "SpawnerId": "Goblin_Feastmaster_Vomit_Sludge3"
+    },
+    {
+      "SpawnerId": "Goblin_Feastmaster_Vomit_Linger"
+    },
+    {
+      "SpawnerId": "Goblin_Feastmaster_Vomit_Ground_Sludge",
+      "PositionOffset": {
+        "Y": 2
+      }
+    },
+    {
+      "SpawnerId": "Goblin_Feastmaster_Vomit_Ground_Sludge2",
+      "PositionOffset": {
+        "Y": 2
+      }
+    },
+    {
+      "SpawnerId": "Goblin_Feastmaster_Vomit_Ground_Bubbles",
+      "PositionOffset": {
+        "Y": 2
+      },
+      "StartDelay": 0.6
+    },
+    {
+      "SpawnerId": "Goblin_Feastmaster_Vomit_Indicator_Damage",
+      "PositionOffset": {
+        "Z": -0.5,
+        "Y": -2.5
+      }
+    }
+  ],
+  "CullDistance": 64,
+  "IsImportant": true,
+  "LifeSpan": 3
+}

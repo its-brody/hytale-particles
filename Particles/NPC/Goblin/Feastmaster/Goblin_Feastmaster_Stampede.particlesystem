@@ -1,0 +1,33 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "Goblin_Feastmaster_Dust",
+      "TotalSpawners": 5,
+      "SpawnRate": {
+        "Min": 11,
+        "Max": 11
+      },
+      "MaxConcurrent": 5
+    },
+    {
+      "SpawnerId": "Stick_Slam_Ground_Debris",
+      "PositionOffset": {
+        "Y": 0.5
+      }
+    },
+    {
+      "SpawnerId": "Stick_Slam_Ground_Debris",
+      "PositionOffset": {
+        "Y": 0.5
+      }
+    },
+    {
+      "SpawnerId": "Stick_Slam_Ground_Debris",
+      "PositionOffset": {
+        "Y": 0.5
+      }
+    }
+  ],
+  "IsImportant": true,
+  "LifeSpan": 3
+}

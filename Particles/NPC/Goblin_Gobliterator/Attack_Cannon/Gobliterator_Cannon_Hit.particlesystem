@@ -1,0 +1,19 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "Example_Hit_Sparks",
+      "PositionOffset": {
+        "Y": 0.5
+      },
+      "FixedRotation": false
+    },
+    {
+      "SpawnerId": "Example_Hit_Sparks2",
+      "PositionOffset": {
+        "Y": 0.5
+      }
+    }
+  ],
+  "CullDistance": 128,
+  "IsImportant": true
+}

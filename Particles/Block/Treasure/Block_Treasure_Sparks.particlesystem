@@ -1,0 +1,27 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "Block_Treasure_Spark",
+      "FixedRotation": true,
+      "PositionOffset": {
+        "X": 0,
+        "Z": 0,
+        "Y": 0.5
+      }
+    },
+    {
+      "SpawnerId": "Block_Treasure_Glitter",
+      "PositionOffset": {
+        "Y": 0.5
+      }
+    },
+    {
+      "SpawnerId": "Block_Treasure_Star",
+      "PositionOffset": {
+        "Y": 0.3
+      }
+    }
+  ],
+  "BoundingRadius": 2,
+  "CullDistance": 20
+}

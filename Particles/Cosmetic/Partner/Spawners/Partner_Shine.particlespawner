@@ -1,0 +1,94 @@
+{
+  "RenderMode": "BlendAdd",
+  "ParticleRotationInfluence": "Billboard",
+  "LinearFiltering": true,
+  "ParticleRotateWithSpawner": false,
+  "MaxConcurrentParticles": 3,
+  "ParticleLifeSpan": {
+    "Min": 1.5,
+    "Max": 3
+  },
+  "SpawnRate": {
+    "Min": 1,
+    "Max": 1
+  },
+  "Particle": {
+    "Texture": "Particles/Textures/Basic/Star3.png",
+    "ScaleRatioConstraint": "OneToOne",
+    "Animation": {
+      "0": {
+        "FrameIndex": {
+          "Min": 0,
+          "Max": 0
+        },
+        "Color": "#ffc953",
+        "Scale": {
+          "X": {
+            "Min": 1,
+            "Max": 1
+          }
+        },
+        "Opacity": 0
+      },
+      "40": {
+        "Opacity": 1
+      },
+      "100": {
+        "Opacity": 0,
+        "Color": "#e17f13",
+        "Scale": {
+          "X": {
+            "Min": 2,
+            "Max": 2
+          }
+        }
+      }
+    },
+    "InitialAnimationFrame": {
+      "Scale": {
+        "X": {
+          "Min": 0.06,
+          "Max": 0.06
+        }
+      },
+      "Opacity": 0.552,
+      "FrameIndex": {
+        "Min": 0,
+        "Max": 0
+      },
+      "Rotation": {
+        "Z": {
+          "Max": 360
+        }
+      }
+    },
+    "UVOption": "FlipV",
+    "SoftParticlesFadeFactor": 1.995
+  },
+  "Shape": "Cube",
+  "InitialVelocity": {
+    "Pitch": {
+      "Min": 90.0,
+      "Max": 90.0
+    }
+  },
+  "Attractors": [
+    {
+      "DampingMultiplier": {
+        "Y": 0.9,
+        "Z": 0.9,
+        "X": 0.9
+      }
+    }
+  ],
+  "SpawnBurst": false,
+  "UVMotion": {
+    "Texture": "Particles/Textures/UVMotion/FlowMapWave2.png",
+    "StrengthCurveType": "IncreaseQuartIn",
+    "Strength": 9,
+    "SpeedY": 0.24,
+    "SpeedX": 0.08,
+    "AddRandomUVOffset": true
+  },
+  "CameraOffset": -0.2
+}

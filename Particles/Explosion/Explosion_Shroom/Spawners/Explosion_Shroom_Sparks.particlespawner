@@ -1,0 +1,123 @@
+{
+  "RenderMode": "Erosion",
+  "ParticleRotationInfluence": "Billboard",
+  "LinearFiltering": true,
+  "ParticleRotateWithSpawner": true,
+  "TrailSpawnerPositionMultiplier": 1,
+  "TrailSpawnerRotationMultiplier": 1,
+  "MaxConcurrentParticles": 50,
+  "ParticleLifeSpan": {
+    "Min": 0.5,
+    "Max": 4
+  },
+  "Particle": {
+    "Texture": "Particles/Textures/Basic/Star2.png",
+    "ScaleRatioConstraint": "OneToOne",
+    "UVOption": "None",
+    "Animation": {
+      "0": {
+        "FrameIndex": {
+          "Min": 0,
+          "Max": 0
+        },
+        "Opacity": 1,
+        "Scale": {
+          "X": {
+            "Min": 0.5,
+            "Max": 1.0
+          }
+        },
+        "Rotation": {
+          "Z": {
+            "Min": 0.0,
+            "Max": 0.0
+          }
+        },
+        "Color": "#ffe400"
+      },
+      "20": {},
+      "30": {
+        "Color": "#ffe400"
+      },
+      "60": {
+        "Scale": {
+          "X": {
+            "Min": 1,
+            "Max": 1
+          }
+        },
+        "Color": "#ff8600"
+      },
+      "100": {
+        "Opacity": 0,
+        "Color": "#ab2c86",
+        "Rotation": {
+          "Z": {
+            "Min": 0,
+            "Max": 30
+          }
+        }
+      }
+    },
+    "InitialAnimationFrame": {
+      "Opacity": 0.804,
+      "FrameIndex": {
+        "Min": 0,
+        "Max": 0
+      },
+      "Scale": {
+        "X": {
+          "Min": 0.02,
+          "Max": 0.12
+        }
+      },
+      "Color": "#2ef9ff"
+    },
+    "SoftParticles": "Disable"
+  },
+  "SpawnRate": {
+    "Min": 20.0,
+    "Max": 50.0
+  },
+  "EmitOffset": {
+    "Y": {
+      "Max": 5
+    },
+    "X": {
+      "Max": 5
+    },
+    "Z": {
+      "Max": 5
+    }
+  },
+  "TotalParticles": {
+    "Min": 50,
+    "Max": 50
+  },
+  "SpawnBurst": true,
+  "InitialVelocity": {
+    "Speed": {
+      "Min": 1,
+      "Max": 2
+    },
+    "Pitch": {
+      "Min": -10.0,
+      "Max": 10.0
+    },
+    "Yaw": {
+      "Min": -30.0,
+      "Max": 30.0
+    }
+  },
+  "UseEmitDirection": true,
+  "CameraOffset": -1.12,
+  "Attractors": [
+    {
+      "DampingMultiplier": {
+        "X": 0.8,
+        "Y": 0.8,
+        "Z": 0.8
+      }
+    }
+  ]
+}

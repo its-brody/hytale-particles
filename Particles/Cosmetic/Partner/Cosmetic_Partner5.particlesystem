@@ -1,0 +1,21 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "Cosmetic_Partner5_Shine",
+      "PositionOffset": {
+        "X": 0.09,
+        "Y": 0,
+        "Z": 0
+      }
+    },
+    {
+      "SpawnerId": "Cosmetic_Partner5_Runes",
+      "PositionOffset": {
+        "X": -0.01,
+        "Y": -0.1,
+        "Z": -0.02
+      }
+    }
+  ],
+  "CullDistance": 25.0
+}

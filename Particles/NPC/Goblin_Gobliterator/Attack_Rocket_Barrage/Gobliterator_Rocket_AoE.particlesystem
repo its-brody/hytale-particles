@@ -1,0 +1,173 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "Gobliterator_Rocket_AoE_Flames",
+      "PositionOffset": {
+        "Y": -1
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Rocket_AoE_Smoke"
+    },
+    {
+      "SpawnerId": "Gobliterator_Rocket_AoE_Flames_Overlay",
+      "PositionOffset": {
+        "Y": 5
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Rocket_AoE_Flames_Overlay2",
+      "PositionOffset": {
+        "Y": 5
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Rocket_AoE_Edge_Flames",
+      "PositionOffset": {
+        "Y": 5
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Rocket_AoE_Ring",
+      "PositionOffset": {
+        "Y": -0.08
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Rocket_AoE_Ring",
+      "PositionOffset": {
+        "Y": 0.02
+      },
+      "RotationOffset": {
+        "Yaw": 180
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Rocket_AoE_Edge_Glow_HM",
+      "PositionOffset": {
+        "X": 3
+      },
+      "RotationOffset": {
+        "Yaw": 90
+      },
+      "StartDelay": 0.25
+    },
+    {
+      "SpawnerId": "Gobliterator_Rocket_AoE_Edge_Glow_HM",
+      "PositionOffset": {
+        "X": 2.5981,
+        "Z": 1.5
+      },
+      "RotationOffset": {
+        "Yaw": 60.0002
+      },
+      "StartDelay": 0.344
+    },
+    {
+      "SpawnerId": "Gobliterator_Rocket_AoE_Edge_Glow_HM",
+      "PositionOffset": {
+        "X": 1.5,
+        "Z": 2.5981
+      },
+      "RotationOffset": {
+        "Yaw": 29.9998
+      },
+      "StartDelay": 0.406
+    },
+    {
+      "SpawnerId": "Gobliterator_Rocket_AoE_Edge_Glow_HM",
+      "PositionOffset": {
+        "Z": 3
+      },
+      "StartDelay": 0.5
+    },
+    {
+      "SpawnerId": "Gobliterator_Rocket_AoE_Edge_Glow_HM",
+      "PositionOffset": {
+        "X": -1.5,
+        "Z": 2.5981
+      },
+      "RotationOffset": {
+        "Yaw": -29.9998
+      },
+      "StartDelay": 0.551
+    },
+    {
+      "SpawnerId": "Gobliterator_Rocket_AoE_Edge_Glow_HM",
+      "PositionOffset": {
+        "X": -2.5981,
+        "Z": 1.5
+      },
+      "RotationOffset": {
+        "Yaw": -60.0002
+      },
+      "StartDelay": 0.656
+    },
+    {
+      "SpawnerId": "Gobliterator_Rocket_AoE_Edge_Glow_HM",
+      "PositionOffset": {
+        "X": -3
+      },
+      "RotationOffset": {
+        "Yaw": -90
+      },
+      "StartDelay": 0.75
+    },
+    {
+      "SpawnerId": "Gobliterator_Rocket_AoE_Edge_Glow_HM",
+      "PositionOffset": {
+        "X": -2.5981,
+        "Z": -1.5
+      },
+      "RotationOffset": {
+        "Yaw": -119.9998
+      },
+      "StartDelay": 0.801
+    },
+    {
+      "SpawnerId": "Gobliterator_Rocket_AoE_Edge_Glow_HM",
+      "PositionOffset": {
+        "X": -1.5,
+        "Z": -2.5981
+      },
+      "RotationOffset": {
+        "Yaw": -150.0002
+      },
+      "StartDelay": 0.949
+    },
+    {
+      "SpawnerId": "Gobliterator_Rocket_AoE_Edge_Glow_HM",
+      "PositionOffset": {
+        "Z": -3
+      },
+      "RotationOffset": {
+        "Yaw": 180
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Rocket_AoE_Edge_Glow_HM",
+      "PositionOffset": {
+        "X": 1.5,
+        "Z": -2.5981
+      },
+      "RotationOffset": {
+        "Yaw": 150.0002
+      },
+      "StartDelay": 0.094
+    },
+    {
+      "SpawnerId": "Gobliterator_Rocket_AoE_Edge_Glow_HM",
+      "PositionOffset": {
+        "X": 2.5981,
+        "Z": -1.5
+      },
+      "RotationOffset": {
+        "Yaw": 119.9998
+      },
+      "StartDelay": 0.199
+    }
+  ],
+  "LifeSpan": 25,
+  "CullDistance": 128,
+  "IsImportant": true
+}

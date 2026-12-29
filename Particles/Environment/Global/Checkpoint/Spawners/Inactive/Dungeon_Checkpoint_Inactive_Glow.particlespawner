@@ -1,0 +1,95 @@
+{
+  "$Comment": "Creates a blue objective glow around the checkpoint statue that fades when you get near.",
+  "RenderMode": "BlendLinear",
+  "ParticleRotationInfluence": "Velocity",
+  "ParticleLifeSpan": {
+    "Min": 2,
+    "Max": 2
+  },
+  "TrailSpawnerPositionMultiplier": 0,
+  "TrailSpawnerRotationMultiplier": 0,
+  "Particle": {
+    "Texture": "Particles/Textures/Basic/Gradient_Reflected.png",
+    "ScaleRatioConstraint": "None",
+    "UVOption": "RandomFlipU",
+    "Animation": {
+      "0": {
+        "Opacity": 0,
+        "Color": "#00c1ff"
+      },
+      "30": {
+        "Opacity": 1,
+        "Color": "#007fff"
+      },
+      "70": {
+        "Opacity": 1,
+        "Color": "#00c1ff"
+      },
+      "100": {
+        "Opacity": 0,
+        "Color": "#00c1ff"
+      }
+    },
+    "SoftParticles": "Enable",
+    "InitialAnimationFrame": {
+      "Opacity": 0.1,
+      "Scale": {
+        "X": {
+          "Min": 2,
+          "Max": 2
+        },
+        "Y": {
+          "Min": 10,
+          "Max": 10
+        }
+      }
+    },
+    "SoftParticlesFadeFactor": 0.9,
+    "CameraNearFadeStartDistance": 12,
+    "CameraNearFadeEndDistance": 20
+  },
+  "Shape": "Sphere",
+  "SpawnRate": {
+    "Min": 32,
+    "Max": 32
+  },
+  "MaxConcurrentParticles": 64,
+  "VelocityStretchMultiplier": 15,
+  "ParticleRotateWithSpawner": true,
+  "Attractors": [
+    {
+      "Radius": 1,
+      "DampingMultiplier": {
+        "X": 0.9,
+        "Y": 0.9,
+        "Z": 0.9
+      }
+    }
+  ],
+  "UseEmitDirection": true,
+  "LinearFiltering": true,
+  "InitialVelocity": {
+    "Speed": {
+      "Min": 0.01,
+      "Max": 0.01
+    }
+  },
+  "EmitOffset": {
+    "X": {
+      "Min": 1,
+      "Max": 1
+    },
+    "Z": {
+      "Min": 1,
+      "Max": 1
+    }
+  },
+  "UVMotion": {
+    "Texture": "Particles/Textures/UVMotion/FlowMap3.png",
+    "Strength": 8,
+    "Scale": 1,
+    "SpeedX": 0.15,
+    "AddRandomUVOffset": true,
+    "SpeedY": 0.6
+  }
+}

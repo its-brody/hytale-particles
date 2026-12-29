@@ -1,0 +1,97 @@
+{
+  "$Comment": "Adds spiraling wind particles that are pulled towards the void rift.",
+  "RenderMode": "BlendAdd",
+  "MaxConcurrentParticles": 100,
+  "Particle": {
+    "Texture": "Particles/Textures/Smoke/Smoke_Wind2.png",
+    "ScaleRatioConstraint": "OneToOne",
+    "SoftParticles": "Disable",
+    "Animation": {
+      "0": {
+        "Opacity": 0,
+        "Color": "#46305f"
+      },
+      "20": {
+        "Opacity": 1
+      },
+      "50": {
+        "Opacity": 1
+      },
+      "80": {
+        "Opacity": 1,
+        "Color": "#000000"
+      },
+      "100": {
+        "Opacity": 0,
+        "Color": "#000000"
+      }
+    },
+    "InitialAnimationFrame": {
+      "Scale": {
+        "X": {
+          "Min": 2,
+          "Max": 6
+        }
+      },
+      "Opacity": 1,
+      "Color": "#ffffff",
+      "Rotation": {
+        "X": {
+          "Min": 90,
+          "Max": 90
+        }
+      }
+    },
+    "UVOption": "RandomFlipUV",
+    "CameraNearFadeStartDistance": 3,
+    "CameraNearFadeEndDistance": 6
+  },
+  "ParticleRotateWithSpawner": true,
+  "SpawnRate": {
+    "Min": 50,
+    "Max": 50
+  },
+  "ParticleRotationInfluence": "Velocity",
+  "TrailSpawnerPositionMultiplier": 0,
+  "TrailSpawnerRotationMultiplier": 0,
+  "InitialVelocity": {
+    "Speed": {
+      "Min": 0.1,
+      "Max": 0.1
+    }
+  },
+  "EmitOffset": {
+    "X": {
+      "Min": 10,
+      "Max": 50
+    },
+    "Y": {
+      "Min": 10,
+      "Max": 50
+    }
+  },
+  "Attractors": [
+    {
+      "Position": {
+        "Z": -128
+      },
+      "RadialAcceleration": -150,
+      "RadialTangentAcceleration": 0,
+      "RadialImpulse": -25
+    },
+    {
+      "Position": {
+        "Z": -128
+      },
+      "RadialTangentImpulse": 15,
+      "RadialTangentAcceleration": 45,
+      "RadialAxis": {
+        "Z": 1
+      }
+    }
+  ],
+  "ParticleLifeSpan": {
+    "Min": 1,
+    "Max": 1
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "Gobliterator_Transition_Smoke_Legs",
+      "PositionOffset": {
+        "Y": 2
+      }
+    },
+    {
+      "SpawnerId": "Gobliterator_Transition_Sparks_Full",
+      "PositionOffset": {
+        "Y": 1
+      }
+    }
+  ],
+  "IsImportant": true,
+  "CullDistance": 128
+}

@@ -1,0 +1,146 @@
+{
+  "$Comment": "Creates an unstable ring of electricity that expands before collapsing in on itself.",
+  "RenderMode": "Erosion",
+  "ParticleRotationInfluence": "BillboardY",
+  "ParticleLifeSpan": {
+    "Min": 5.1,
+    "Max": 5.1
+  },
+  "Particle": {
+    "Texture": "Particles/Textures/Rnd/Ring7.png",
+    "ScaleRatioConstraint": "OneToOne",
+    "SoftParticles": "Enable",
+    "Animation": {
+      "0": {
+        "Color": "#ffebab",
+        "Opacity": 1,
+        "Scale": {
+          "X": {
+            "Min": 0,
+            "Max": 0
+          },
+          "Y": {
+            "Min": 0,
+            "Max": 0
+          }
+        },
+        "Rotation": {
+          "Z": {
+            "Min": 0,
+            "Max": 0
+          }
+        }
+      },
+      "25": {
+        "Opacity": 0.9375
+      },
+      "30": {
+        "Color": "#ffe494",
+        "Opacity": 0.408
+      },
+      "31": {},
+      "50": {
+        "Color": "#ffe28c",
+        "Opacity": 0.75
+      },
+      "70": {
+        "Color": "#fff090",
+        "Opacity": 0.496
+      },
+      "71": {},
+      "75": {
+        "Opacity": 0.752
+      },
+      "80": {
+        "Color": "#ffe69a",
+        "Opacity": 0.468
+      },
+      "92": {
+        "Scale": {
+          "X": {
+            "Min": 1,
+            "Max": 1
+          },
+          "Y": {
+            "Min": 1,
+            "Max": 1
+          }
+        },
+        "Opacity": 0.85
+      },
+      "96": {
+        "Scale": {
+          "X": {
+            "Min": 0.3,
+            "Max": 0.3
+          },
+          "Y": {
+            "Min": 0.3,
+            "Max": 0.3
+          }
+        },
+        "Opacity": 0.9
+      },
+      "100": {
+        "Color": "#f7d773",
+        "Opacity": 0,
+        "Scale": {
+          "X": {
+            "Min": 0,
+            "Max": 0
+          },
+          "Y": {
+            "Min": 0,
+            "Max": 0
+          }
+        },
+        "Rotation": {
+          "Z": {
+            "Min": -90,
+            "Max": -180
+          }
+        }
+      }
+    },
+    "InitialAnimationFrame": {
+      "Scale": {
+        "X": {
+          "Min": 2.2,
+          "Max": 2.4
+        }
+      },
+      "Opacity": 0.9,
+      "Rotation": {
+        "Z": {
+          "Min": 50,
+          "Max": 130
+        }
+      }
+    },
+    "UVOption": "RandomFlipUV"
+  },
+  "IsLowRes": false,
+  "Shape": "Sphere",
+  "ParticleRotateWithSpawner": false,
+  "TrailSpawnerPositionMultiplier": 0,
+  "TrailSpawnerRotationMultiplier": 0,
+  "UVMotion": {
+    "Texture": "Particles/Textures/UVMotion/FlowMapSwirl.png",
+    "Scale": 1.4,
+    "Strength": 8,
+    "SpeedX": 0.2,
+    "SpeedY": 1,
+    "AddRandomUVOffset": true,
+    "StrengthCurveType": "IncreaseLinear"
+  },
+  "MaxConcurrentParticles": 5,
+  "SpawnBurst": true,
+  "SpawnRate": {
+    "Min": 5,
+    "Max": 5
+  },
+  "TotalParticles": {
+    "Min": 5,
+    "Max": 5
+  }
+}

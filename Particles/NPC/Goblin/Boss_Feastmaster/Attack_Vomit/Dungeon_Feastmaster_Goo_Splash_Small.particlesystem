@@ -1,0 +1,21 @@
+{
+ "$Comment": "Goo splash and lingering pool (small) for one Feastmaster vomit damage area, played at its landing point.",
+ "Spawners": [
+  {
+   "SpawnerId": "Dungeon_Feastmaster_Goo_Splash_Sludge_Small",
+   "PositionOffset": {
+    "Y": 1
+   }
+  },
+  {
+   "SpawnerId": "Dungeon_Feastmaster_Goo_Splash_Bubbles_Small",
+   "PositionOffset": {
+    "Y": 1
+   },
+   "StartDelay": 0.4
+  }
+ ],
+ "CullDistance": 64,
+ "IsImportant": true,
+ "LifeSpan": 8
+}

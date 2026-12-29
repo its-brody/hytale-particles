@@ -1,0 +1,44 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "World_Event_Hunt_Marker_Beam_Void_Start",
+      "FixedRotation": true
+    },
+    {
+      "SpawnerId": "World_Event_Hunt_Marker_Shockwave_Void",
+      "FixedRotation": true,
+      "StartDelay": 1.5,
+      "PositionOffset": {
+        "Y": 100
+      }
+    },
+    {
+      "SpawnerId": "World_Event_Hunt_Marker_Shockwave2_Void",
+      "PositionOffset": {
+        "Y": 100
+      },
+      "FixedRotation": true,
+      "StartDelay": 1.6
+    },
+    {
+      "SpawnerId": "World_Event_Hunt_Marker_Swirl_Void",
+      "FixedRotation": true,
+      "StartDelay": 1.5,
+      "PositionOffset": {
+        "Y": 100
+      }
+    },
+    {
+      "SpawnerId": "World_Event_Hunt_Marker_Beam_Void",
+      "FixedRotation": true,
+      "StartDelay": 1.5
+    },
+    {
+      "SpawnerId": "World_Event_Hunt_Marker_Sparks_Void",
+      "StartDelay": 0.25
+    }
+  ],
+  "LifeSpan": 120,
+  "CullDistance": 1024,
+  "IsImportant": true
+}

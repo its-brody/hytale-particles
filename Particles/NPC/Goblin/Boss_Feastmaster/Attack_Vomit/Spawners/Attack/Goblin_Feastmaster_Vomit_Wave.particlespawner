@@ -1,0 +1,116 @@
+{
+  "$Comment": "Creates large waves that travel through the cone to add shape and force.",
+  "RenderMode": "Erosion",
+  "ParticleRotationInfluence": "Velocity",
+  "ParticleLifeSpan": {
+    "Min": 0.3,
+    "Max": 0.4
+  },
+  "ParticleRotateWithSpawner": true,
+  "TrailSpawnerPositionMultiplier": 1,
+  "TrailSpawnerRotationMultiplier": 1,
+  "Particle": {
+    "Texture": "Particles/Textures/Circles/Explosion_Shockwave.png",
+    "ScaleRatioConstraint": "OneToOne",
+    "Animation": {
+      "0": {
+        "Opacity": 0,
+        "Color": "#888b1d",
+        "Scale": {
+          "X": {
+            "Min": 0,
+            "Max": 0
+          }
+        }
+      },
+      "20": {
+        "Opacity": 1
+      },
+      "40": {
+        "Opacity": 1
+      },
+      "100": {
+        "Opacity": 0,
+        "Color": "#303721",
+        "Scale": {
+          "X": {
+            "Min": 1,
+            "Max": 1
+          }
+        }
+      }
+    },
+    "SoftParticles": "Enable",
+    "InitialAnimationFrame": {
+      "Opacity": 1,
+      "Scale": {
+        "X": {
+          "Min": 3,
+          "Max": 3
+        }
+      },
+      "FrameIndex": {
+        "Min": 3,
+        "Max": 3
+      },
+      "Rotation": {
+        "Z": {
+          "Min": 45,
+          "Max": 45
+        },
+        "X": {
+          "Min": 90,
+          "Max": 90
+        }
+      }
+    },
+    "FrameSize": {
+      "Width": 128,
+      "Height": 128
+    },
+    "SoftParticlesFadeFactor": 1.5,
+    "UVOption": "FlipU",
+    "CameraNearFadeStartDistance": 2,
+    "CameraNearFadeEndDistance": 3
+  },
+  "Shape": "Sphere",
+  "TotalParticles": {
+    "Min": 20,
+    "Max": 20
+  },
+  "SpawnRate": {
+    "Min": 100,
+    "Max": 100
+  },
+  "LinearFiltering": true,
+  "MaxConcurrentParticles": 20,
+  "InitialVelocity": {
+    "Speed": {
+      "Min": 80,
+      "Max": 120
+    },
+    "Yaw": {
+      "Min": -5,
+      "Max": 5
+    },
+    "Pitch": {
+      "Min": -20,
+      "Max": 5
+    }
+  },
+  "Attractors": [
+    {
+      "DampingMultiplier": {
+        "X": 0.7,
+        "Y": 0.7,
+        "Z": 0.7
+      }
+    }
+  ],
+  "EmitOffset": {
+    "Y": {
+      "Min": 0,
+      "Max": 0.2
+    }
+  }
+}

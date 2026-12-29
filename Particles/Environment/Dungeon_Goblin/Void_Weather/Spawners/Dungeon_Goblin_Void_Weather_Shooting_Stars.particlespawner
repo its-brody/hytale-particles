@@ -1,0 +1,149 @@
+{
+  "$Comment": "Spawns purple shooting stars that occasionally glow when passing through void clouds.",
+  "RenderMode": "Erosion",
+  "ParticleRotationInfluence": "BillboardVelocity",
+  "MaxConcurrentParticles": 12,
+  "TrailSpawnerPositionMultiplier": 0,
+  "TrailSpawnerRotationMultiplier": 1,
+  "Particle": {
+    "Texture": "Particles/Textures/Weather/Shooting_Star.png",
+    "ScaleRatioConstraint": "None",
+    "Animation": {
+      "0": {
+        "Opacity": 0.0,
+        "Scale": {
+          "Y": {
+            "Min": 0.8,
+            "Max": 0.8
+          },
+          "X": {
+            "Min": 1.0,
+            "Max": 1.0
+          }
+        },
+        "Color": "#8000ff"
+      },
+      "20": {
+        "Opacity": 1.0,
+        "Scale": {
+          "X": {
+            "Min": 1.0,
+            "Max": 1.0
+          },
+          "Y": {
+            "Min": 1.0,
+            "Max": 1.0
+          }
+        }
+      },
+      "80": {
+        "Opacity": 1.0,
+        "Scale": {
+          "X": {
+            "Min": 1.0,
+            "Max": 1.0
+          },
+          "Y": {
+            "Max": 1.0,
+            "Min": 1.0
+          }
+        }
+      },
+      "100": {
+        "Opacity": 0.0,
+        "Scale": {
+          "X": {
+            "Min": 1.0,
+            "Max": 1.0
+          },
+          "Y": {
+            "Max": 0.8,
+            "Min": 0.8
+          }
+        },
+        "Color": "#5700ff"
+      }
+    },
+    "InitialAnimationFrame": {
+      "Scale": {
+        "X": {
+          "Min": 1.5,
+          "Max": 2.5
+        },
+        "Y": {
+          "Min": 1.5,
+          "Max": 2.5
+        }
+      },
+      "Opacity": 1,
+      "Rotation": {
+        "X": {
+          "Min": 0,
+          "Max": 0
+        },
+        "Z": {
+          "Min": 210,
+          "Max": 210
+        }
+      }
+    },
+    "UVOption": "FlipV",
+    "SoftParticles": "Disable"
+  },
+  "LinearFiltering": true,
+  "InitialVelocity": {
+    "Speed": {
+      "Min": 350,
+      "Max": 450
+    },
+    "Yaw": {
+      "Min": -90,
+      "Max": -90
+    },
+    "Pitch": {
+      "Max": 20,
+      "Min": 20
+    }
+  },
+  "EmitOffset": {
+    "X": {
+      "Max": 600,
+      "Min": 400
+    },
+    "Z": {
+      "Max": 600,
+      "Min": 400
+    }
+  },
+  "UseEmitDirection": false,
+  "ParticleRotateWithSpawner": false,
+  "VelocityStretchMultiplier": 0.3,
+  "Attractors": [
+    {
+      "Position": {
+        "Y": 600,
+        "X": 500
+      },
+      "LinearAcceleration": {
+        "X": 55
+      },
+      "RadialTangentAcceleration": 0,
+      "RadialAcceleration": 0,
+      "RadialTangentImpulse": 0,
+      "RadialImpulse": 250
+    }
+  ],
+  "ParticleLifeSpan": {
+    "Min": 7,
+    "Max": 7
+  },
+  "SpawnRate": {
+    "Min": 1,
+    "Max": 1
+  },
+  "SpawnBurst": true,
+  "WaveDelay": {
+    "Max": 0.5,
+    "Min": 0.33
+  }
+}

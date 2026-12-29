@@ -1,0 +1,93 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "Ability_ChargedShot_Hand_Core_0",
+      "FixedRotation": false,
+      "StartDelay": 0.0,
+      "LifeSpan": {
+        "Min": 0.6,
+        "Max": 0.6
+      }
+    },
+    {
+      "SpawnerId": "Ability_ChargedShot_Hand_Core2_0",
+      "FixedRotation": false,
+      "StartDelay": 0.0,
+      "LifeSpan": {
+        "Min": 0.6,
+        "Max": 0.6
+      }
+    },
+    {
+      "SpawnerId": "Ability_ChargedShot_Hand_Core_1",
+      "FixedRotation": false,
+      "StartDelay": 0.6,
+      "LifeSpan": {
+        "Min": 0.75,
+        "Max": 0.75
+      }
+    },
+    {
+      "SpawnerId": "Ability_ChargedShot_Hand_Core2_1",
+      "FixedRotation": false,
+      "StartDelay": 0.6,
+      "LifeSpan": {
+        "Min": 0.75,
+        "Max": 0.75
+      }
+    },
+    {
+      "SpawnerId": "Ability_ChargedShot_Hand_Core_2",
+      "FixedRotation": false,
+      "StartDelay": 1.35,
+      "LifeSpan": {
+        "Min": 0.75,
+        "Max": 0.75
+      }
+    },
+    {
+      "SpawnerId": "Ability_ChargedShot_Hand_Core2_2",
+      "FixedRotation": false,
+      "StartDelay": 1.35,
+      "LifeSpan": {
+        "Min": 0.75,
+        "Max": 0.75
+      }
+    },
+    {
+      "SpawnerId": "Ability_ChargedShot_Hand_Core_3",
+      "FixedRotation": false,
+      "StartDelay": 2.1
+    },
+    {
+      "SpawnerId": "Ability_ChargedShot_Hand_Core2_3",
+      "FixedRotation": false,
+      "StartDelay": 2.1
+    },
+    {
+      "SpawnerId": "Ability_ChargedShot_Icicle_Mist"
+    },
+    {
+      "SpawnerId": "Ability_ChargedShot_Charge_Backfire",
+      "StartDelay": 0.6,
+      "RotationOffset": {
+        "Pitch": -90
+      }
+    },
+    {
+      "SpawnerId": "Ability_ChargedShot_Charge_Backfire",
+      "StartDelay": 1.35,
+      "RotationOffset": {
+        "Pitch": -90
+      }
+    },
+    {
+      "SpawnerId": "Ability_ChargedShot_Charge_Backfire2",
+      "StartDelay": 2.1,
+      "RotationOffset": {
+        "Pitch": -90
+      }
+    }
+  ],
+  "BoundingRadius": 3
+}

@@ -1,0 +1,10 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "Elite_Heal_Charge"
+    },
+    {
+      "SpawnerId": "Elite_Heal_Lines"
+    }
+  ]
+}
